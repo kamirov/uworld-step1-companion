@@ -4207,7 +4207,7 @@ export const METABOLISM: MetabolismEntry[] = [
       "Heparin — related but distinct highly sulfated GAG used as anticoagulant drug",
     ],
     distinguishFrom: [
-      "Dermatan sulfate — another GAG accumulating in Hurler and Hunter alongside heparan sulfate",
+      "Dermatan sulfate — dedicated entry; GAG accumulating in Hurler and Hunter alongside heparan sulfate",
       "Chondroitin sulfate / keratan sulfate — GAGs in other MPS types (Morquio, etc.)",
       "Heparin — pharmacologic anticoagulant; more highly sulfated than heparan sulfate",
       "Sphingolipids (GM2, glucocerebroside) — ceramide-based; lysosomal sphingolipidoses not MPS",
@@ -5322,6 +5322,129 @@ export const METABOLISM: MetabolismEntry[] = [
     ],
     pediatrics:
       "Pyridoxine-dependent epilepsy (ALDH7A1 deficiency) presents in neonates with seizures controlled by B6/PLP pathway repletion. Isoniazid for pediatric TB requires concurrent pyridoxine to prevent PLP depletion neuropathy.",
+  },
+  {
+    id: "hypoketotic",
+    name: "Hypoketotic",
+    etymology:
+      "Greek hypo = under + keton = acetone-related compound + -ic = pertaining to — describing inadequate ketone body production despite catabolic stress",
+    aliases: [
+      "hypoketotic",
+      "hypoketotic hypoglycemia",
+      "hypoketotic state",
+      "low ketone hypoglycemia",
+      "inappropriately low ketones",
+    ],
+    definition:
+      "Clinical-biochemical descriptor for fasting or stress-related hypoglycemia with inappropriately low (or absent) ketone bodies — indicates impaired fatty acid β-oxidation or ketogenesis rather than simple calorie deprivation, where ketones should rise to fuel the brain.",
+    pathway: [
+      "Normal fasting → glucagon ↑ → adipose lipolysis → hepatic β-oxidation → acetyl-CoA → ketogenesis (HMG-CoA synthase) → β-hydroxybutyrate and acetoacetate",
+      "Hypoketotic hypoglycemia → β-oxidation or carnitine shuttle blocked → cannot generate acetyl-CoA for ketones during glucose shortage",
+      "MCAD, VLCAD, CPT-I/II, and primary carnitine deficiency — classic hypoketotic hypoglycemia during illness/fasting",
+      "Urea cycle defects and hyperinsulinism also cause hypoglycemia but with different ketone patterns (often low ketones in hyperinsulinism)",
+      "Reye syndrome and hypoglycin A (ackee fruit) — impaired mitochondrial oxidation → hypoketotic hypoglycemia",
+    ],
+    boardsPearls: [
+      "Hypoketotic hypoglycemia during fasting/illness → fatty acid oxidation disorder until proven otherwise",
+      "MCAD deficiency — most common FA oxidation defect; C8 acylcarnitine ↑ on newborn screen",
+      "vs simple starvation — starvation should produce ketosis; hypoketotic = pathologic",
+      "vs diabetic ketoacidosis — DKA has high ketones with hyperglycemia, not hypoketotic",
+      "Avoid prolonged fasting in affected infants; sick-day glucose protocol",
+      "Carnitine deficiency and CPT defects — same hypoketotic pattern with cardiomyopathy risk",
+    ],
+    distinguishFrom: [
+      "Ketotic hypoglycemia — normal childhood fasting response; ketones appropriately elevated",
+      "Hyperinsulinemic hypoglycemia — low ketones but from excess insulin, not FA oxidation block",
+      "Hepatic failure — may have hypoglycemia with variable ketogenesis",
+      "Glycogen storage disease — hypoglycemia with lactic acidosis, not primary hypoketotic pattern",
+      "Reye syndrome — acquired mitochondrial injury; hypoketotic hypoglycemia with hepatopathy and encephalopathy",
+    ],
+    pediatrics:
+      "Fatty acid oxidation disorders present in infancy with fasting hypoketotic hypoglycemia during minor GI illness — sudden death risk. Newborn screening detects MCAD and other defects. Avoid fasting; provide frequent feeds and emergency glucose during sick days.",
+  },
+  {
+    id: "substrate",
+    name: "Substrate",
+    etymology:
+      "Latin substratum = layer underneath — in biochemistry, the molecule upon which an enzyme acts",
+    aliases: [
+      "substrate",
+      "enzyme substrate",
+      "biochemical substrate",
+      "metabolic substrate",
+      "reaction substrate",
+    ],
+    definition:
+      "Molecule that binds the active site of an enzyme and is converted to product(s) during catalysis — specificity of enzyme–substrate interaction (lock-and-key or induced fit) underlies metabolic pathway regulation, drug targeting, and inherited enzyme deficiencies.",
+    pathway: [
+      "Substrate binds enzyme active site → transition state stabilization → product release",
+      "Michaelis–Menten kinetics: Vmax and Km describe enzyme–substrate affinity and capacity",
+      "Competitive inhibitor — binds active site, ↑ apparent Km, Vmax unchanged",
+      "Noncompetitive inhibitor — binds allosteric site, ↓ Vmax, Km unchanged",
+      "Enzyme deficiency → substrate accumulates upstream, product depleted downstream",
+      "Allosteric enzymes — substrate or effector binding at non-active site modulates activity (e.g., PFK-1, ATCase)",
+    ],
+    boardsPearls: [
+      "Substrate accumulates when enzyme is deficient — classic inborn error pattern (phenylalanine in PKU, glucocerebroside in Gaucher)",
+      "Km ≈ substrate concentration at half Vmax — measure of enzyme affinity",
+      "Competitive inhibition — overcome by ↑ substrate; noncompetitive — cannot overcome",
+      "Suicide substrate / mechanism-based inhibitor — enzyme converts inhibitor to reactive species that inactivates enzyme",
+      "Zymogen — inactive enzyme precursor activated by proteolytic cleavage (trypsinogen → trypsin)",
+      "vs product — substrate is reactant; feedback inhibition often uses product to inhibit early pathway enzyme",
+      "vs cofactor/coenzyme — non-protein helper (NAD⁺, PLP) required for catalysis, not the primary reactant",
+    ],
+    distinguishFrom: [
+      "Product — molecule formed after enzyme reaction, not the reactant",
+      "Cofactor/coenzyme — assists catalysis (Mg²⁺, NAD⁺, FAD) but is not the primary transformed molecule",
+      "Enzyme — protein catalyst, not the molecule being transformed",
+      "Inhibitor — binds enzyme and reduces activity without being the normal reactant",
+      "Intermediate — transient species within a multi-step pathway, not necessarily the initial substrate",
+      "Allosteric effector — modulator that may not be the pathway substrate (e.g., ATP inhibits PFK-1)",
+    ],
+    pediatrics:
+      "Inborn errors of metabolism are defined by toxic substrate accumulation or essential product deficiency — newborn screening detects phenylketonuria (phenylalanine substrate), maple syrup urine disease (branched-chain ketoacid substrates), and others before irreversible injury.",
+  },
+  {
+    id: "dermatan-sulfate",
+    name: "Dermatan Sulfate",
+    etymology:
+      "Greek derma = skin + -an (polysaccharide suffix) + Latin sulfur = sulfur — sulfated glycosaminoglycan abundant in skin and blood vessels",
+    aliases: [
+      "dermatan sulfate",
+      "dermatan sulphate",
+      "dermatan sulfate gag",
+      "dermatan sulfate glycosaminoglycan",
+      "ds",
+      "chondroitin sulfate b",
+    ],
+    definition:
+      "Sulfated glycosaminoglycan (GAG) composed of repeating iduronic acid (or glucuronic acid) and N-acetylgalactosamine disaccharide units with variable sulfation — major component of proteoglycans in skin, blood vessels, heart valves, and tendons; degraded by lysosomal hydrolases; accumulates with heparan sulfate in Hurler and Hunter syndromes.",
+    pathway: [
+      "Synthesized in Golgi — polymerization of disaccharide repeats with epimerization of glucuronic acid to iduronic acid (DS epimerase)",
+      "Attached to core proteins (decorin, biglycan) → dermatan sulfate proteoglycans in ECM",
+      "Lysosomal degradation requires sequential sulfatases and glycosidases — α-L-iduronidase, iduronate-2-sulfatase",
+      "Deficient degradation → lysosomal storage in MPS I (Hurler) and MPS II (Hunter) alongside heparan sulfate",
+      "Normal role — collagen fibrillogenesis, tissue tensile strength, wound repair",
+    ],
+    boardsPearls: [
+      "Dermatan sulfate accumulates in Hurler (MPS I) and Hunter (MPS II) with heparan sulfate",
+      "Hurler — α-L-iduronidase deficiency; corneal clouding, coarse facies, gibbus",
+      "Hunter — iduronate-2-sulfatase deficiency; X-linked; NO corneal clouding; aggressive behavior",
+      "Urinary GAGs elevated in MPS — screening test",
+      "vs chondroitin sulfate — different disaccharide composition; Morquio (MPS IV) accumulates keratan/chondroitin",
+      "vs heparan sulfate — separate GAG; Sanfilippo (MPS III) mainly heparan sulfate",
+      "I-cell disease — lysosomal enzyme trafficking defect, not primary GAG catabolism enzyme deficiency",
+    ],
+    distinguishFrom: [
+      "Heparan sulfate — related GAG; co-accumulates in Hurler/Hunter; see dedicated entry",
+      "Chondroitin sulfate — major cartilage GAG; Morquio spectrum",
+      "Keratan sulfate — corneal/cartilage GAG in Morquio",
+      "Hyaluronic acid — nonsulfated GAG in myxedema and synovial fluid",
+      "Heparin — pharmacologic highly sulfated GAG anticoagulant",
+      "Proteoglycan — protein core with covalently attached GAG chains including dermatan sulfate",
+    ],
+    pediatrics:
+      "MPS I (Hurler) and MPS II (Hunter) present in toddlers with developmental delay, coarse facies, and organomegaly; dermatan and heparan sulfate accumulate in lysosomes. Enzyme replacement and hematopoietic stem cell transplant available for select MPS types.",
   },
 ];
 

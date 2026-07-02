@@ -492,13 +492,53 @@ export const MEDICATIONS: MedicationEntry[] = [
     distinguishFrom: [
       "Central sympatholytic — drug class including clonidine, methyldopa, guanfacine",
       "Methyldopa — false neurotransmitter; pregnancy HTN; Coombs-positive hemolysis",
-      "Guanfacine — longer-acting central α₂ agonist; ADHD and tics",
+      "Guanfacine — dedicated entry; longer-acting selective central α₂A agonist; ADHD and tics",
       "Prazosin — peripheral α₁ antagonist for BPH and PTSD nightmares",
       "Dexmedetomidine — IV sedative α₂ agonist in ICU",
       "Apraclonidine — topical α₂ agonist for glaucoma and Horner pupil testing",
     ],
     pediatrics:
       "Clonidine ER approved for ADHD when stimulants contraindicated — sedation and hypotension limit use. Used in neonatal abstinence syndrome (opioid withdrawal) in some protocols. Never stop abruptly in children — rebound hypertension risk. Growth hormone stimulation testing uses clonidine as provocative agent.",
+  },
+  {
+    id: "guanfacine",
+    name: "Guanfacine",
+    etymology:
+      "guan- = guanidine-related naming element + -facine = pharmaceutical suffix — selective central α₂A-adrenergic agonist",
+    aliases: [
+      "guanfacine",
+      "guanfacine hcl",
+      "guanfacine hydrochloride",
+      "tenex",
+      "intuniv",
+      "guanfacine er",
+      "guanfacine extended release",
+      "central alpha-2a agonist guanfacine",
+    ],
+    drugClass: "Central α₂A-adrenergic agonist (selective sympatholytic)",
+    mechanism:
+      "Selective α₂A-adrenergic agonism in prefrontal cortex and brainstem → ↓ sympathetic outflow and enhances prefrontal cortical regulation of attention and impulse control → ↓ blood pressure and improves ADHD symptoms with less sedation than clonidine.",
+    indications: [
+      "ADHD — extended-release formulation (Intuniv) when stimulants contraindicated or as adjunct",
+      "Hypertension — immediate-release Tenex (less common now)",
+      "Tourette syndrome and tic disorders",
+    ],
+    adverseEffects: [
+      "Sedation, fatigue, dizziness",
+      "Hypotension and bradycardia",
+      "Dry mouth, constipation",
+      "Rebound hypertension if stopped abruptly — must taper",
+      "Less sedation than clonidine at equipotent doses (more selective α₂A)",
+    ],
+    boardsPearls: [
+      "Guanfacine = central α₂A agonist — ADHD (non-stimulant) and hypertension",
+      "vs clonidine — guanfacine longer half-life, more selective α₂A, less sedation",
+      "vs methylphenidate — guanfacine is non-stimulant α₂ agonist; stimulants block DAT/NET",
+      "vs atomoxetine — NET inhibitor; both non-stimulant ADHD options",
+      "Abrupt stop → rebound hypertension (taper required)",
+      "Intuniv ER — once-daily ADHD formulation",
+      "Peds: FDA-approved non-stimulant ADHD option; monitor BP and heart rate",
+    ],
   },
   {
     id: "calcium-channel-blockers",
@@ -1418,12 +1458,47 @@ export const MEDICATIONS: MedicationEntry[] = [
     boardsPearls: [
       "Quaternary AChE inhibitor — does not cross BBB (vs physostigmine tertiary amine)",
       "Reverses nondepolarizing NMB (rocuronium, vecuronium) — always give with antimuscarinic (glycopyrrolate/atropine) to block muscarinic SLUDGE while preserving nicotinic NMJ effect",
-      "Myasthenia gravis — ↑ ACh at NMJ overcomes antibody blockade; pyridostigmine is longer-acting oral alternative",
+      "Myasthenia gravis — ↑ ACh at NMJ overcomes antibody blockade; pyridostigmine is longer-acting oral alternative (dedicated entry)",
       "Cholinergic crisis — too much neostigmine → SLUDGE + miosis + weakness; hold drug, support respiration",
       "vs edrophonium — ultra-short AChE inhibitor for Tensilon test in myasthenia diagnosis",
       "vs physostigmine — physostigmine crosses BBB for anticholinergic delirium; neostigmine peripheral",
       "vs direct agonists (pilocarpine, bethanechol) — neostigmine ↑ endogenous ACh via AChE inhibition",
       "Ogilvie syndrome — neostigmine can stimulate colonic motility in acute colonic pseudo-obstruction",
+    ],
+  },
+  {
+    id: "pyridostigmine",
+    name: "Pyridostigmine",
+    etymology:
+      "pyrid- = pyridine ring + -ostigmine = neostigmine-related carbamate suffix — synthetic quaternary acetylcholinesterase inhibitor",
+    aliases: [
+      "pyridostigmine",
+      "pyridostigmine bromide",
+      "mestinon",
+      "pyridostigmine oral",
+      "oral anticholinesterase pyridostigmine",
+    ],
+    drugClass: "Reversible acetylcholinesterase inhibitor (quaternary carbamate)",
+    mechanism:
+      "Quaternary ammonium carbamate inhibits acetylcholinesterase → ↓ ACh hydrolysis → ↑ acetylcholine at nicotinic neuromuscular junction and muscarinic synapses → overcomes postsynaptic ACh receptor blockade in myasthenia gravis; longer duration and better oral bioavailability than neostigmine; does not cross blood-brain barrier well.",
+    indications: [
+      "Myasthenia gravis — first-line symptomatic oral therapy",
+      "Pyridostigmine reversal prophylaxis in patients with myasthenia undergoing surgery (maintain NMJ transmission)",
+      "Postural orthostatic tachycardia syndrome (POTS) — off-label in some protocols",
+    ],
+    adverseEffects: [
+      "Cholinergic crisis with overdose — SLUDGE + miosis + weakness (cannot distinguish from myasthenic crisis without edrophonium/Tensilon test historically)",
+      "Abdominal cramps, diarrhea, nausea",
+      "Bradycardia, bronchorrhea, salivation",
+      "Muscle twitching and weakness at toxic doses",
+    ],
+    boardsPearls: [
+      "Pyridostigmine = oral AChE inhibitor for myasthenia gravis maintenance",
+      "vs neostigmine — pyridostigmine longer acting, preferred oral agent; neostigmine used IV for NMB reversal",
+      "Cholinergic crisis (too much drug) vs myasthenic crisis (too little) — both cause weakness; cholinergic crisis has SLUDGE/miosis",
+      "Quaternary amine — poor CNS penetration (vs physostigmine for anticholinergic toxicity)",
+      "vs edrophonium — ultra-short diagnostic test drug; pyridostigmine is chronic therapy",
+      "Myasthenia = antibodies against ACh receptor; pyridostigmine ↑ ACh to compete with antibody blockade",
     ],
   },
   {
@@ -1932,12 +2007,51 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Morphine — parent opioid; heroin is diacetylated prodrug",
       "Fentanyl — synthetic opioid; much higher potency per dose",
       "Opioids (drug class) — umbrella including prescription and illicit agents",
-      "Methadone — long-acting opioid for maintenance therapy",
+      "Methadone — dedicated entry; long-acting oral μ-agonist for maintenance therapy",
       "Naloxone — opioid antagonist reversal agent, not opioid agonist",
       "Codeine — weaker oral opioid prodrug",
     ],
     pediatrics:
       "Neonatal abstinence syndrome from maternal heroin use — irritability, tremor, poor feeding, seizures; treat with morphine or methadone taper per protocol. Adolescent overdose presents like adult opioid toxidrome — naloxone rescue.",
+  },
+  {
+    id: "methadone",
+    name: "Methadone",
+    etymology:
+      "meth- = methyl group + -adone = synthetic opioid suffix (related to amidone) — long-acting synthetic μ-opioid agonist",
+    aliases: [
+      "methadone",
+      "methadone hcl",
+      "methadone hydrochloride",
+      "dolophine",
+      "methadose",
+      "opioid maintenance methadone",
+    ],
+    drugClass: "Opioid agonist (μ-receptor); long-acting synthetic opioid",
+    mechanism:
+      "Full μ-opioid receptor agonist with long half-life and oral bioavailability → sustained analgesia and suppression of opioid withdrawal; NMDA receptor antagonism at higher doses may contribute to analgesia in chronic pain; QT prolongation via hERG/KCNH2 blockade.",
+    indications: [
+      "Opioid use disorder maintenance therapy — prevents withdrawal and reduces craving",
+      "Chronic severe pain (second-line when other opioids inadequate)",
+      "Neonatal abstinence syndrome — tapering opioid for infants with in utero opioid exposure",
+    ],
+    adverseEffects: [
+      "Respiratory depression — especially with initiation or dose escalation",
+      "QT prolongation and torsades de pointes — monitor ECG",
+      "Constipation, sedation, miosis",
+      "Physical dependence and withdrawal if stopped abruptly",
+      "Drug interactions via CYP450 (variable metabolism)",
+      "Neonatal abstinence if used in pregnancy without coordinated care (still preferred to illicit opioids in OUD)",
+    ],
+    boardsPearls: [
+      "Methadone = long-acting oral μ-agonist for opioid maintenance therapy",
+      "QT prolongation — ECG monitoring; risk of torsades",
+      "vs buprenorphine — partial μ-agonist; lower overdose risk; office-based prescribing",
+      "vs heroin — methadone legal maintenance; prevents withdrawal and reduces illicit use",
+      "Neonatal abstinence syndrome from maternal methadone or heroin — treat infant with morphine/methadone taper",
+      "Full agonist — naloxone reverses overdose but renarcotization risk due to long half-life",
+      "vs fentanyl — fentanyl ultrapotent short-acting; methadone long-acting maintenance",
+    ],
   },
   {
     id: "fentanyl",
@@ -2552,6 +2666,42 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Same PDE-3 class as cilostazol — chronic oral PDE-3 inhibitors contraindicated in HF (↑ mortality)",
       "vs dobutamine — dobutamine is β₁ agonist (Gs/cAMP); milrinone bypasses receptor via PDE inhibition",
       "vs digoxin — milrinone ↑ cAMP; digoxin ↑ Ca²⁺ via Na⁺/K⁺-ATPase inhibition",
+    ],
+  },
+  {
+    id: "inamrinone",
+    name: "Inamrinone",
+    etymology:
+      "ina- = inamrinone proprietary stem + -m- + -rinone = bipyridine inodilator suffix — former USAN name for amrinone",
+    aliases: [
+      "inamrinone",
+      "amrinone",
+      "amrinone lactate",
+      "inocor",
+      "pde-3 inhibitor inamrinone",
+      "phosphodiesterase-3 inhibitor inamrinone",
+    ],
+    drugClass: "Phosphodiesterase-3 inhibitor / inodilator",
+    mechanism:
+      "Nonselective PDE-3 inhibition in cardiomyocytes and vascular smooth muscle → ↓ cAMP degradation → ↑ intracellular cAMP → enhanced Ca²⁺ influx and contractility (positive inotropy) plus arteriolar vasodilation (afterload reduction) — predecessor to milrinone in the same drug class.",
+    indications: [
+      "Short-term IV inotropic support in acute decompensated heart failure (historical; largely replaced by milrinone)",
+      "Cardiogenic shock bridge when inotropic support needed",
+    ],
+    adverseEffects: [
+      "Hypotension from vasodilation",
+      "Arrhythmias (ventricular ectopy, tachycardia)",
+      "Thrombocytopenia",
+      "GI upset, hepatotoxicity (more than milrinone)",
+      "Chronic oral PDE-3 inhibitors ↑ mortality in heart failure — acute IV use only",
+    ],
+    boardsPearls: [
+      "Inamrinone = amrinone = PDE-3 inhibitor inodilator (same class as milrinone)",
+      "↑ cAMP in heart → inotropy + vasodilation",
+      "vs milrinone — milrinone is more selective PDE-3 inhibitor with better tolerability; largely supplanted amrinone",
+      "vs dobutamine — dobutamine is β₁ agonist; inamrinone bypasses receptor via PDE inhibition",
+      "Chronic oral PDE-3 inhibition contraindicated in HF (↑ mortality) — same class warning as milrinone/cilostazol context",
+      "Thrombocytopenia — class adverse effect of PDE-3 inhibitors",
     ],
   },
   {
@@ -4050,7 +4200,7 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Intrathecal pump delivers drug directly to CSF for severe spasticity",
       "Overdose → CNS depression, flaccidity, respiratory depression",
       "Used for MS and spinal cord injury spasticity",
-      "vs dantrolene — acts on ryanodine receptor in muscle; for malignant hyperthermia and spasticity",
+      "Dantrolene — dedicated entry; RyR antagonist for malignant hyperthermia and spasticity",
       "vs succinylcholine — NMJ depolarizing blocker; not antispasticity oral agent",
     ],
   },
@@ -4767,6 +4917,42 @@ export const MEDICATIONS: MedicationEntry[] = [
       "vs SSRIs — less sexual dysfunction and weight gain; more activating",
       "Can be added to SSRIs for depression with sexual side effects (watch serotonin syndrome if adding serotonergic agents)",
       "Peds: not first-line pediatric antidepressant; seizure risk limits use",
+    ],
+  },
+  {
+    id: "varenicline",
+    name: "Varenicline",
+    etymology:
+      "vareni- = proprietary stem + -cline = pharmaceutical suffix — partial nicotinic receptor agonist for smoking cessation",
+    aliases: [
+      "varenicline",
+      "varenicline tartrate",
+      "chantix",
+      "champix",
+      "partial nicotinic agonist varenicline",
+      "alpha-4 beta-2 nicotinic agonist varenicline",
+    ],
+    drugClass: "Partial α4β2 nicotinic acetylcholine receptor agonist",
+    mechanism:
+      "Partial agonist at α4β2 nicotinic receptors → moderate dopamine release in mesolimbic reward pathway (reduces craving and withdrawal) while competitively blocking nicotine binding → blunts reward from smoking relapse; highest efficacy smoking cessation pharmacotherapy in trials.",
+    indications: [
+      "Smoking cessation aid — first-line pharmacotherapy alongside counseling",
+      "Nicotine dependence",
+    ],
+    adverseEffects: [
+      "Nausea (most common — dose with food)",
+      "Vivid dreams, insomnia",
+      "Headache",
+      "Neuropsychiatric symptoms (mood changes, agitation — monitor; boxed warning history)",
+      "Cardiovascular events debated in high-risk populations",
+    ],
+    boardsPearls: [
+      "Varenicline = partial α4β2 nicotinic agonist — reduces craving and blocks nicotine reward",
+      "Smoking cessation triad: counseling + NRT or bupropion or varenicline",
+      "vs nicotine replacement — NRT is full agonist at nicotinic receptor; patches/gum/lozenge",
+      "vs bupropion (Zyban) — NDRI antidepressant; also aids quit attempts",
+      "Partial agonist — stimulates receptor enough to reduce withdrawal but blocks full nicotine effect",
+      "Nausea limits tolerability — start low and titrate",
     ],
   },
   {
@@ -6194,6 +6380,44 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Rebound congestion when topical decongestant wears off → rhinitis medicamentosa",
       "MAO inhibitors + sympathomimetic decongestants — hypertensive crisis risk",
       "Phenylephrine — also IV vasopressor; see dedicated entry",
+    ],
+  },
+  {
+    id: "pseudoephedrine",
+    name: "Pseudoephedrine",
+    etymology:
+      "pseudo- = false + ephedrine — diastereomer of ephedrine with greater indirect sympathomimetic α-adrenergic activity for nasal decongestion",
+    aliases: [
+      "pseudoephedrine",
+      "pseudoephedrine hcl",
+      "pseudoephedrine hydrochloride",
+      "sudafed",
+      "systemic decongestant pseudoephedrine",
+      "oral decongestant pseudoephedrine",
+    ],
+    drugClass: "Systemic α-adrenergic agonist / oral nasal decongestant",
+    mechanism:
+      "Indirect sympathomimetic — promotes norepinephrine release and has direct α-adrenergic agonist activity → vasoconstriction of nasal mucosal capacitance vessels → ↓ turbinate edema and improved airflow; systemic absorption also causes CNS stimulation and cardiovascular effects.",
+    indications: [
+      "Short-term relief of nasal congestion from allergic rhinitis or viral URI",
+      "Adjunct in sinus pressure and eustachian tube dysfunction (limited)",
+    ],
+    adverseEffects: [
+      "Insomnia, anxiety, restlessness (CNS stimulation)",
+      "Hypertension, tachycardia, palpitations",
+      "Urinary retention — caution in BPH",
+      "Contraindicated with MAO inhibitors — hypertensive crisis risk",
+      "Use caution in hypertension, hyperthyroidism, coronary artery disease",
+      "Illicit use as precursor in methamphetamine synthesis — behind pharmacy counter in U.S.",
+    ],
+    boardsPearls: [
+      "Pseudoephedrine = systemic oral decongestant — α-agonist vasoconstriction of nasal mucosa",
+      "vs phenylephrine — phenylephrine is direct α₁ agonist; used IV as vasopressor and in topical sprays",
+      "vs oxymetazoline — topical nasal spray; pseudoephedrine is systemic oral agent",
+      "MAO inhibitors + sympathomimetics → hypertensive crisis",
+      "Rebound congestion — more classic with topical decongestants; systemic less rhinitis medicamentosa",
+      "Hypertension and insomnia — key systemic adverse effects",
+      "Peds: avoid in young children; FDA warnings on cough/cold products in pediatrics",
     ],
   },
   {
@@ -8145,6 +8369,51 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Weight-based oseltamivir dosing for pediatric influenza; start early for benefit. Avoid aspirin in influenza. Annual influenza vaccine recommended ≥6 months. Neuropsychiatric monitoring discussed in some jurisdictions; benefit usually outweighs risk in high-risk children.",
   },
   {
+    id: "amantadine",
+    name: "Amantadine",
+    etymology:
+      "a- = chemical prefix + mantadine = adamantane derivative naming element — tricyclic amine originally developed as antiviral, later used for Parkinson disease and dyskinesia",
+    aliases: [
+      "amantadine",
+      "amantadine hydrochloride",
+      "symmetrel",
+      "adamantane amantadine",
+    ],
+    drugClass: "Antiviral (influenza M2 blocker) / NMDA receptor antagonist (antiparkinsonian)",
+    mechanism:
+      "Influenza A: blocks viral M2 proton channel → prevents acid-mediated conformational change of hemagglutinin and endosomal uncoating. Parkinson disease/dyskinesia: weak NMDA glutamate receptor antagonism → modulates excessive glutamatergic drive; also ↑ dopamine release and ↓ reuptake (minor).",
+    indications: [
+      "Parkinson disease — adjunct or early monotherapy (less effective than levodopa)",
+      "Drug-induced extrapyramidal symptoms and levodopa-induced dyskinesia",
+      "Historically: influenza A prophylaxis and treatment (largely obsolete due to widespread resistance)",
+    ],
+    adverseEffects: [
+      "Livedo reticularis (mottled purplish skin discoloration)",
+      "Peripheral edema",
+      "Confusion, hallucinations, nightmares (especially elderly)",
+      "Orthostatic hypotension",
+      "Anticholinergic effects — dry mouth, urinary retention",
+      "Withdrawal parkinsonism if abruptly stopped in Parkinson patients",
+    ],
+    boardsPearls: [
+      "Amantadine = M2 ion channel blocker for influenza A — high resistance; largely replaced by neuraminidase inhibitors",
+      "Also NMDA antagonist — used for Parkinson disease and levodopa-induced dyskinesia",
+      "vs oseltamivir — neuraminidase inhibitor; effective for influenza A and B; amantadine only influenza A historically",
+      "vs rimantadine — related M2 blocker; similar resistance limitations",
+      "Livedo reticularis is classic adverse effect",
+      "Can worsen psychosis — use cautiously with antipsychotics or dementia",
+      "Mnemonic for influenza antivirals: Adam blocks the M2 door (amantadine/rimantadine); Osel stops release (neuraminidase)",
+    ],
+    distinguishFrom: [
+      "Oseltamivir — neuraminidase inhibitor; current influenza antiviral of choice",
+      "Rimantadine — M2 blocker analog with less CNS toxicity",
+      "Levodopa — dopamine precursor; more potent for Parkinson motor symptoms",
+      "Memantine — NMDA antagonist for Alzheimer disease, not influenza",
+    ],
+    pediatrics:
+      "Historically used for influenza A prophylaxis in children; resistance and oseltamivir have largely replaced it. Reye syndrome risk with salicylates during influenza — avoid aspirin. Amantadine rarely used for pediatric movement disorders.",
+  },
+  {
     id: "pantoprazole",
     name: "Pantoprazole",
     etymology: "panto- = pantothenic acid-related naming prefix + -prazole = proton pump inhibitor suffix",
@@ -8507,6 +8776,44 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
     pediatrics:
       "Used for pediatric SSTI with MRSA, peritonsillar abscess, and penicillin-allergic streptococcal infections. C. difficile risk applies to children on clindamycin. D-test checks inducible clindamycin resistance in erythromycin-resistant S. aureus.",
+  },
+  {
+    id: "chloramphenicol",
+    name: "Chloramphenicol",
+    etymology:
+      "chlor- = chlorine + amphenicol = nitrophenol-aminoprolanediol antibiotic scaffold — broad-spectrum bacteriostatic antibiotic isolated from Streptomyces venezuelae",
+    aliases: [
+      "chloramphenicol",
+      "chloromycetin",
+      "chloramphenicol sodium succinate",
+    ],
+    drugClass: "Amphenicol antibiotic (50S ribosomal inhibitor)",
+    mechanism:
+      "Binds 50S ribosomal subunit → inhibits peptidyltransferase (peptidyl transfer) → bacteriostatic against most aerobic and anaerobic bacteria; excellent CNS penetration and oral bioavailability.",
+    indications: [
+      "Historically: typhoid fever (Salmonella typhi), meningitis (H. influenzae, N. meningitidis, S. pneumoniae) in resource-limited settings",
+      "Rickettsial infections (e.g., Rocky Mountain spotted fever) when doxycycline contraindicated",
+      "Topical ophthalmic chloramphenicol — bacterial conjunctivitis",
+      "Largely replaced by safer alternatives in developed countries",
+    ],
+    adverseEffects: [
+      "Gray baby syndrome — neonates lack UDP-glucuronosyltransferase → accumulation → cardiovascular collapse, cyanosis, vomiting (dose-related in infants)",
+      "Aplastic anemia — rare, idiosyncratic, dose-independent, often irreversible",
+      "Reversible dose-related bone marrow suppression (reticulocytopenia, anemia)",
+      "Optic neuritis with prolonged systemic use",
+      "Drug interactions via CYP inhibition (less prominent than azoles)",
+    ],
+    boardsPearls: [
+      "50S ribosomal inhibitor — inhibits peptidyltransferase (like clindamycin/macrolides/linezolid site)",
+      "Gray baby syndrome — neonates cannot conjugate chloramphenicol → cardiovascular collapse",
+      "Aplastic anemia — rare idiosyncratic fatal reaction; major reason for limited systemic use",
+      "Excellent CNS penetration — historically meningitis coverage (H. flu, meningococcus)",
+      "vs tetracyclines — both broad spectrum; tetracyclines contraindicated in pregnancy/children; chloramphenicol causes gray baby syndrome in neonates",
+      "vs linezolid — both 50S; linezolid for MRSA/VRE pneumonia; chloramphenicol largely obsolete systemically",
+      "Topical ophthalmic form still used — systemic form is boards toxicity focus",
+    ],
+    pediatrics:
+      "Contraindicated in neonates and young infants due to gray baby syndrome (immature glucuronidation). Aplastic anemia risk applies to all ages. Use safer alternatives (ceftriaxone for meningitis, doxycycline for rickettsiae in older children) when available.",
   },
   {
     id: "ciprofloxacin",
@@ -9130,6 +9437,49 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "ketoconazole",
+    name: "Ketoconazole",
+    etymology:
+      "keto- = ketone chemical group + -conazole = azole antifungal suffix — imidazole that inhibits fungal and human cytochrome P450 enzymes",
+    aliases: [
+      "ketoconazole",
+      "nizoral",
+      "imidazole ketoconazole",
+    ],
+    drugClass: "Imidazole antifungal (azole)",
+    mechanism:
+      "Inhibits fungal lanosterol 14α-demethylase (CYP51) → blocks ergosterol synthesis → disrupts fungal membrane. Also inhibits human adrenal CYP17 and CYP21 → ↓ cortisol and androgen synthesis — exploited therapeutically in Cushing syndrome.",
+    indications: [
+      "Topical: dermatophyte infections, seborrheic dermatitis, tinea versicolor",
+      "Oral: Cushing disease/syndrome (off-label/adjunct when surgery not feasible) — adrenal enzyme inhibition",
+      "Oral systemic antifungal largely replaced by fluconazole/itraconazole due to hepatotoxicity",
+    ],
+    adverseEffects: [
+      "Hepatotoxicity (oral) — hepatitis, liver failure; black box warning; monitor LFTs",
+      "Endocrine effects — ↓ testosterone, ↓ cortisol (gynecomastia, decreased libido, adrenal insufficiency)",
+      "QT prolongation",
+      "Potent CYP3A4 inhibitor — ↑ levels of many drugs (statins, warfarin, cyclosporine, cisapride)",
+      "GI upset, headache",
+    ],
+    boardsPearls: [
+      "Ketoconazole — azole; inhibits ergosterol synthesis AND human adrenal CYP enzymes",
+      "Oral ketoconazole ↓ cortisol synthesis — used for Cushing syndrome when surgery not an option",
+      "Potent CYP3A4 inhibitor — major drug interactions (like grapefruit, but drug)",
+      "Hepatotoxicity limits oral systemic use — fluconazole/itraconazole preferred for most systemic mycoses",
+      "vs fluconazole — fluconazole safer orally, better yeast coverage; ketoconazole more adrenal enzyme inhibition",
+      "Topical ketoconazole — seborrheic dermatitis, tinea; minimal systemic absorption",
+      "vs metyrapone — both lower cortisol; ketoconazole blocks adrenal CYP; metyrapone blocks 11β-hydroxylase",
+    ],
+    distinguishFrom: [
+      "Fluconazole — triazole; safer oral profile; less adrenal enzyme inhibition",
+      "Itraconazole — triazole; broader mold coverage; also CYP3A4 inhibitor",
+      "Metyrapone — 11β-hydroxylase inhibitor for Cushing diagnostic/therapeutic use",
+      "Miconazole/clotrimazole — topical imidazoles without significant systemic adrenal effects",
+    ],
+    pediatrics:
+      "Topical ketoconazole used for pediatric tinea and seborrheic dermatitis. Oral ketoconazole rarely used in children due to hepatotoxicity; endocrine suppression is a concern. Prefer safer systemic azoles (fluconazole) when oral antifungal needed.",
+  },
+  {
     id: "polyene",
     name: "Polyene",
     etymology:
@@ -9554,6 +9904,76 @@ export const MEDICATIONS: MedicationEntry[] = [
       "vs NSAIDs — aspirin inhibits COX, not lipoxygenase; NSAIDs can worsen AERD by shunting to leukotrienes",
       "Hepatotoxicity monitoring required — classic distinguishing toxicity",
       "Arachidonic acid → PLA₂ → 5-LOX (zileuton) → leukotrienes → CysLT1 (montelukast)",
+    ],
+  },
+  {
+    id: "montelukast",
+    name: "Montelukast",
+    etymology:
+      "monte- = proprietary stem + -lukast = leukotriene antagonist suffix",
+    aliases: [
+      "montelukast",
+      "montelukast sodium",
+      "singulair",
+      "cyslt1 antagonist montelukast",
+      "leukotriene receptor antagonist montelukast",
+      "leukotriene modifier montelukast",
+    ],
+    drugClass: "Cysteinyl leukotriene (CysLT1) receptor antagonist",
+    mechanism:
+      "Selective competitive antagonist at cysteinyl leukotriene type 1 (CysLT1) receptor → blocks LTD₄/LTE₄-mediated bronchoconstriction, mucus secretion, and eosinophil recruitment downstream of 5-lipoxygenase pathway — does not inhibit leukotriene synthesis (unlike zileuton).",
+    indications: [
+      "Asthma maintenance therapy — especially exercise-induced and aspirin-sensitive asthma",
+      "Allergic rhinitis",
+      "Aspirin-exacerbated respiratory disease (AERD) — blocks leukotriene-mediated bronchospasm when COX inhibited",
+    ],
+    adverseEffects: [
+      "Headache, abdominal pain",
+      "Neuropsychiatric events (mood changes, suicidality — FDA warning; monitor)",
+      "Eosinophilic granulomatosis with polyangiitis (Churg-Strauss) unmasking when oral steroids tapered (rare)",
+      "Generally well tolerated — no routine LFT monitoring (vs zileuton)",
+    ],
+    boardsPearls: [
+      "Montelukast = CysLT1 receptor antagonist — blocks leukotriene effects downstream",
+      "vs zileuton — zileuton inhibits 5-LOX enzyme (hepatotoxicity monitoring); montelukast blocks receptor",
+      "vs NSAIDs — aspirin inhibits COX; in AERD, COX block shunts arachidonate to leukotrienes → montelukast helps",
+      "Arachidonic acid → 5-LOX → leukotrienes → CysLT1 (montelukast)",
+      "Once-daily oral — popular pediatric asthma controller",
+      "Not for acute bronchospasm — maintenance therapy",
+    ],
+  },
+  {
+    id: "zafirlukast",
+    name: "Zafirlukast",
+    etymology:
+      "zafir- = proprietary stem + -lukast = leukotriene antagonist suffix",
+    aliases: [
+      "zafirlukast",
+      "accolate",
+      "cyslt1 antagonist zafirlukast",
+      "leukotriene receptor antagonist zafirlukast",
+      "leukotriene modifier zafirlukast",
+    ],
+    drugClass: "Cysteinyl leukotriene (CysLT1) receptor antagonist",
+    mechanism:
+      "Competitive antagonist at CysLT1 receptor → blocks cysteinyl leukotriene (LTD₄/LTE₄) effects on bronchial smooth muscle and vasculature → ↓ bronchoconstriction and inflammation in asthma; same receptor target as montelukast with twice-daily dosing and CYP2C9 metabolism.",
+    indications: [
+      "Asthma maintenance therapy",
+      "Aspirin-exacerbated respiratory disease (AERD)",
+    ],
+    adverseEffects: [
+      "Headache, nausea, diarrhea",
+      "Hepatotoxicity — monitor LFTs (less common than zileuton but reported)",
+      "Neuropsychiatric symptoms (less prominent labeling focus than montelukast)",
+      "Drug interactions via CYP2C9 inhibition (warfarin — ↑ INR)",
+    ],
+    boardsPearls: [
+      "Zafirlukast = CysLT1 antagonist — same class as montelukast",
+      "vs montelukast — zafirlukast BID dosing; montelukast once daily and more commonly tested",
+      "vs zileuton — receptor antagonist vs 5-LOX enzyme inhibitor",
+      "CYP2C9 interaction — can increase warfarin effect",
+      "Leukotriene pathway: arachidonate → 5-LOX (zileuton) → leukotrienes → CysLT1 (montelukast/zafirlukast)",
+      "Not for acute asthma attack — controller medication",
     ],
   },
   {
@@ -11624,6 +12044,42 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "natalizumab",
+    name: "Natalizumab",
+    etymology:
+      "natal- from natal (birth/origin in antibody naming) + -izu- = humanized + -mab = monoclonal antibody",
+    aliases: [
+      "natalizumab",
+      "tysabri",
+      "anti-alpha-4 integrin",
+      "anti-α4 integrin",
+      "alpha-4 integrin antibody",
+    ],
+    drugClass: "Humanized anti-α4 integrin monoclonal antibody — MS DMT",
+    mechanism:
+      "Binds α4 integrin subunit on leukocytes → blocks α4β1 (VLA-4) interaction with endothelial VCAM-1 → prevents lymphocyte and monocyte trafficking across the blood–brain barrier → reduces CNS inflammation in multiple sclerosis.",
+    indications: [
+      "Relapsing-remitting multiple sclerosis (high efficacy DMT)",
+      "Crohn disease (refractory moderate-to-severe; less common on boards than MS use)",
+    ],
+    adverseEffects: [
+      "Progressive multifocal leukoencephalopathy (PML) — JC virus reactivation; potentially fatal",
+      "Other opportunistic infections from impaired CNS immune surveillance",
+      "Infusion reactions and hypersensitivity",
+      "Hepatotoxicity",
+      "Headache and fatigue",
+    ],
+    boardsPearls: [
+      "Natalizumab blocks α4 integrin → ↓ leukocyte CNS entry — very effective for MS relapses",
+      "PML risk — JC virus reactivation; screen anti-JC virus antibodies before and during therapy",
+      "PML presentation: immunosuppressed MS or HIV patient with subacute focal neurologic deficits; MRI multifocal white matter lesions without mass effect",
+      "Discontinue natalizumab if PML suspected; no proven antiviral cure",
+      "vs fingolimod — S1P receptor modulator sequesters lymphocytes in lymph nodes; different PML risk profile",
+      "vs rituximab — anti-CD20 B-cell depletion; also associated with PML in prolonged immunosuppression",
+      "Risk stratification: JC virus antibody status, prior immunosuppression, treatment duration",
+    ],
+  },
+  {
     id: "glp-1-agonists",
     name: "Glp-1 Agonist",
     etymology:
@@ -12114,6 +12570,43 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Pseudocholinesterase deficiency → prolonged paralysis — support ventilation",
       "Phase II block with high/repeat doses — resembles nondepolarizing block; reversed by anticholinesterases unlike phase I",
       "vs rocuronium — nondepolarizing; longer duration; no hyperkalemia risk",
+    ],
+  },
+  {
+    id: "dantrolene",
+    name: "Dantrolene",
+    etymology:
+      "dan- = proprietary stem + -trolene = muscle relaxant suffix — hydantoin derivative that inhibits sarcoplasmic reticulum calcium release",
+    aliases: [
+      "dantrolene",
+      "dantrolene sodium",
+      "dantrium",
+      "ryanodine receptor antagonist dantrolene",
+    ],
+    drugClass: "Skeletal muscle relaxant (ryanodine receptor antagonist)",
+    mechanism:
+      "Binds ryanodine receptor (RyR1) on sarcoplasmic reticulum → inhibits Ca²⁺ release into cytoplasm → reduces excitation-contraction coupling — specific antidote for malignant hyperthermia; also reduces spasticity at spinal/supraspinal levels.",
+    indications: [
+      "Malignant hyperthermia — definitive treatment (IV); also used prophylactically in known susceptible patients",
+      "Neuroleptic malignant syndrome — adjunct to stop offending drug and supportive care",
+      "Chronic spasticity from spinal cord injury, cerebral palsy, multiple sclerosis (oral)",
+      "Malignant hyperthermia prophylaxis before anesthesia in susceptible patients",
+    ],
+    adverseEffects: [
+      "Muscle weakness and sedation",
+      "Hepatotoxicity with chronic oral use — monitor LFTs",
+      "Phlebitis with IV formulation",
+      "Dysphagia, dizziness",
+      "Pleural effusion with long-term high-dose oral therapy (rare)",
+    ],
+    boardsPearls: [
+      "Dantrolene = ryanodine receptor antagonist → blocks SR Ca²⁺ release",
+      "Malignant hyperthermia antidote — give immediately when suspected; do not wait for fever",
+      "Also used in NMS alongside bromocriptine and supportive care",
+      "MH triggers: volatile anesthetics + succinylcholine in RYR1 mutation",
+      "vs baclofen — GABA-B agonist for spasticity; dantrolene acts on RyR in muscle",
+      "vs nondepolarizing NMBAs — dantrolene treats hypermetabolic crisis, not routine paralysis",
+      "Oral dantrolene for spasticity; IV dantrolene for MH/NMS emergency",
     ],
   },
   {
@@ -13532,6 +14025,51 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Vancomycin is broad for Gram+ (including MRSA) but lacks Gram− coverage alone",
       "Empiric sepsis bundles often include broad β-lactam + consider MRSA coverage",
     ],
+  },
+  {
+    id: "st-johns-wort",
+    name: "St. John's Wort",
+    etymology:
+      "Named for St. John the Baptist — Hypericum perforatum, a flowering plant (hyper- = above + ericum = heath); perforatum = perforated leaves visible when held to light",
+    aliases: [
+      "st john's wort",
+      "st johns wort",
+      "st. john's wort",
+      "hypericum",
+      "hypericum perforatum",
+      "sjw",
+    ],
+    drugClass: "Herbal supplement (antidepressant / CYP3A4 inducer)",
+    mechanism:
+      "Multiple active constituents (hyperforin, hypericin) — weak inhibition of serotonin, norepinephrine, and dopamine reuptake; also induces CYP3A4, CYP2C9, CYP1A2, and P-glycoprotein → ↓ serum levels of many co-medications.",
+    indications: [
+      "Mild to moderate depression (OTC herbal supplement; evidence modest)",
+      "Not FDA-regulated as a drug — potency and content vary by preparation",
+    ],
+    adverseEffects: [
+      "Serotonin syndrome when combined with SSRIs, SNRIs, MAOIs, or tramadol",
+      "Photosensitivity (dermatitis in sun-exposed areas)",
+      "GI upset, fatigue, headache",
+      "Mania activation in bipolar disorder",
+      "↓ efficacy of concomitant medications via CYP3A4/P-gp induction",
+    ],
+    boardsPearls: [
+      "St. John's wort = potent CYP3A4 and P-glycoprotein INDUCER — ↓ levels of many drugs",
+      "Classic interactions: ↓ OCP efficacy, ↓ warfarin effect, ↓ cyclosporine/tacrolimus, ↓ HIV protease inhibitors, ↓ statins",
+      "Serotonin syndrome risk with SSRIs — avoid combination",
+      "vs grapefruit juice — grapefruit INHIBITS CYP3A4 (↑ drug levels); St. John's wort INDUCES CYP3A4 (↓ drug levels)",
+      "vs rifampin — both strong CYP3A4 inducers; St. John's wort is OTC herbal antidepressant",
+      "Patients often do not disclose herbal use — always ask about supplements",
+      "Mnemonic: Saint John speeds drugs out (inducer); grapefruit grabs drugs in (inhibitor)",
+    ],
+    distinguishFrom: [
+      "Rifampin — prescription CYP3A4 inducer for TB; similar interaction profile",
+      "SSRIs (fluoxetine, sertraline) — prescription antidepressants; CYP inhibitors/substrates, not inducers",
+      "Grapefruit juice — CYP3A4 inhibitor, opposite interaction direction",
+      "Ketoconazole — CYP3A4 inhibitor; ↑ drug levels",
+    ],
+    pediatrics:
+      "Not recommended for pediatric depression; drug interactions and serotonin syndrome risk apply if used. Adolescents on OCPs or transplant immunosuppressants are at particular risk from CYP3A4 induction lowering drug levels.",
   },
 ];
 

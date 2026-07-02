@@ -363,7 +363,13 @@ export const PROTEINS: ProteinEntry[] = [
     id: "dystrophin",
     name: "Dystrophin",
     etymology: "Greek dys = abnormal + trophe = nourishment + -in protein",
-    aliases: ["dystrophin"],
+    aliases: [
+      "dystrophin",
+      "dystrophin protein",
+      "muscle dystrophin",
+      "dmd protein",
+      "dystrophin glycoprotein complex anchor",
+    ],
     gene: "DMD",
     location: "Sarcolemma of skeletal (and cardiac) muscle",
     function:
@@ -379,6 +385,9 @@ export const PROTEINS: ProteinEntry[] = [
       "Peds: Gowers maneuver + proximal weakness in boy → dystrophin defect until proven otherwise",
     ],
     distinguishFrom: [
+      "Duchenne muscular dystrophy — disease from absent dystrophin; dedicated condition entry",
+      "Becker muscular dystrophy — reduced/truncated dystrophin; milder dystrophinopathy",
+      "Sarcoglycan — dystrophin-associated glycoprotein complex component; limb-girdle muscular dystrophy",
       "Beta-myosin heavy chain — cardiac sarcomere, HCM, not skeletal weakness",
       "Spectrin — RBC membrane, hemolytic anemia, spherocytes",
     ],
@@ -8165,6 +8174,49 @@ export const PROTEINS: ProteinEntry[] = [
     ],
   },
   {
+    id: "beta-catenin",
+    name: "β-Catenin",
+    etymology:
+      "Greek beta = second letter + Latin catena = chain — intracellular armadillo-repeat protein linking cadherins to actin and serving as the key effector of canonical Wnt signaling",
+    aliases: [
+      "beta-catenin",
+      "β-catenin",
+      "b-catenin",
+      "ctnnb1",
+      "catenin beta-1",
+      "cadherin-associated protein",
+    ],
+    gene: "CTNNB1 (chromosome 3p22.1)",
+    location:
+      "Cytoplasm at adherens junctions (bound to E-cadherin); nucleus when Wnt pathway active (transcriptional coactivator with TCF/LEF)",
+    function:
+      "Dual roles: (1) adherens junction — links E-cadherin cytoplasmic tail to α-catenin → actin cytoskeleton for epithelial cell–cell adhesion; (2) Wnt signaling — when Wnt ligand inhibits destruction complex (APC, axin, GSK3β), unphosphorylated β-catenin accumulates and translocates to nucleus → binds TCF/LEF → transcribes proliferation genes (MYC, CCND1/cyclin D1).",
+    mutationCauses: [
+      "APC loss (FAP) — cannot target β-catenin for phosphorylation/ubiquitination → constitutive Wnt-driven crypt proliferation → adenomatous polyps",
+      "Activating CTNNB1 mutations — hepatocellular adenoma, hepatocellular carcinoma, melanoma",
+      "Somatic β-catenin stabilization — colorectal adenoma progression downstream of APC/KRAS pathway",
+      "Loss of membrane β-catenin with retained Wnt signaling — contributes to EMT and invasion when E-cadherin lost",
+    ],
+    boardsPearls: [
+      "β-catenin = CTNNB1 — junctional linker AND Wnt pathway transcriptional effector",
+      "Wnt ON → β-catenin escapes APC/axin/GSK3β destruction complex → nucleus → TCF/LEF → proliferation",
+      "APC mutation (FAP) → cannot degrade β-catenin → uncontrolled colonic crypt proliferation",
+      "GSK3β normally phosphorylates β-catenin for ubiquitin-mediated destruction when APC functional",
+      "vs α-catenin — links β-catenin to actin; not the Wnt transcriptional effector",
+      "vs E-cadherin — transmembrane adhesion molecule; β-catenin is intracellular partner",
+      "Hepatocellular adenoma — activating β-catenin mutations; malignant transformation risk",
+      "Mnemonic: APC guards the β-catenin door — lose APC, β-catenin floods the nucleus (FAP)",
+    ],
+    distinguishFrom: [
+      "APC tumor suppressor — destruction complex component; germline mutation causes FAP, not β-catenin gene itself",
+      "E-cadherin (CDH1) — transmembrane adherens junction cadherin; β-catenin binds its cytoplasmic tail",
+      "α-Catenin — actin-linking catenin at adherens junctions; no Wnt transcription role",
+      "GSK3β — kinase that phosphorylates β-catenin for degradation in absence of Wnt",
+      "TCF/LEF — nuclear transcription factors that partner with β-catenin; not the catenin protein itself",
+      "Plakoglobin (γ-catenin) — desmosomal catenin homolog; pemphigus targets desmosomal cadherins",
+    ],
+  },
+  {
     id: "penicillin-binding-proteins",
     name: "Penicillin-Binding Proteins (PBPs)",
     etymology:
@@ -9379,6 +9431,51 @@ export const PROTEINS: ProteinEntry[] = [
     ],
     pediatrics:
       "PDH complex deficiency presents in infancy with lactic acidosis, developmental delay, and structural brain abnormalities — ketogenic diet bypasses glucose-dependent acetyl-CoA production. Always give thiamine before dextrose in at-risk neonates and children with malnutrition.",
+  },
+  {
+    id: "ryanodine-receptor",
+    name: "Ryanodine Receptor",
+    etymology:
+      "Named for alkaloid ryanodine from Ryania speciosa plant + receptor — intracellular calcium release channel on sarcoplasmic reticulum",
+    aliases: [
+      "ryanodine receptor",
+      "ryanodine receptors",
+      "ryanodine",
+      "ryr",
+      "ryr1",
+      "ryr 1",
+      "ryanodine receptor 1",
+      "sarcoplasmic reticulum calcium release channel",
+      "sr calcium release channel",
+    ],
+    gene: "RYR1 (19q13.2) — skeletal muscle isoform; RYR2 cardiac; RYR3 brain",
+    location:
+      "Terminal cisternae of sarcoplasmic reticulum in skeletal and cardiac muscle — juxtaposed to T-tubule dihydropyridine receptors (DHPR) for excitation-contraction coupling",
+    function:
+      "Ligand-gated Ca²⁺ release channel — depolarization of T-tubule activates DHPR → conformational coupling opens RyR1 → massive Ca²⁺ efflux from SR into cytoplasm → troponin-mediated sarcomere contraction; reuptake by SERCA terminates signal.",
+    mutationCauses: [
+      "Malignant hyperthermia susceptibility — RYR1 gain-of-function/leaky channel; triggered by volatile anesthetics and succinylcholine",
+      "Central core disease — RYR1 mutations; muscle weakness, hypotonia, cores on biopsy; MH cross-sensitivity",
+      "Multiminicore disease — variable RYR1 and SEPN1 mutations",
+      "Catecholaminergic polymorphic ventricular tachycardia — RYR2 mutations (cardiac isoform)",
+    ],
+    boardsPearls: [
+      "Ryanodine receptor (RyR1) — SR Ca²⁺ release channel in skeletal muscle",
+      "Malignant hyperthermia — RYR1 mutation + succinylcholine/volatile anesthetics → uncontrolled Ca²⁺ release",
+      "Dantrolene treats MH by blocking RyR-mediated Ca²⁺ release",
+      "Excitation-contraction coupling: T-tubule DHPR → RyR1 on SR → Ca²⁺ → troponin",
+      "vs IP₃ receptor — ER Ca²⁺ release in smooth muscle and non-muscle cells; RyR in SR of striated muscle",
+      "vs dihydropyridine receptor (L-type Ca²⁺ channel) — voltage sensor in T-tubule; physically couples to RyR1 in skeletal muscle",
+      "Central core disease — RYR1-related myopathy with MH risk",
+    ],
+    distinguishFrom: [
+      "Dantrolene — drug that inhibits RyR Ca²⁺ release; not the receptor itself",
+      "Dihydropyridine receptor (Cav1.1) — T-tubule voltage sensor coupled to RyR1",
+      "SERCA (Ca²⁺-ATPase) — reuptakes Ca²⁺ into SR during relaxation",
+      "IP₃ receptor — ER calcium release channel; Gq-PLC-IP₃ pathway",
+      "L-type calcium channel (cardiac) — sarcolemmal Ca²⁺ entry in cardiac muscle (different from skeletal EC coupling)",
+      "Troponin — Ca²⁺ sensor on thin filament; downstream of RyR release",
+    ],
   },
 ];
 

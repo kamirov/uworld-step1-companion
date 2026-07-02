@@ -5513,6 +5513,7 @@ export const SIGNALING_MOLECULES: SignalingEntry[] = [
     aliases: [
       "dopamine d2 receptor",
       "d2 receptor",
+      "d2-receptor",
       "d2 dopamine receptor",
       "dopaminergic d2",
       "dopaminergic d2 receptor",

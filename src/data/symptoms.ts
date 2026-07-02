@@ -14110,6 +14110,50 @@ export const SYMPTOMS: SymptomEntry[] = [
       "Infants have physiologic hyperreflexia and crossed adductor responses; persistent asymmetric hyperreflexia suggests cerebral palsy or structural CNS lesion. Tay-Sachs infants may show early hyperreflexia progressing to hypotonia.",
   },
   {
+    id: "clonus",
+    name: "Clonus",
+    etymology:
+      "Greek klonos = violent, confused motion — rhythmic involuntary muscle contractions elicited by sudden sustained stretch of a hyperreflexic muscle",
+    aliases: [
+      "clonus",
+      "ankle clonus",
+      "patellar clonus",
+      "sustained clonus",
+      "reflex clonus",
+      "inducible clonus",
+    ],
+    definition:
+      "Rhythmic, oscillatory involuntary muscle contractions triggered by sudden sustained stretch of a muscle, most classically elicited at the ankle or patella; indicates hyperexcitable stretch reflex circuitry, usually from an upper motor neuron lesion or pathologic neuromuscular hyperreflexia.",
+    mechanism:
+      "Loss of descending UMN inhibition (or toxic/metabolic hyperexcitability) → exaggerated stretch reflex with alternating activation and relaxation of agonist–antagonist muscle groups → visible rhythmic beats when tendon is abruptly stretched and held; sustained clonus (≥3–5 beats) is pathologic.",
+    thinkOf: [
+      "Upper motor neuron lesion — stroke, MS, spinal cord compression",
+      "Severe preeclampsia / eclampsia — hyperreflexia with ankle clonus",
+      "Serotonin syndrome — inducible clonus (especially lower extremity), hyperreflexia",
+      "Cerebral palsy — perinatal UMN injury with spasticity and clonus",
+      "Spinal cord injury (chronic phase below lesion) — hyperreflexia and clonus",
+      "Alcohol withdrawal or metabolic encephalopathy — less classic than UMN causes",
+    ],
+    pairWith: [
+      "Clonus + hyperreflexia + Babinski + spasticity → UMN syndrome",
+      "Pregnancy + HTN + hyperreflexia + clonus → severe preeclampsia / risk of eclampsia",
+      "SSRI + MAOI + clonus + hyperthermia + agitation → serotonin syndrome",
+      "Clonus + rigidity (lead pipe) without inducible clonus → neuroleptic malignant syndrome, not serotonin syndrome",
+      "Asymmetric clonus below a sensory level → spinal cord lesion",
+      "Transient 1–2 beats may be nonspecific; sustained clonus is abnormal",
+    ],
+    distinguishFrom: [
+      "Hyperreflexia — exaggerated single reflex jerk; clonus is repetitive rhythmic continuation",
+      "Myoclonus — sudden irregular shock-like jerks, not rhythmically elicited by sustained stretch",
+      "Tremor — ongoing oscillation at rest or with posture, not stretch-reflex driven",
+      "Chorea — random flowing dance-like movements, not rhythmic stretch response",
+      "Tonic-clonic seizure clonic phase — generalized convulsive jerking, not elicited by tendon stretch alone",
+      "Rigidity (NMS) — uniform resistance throughout range, not beat-like oscillation with stretch",
+    ],
+    pediatrics:
+      "Physiologic ankle clonus of a few beats can occur in normal neonates and infants; sustained or asymmetric clonus suggests cerebral palsy or structural CNS lesion. Preeclampsia with clonus is obstetric emergency in adolescent pregnancies as in adults.",
+  },
+  {
     id: "hypertonia",
     name: "Hypertonia",
     etymology:
@@ -25248,6 +25292,136 @@ export const SYMPTOMS: SymptomEntry[] = [
     ],
     pediatrics:
       "Infantile scurvy (Barlow disease) presents with irritability, pseudo-paralysis from bone pain, subperiosteal hemorrhage, and corkscrew hairs — consider in breastfed infants of vitamin C–deficient mothers or children on restrictive diets. Treat with oral vitamin C; response is rapid.",
+  },
+  {
+    id: "romberg-sign",
+    name: "Romberg Sign",
+    etymology:
+      "eponym: Moritz Heinrich Romberg (German neurologist) + sign = clinical indicator",
+    aliases: [
+      "romberg sign",
+      "romberg",
+      "romberg's sign",
+      "rombergs sign",
+      "romberg test",
+      "positive romberg",
+      "romberg maneuver",
+      "romberg phenomenon",
+    ],
+    definition:
+      "Neurologic exam finding in which standing balance deteriorates markedly when the eyes are closed — indicates impaired proprioceptive input (dorsal column dysfunction) rather than primary cerebellar or vestibular disease, where vision compensates for the sensory deficit.",
+    mechanism:
+      "Dorsal column–medial lemniscus pathway carries joint position and vibration sense; when damaged, the patient relies on visual input for balance → closing the eyes removes compensation → swaying or falling (positive Romberg); cerebellar ataxia is present with eyes open and closed.",
+    thinkOf: [
+      "Vitamin B12 deficiency — subacute combined degeneration with sensory ataxia",
+      "Tabes dorsalis — syphilitic dorsal column disease",
+      "Friedreich ataxia — hereditary dorsal column and spinocerebellar tract degeneration",
+      "Peripheral neuropathy with large-fiber loss — diabetes, B6 toxicity",
+      "Dorsal column stroke or demyelination",
+    ],
+    pairWith: [
+      "Positive Romberg + ↓ vibration/proprioception → dorsal column disease",
+      "Sensory ataxia + macrocytic anemia → B12 deficiency",
+      "Positive Romberg + ataxia with eyes open and closed → cerebellar, not sensory",
+      "Tabes dorsalis + Argyll Robertson pupils + Charcot joints → neurosyphilis",
+      "Wide-based gait + positive Romberg + absent ankle reflexes → B12 or tabes",
+    ],
+    distinguishFrom: [
+      "Cerebellar ataxia — dysmetria and intention tremor; imbalance present with eyes open and closed",
+      "Vestibular ataxia — vertigo and nystagmus; Romberg may be positive but proprioception intact",
+      "Orthostatic hypotension — lightheadedness on standing, not specifically eyes-closed imbalance",
+      "Malingering — exaggerated sway without objective sensory loss",
+      "Normal slight sway with eyes closed — Romberg is marked instability or falling",
+    ],
+    pediatrics:
+      "Sensory ataxia with positive Romberg is uncommon in children but may occur with B12 deficiency (vegan diet, transcobalamin defects), Friedreich ataxia (adolescence), or inherited neuropathies. Cerebellar tumors (medulloblastoma) cause ataxia with eyes open and closed.",
+  },
+  {
+    id: "foamy-urine",
+    name: "Foamy Urine",
+    etymology:
+      "foam = bubbles from surfactant-like proteins + urine = fluid excreted by kidneys",
+    aliases: [
+      "foamy urine",
+      "frothy urine",
+      "frothy urination",
+      "bubbly urine",
+      "soap-bubble urine",
+      "proteinuria foam",
+    ],
+    definition:
+      "Urine that forms persistent bubbles or foam on voiding — often reflects increased urinary protein (albumin) lowering surface tension, but can also occur with concentrated urine or rapid urination; an important patient-reported clue to nephrotic-range proteinuria.",
+    mechanism:
+      "Albumin and other proteins in urine act as surfactants → stable foam on agitation; nephrotic-range proteinuria (>3.5 g/day) classically produces frothy urine; mild proteinuria may not cause noticeable foam; highly concentrated urine or toilet bowl detergent residue can mimic the finding.",
+    thinkOf: [
+      "Nephrotic syndrome — heavy proteinuria, hypoalbuminemia, edema",
+      "Minimal change disease — most common cause in children",
+      "Focal segmental glomerulosclerosis — common in adults and African Americans",
+      "Membranous nephropathy — adult nephrotic syndrome",
+      "Diabetic nephropathy — progressive proteinuria",
+      "Multiple myeloma — Bence Jones proteinuria (light chains)",
+    ],
+    pairWith: [
+      "Foamy urine + periorbital edema + hypoalbuminemia → nephrotic syndrome",
+      "Foamy urine + RBC casts + hypertension → nephritic, not isolated nephrotic",
+      "Foamy urine + hyperglycemia + microalbuminuria → early diabetic nephropathy",
+      "Foamy urine in child + steroid-responsive edema → minimal change disease",
+      "Foamy urine + monoclonal spike + anemia → myeloma kidney",
+      "Urinalysis dipstick protein + spot urine protein/creatinine ratio to quantify",
+    ],
+    distinguishFrom: [
+      "Hematuria — cola- or tea-colored urine from RBCs, not necessarily foamy",
+      "Bilirubinuria — dark urine in cholestasis, not protein-related foam",
+      "Myoglobinuria — tea-colored urine after rhabdomyolysis, dipstick positive for blood not protein",
+      "Concentrated urine — dark but foam clears quickly without heavy proteinuria",
+      "Toilet bowl cleaner residue — false foam without pathologic proteinuria",
+    ],
+    pediatrics:
+      "Foamy urine with periorbital edema in a child strongly suggests nephrotic syndrome — minimal change disease is most common and steroid-responsive. Quantify proteinuria with spot protein/creatinine ratio; evaluate for secondary causes if steroid-resistant.",
+  },
+  {
+    id: "gowers-sign",
+    name: "Gowers Sign",
+    etymology:
+      "eponym: William Gowers (British neurologist) + sign = clinical indicator — maneuver of using hands to push on thighs when rising from floor",
+    aliases: [
+      "gowers sign",
+      "gowers",
+      "gowers maneuver",
+      "gowers manoeuvre",
+      "gowers' sign",
+      "gowers phenomenon",
+      "climbing up legs sign",
+      "hand-walking up legs",
+    ],
+    definition:
+      "Physical exam maneuver in which a patient with proximal lower extremity weakness uses both hands to push against the thighs (and sometimes knees) to climb up the legs when rising from a seated or supine position on the floor — indicates hip girdle (proximal) muscle weakness, classically in Duchenne muscular dystrophy.",
+    mechanism:
+      "Weak hip extensors and knee extensors cannot generate sufficient force to rise without upper body compensation → patient places hands on thighs to substitute trunk and arm force, effectively walking hands up legs to achieve upright posture; reflects proximal myopathy rather than distal or joint disease.",
+    thinkOf: [
+      "Duchenne muscular dystrophy — boys, absent dystrophin, ↑ CK, calf pseudohypertrophy",
+      "Becker muscular dystrophy — milder dystrophinopathy with partial dystrophin",
+      "Limb-girdle muscular dystrophy — proximal weakness pattern",
+      "Polymyositis / dermatomyositis — inflammatory proximal myopathy",
+      "Spinal muscular atrophy — usually does NOT show Gowers (LMN hypotonia, not myopathic climb)",
+      "Cushing syndrome / steroid myopathy — proximal weakness",
+    ],
+    pairWith: [
+      "Gowers sign + calf pseudohypertrophy + boy → Duchenne muscular dystrophy",
+      "Gowers + ↑ CK + proximal weakness → myopathy workup (dystrophin gene)",
+      "Gowers + heliotrope rash + Gottron papules → dermatomyositis",
+      "Gowers + normal CK + fasciculations → consider SMA, not dystrophinopathy",
+      "Gowers + waddling gait + Trendelenburg → proximal hip girdle weakness pattern",
+    ],
+    distinguishFrom: [
+      "Trendelenburg gait — pelvic drop on stance leg from hip abductor weakness; different sign",
+      "Waddling gait — bilateral hip weakness gait pattern; may coexist but not same maneuver",
+      "Spinal muscular atrophy — hypotonia, frog-leg posture, tongue fasciculations; typically no Gowers climb",
+      "Arthritis — joint pain limiting rise; strength may be preserved",
+      "Normal rising in toddler — transient clumsiness; not sustained pathologic Gowers in healthy child",
+    ],
+    pediatrics:
+      "Gowers sign in a boy with delayed running/climbing and calf pseudohypertrophy is classic Duchenne muscular dystrophy — check CK and DMD gene. Presents between ages 2–5. Distinct from infantile SMA which shows hypotonia and areflexia without myopathic hand-climb pattern.",
   },
 ];
 
