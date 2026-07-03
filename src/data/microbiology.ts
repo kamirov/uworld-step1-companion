@@ -8379,6 +8379,80 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
     pediatrics:
       "Norovirus is a leading cause of gastroenteritis in children of all ages and the most common cause of healthcare-associated gastroenteritis in pediatric wards. Unlike Rotavirus (which peaks at 6–24 months), Norovirus affects all pediatric ages. Dehydration risk is highest in infants and young children. ORT is first-line. There is no Norovirus vaccine (unlike Rotavirus). Daycare outbreaks are common. Immunocompromised children (transplant recipients) can develop chronic Norovirus shedding and protracted diarrhea.",
   },
+  {
+    id: "proteus-mirabilis",
+    name: "Proteus mirabilis",
+    etymology:
+      "Greek Proteus = shape-shifting sea god (refers to swarming morphology) + Latin mirabilis = wonderful/remarkable — for its striking swarming motility",
+    aliases: [
+      "proteus mirabilis",
+      "proteus",
+      "p. mirabilis",
+      "proteus species",
+    ],
+    type: "gram-negative-rod",
+    definition:
+      "Gram-negative, urease-positive, highly motile enteric rod (Enterobacteriaceae) known for swarming motility on agar, alkalinization of urine, and strong association with struvite (staghorn) kidney stones and complicated UTIs.",
+    mnemonic:
+      "PROTEus = PROTease of uREa → alkaline urine → STRUvite STONEs (staghorn). Proteus 'PROwls' across agar (swarming).",
+    morphology: [
+      "Gram-negative rod — Enterobacteriaceae family",
+      "Non-lactose fermenter — colorless on MacConkey agar",
+      "Swarming motility — concentric rings on blood agar ('waves' of growth from a central inoculum)",
+      "Oxidase negative, catalase positive",
+    ],
+    virulenceFactors: [
+      "Urease — hydrolyzes urea → NH₃ + CO₂ → alkalinizes urine (pH >7) → struvite (MgNH₄PO₄) crystallization → staghorn calculi",
+      "Flagella (swarming motility) — peritrichous flagella enable rapid spread along catheter surfaces and urinary epithelium",
+      "Fimbriae (MR/P fimbriae, PMF) — adhesion to uroepithelium",
+      "IgA protease — degrades mucosal immunoglobulin",
+      "Hemolysin/HpmA — cytotoxic to uroepithelial cells",
+    ],
+    transmission: [
+      "Ascending urinary tract infection from perineal/fecal flora",
+      "Catheter-associated UTI (CAUTI) — biofilm formation on catheter",
+      "Hospital-acquired infections in debilitated patients",
+    ],
+    diseases: [
+      "Complicated UTI — especially catheter-associated",
+      "Struvite (staghorn) kidney stones — magnesium ammonium phosphate",
+      "Pyelonephritis",
+      "Wound infections, nosocomial pneumonia (less common)",
+    ],
+    classicPresentation: [
+      "Elderly patient with indwelling catheter → alkaline urine (pH >7), ammonia smell, recurrent UTIs",
+      "Staghorn calculus on imaging → think urease-positive organism (Proteus #1)",
+      "Non-lactose fermenting colonies with swarming motility on blood agar",
+    ],
+    diagnosis: [
+      "Urine culture — swarming concentric rings on blood agar; colorless colonies on MacConkey (non-lactose fermenter)",
+      "Urine pH >7 (alkaline) + ammonia odor → urease-producing organism",
+      "Urease test (Christensen agar) — rapid pink/magenta color change",
+      "CT/KUB — staghorn calculus filling renal pelvis and calyces",
+    ],
+    treatment: [
+      "Fluoroquinolones or TMP-SMX for uncomplicated UTI (check local resistance)",
+      "Ampicillin, cephalosporins, or carbapenems for complicated/systemic infection",
+      "Stone removal (PCNL or lithotripsy) — antibiotics alone cannot clear struvite stones",
+      "Catheter change/removal if CAUTI",
+    ],
+    distinguishFrom: [
+      "E. coli — most common UTI pathogen overall; lactose-fermenting; no swarming; acidic urine",
+      "Klebsiella — also urease-positive but less strongly than Proteus; mucoid capsule; lactose-fermenting",
+      "Pseudomonas — oxidase-positive (Proteus is oxidase-negative); blue-green pigment; fruity grape odor",
+      "Serratia — red pigment; nosocomial UTI; no swarming",
+    ],
+    boardsPearls: [
+      "Proteus = urease = alkaline urine = struvite (staghorn) stones — the classic boards association",
+      "Swarming motility on blood agar = pathognomonic for Proteus",
+      "Non-lactose fermenter on MacConkey (colorless) — like Salmonella, Shigella",
+      "CHUCK Pees on Urea — Cryptococcus, H. pylori, Ureaplasma, C(K)lebsiella, Proteus",
+      "Staghorn calculus = infection stone → culture for Proteus (or Klebsiella/Ureaplasma)",
+      "Ammonia-smelling urine + alkaline pH + recurrent UTI in catheterized patient → Proteus",
+    ],
+    pediatrics:
+      "Proteus UTIs are uncommon in healthy children but occur in boys with urinary tract anomalies (posterior urethral valves, vesicoureteral reflux) and in catheterized/neurogenic bladder patients. Struvite stones in a child should prompt urine culture for urease-producing organisms and imaging for structural abnormalities.",
+  },
 ];
 
 const microbiologyById = new Map(

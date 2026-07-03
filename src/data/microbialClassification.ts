@@ -508,6 +508,64 @@ export const MICROBIAL_CLASSIFICATION: MicrobialClassificationEntry[] = [
     pediatrics:
       "Many key pediatric pathogens are ssRNA: RSV (−ssRNA, #1 cause bronchiolitis), Rotavirus (dsRNA but related concept), Measles/Mumps/Rubella (−ssRNA paramyxo/toga), Coxsackievirus (hand-foot-mouth, +ssRNA picorna), Rhinovirus (+ssRNA, common cold). Understanding +ssRNA vs −ssRNA helps predict which viruses can be targeted by polymerase inhibitors and why some viral genomes are more mutagenic.",
   },
+  {
+    id: "systemic-fungi",
+    name: "Systemic fungi",
+    etymology:
+      "Greek systema = organized whole (body-wide) + Latin fungus = mushroom — fungi capable of causing deep tissue/organ dissemination",
+    aliases: [
+      "systemic fungi",
+      "systemic mycosis",
+      "systemic mycoses",
+      "endemic mycosis",
+      "endemic mycoses",
+      "endemic fungi",
+      "systemic fungal infection",
+    ],
+    definition:
+      "Dimorphic fungi that cause primary systemic infection in immunocompetent hosts — mold at 25°C (environmental form) and yeast (or spherule) at 37°C (tissue form). Each has a characteristic geographic endemic zone. Distinguished from opportunistic fungi, which require immunosuppression.",
+    examples: [
+      "Histoplasma capsulatum — Ohio/Mississippi River valleys; bird/bat droppings; intracellular yeast in macrophages",
+      "Blastomyces dermatitidis — Great Lakes, Ohio/Mississippi valleys; broad-based budding yeast",
+      "Coccidioides immitis — Southwestern US (San Joaquin Valley); spherules with endospores in tissue",
+      "Paracoccidioides brasiliensis — Latin America; 'captain's wheel' / 'pilot's wheel' budding yeast",
+      "Talaromyces (Penicillium) marneffei — Southeast Asia; immunocompromised (AIDS); intracellular yeast with central septum",
+    ],
+    clinicalSignificance: [
+      "All cause primary pulmonary infection → can disseminate hematogenously",
+      "Immunocompetent hosts typically self-limit; immunocompromised → disseminated disease",
+      "Dimorphism is the key virulence mechanism — yeast form resists phagocytic killing",
+      "Geographic history is essential for diagnosis (travel/residence in endemic area)",
+      "Cell-mediated immunity (T cells, macrophages) is the primary defense — HIV/CD4 <200 → dissemination risk",
+    ],
+    identification: [
+      "Tissue biopsy/cytology — characteristic yeast morphology for each species",
+      "Culture at 25°C (mold) and 37°C (yeast) — demonstrates thermal dimorphism (definitive)",
+      "Urine/serum antigen testing (Histoplasma, Blastomyces)",
+      "Serology (complement fixation, immunodiffusion) — Coccidioides",
+      "Sabouraud agar at room temperature → mold form; blood agar at 37°C → yeast conversion",
+    ],
+    mnemonic:
+      "Systemic fungi live in the HEAT: Histoplasma, (Endospore-forming) Coccidioides, (African) Paracoccidioides, Talaromyces — all are mold in cold, yeast in heat (37°C). 'Cold = Mold, Heat = Yeast' (except Coccidioides → spherules, not yeast)",
+    boardsPearls: [
+      "'Cold = Mold, Heat = Yeast' — thermal dimorphism rule for all systemic/endemic fungi",
+      "Coccidioides is the exception — forms spherules with endospores (not budding yeast) at 37°C",
+      "All can infect immunocompetent hosts (unlike opportunistic fungi which need immunosuppression)",
+      "Histoplasma: cave exploration + bat/bird droppings → pneumonia → small yeast inside macrophages",
+      "Blastomyces: broad-based budding yeast (thick refractile wall) — 'B for Broad-Based Budding'",
+      "Coccidioides: Southwest + erythema nodosum + spherules + eosinophilia → valley fever",
+      "Paracoccidioides: Latin America + 'captain's wheel' (multiple peripheral buds around central yeast)",
+      "Treatment: itraconazole (mild-moderate); amphotericin B (severe/disseminated)",
+      "vs opportunistic fungi (Aspergillus, Mucor, Crypto, Candida) — those need immunosuppression to cause invasive disease",
+    ],
+    distinguishFrom: [
+      "Opportunistic fungi — Aspergillus, Mucor, Cryptococcus, Candida, Pneumocystis; require immunocompromise for invasive disease; NOT dimorphic (except Candida yeast↔pseudohyphae)",
+      "Dermatophytes — superficial fungi (tinea); do NOT disseminate; NOT dimorphic in same sense",
+      "Dimorphic vs thermally dimorphic — systemic fungi are specifically thermally dimorphic (temperature-dependent morphology switch)",
+    ],
+    pediatrics:
+      "Systemic mycoses in children mirror adult patterns but are often milder. Histoplasmosis in infants can present as disseminated disease (hepatosplenomegaly, pancytopenia) especially if immunocompromised. Coccidioidomycosis in children endemic to the Southwest may present as community-acquired pneumonia with eosinophilia. Blastomycosis is less common in children. All suspected disseminated fungal infections in pediatric HIV warrant urgent antigen testing and empiric amphotericin B.",
+  },
 ];
 
 const microbialClassificationById = new Map(

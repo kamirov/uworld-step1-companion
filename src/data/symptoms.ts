@@ -25595,6 +25595,50 @@ export const SYMPTOMS: SymptomEntry[] = [
     pediatrics:
       "Subcutaneous emphysema in children most commonly results from asthma exacerbation (pneumomediastinum) or trauma (pneumothorax). Infectious crepitus (gas gangrene, NF) is rare in children but can complicate compound fractures or post-varicella GAS superinfection. Neonatal subcutaneous emphysema may indicate ventilator-associated barotrauma. Always assess for underlying source of air leak.",
   },
+  {
+    id: "violaceous-nodules",
+    name: "Violaceous Nodules",
+    etymology:
+      "Latin violaceus = violet-colored (from viola = violet flower) + Latin nodulus = small knot — purple-colored solid elevated lesions",
+    aliases: [
+      "violaceous nodule",
+      "purple nodule",
+      "purple skin nodule",
+      "violaceous skin nodule",
+      "violaceous cutaneous nodule",
+    ],
+    definition:
+      "Solid, elevated, purple-to-violet skin lesions >1 cm in diameter, indicating vascular proliferation, hemorrhage, or dermal infiltration by abnormal cells.",
+    mechanism:
+      "Violaceous color reflects increased vascular channels (angiogenesis), extravasated red blood cells, or dense dermal infiltrates with vascular components. Underlying cause determines whether proliferation is neoplastic (Kaposi sarcoma, lymphoma), inflammatory (sarcoidosis, lupus pernio), or vasculopathic.",
+    thinkOf: [
+      "Kaposi sarcoma — HHV-8 + immunosuppression (HIV/AIDS, transplant)",
+      "Cutaneous lymphoma (mycosis fungoides tumor stage, B-cell lymphoma)",
+      "Dermatofibrosarcoma protuberans",
+      "Sarcoidosis (lupus pernio)",
+      "Bacillary angiomatosis (Bartonella in HIV)",
+      "Angiosarcoma",
+      "Metastatic melanoma (amelanotic can appear violaceous)",
+      "Sweet syndrome (acute febrile neutrophilic dermatosis)",
+    ],
+    pairWith: [
+      "HIV/AIDS + violaceous nodules → Kaposi sarcoma (HHV-8)",
+      "Transplant immunosuppression + violaceous lesions → Kaposi sarcoma or PTLD",
+      "Bilateral hilar lymphadenopathy + violaceous facial plaques → sarcoidosis (lupus pernio)",
+      "Cat scratch + HIV + violaceous papulonodules → bacillary angiomatosis (Bartonella)",
+      "Elderly scalp + violaceous nodule → angiosarcoma",
+      "Pancytopenia + violaceous skin nodules → leukemia cutis",
+    ],
+    distinguishFrom: [
+      "Erythematous nodules — red (inflammatory) vs violaceous (vascular/infiltrative); erythema nodosum is tender, anterior tibial, red-not-purple",
+      "Melanoma — typically brown/black; amelanotic melanoma can mimic violaceous nodules",
+      "Hemangioma — benign vascular tumor; blanches with pressure; violaceous Kaposi typically does NOT blanch",
+      "Dermatofibroma — firm, benign, dimple sign positive; usually brownish, not deeply violaceous",
+      "Pyogenic granuloma — friable red-purple papule that bleeds easily; solitary, rapid growth",
+    ],
+    pediatrics:
+      "Violaceous nodules in children are rare and raise concern for infantile hemangioma (deep type appears bluish), Langerhans cell histiocytosis, leukemia cutis, or juvenile xanthogranuloma (though usually yellow-orange). Kaposi sarcoma is uncommon in pediatric HIV in developed countries but occurs in endemic African pediatric KS. Any unexplained violaceous nodule in a child warrants biopsy.",
+  },
 ];
 
 const symptomById = new Map(SYMPTOMS.map((s) => [s.id, s]));

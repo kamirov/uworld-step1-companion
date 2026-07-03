@@ -7067,6 +7067,53 @@ export const PROCEDURES: ProcedureEntry[] = [
     pediatrics:
       "Debridement principles are the same in children. Necrotizing fasciitis post-varicella (GAS superinfection) requires emergent debridement. Open fractures in children follow Gustilo-Anderson classification and require emergent washout and debridement. Burns in children have greater body surface area relative to weight — fluid resuscitation and early eschar excision are critical. Tissue-sparing approaches are preferred in children when possible due to growth considerations.",
   },
+  {
+    id: "koh-stain",
+    name: "KOH Stain",
+    etymology:
+      "K = potassium (from Latin kalium) + O = oxygen + H = hydrogen — potassium hydroxide dissolves keratin to reveal fungal elements",
+    aliases: [
+      "koh stain",
+      "koh prep",
+      "koh preparation",
+      "koh mount",
+      "potassium hydroxide prep",
+      "potassium hydroxide stain",
+      "koh wet mount",
+    ],
+    definition:
+      "Diagnostic technique using 10–20% potassium hydroxide solution to dissolve human keratin and cellular debris in skin/nail/hair scrapings, leaving fungal hyphae, pseudohyphae, and yeast cells visible under light microscopy.",
+    indications: [
+      "Suspected dermatophytosis (tinea corporis, pedis, capitis, cruris, unguium)",
+      "Mucocutaneous candidiasis — oral thrush, vaginal candidiasis",
+      "Pityriasis versicolor (Malassezia) — 'spaghetti and meatballs' appearance",
+      "Tinea nigra — dematiaceous (dark) hyphae on palms",
+      "Any suspected superficial fungal infection of skin, hair, or nails",
+    ],
+    keyMeasurements: [
+      "10–20% KOH solution applied to specimen on glass slide",
+      "Gentle heating accelerates keratin dissolution (1–2 min)",
+      "Examine under 10× then 40× for hyphae, pseudohyphae, or yeast",
+      "Adding DMSO or ink (Parker blue-black) can improve visualization",
+      "Calcofluor white (fluorescent stain) can supplement KOH for enhanced sensitivity",
+    ],
+    complications: [
+      "False negative — insufficient sample, thick specimen not adequately cleared, early infection with low fungal burden",
+      "False positive — artifact fibers, cell borders, or cholesterol crystals mimicking hyphae",
+      "Does not identify species — culture (Sabouraud agar) needed for definitive identification",
+    ],
+    boardsPearls: [
+      "KOH dissolves keratin → reveals fungal elements (hyphae, yeast) — rapid bedside test for tinea/candidiasis",
+      "Dermatophyte on KOH: septate, branching hyphae (tinea)",
+      "Candida on KOH: budding yeast + pseudohyphae",
+      "Pityriasis versicolor on KOH: 'spaghetti and meatballs' (short hyphae + round yeast clusters)",
+      "KOH does NOT stain — it clears debris; fungal elements seen by their refractile outline",
+      "Calcofluor white + KOH under fluorescence microscopy → ↑ sensitivity for low-burden specimens",
+      "Negative KOH does not rule out fungal infection — send culture if clinical suspicion remains",
+    ],
+    pediatrics:
+      "KOH prep is first-line for diagnosing tinea capitis in children (most common dermatophytosis in peds). Sample broken hairs and scalp scale. Endothrix (inside hair shaft) vs ectothrix (outside) pattern visible on KOH. Tinea capitis requires systemic antifungal (griseofulvin or terbinafine) — topical alone is insufficient because dermatophytes invade the hair follicle.",
+  },
 ];
 
 const procedureById = new Map(PROCEDURES.map((entry) => [entry.id, entry]));

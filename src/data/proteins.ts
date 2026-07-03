@@ -4852,6 +4852,8 @@ export const PROTEINS: ProteinEntry[] = [
       "terminal complement component deficiency",
       "c5-c9 deficiency",
       "c5 through c9 deficiency",
+      "complement c5-c9 deficiency",
+      "complement deficiency",
       "mac deficiency",
       "membrane attack complex deficiency",
       "late complement deficiency",
