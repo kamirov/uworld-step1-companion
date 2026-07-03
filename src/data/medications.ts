@@ -3478,6 +3478,56 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "tetracycline",
+    name: "Tetracycline",
+    etymology:
+      "tetra- = four + -cycline = fused ring antibiotic suffix — class named from the four-ring polycyclic naphthacene core shared by tetracycline antibiotics",
+    aliases: [
+      "tetracycline",
+      "tetracycline antibiotic",
+      "tetracycline antibiotics",
+      "tetracyclines",
+      "tetracycline class",
+      "sumycin",
+      "achromycin",
+    ],
+    drugClass: "Drug class",
+    mechanism:
+      "Bind bacterial 30S ribosomal subunit → block aminoacyl-tRNA attachment to A site → bacteriostatic inhibition of protein synthesis; also chelated and inactivated by divalent/trivalent cations (Ca²⁺, Mg²⁺, Fe²⁺/Fe³⁺, Al³⁺) in gut.",
+    indications: [
+      "Atypical pneumonia (Mycoplasma, Chlamydia pneumoniae, Legionella)",
+      "Rickettsial diseases (Rocky Mountain spotted fever, typhus)",
+      "Lyme disease, ehrlichiosis, anaplasmosis",
+      "Chlamydia (urogenital, LGV)",
+      "Acne vulgaris",
+      "Malaria prophylaxis (doxycycline)",
+      "Brucellosis, cholera, H. pylori (part of combination regimens)",
+    ],
+    adverseEffects: [
+      "Teeth discoloration and enamel hypoplasia in children",
+      "Inhibited bone growth in children",
+      "Photosensitivity",
+      "Pseudotumor cerebri (benign intracranial hypertension)",
+      "GI upset; esophageal ulceration if taken recumbent",
+      "Fanconi syndrome from expired/degraded tetracyclines (proximal tubule toxicity)",
+      "Teratogenic — contraindicated in pregnancy",
+      "Drug-induced lupus (especially minocycline)",
+    ],
+    boardsPearls: [
+      "Tetracyclines = 30S ribosome inhibitors — bacteriostatic; mnemonic Buy AT 30 (aminoglycosides, tetracyclines at 30S)",
+      "Examples: tetracycline, doxycycline, minocycline, demeclocycline",
+      "Contraindicated in pregnancy and children <8 — teeth discoloration and bone growth inhibition",
+      "Chelation — separate from antacids, dairy, iron, calcium by 2–4 hours (↓ absorption)",
+      "First-line for Lyme, RMSF, atypical pneumonia, Chlamydia",
+      "Photosensitivity — counsel sun protection",
+      "Expired tetracyclines → Fanconi syndrome (renal proximal tubule dysfunction)",
+      "vs macrolides — 50S ribosome; vs fluoroquinolones — DNA gyrase",
+      "Doxycycline exception for RMSF in children when benefit outweighs dental risk",
+    ],
+    pediatrics:
+      "Generally avoid in children <8 due to permanent teeth discoloration and bone effects — doxycycline used for RMSF and Lyme when benefit outweighs risk. Never use in pregnancy.",
+  },
+  {
     id: "minocycline",
     name: "Minocycline",
     etymology: "mino- = modified tetracycline naming element + -cycline = tetracycline antibiotic suffix",
@@ -8301,8 +8351,10 @@ export const MEDICATIONS: MedicationEntry[] = [
       "influenza neuraminidase inhibitor",
       "oseltamivir",
       "zanamivir",
+      "peramivir",
       "tamiflu",
       "relenza",
+      "rapivab",
     ],
     drugClass: "Drug class",
     mechanism:
@@ -8320,7 +8372,7 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Resistance emerges with widespread use — H275Y mutation in H1N1",
     ],
     boardsPearls: [
-      "Neuraminidase inhibitors = oseltamivir (oral) and zanamivir (inhaled)",
+      "Neuraminidase inhibitors = oseltamivir (oral), zanamivir (inhaled), peramivir (IV)",
       "Block NA → trap virions on cell surface → ↓ viral spread",
       "Start within 48 h of symptoms for treatment benefit",
       "vs amantadine/rimantadine — M2 ion channel blockers; obsolete for influenza due to resistance",
@@ -8369,6 +8421,47 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Weight-based oseltamivir dosing for pediatric influenza; start early for benefit. Avoid aspirin in influenza. Annual influenza vaccine recommended ≥6 months. Neuropsychiatric monitoring discussed in some jurisdictions; benefit usually outweighs risk in high-risk children.",
   },
   {
+    id: "peramivir",
+    name: "Peramivir",
+    etymology:
+      "per- = chemical prefix + -amivir = neuraminidase inhibitor suffix (shared with oseltamivir, zanamivir) — intravenous cyclopentane neuraminidase inhibitor active against influenza A and B",
+    aliases: [
+      "peramivir",
+      "anamivir",
+      "rapivab",
+      "peramivir injection",
+      "iv neuraminidase inhibitor",
+      "intravenous neuraminidase inhibitor",
+    ],
+    drugClass: "Neuraminidase inhibitor (influenza antiviral)",
+    mechanism:
+      "Intravenous neuraminidase inhibitor — binds and inhibits influenza A and B neuraminidase (NA) enzyme → prevents cleavage of sialic acid from budding virions and host glycoconjugates → impaired virion release and reduced viral spread.",
+    indications: [
+      "Treatment of acute uncomplicated influenza A or B in patients unable to take oral or inhaled antivirals",
+      "Hospitalized influenza patients when enteral/inhaled routes impractical",
+      "Single-dose IV regimen (unlike multi-day oral oseltamivir)",
+      "Not a substitute for annual influenza vaccination",
+    ],
+    adverseEffects: [
+      "Diarrhea, nausea",
+      "Serious skin/hypersensitivity reactions (rare)",
+      "Neuropsychiatric events (rare; class effect with neuraminidase inhibitors)",
+      "Resistance with H275Y NA mutation (same as oseltamivir)",
+    ],
+    boardsPearls: [
+      "Peramivir (Rapivab) = IV neuraminidase inhibitor for influenza A and B",
+      "Same NA target as oseltamivir and zanamivir — blocks virion release from infected cells",
+      "IV route when patient cannot tolerate oral oseltamivir or inhaled zanamivir",
+      "vs oseltamivir — oral prodrug; peramivir is single IV dose",
+      "vs zanamivir — inhaled; avoid zanamivir in asthma/COPD; peramivir is IV alternative",
+      "vs amantadine — M2 ion channel blocker; obsolete for influenza due to resistance",
+      "-mivir suffix = neuraminidase inhibitor class (oseltamivir, zanamivir, peramivir)",
+      "Start antivirals within 48 h of symptom onset for treatment benefit",
+    ],
+    pediatrics:
+      "IV peramivir available for pediatric influenza when oral/inhaled routes not feasible; weight-based dosing. Avoid aspirin in influenza (Reye syndrome). Annual influenza vaccine remains primary prevention ≥6 months.",
+  },
+  {
     id: "amantadine",
     name: "Amantadine",
     etymology:
@@ -8412,6 +8505,47 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
     pediatrics:
       "Historically used for influenza A prophylaxis in children; resistance and oseltamivir have largely replaced it. Reye syndrome risk with salicylates during influenza — avoid aspirin. Amantadine rarely used for pediatric movement disorders.",
+  },
+  {
+    id: "rimantadine",
+    name: "Rimantadine",
+    etymology:
+      "r- = chemical prefix variant + -mantadine = adamantane derivative naming element (related to amantadine) — methyl-substituted adamantane M2 ion channel blocker with reduced CNS penetration",
+    aliases: [
+      "rimantadine",
+      "rimantadine hydrochloride",
+      "flumadine",
+      "adamantane rimantadine",
+    ],
+    drugClass: "Antiviral (influenza M2 blocker)",
+    mechanism:
+      "Blocks influenza A viral M2 proton channel → prevents acid-mediated conformational change of hemagglutinin in the endosome → impairs viral uncoating and replication; structurally related to amantadine but more lipophilic with less blood-brain barrier penetration → fewer CNS adverse effects.",
+    indications: [
+      "Historically: influenza A prophylaxis and treatment (largely obsolete due to widespread resistance)",
+      "No activity against influenza B (lacks M2 channel)",
+    ],
+    adverseEffects: [
+      "GI upset (nausea, vomiting, abdominal pain)",
+      "Less CNS toxicity than amantadine (confusion, hallucinations uncommon)",
+      "Insomnia, nervousness (less frequent than amantadine)",
+      "Anticholinergic effects — dry mouth (milder than amantadine)",
+    ],
+    boardsPearls: [
+      "Rimantadine = M2 ion channel blocker for influenza A — same target as amantadine",
+      "vs amantadine — rimantadine has less CNS toxicity (↓ BBB penetration)",
+      "Widespread influenza A resistance — both amantadine and rimantadine largely obsolete",
+      "vs oseltamivir/peramivir — neuraminidase inhibitors; effective for influenza A and B",
+      "Mnemonic: Adam blocks the M2 door (amantadine/rimantadine); Osel stops release (neuraminidase)",
+      "Only influenza A — influenza B lacks M2 protein",
+    ],
+    distinguishFrom: [
+      "Amantadine — related M2 blocker; more CNS effects; also used for Parkinson disease",
+      "Oseltamivir — neuraminidase inhibitor; current influenza antiviral of choice",
+      "Zanamivir/peramivir — other neuraminidase inhibitors",
+      "Baloxavir — cap-dependent endonuclease inhibitor; different mechanism",
+    ],
+    pediatrics:
+      "Historically used for influenza A prophylaxis in children; widespread resistance and neuraminidase inhibitors have replaced it. Avoid aspirin in influenza (Reye syndrome). Annual influenza vaccine is primary prevention.",
   },
   {
     id: "pantoprazole",

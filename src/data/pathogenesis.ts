@@ -4001,6 +4001,48 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "ALPS from Fas pathway defects causes childhood lymphadenopathy, splenomegaly, and autoimmune cytopenias. Perforin or granzyme B deficiency (familial HLH) causes fatal hyperinflammation with impaired cytotoxic lymphocyte killing of infected cells.",
   },
   {
+    id: "dna-laddering",
+    name: "DNA Laddering",
+    etymology:
+      "DNA = deoxyribonucleic acid + ladder = runged structure — agarose gel pattern of internucleosomal DNA fragments in multiples of ~180 base pairs resembling ladder rungs",
+    aliases: [
+      "dna laddering",
+      "dna ladder",
+      "dna ladder pattern",
+      "apoptotic dna ladder",
+      "internucleosomal dna laddering",
+      "nucleosomal ladder",
+      "apoptosis dna ladder",
+      "dna fragmentation ladder",
+    ],
+    definition:
+      "Characteristic electrophoretic pattern of DNA fragmentation in apoptosis — caspase-activated DNase (CAD/DFF40) cleaves chromatin between nucleosomes, producing DNA fragments in ~180–200 bp multiples that migrate as discrete bands (a ladder) on agarose gel electrophoresis, distinguishing programmed apoptosis from random necrotic DNA degradation (smear).",
+    examples: [
+      "Apoptosis — CAD activated by caspase-3 cleaves internucleosomal linker DNA → ladder on gel",
+      "Cytotoxic T-cell/NK killing — target cells show DNA laddering before membrane blebbing",
+      "Fas-FasL and intrinsic mitochondrial apoptosis pathways — both can produce laddering",
+      "TUNEL assay — labels DNA strand breaks in apoptotic cells (complementary lab test)",
+      "Necrosis — random DNA degradation → smear on gel, not ladder",
+    ],
+    boardsPearls: [
+      "DNA ladder = hallmark of apoptosis on gel electrophoresis",
+      "Internucleosomal cleavage — CAD/DFF40 cuts between histone-wrapped nucleosomes (~180 bp)",
+      "Caspase-3 activates CAD by cleaving its inhibitor ICAD/DFF45",
+      "vs necrosis — necrotic DNA shows smear (random degradation), not ladder",
+      "Apoptotic bodies retain membrane integrity — ladder forms before phagocytosis",
+      "TUNEL stains fragmented DNA ends — used in tissue sections; ladder used in cell lysates",
+    ],
+    distinguishFrom: [
+      "Necrotic DNA degradation — random cleavage → continuous smear on electrophoresis",
+      "Restriction enzyme digest — produces defined fragment sizes but not internucleosomal apoptosis pattern",
+      "TUNEL assay — histochemical detection of DNA breaks; complementary test, not gel pattern itself",
+      "CAD (caspase-activated DNase) — enzyme producing laddering, not the gel pattern",
+      "Karyorrhexis — nuclear fragmentation on histology; related but morphologic not electrophoretic",
+    ],
+    pediatrics:
+      "Familial HLH from perforin/granzyme defects impairs target-cell apoptosis — infected cells may fail to undergo normal DNA fragmentation and clearance, contributing to hyperinflammation. ALPS features defective Fas-mediated apoptosis with lymphoproliferation.",
+  },
+  {
     id: "cellular-senescence",
     name: "Cellular Senescence",
     etymology:
@@ -14088,6 +14130,49 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Salt-wasting congenital adrenal hyperplasia (21-hydroxylase) causes mineralocorticoid deficiency in newborns; fludrocortisone replaces mineralocorticoid activity in Addison disease across ages.",
+  },
+  {
+    id: "preprohormone",
+    name: "Preprohormone",
+    etymology:
+      "Latin prae = before + pro = forward/before + Greek hormon = that which sets in motion — initial ribosomal translation product of a peptide hormone gene containing an N-terminal signal peptide plus the prohormone sequence",
+    aliases: [
+      "preprohormone",
+      "pre-prohormone",
+      "pre prohormone",
+      "prepro hormone",
+      "prepro-hormone",
+      "hormone preproprotein",
+      "prepropeptide hormone",
+    ],
+    definition:
+      "The primary translation product of a peptide hormone gene — a longer inactive polypeptide containing an N-terminal hydrophobic signal peptide (for cotranslational insertion into the rough ER) followed by the prohormone sequence that will be proteolytically processed into the mature bioactive hormone.",
+    examples: [
+      "Preproinsulin — signal peptide removed in RER → proinsulin → insulin + C-peptide in Golgi/granules",
+      "Preproopiomelanocortin (prepro-POMC) — cleaved to POMC → ACTH, MSH, β-endorphin, and related peptides",
+      "Preproparathyroid hormone — signal peptide cleavage → pro-PTH → mature PTH",
+      "Preproenkephalin — processed to enkephalin opioid peptides",
+      "Prepro-orexin (prepro-hypocretin) — cleaved to orexin A and orexin B",
+      "Preproendothelin — processed through big endothelin to active endothelin-1",
+    ],
+    boardsPearls: [
+      "Hormone maturation cascade: preprohormone → (signal peptidase in RER) → prohormone → (prohormone convertases in Golgi/granules) → active hormone",
+      "Signal peptide on preprohormone directs cotranslational translocation into RER — removed co-translationally",
+      "Prohormone convertases (PC1/PC2) and carboxypeptidase E cleave prohormone at dibasic residues",
+      "Proinsulin is the prohormone stage; preproinsulin still contains the ER-targeting signal peptide",
+      "vs steroid hormones — cholesterol-derived; no preprohormone translation/processing pathway",
+      "C-peptide co-released with insulin — remnant of proinsulin cleavage, not present in preprohormone stage naming",
+    ],
+    distinguishFrom: [
+      "Prohormone — signal peptide already removed; next processing stage before active hormone",
+      "Proinsulin — specific prohormone of insulin (B chain–C-peptide–A chain single polypeptide)",
+      "Signal peptide (ER leader sequence) — N-terminal hydrophobic sequence on preprohormone; distinct from extracellular signaling peptide hormones",
+      "Zymogen — inactive enzyme precursor (trypsinogen, pepsinogen); analogous concept but for digestive/proteolytic enzymes",
+      "Mature hormone — final bioactive peptide after all cleavage steps (insulin, ACTH, PTH)",
+      "Pre-mRNA — nuclear RNA processing intermediate; unrelated to peptide hormone translation",
+    ],
+    pediatrics:
+      "Permanent neonatal diabetes from INS gene mutations can impair preproinsulin/proinsulin processing — presents with hyperglycemia in the first weeks of life. Congenital PTH or ACTH processing defects are rare but cause neonatal hypocalcemia or adrenal insufficiency respectively.",
   },
   {
     id: "pelvic-floor-laxity",

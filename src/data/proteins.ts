@@ -5051,6 +5051,49 @@ export const PROTEINS: ProteinEntry[] = [
     ],
   },
   {
+    id: "cd19",
+    name: "CD19",
+    etymology:
+      "CD = cluster of differentiation + 19 = marker number — pan–B-lymphocyte surface glycoprotein and BCR co-receptor signaling component",
+    aliases: [
+      "cd19",
+      "cd19+",
+      "cd19 positive",
+      "cd19-positive",
+      "cd19 positive cells",
+      "cd19+ cells",
+      "pan-b cell marker",
+      "pan b cell marker",
+      "b cell marker cd19",
+    ],
+    gene: "CD19",
+    location:
+      "Pan–B-cell surface marker from pro-B through mature B cells and most B-cell neoplasms; expressed earlier in B-lineage development than CD20; retained on some plasma cells (CD20 is lost earlier)",
+    function:
+      "B-cell surface transmembrane glycoprotein that forms the B-cell co-receptor complex with CD21 (CR2), CD81, and CD225 — amplifies BCR signaling after antigen engagement, lowering activation threshold; essential for B-cell development, survival, and humoral immune responses.",
+    mutationCauses: [
+      "Not a classic germline disease gene — therapeutic and diagnostic marker",
+      "Absent CD19+ B cells in X-linked agammaglobulinemia (BTK defect) — failed mature B-cell development",
+    ],
+    boardsPearls: [
+      "CD19+ = pan–B-cell lineage — broader than CD20; marks B-ALL, CLL, NHL immunophenotypes",
+      "B-cell co-receptor: CD19/CD21/CD81 complex lowers BCR activation threshold",
+      "B-ALL blasts: CD19+, often CD10+ (common ALL); T-ALL is CD3+, not CD19+",
+      "Blinatumomab — BiTE antibody linking CD19 on B cells to CD3 on T cells → T-cell killing of B-ALL",
+      "Flow cytometry: CD19+ blast fraction defines B-lineage leukemia/lymphoma",
+      "X-linked agammaglobulinemia — absent circulating CD19+ mature B cells",
+      "Rituximab targets CD20; blinatumomab targets CD19 — different B-cell antigens",
+    ],
+    distinguishFrom: [
+      "CD20 — mature B-cell marker; rituximab target; lost on plasma cells before CD19",
+      "CD21 (CR2) — complement receptor in same co-receptor complex; EBV entry receptor",
+      "CD3 — pan–T-cell marker; T cells are CD19−",
+      "CD22 — B-cell co-receptor; separate sialic acid–binding lectin",
+      "Surface immunoglobulin — B-cell receptor antigen-binding molecule",
+      "TdT — immature lymphocyte marker co-expressed on ALL blasts",
+    ],
+  },
+  {
     id: "cd20",
     name: "CD20",
     etymology:
@@ -5087,6 +5130,52 @@ export const PROTEINS: ProteinEntry[] = [
       "CD22 — B-cell co-receptor; separate marker, also B-lineage",
       "Surface immunoglobulin — B-cell receptor antigen-binding molecule",
       "Rituximab — therapeutic anti-CD20 antibody drug, not the antigen itself",
+    ],
+  },
+  {
+    id: "cd21",
+    name: "CD21",
+    etymology:
+      "CD = cluster of differentiation + 21 = marker number — complement receptor 2 (CR2) on B lymphocytes binding C3d and serving as EBV entry receptor",
+    aliases: [
+      "cd21",
+      "cd21+",
+      "cd21 positive",
+      "cd21-positive",
+      "cd21 positive cells",
+      "cd21+ cells",
+      "cr2",
+      "complement receptor 2",
+      "complement receptor type 2",
+      "c3d receptor",
+      "ebv receptor",
+      "epstein-barr virus receptor",
+    ],
+    gene: "CR2 (CD21)",
+    location:
+      "Mature B lymphocytes and follicular dendritic cells — part of B-cell co-receptor complex (CD19/CD21/CD81) on B-cell surface; binds complement fragment C3d on opsonized antigens",
+    function:
+      "Complement receptor 2 (CR2) — binds C3d on complement-opsonized antigens, co-ligating with BCR to enhance B-cell activation; component of B-cell co-receptor complex with CD19 and CD81 that amplifies BCR signaling; also serves as the entry receptor for Epstein-Barr virus (EBV) binding gp350/gp220 on B cells.",
+    mutationCauses: [
+      "Not a classic germline disease gene — receptor function tied to complement pathway",
+      "C3 deficiency — impaired opsonization; CD21 cannot engage C3d ligand effectively",
+    ],
+    boardsPearls: [
+      "CD21 = CR2 — complement receptor on B cells; binds C3d on opsonized antigens",
+      "EBV infects B cells via CD21 (CR2) — classic infectious mononucleosis mechanism",
+      "B-cell co-receptor complex: CD19/CD21/CD81 — lowers BCR activation threshold",
+      "Atypical lymphocytes in mono are reactive CD8+ T cells killing EBV-infected CD21+ B cells",
+      "Follicular dendritic cells express CD21 — retain antigen–antibody–complement complexes in germinal centers",
+      "vs CD19 — pan–B-cell marker in same co-receptor complex; blinatumomab targets CD19 not CD21",
+      "vs CD35 (CR1) — different complement receptor; CR1 binds multiple C3/C4 fragments",
+    ],
+    distinguishFrom: [
+      "CD19 — pan–B-cell co-receptor partner; broader lineage marker",
+      "CD35 (CR1) — complement receptor 1 on erythrocytes and phagocytes; C3b/C4b binding",
+      "CD20 — rituximab target; separate B-cell surface protein",
+      "EBV gp350 — viral ligand binding CD21, not the receptor itself",
+      "C3d — complement fragment ligand for CD21, not the receptor",
+      "CD4 — T-cell marker; unrelated to complement or EBV entry",
     ],
   },
   {
@@ -7546,6 +7635,51 @@ export const PROTEINS: ProteinEntry[] = [
       "Bartter syndrome presents in infancy or childhood with failure to thrive, polyuria, hypokalemic alkalosis, and hypercalciuria — mimics loop diuretic effect. Neonatal Bartter may present with polyhydramnios. Differentiate Gitelman (NCC defect, hypocalciuria) from Bartter (NKCC2 pathway, hypercalciuria).",
   },
   {
+    id: "romk",
+    name: "ROMK",
+    etymology:
+      "R = renal + O = outer + M = medullary + K = potassium — inward-rectifier K⁺ channel (Kir1.1) recycling K⁺ across the thick ascending limb apical membrane",
+    aliases: [
+      "romk",
+      "romk channel",
+      "renal outer medullary potassium channel",
+      "renal outer medullary k channel",
+      "renal outer medullary k+ channel",
+      "kcnj1",
+      "kir1.1",
+      "kir 1.1",
+      "inward rectifier potassium channel 1.1",
+      "atp-sensitive inward rectifier potassium channel 1",
+    ],
+    gene: "KCNJ1",
+    location:
+      "Apical membrane of thick ascending limb of loop of Henle and cortical collecting duct principal cells — mediates K⁺ recycling into lumen for NKCC2 function and K⁺ secretion",
+    function:
+      "ATP-sensitive inward-rectifier K⁺ channel (Kir1.1) — returns reabsorbed K⁺ to the tubular lumen in the thick ascending limb, maintaining the K⁺ supply required for NKCC2-mediated Na⁺/K⁺/2Cl⁻ cotransport; in the collecting duct, contributes to K⁺ secretion driven by lumen-negative voltage from ENaC-mediated Na⁺ reabsorption.",
+    mutationCauses: [
+      "Bartter syndrome type 2 — KCNJ1 loss-of-function → impaired TAL K⁺ recycling and salt wasting → hypokalemic metabolic alkalosis, hypercalciuria (same pathway as NKCC2 defects)",
+      "Hypomagnesemia — ↓ ROMK surface expression → refractory hypokalemia despite K⁺ supplementation",
+      "Hyperkalemia — ROMK activity suppressed by high luminal K⁺/acidosis feedback; aldosterone and vasopressin modulate channel trafficking",
+    ],
+    boardsPearls: [
+      "ROMK = Kir1.1 (KCNJ1) — apical K⁺ channel in thick ascending limb; recycles K⁺ for NKCC2",
+      "Without ROMK, NKCC2 cannot function → Bartter type 2 phenotype (mimics loop diuretic)",
+      "Hypomagnesemia blocks ROMK → hypokalemia refractory to K⁺ repletion until Mg²⁺ corrected",
+      "Collecting duct ROMK mediates K⁺ secretion when ENaC creates lumen-negative voltage",
+      "vs ENaC — sodium channel in collecting duct principal cells; ROMK is separate K⁺ exit channel",
+      "vs NKCC2 — cotransporter that imports K⁺; ROMK returns K⁺ to lumen for continued NKCC2 cycling",
+    ],
+    distinguishFrom: [
+      "NKCC2 — Na⁺/K⁺/2Cl⁻ cotransporter importing K⁺; ROMK recycles it apically",
+      "ENaC — epithelial Na⁺ channel in collecting duct; aldosterone target upstream of K⁺ secretion",
+      "K⁺/K⁺-ATPase — not a renal channel; distinct from ROMK inward rectifier",
+      "BK channel (KCNMA1) — large-conductance Ca²⁺-activated K⁺ channel in vascular smooth muscle",
+      "Loop diuretic — inhibits NKCC2, not ROMK directly; Bartter mimics loop diuretic effect",
+    ],
+    pediatrics:
+      "Neonatal Bartter syndrome from ROMK (type 2) or NKCC2 (type 1) defects presents with polyhydramnios, prematurity, salt wasting, and failure to thrive — indomethacin and electrolyte replacement are mainstays.",
+  },
+  {
     id: "h-k-atpase",
     name: "H⁺/K⁺-ATPase",
     etymology:
@@ -7594,6 +7728,58 @@ export const PROTEINS: ProteinEntry[] = [
     ],
     pediatrics:
       "Same gastric proton pump physiology in children; PPIs used for erosive GERD and eosinophilic esophagitis with attention to infection and nutrient absorption risks with chronic use.",
+  },
+  {
+    id: "h-atpase",
+    name: "H⁺-ATPase",
+    etymology:
+      "H⁺ = hydrogen ion + ATP + -ase = enzyme — vacuolar-type (V-type) proton pump using ATP hydrolysis to transport H⁺ against gradient without obligatory K⁺ exchange",
+    aliases: [
+      "h+ atpase",
+      "h atpase",
+      "h+-atpase",
+      "h-atpase",
+      "hydrogen atpase",
+      "hydrogen-ion atpase",
+      "hydrogen ion atpase",
+      "proton atpase",
+      "v-atpase",
+      "v atpase",
+      "vacuolar atpase",
+      "vacuolar h+-atpase",
+      "vacuolar proton pump",
+      "vacuolar-type atpase",
+      "v-type atpase",
+      "atp6v1a",
+    ],
+    gene: "ATP6V1 (catalytic V1 domain subunits) and ATP6V0 (membrane V0 domain subunits) — multi-subunit complex",
+    location:
+      "Apical membrane of renal α-intercalated cells (collecting duct urinary acidification), lysosomes, endosomes, osteoclast ruffled border, gastric parietal cell intracellular vesicles (not apical gastric pump)",
+    function:
+      "V-type ATPase — primary active proton pump hydrolyzing ATP to secrete H⁺ into tubular lumen (α-intercalated cells), acidify lysosomes/endosomes, and dissolve bone matrix at osteoclast ruffled border; in the kidney, final common pathway for distal urinary acidification independent of K⁺ exchange (unlike gastric H⁺/K⁺-ATPase).",
+    mutationCauses: [
+      "Distal renal tubular acidosis type 1 — inherited or acquired defects in collecting duct H⁺-ATPase or HCO₃⁻/Cl⁻ exchanger → inability to acidify urine → hyperchloremic normal-anion-gap metabolic acidosis, nephrolithiasis/nephrocalcinosis",
+      "Osteopetrosis (some forms) — impaired osteoclast H⁺-ATPase → defective bone resorption",
+      "Lysosomal storage disease pathophysiology — lysosomal acidification failure worsens substrate accumulation",
+    ],
+    boardsPearls: [
+      "H⁺-ATPase = V-ATPase — vacuolar proton pump; renal α-intercalated cells secrete H⁺ into urine",
+      "vs H⁺/K⁺-ATPase — gastric parietal cell apical pump exchanging H⁺ for K⁺; PPI target is H⁺/K⁺-ATPase, NOT H⁺-ATPase",
+      "Distal RTA type 1 — urine pH cannot fall below ~5.5 despite systemic acidosis; associated with stones",
+      "Carbonic anhydrase in intercalated cells generates intracellular H⁺ from CO₂/H₂O upstream of H⁺-ATPase",
+      "Aldosterone stimulates α-intercalated cell H⁺-ATPase insertion — links to metabolic alkalosis correction",
+      "Osteoclast H⁺-ATPase acidifies resorption lacunae to dissolve hydroxyapatite",
+    ],
+    distinguishFrom: [
+      "H⁺/K⁺-ATPase — gastric proton pump (ATP4A); exchanges H⁺ for K⁺; PPI target",
+      "Na⁺/H⁺ exchanger (NHE3) — proximal tubule apical acid secretion; different mechanism",
+      "Carbonic anhydrase — generates H⁺ from CO₂/H₂O; upstream of pump, not transporter",
+      "Na⁺/K⁺-ATPase — basolateral housekeeping pump; maintains Na⁺/K⁺ gradients",
+      "Proton pump inhibitor — drug class blocking gastric H⁺/K⁺-ATPase, not renal H⁺-ATPase",
+      "Anion exchanger (AE1) — basolateral HCO₃⁻/Cl⁻ exchange in α-intercalated cells; partner in distal acidification",
+    ],
+    pediatrics:
+      "Inherited distal RTA type 1 may present in infancy with failure to thrive, vomiting, and hyperchloremic acidosis; nephrocalcinosis develops over time. Some osteopetrosis forms from defective osteoclast H⁺-ATPase present with dense bones and cranial nerve compression.",
   },
   {
     id: "guanylyl-cyclase",
@@ -8444,6 +8630,50 @@ export const PROTEINS: ProteinEntry[] = [
       "Influenza hemagglutinin/neuraminidase — different enveloped virus spike proteins",
       "HTLV-1 envelope — distinct retrovirus; causes ATLL not AIDS",
     ],
+  },
+  {
+    id: "neuraminidase",
+    name: "Neuraminidase",
+    etymology:
+      "Greek neuron = nerve + Latin amylum = starch + -ase = enzyme — sialidase enzyme cleaving terminal sialic acid (neuraminic acid) residues from glycoproteins and glycolipids",
+    aliases: [
+      "neuraminidase",
+      "neuraminidase enzyme",
+      "na",
+      "na protein",
+      "influenza neuraminidase",
+      "influenza na",
+      "sialidase",
+      "viral neuraminidase",
+    ],
+    gene: "NA segment (influenza A/B orthomyxovirus genome segment 6)",
+    location:
+      "Influenza A and B virion envelope — tetrameric surface glycoprotein spike alongside hemagglutinin (HA); also expressed on infected host cell membrane during budding",
+    function:
+      "Influenza neuraminidase (NA) — cleaves α-ketosidic linkages of terminal sialic acid residues from host cell surface glycoconjugates and nascent virion hemagglutinin → prevents virion aggregation at host membrane and enables release (budding) of progeny virions; counterbalances HA-mediated sialic acid binding; antigenic drift in NA gene drives seasonal immune escape.",
+    mutationCauses: [
+      "Not human germline gene — viral protein; H275Y and other NA mutations confer oseltamivir/peramivir resistance",
+      "Antigenic drift — point mutations in NA (and HA) → seasonal influenza epidemics",
+    ],
+    boardsPearls: [
+      "Neuraminidase (NA) + hemagglutinin (HA) = influenza subtype antigens (H1N1, H3N2)",
+      "HA binds sialic acid (attachment); NA cleaves sialic acid (release) — functional pair",
+      "Neuraminidase inhibitors (-mivir drugs) block NA → trap virions on cell surface → ↓ spread",
+      "Oseltamivir, zanamivir, peramivir — competitive NA inhibitors",
+      "Antigenic drift in HA/NA genes → seasonal epidemics; antigenic shift (segment reassortment) → pandemics",
+      "vs amantadine — M2 ion channel blocker; does not target neuraminidase",
+      "Paramyxovirus HN protein — combined hemagglutinin-neuraminidase; different virus family",
+    ],
+    distinguishFrom: [
+      "Hemagglutinin (HA) — influenza attachment glycoprotein binding sialic acid; NA mediates release",
+      "Neuraminidase inhibitor — drug class (oseltamivir, zanamivir, peramivir) blocking this enzyme",
+      "Amantadine — blocks influenza M2 proton channel, not neuraminidase",
+      "Paramyxovirus HN protein — fusion/hemagglutinin-neuraminidase on measles, mumps, parainfluenza",
+      "Sialic acid — sugar substrate cleaved by neuraminidase, not the enzyme",
+      "HIV gp120/gp41 — retrovirus envelope glycoproteins; unrelated mechanism",
+    ],
+    pediatrics:
+      "Pediatric influenza treated with weight-based oseltamivir (oral NA inhibitor) when started within 48 hours; avoid aspirin (Reye syndrome). Annual influenza vaccine targets circulating HA/NA strains.",
   },
   {
     id: "s-100-protein",
