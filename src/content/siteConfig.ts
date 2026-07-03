@@ -14,7 +14,7 @@ export interface ScanAreaSelector {
 }
 
 export interface SiteScanConfig {
-  kind: "uworld" | "reddit" | "generic-medical";
+  kind: "uworld" | "reddit" | "generic-medical" | "chatgpt";
   fingerprintMode: "content" | "url";
   areaGroups: readonly (readonly ScanAreaSelector[])[];
 }
@@ -70,6 +70,43 @@ const GENERIC_MEDICAL_CONFIG: SiteScanConfig = {
   ],
 };
 
+/** Scan conversation turns only — never the ProseMirror composer. */
+const CHATGPT_CONFIG: SiteScanConfig = {
+  kind: "chatgpt",
+  fingerprintMode: "url",
+  areaGroups: [
+    [
+      {
+        selector: 'article[data-testid^="conversation-turn-"]',
+        zone: SCAN_ZONE.CONTENT,
+      },
+      {
+        selector: '[data-testid="conversation-turn"]',
+        zone: SCAN_ZONE.CONTENT,
+      },
+      {
+        selector: '[data-message-author-role="user"]',
+        zone: SCAN_ZONE.CONTENT,
+      },
+      {
+        selector: '[data-message-author-role="assistant"]',
+        zone: SCAN_ZONE.CONTENT,
+      },
+    ],
+    [{ selector: ".markdown.prose", zone: SCAN_ZONE.CONTENT }],
+    [{ selector: "[role='main']", zone: SCAN_ZONE.CONTENT }],
+  ],
+};
+
+function isChatGptHost(hostname: string): boolean {
+  return (
+    hostname === "chatgpt.com" ||
+    hostname.endsWith(".chatgpt.com") ||
+    hostname === "chat.openai.com" ||
+    hostname.endsWith(".chat.openai.com")
+  );
+}
+
 function isRedditHost(hostname: string): boolean {
   return (
     hostname === "reddit.com" ||
@@ -90,5 +127,6 @@ export function getSiteScanConfig(
 
   if (isUWorldHost(hostname)) return UWORLD_CONFIG;
   if (isRedditHost(hostname)) return REDDIT_CONFIG;
+  if (isChatGptHost(hostname)) return CHATGPT_CONFIG;
   return GENERIC_MEDICAL_CONFIG;
 }

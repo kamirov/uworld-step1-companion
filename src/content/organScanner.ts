@@ -20,6 +20,12 @@ import {
   SCAN_ZONE,
   type ScanAreaSelector,
 } from "./siteConfig";
+import {
+  isInsideEditable,
+  isScanAllowed,
+  onScanAllowed,
+  startScanIdleGate,
+} from "./scanIdleGate";
 import type { TermKind, TermMatch } from "./termTypes";
 
 const ORGAN_CHIP_CLASS = "usmle-organ-chip";
@@ -147,6 +153,7 @@ let allowPopoverScan = false;
 const pendingScanRoots = new Set<Element>();
 const siteScanConfig = getSiteScanConfig();
 const isUWorld = siteScanConfig.kind === "uworld";
+const isChatGpt = siteScanConfig.kind === "chatgpt";
 
 const QUESTION_HEADER_RE =
   /(?:Question|Q\.?|Item)\s*\d+(?:\s*(?:of|\/)\s*\d+)?/i;
@@ -444,6 +451,7 @@ function findAllMatches(
 }
 
 function shouldSkipNode(node: Node): boolean {
+  if (isInsideEditable(node)) return true;
   let parent = node.parentElement;
   while (parent) {
     if (isLinkElement(parent)) return true;
@@ -546,6 +554,7 @@ function getCoalesceRoot(textNode: Text): Element | null {
 }
 
 function shouldSkipElement(el: Element): boolean {
+  if (isInsideEditable(el)) return true;
   if (isLinkElement(el)) return true;
   if (SKIP_TAGS.has(el.tagName)) return true;
   for (const cls of OUR_CHIP_CLASSES) {
@@ -850,6 +859,8 @@ function scheduleIncrementalScan(from: Node): void {
 }
 
 function runScanWork(): void {
+  if (!isScanAllowed()) return;
+
   const questionChanged = syncQuestionContext();
   if (questionChanged || pendingScanRoots.size === 0) {
     performFullScan();
@@ -932,6 +943,8 @@ export function scanPopoverRoot(
 export function startOrganScanner(): void {
   if (!document.body) return;
 
+  startScanIdleGate();
+
   resetQuestionHighlights();
   scanPage();
 
@@ -939,8 +952,16 @@ export function startOrganScanner(): void {
   let scanScheduled = false;
 
   const runDebouncedScan = (): void => {
+    if (!isScanAllowed()) return;
+
     if (debounceTimer) clearTimeout(debounceTimer);
     debounceTimer = setTimeout(() => {
+      if (!isScanAllowed()) {
+        scanScheduled = true;
+        debounceTimer = null;
+        return;
+      }
+
       const idle =
         window.requestIdleCallback ??
         ((cb: IdleRequestCallback) =>
@@ -950,6 +971,11 @@ export function startOrganScanner(): void {
           ));
       idle(
         () => {
+          if (!isScanAllowed()) {
+            scanScheduled = true;
+            debounceTimer = null;
+            return;
+          }
           runScanWork();
           scanScheduled = false;
           debounceTimer = null;
@@ -958,6 +984,19 @@ export function startOrganScanner(): void {
       );
     }, SCAN_DEBOUNCE_MS);
   };
+
+  onScanAllowed(() => {
+    if (scanScheduled) runDebouncedScan();
+  });
+
+  if (isChatGpt) {
+    for (const delayMs of [600, 2000, 5000]) {
+      window.setTimeout(() => {
+        scanScheduled = true;
+        if (isScanAllowed()) runDebouncedScan();
+      }, delayMs);
+    }
+  }
 
   const processUWorldMutations = (mutations: MutationRecord[]): void => {
     for (const mutation of mutations) {
@@ -1042,6 +1081,7 @@ export function startOrganScanner(): void {
     }
 
     if (!scanScheduled) return;
+    if (!isScanAllowed()) return;
     runDebouncedScan();
   });
 
@@ -1054,6 +1094,7 @@ export function startOrganScanner(): void {
   if (!isUWorld) {
     const onNavigation = (): void => {
       scanScheduled = true;
+      if (!isScanAllowed()) return;
       runDebouncedScan();
     };
 
