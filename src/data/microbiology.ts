@@ -8064,6 +8064,321 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
     pediatrics:
       "Trichomoniasis in a prepubertal child should raise concern for sexual abuse. Neonatal trichomoniasis (vaginal discharge, respiratory infection) can occur via vertical transmission during delivery but is uncommon.",
   },
+  {
+    id: "rickettsia",
+    name: "Rickettsia",
+    etymology:
+      "Named for Howard Taylor Ricketts (1871–1910), who identified the causative agent of Rocky Mountain spotted fever and died of typhus while studying it in Mexico",
+    aliases: [
+      "rickettsia",
+      "rickettsia rickettsii",
+      "r. rickettsii",
+      "rocky mountain spotted fever",
+      "rmsf",
+      "rickettsia prowazekii",
+      "epidemic typhus",
+      "rickettsia typhi",
+      "endemic typhus",
+      "murine typhus",
+    ],
+    type: "atypical-bacteria",
+    definition:
+      "Obligate intracellular Gram-negative coccobacilli transmitted by arthropod vectors (ticks, lice, fleas) — invade and replicate within vascular endothelial cells → vasculitis → the hallmark of all rickettsial diseases. Cannot be cultured on standard media; require cell culture or animal inoculation.",
+    mnemonic:
+      "Rickettsia = Rash on wrists/ankles, Intracellular, CK elevated, Knocked-out endothelium (vasculitis), Ticks/lice/fleas, Spotted or typhus, Immunofluorescence to diagnose, Arthropod-borne",
+    morphology: [
+      "Small Gram-negative coccobacilli — poorly visualized on Gram stain; best seen with Giemsa or Giménez stain",
+      "Obligate intracellular — replicate free in the cytoplasm (NOT in vacuoles like Chlamydia); escape by lysing host cell or via actin-based motility (R. rickettsii)",
+    ],
+    virulenceFactors: [
+      "OmpA/OmpB surface proteins — mediate adhesion and entry into endothelial cells",
+      "Phospholipase A2 — lyses phagosome membrane → escape into cytoplasm",
+      "Actin-based motility (R. rickettsii) — polymerizes host actin to move through cytoplasm and spread cell-to-cell (like Listeria and Shigella)",
+      "Endothelial tropism → widespread vasculitis → vascular leak, edema, petechiae, organ damage",
+    ],
+    transmission: [
+      "R. rickettsii — Dermacentor tick bite (dog tick, wood tick); southeastern/south-central US; RMSF",
+      "R. prowazekii — human body louse (Pediculus humanus corporis); epidemic typhus; crowding/war/famine",
+      "R. typhi — rat flea (Xenopsylla cheopis); endemic/murine typhus; worldwide",
+      "R. akari — mouse mite; rickettsialpox; seen in urban settings (NYC apartments)",
+    ],
+    diseases: [
+      "Rocky Mountain Spotted Fever (R. rickettsii) — fever, severe headache, myalgia → centripetal rash (starts at wrists/ankles → spreads INWARD to trunk and palms/soles); most lethal rickettsial disease if untreated",
+      "Epidemic typhus (R. prowazekii) — high fever, severe headache, centrifugal rash (trunk → outward, spares palms/soles); associated with wars and crowding; Brill-Zinsser disease = recrudescence years later",
+      "Endemic/murine typhus (R. typhi) — similar but milder than epidemic typhus; flea-borne",
+      "Rickettsialpox (R. akari) — eschar at bite site → vesicular rash (resembles chickenpox); mild, self-limited",
+    ],
+    classicPresentation: [
+      "RMSF: fever + headache + rash starting on wrists/ankles → spreads to trunk/palms/soles by days 3–5; petechial rash in advanced disease",
+      "Epidemic typhus: abrupt high fever + severe headache + rash starting on trunk → spreads outward (spares palms/soles)",
+    ],
+    diagnosis: [
+      "Serology — indirect immunofluorescence assay (IFA) is gold standard; Weil-Felix (proteus agglutination) is historical/less specific",
+      "Skin biopsy with immunofluorescence — direct detection of organisms in endothelial cells",
+      "PCR of blood or skin biopsy — increasingly used",
+      "Do NOT delay treatment for lab confirmation — RMSF mortality rises dramatically with delayed doxycycline",
+    ],
+    treatment: [
+      "Doxycycline — first-line for ALL rickettsial diseases, including in children (empiric treatment should not be delayed for confirmation)",
+      "Chloramphenicol — alternative in pregnancy (doxycycline contraindicated — though recent guidelines increasingly favor doxycycline short-course even in pregnancy for life-threatening RMSF)",
+    ],
+    distinguishFrom: [
+      "Coxiella burnetii (Q fever) — NOT transmitted by arthropod bite (inhalation of infected aerosols from livestock); does NOT cause rash; causes pneumonia and culture-negative endocarditis; survives extracellularly in spore-like form",
+      "Ehrlichia / Anaplasma — obligate intracellular but infect WBCs (monocytes/granulocytes) forming morulae, NOT endothelial cells; cause leukopenia/thrombocytopenia; rash less common",
+      "Meningococcemia — petechial/purpuric rash + fever; Gram-negative diplococci in blood; DIC; different pathogen",
+      "Secondary syphilis — rash on palms/soles but painless; RPR/VDRL positive; spirochete",
+      "Measles — maculopapular rash starts on face → spreads downward; Koplik spots; paramyxovirus",
+    ],
+    boardsPearls: [
+      "RMSF rash = centripetal (wrists/ankles → trunk) + involves palms and soles; epidemic typhus rash = centrifugal (trunk → outward) and SPARES palms/soles",
+      "Palms and soles rash differential: RMSF, secondary syphilis, Coxsackie A (hand-foot-mouth), endocarditis (Janeway lesions), Kawasaki",
+      "Treat RMSF empirically with doxycycline — do NOT wait for serology; mortality increases from <5% to >20% if treatment delayed past day 5",
+      "Doxycycline is first-line even in CHILDREN for RMSF — AAP endorses short-course doxycycline for suspected rickettsial disease regardless of age",
+      "Weil-Felix test — OX-19, OX-2, OX-K Proteus agglutinins; historical, low specificity; IFA replaced it",
+      "Obligate intracellular + free in cytoplasm (not in vacuoles) — like Listeria; uses actin rockets for motility (R. rickettsii)",
+      "Brill-Zinsser = recrudescence of epidemic typhus years/decades later in an immunocompromised or elderly patient",
+    ],
+    pediatrics:
+      "RMSF is most common in children ages 5–9 in endemic areas (southeastern US). Classic triad (fever, rash, tick exposure) may be incomplete early on. Doxycycline is recommended regardless of age per AAP — short courses (<21 days) do not cause dental staining. Delayed treatment is the primary risk factor for pediatric mortality. Thrombocytopenia, hyponatremia, and elevated transaminases support the diagnosis.",
+  },
+  {
+    id: "coxiella-burnetii",
+    name: "Coxiella burnetii",
+    etymology:
+      "Named for Herald Rea Cox (American bacteriologist who first isolated it, 1938) and Frank Macfarlane Burnet (Australian virologist who characterized Q fever); 'Q' originally stood for 'Query' fever because the etiology was unknown when first described in Australian abattoir workers (1935)",
+    aliases: [
+      "coxiella burnetii",
+      "coxiella",
+      "c. burnetii",
+      "q fever",
+      "query fever",
+    ],
+    type: "atypical-bacteria",
+    definition:
+      "Obligate intracellular Gram-negative coccobacillus causing Q fever — unique among rickettsial-like organisms because it is NOT transmitted by arthropod bite (inhalation of aerosolized spore-like forms from infected livestock), does NOT cause a rash, survives in an acidified phagolysosome (unlike true Rickettsia), and can cause chronic culture-negative endocarditis.",
+    mnemonic:
+      "Q fever = Query + No rash (Quiet skin) + farm animals (Quarters where cattle live) + Culture-negative endocarditis + Coxiella in phagolysosome",
+    morphology: [
+      "Small Gram-negative coccobacillus — obligate intracellular but forms highly resistant spore-like small cell variant (SCV) that survives in the environment",
+      "Replicates inside acidified phagolysosome of macrophages (unique — most intracellular pathogens escape or prevent acidification)",
+      "Phase variation: Phase I (virulent, found in nature) → Phase II (avirulent, lab-passaged); anti-Phase I antibodies indicate chronic Q fever",
+    ],
+    virulenceFactors: [
+      "Small cell variant (SCV) — environmentally stable endospore-like form; resists heat, desiccation, UV; extremely low infectious dose (single organism can infect)",
+      "Phase I LPS — smooth, full-length LPS on virulent organisms; inhibits complement and phagolysosome killing",
+      "Acid-activated metabolism — uniquely adapted to replicate in acidified phagolysosome (pH ~4.5)",
+      "Superoxide dismutase and catalase — neutralize ROS inside macrophages",
+    ],
+    transmission: [
+      "Inhalation of contaminated aerosols — from parturient (birthing) livestock (cattle, sheep, goats); placenta, amniotic fluid, birth products contain massive bacterial loads",
+      "Occupational exposure — farmers, veterinarians, abattoir workers, laboratory personnel",
+      "NOT transmitted by arthropod bite (unlike Rickettsia) — despite being phylogenetically related",
+      "Unpasteurized dairy products — rare route; ingestion of contaminated milk",
+      "Highly infectious — single organism can cause infection; Category B bioterrorism agent",
+    ],
+    diseases: [
+      "Acute Q fever — self-limited febrile illness with severe headache, atypical pneumonia, and/or granulomatous hepatitis; NO RASH (distinguishes from Rickettsia)",
+      "Chronic Q fever — culture-negative endocarditis (most feared complication); typically affects patients with pre-existing valvular disease or vascular grafts; blood cultures negative on standard media",
+      "Q fever hepatitis — 'doughnut granulomas' (fibrin ring granulomas) on liver biopsy — characteristic but not pathognomonic",
+      "Q fever in pregnancy — spontaneous abortion, preterm delivery, low birth weight",
+    ],
+    classicPresentation: [
+      "Farm worker or veterinarian with acute febrile illness + severe headache + atypical pneumonia and/or hepatitis + NO RASH",
+      "Culture-negative endocarditis in a patient with pre-existing valve disease and livestock exposure → think chronic Q fever",
+    ],
+    diagnosis: [
+      "Serology (IFA) — Phase II antibodies rise in acute Q fever; Phase I IgG ≥1:800 indicates chronic Q fever/endocarditis",
+      "Cannot culture on standard media — requires BSL-3 cell culture (hazardous to lab personnel)",
+      "Liver biopsy — fibrin ring ('doughnut') granulomas suggestive of Q fever hepatitis",
+      "PCR of blood or tissue — increasingly available",
+      "Blood cultures NEGATIVE on standard media — Coxiella is a classic cause of culture-negative endocarditis",
+    ],
+    treatment: [
+      "Acute Q fever: doxycycline × 14 days (self-limited in many but antibiotics shorten illness and prevent chronic disease)",
+      "Chronic Q fever (endocarditis): doxycycline + hydroxychloroquine for ≥18 months (hydroxychloroquine alkalinizes phagolysosome → enhances doxycycline activity inside acidified compartment)",
+      "Valve replacement may be necessary for endocarditis with hemodynamic compromise",
+    ],
+    distinguishFrom: [
+      "Rickettsia — arthropod-transmitted, causes rash, infects endothelial cells, replicates free in cytoplasm; Coxiella is inhaled, no rash, infects macrophages, replicates in phagolysosome",
+      "Chlamydophila pneumoniae — causes atypical pneumonia but is NOT associated with livestock, no hepatitis, no endocarditis pattern",
+      "Mycoplasma pneumoniae — atypical pneumonia with walking pneumonia pattern; no livestock exposure; cold agglutinins",
+      "Brucella — also livestock-associated; causes undulant fever and culture-negative endocarditis; but grows (slowly) on standard blood culture; no pneumonia pattern",
+      "Bartonella — causes culture-negative endocarditis (cat scratch, body lice); Warthin-Starry stain; no livestock exposure",
+      "HACEK organisms — cause culture-negative endocarditis (slow-growing on standard media); oral flora, not livestock",
+    ],
+    boardsPearls: [
+      "Q fever = NO RASH — this distinguishes it from essentially all other rickettsial/rickettsial-like diseases",
+      "Culture-negative endocarditis differential: Coxiella (livestock), Bartonella (cats/lice), HACEK (oral flora), Brucella (livestock), Chlamydia, Tropheryma whipplei, Legionella, fungi",
+      "Doughnut granulomas (fibrin ring granulomas) on liver biopsy — classic Q fever hepatitis finding",
+      "Hydroxychloroquine in chronic Q fever — alkalinizes phagolysosome → improves doxycycline efficacy inside the acidic compartment where Coxiella lives",
+      "Phase I vs Phase II antibodies: Phase I IgG ≥1:800 = chronic Q fever; Phase II antibodies rise first in acute infection",
+      "Single organism can cause infection — extremely low infectious dose; BSL-3 containment required for culture",
+      "Q fever in pregnancy → spontaneous abortion; screen and treat pregnant women with exposure",
+      "Spore-like SCV survives months in soil/dust → infection can occur without direct animal contact (windborne dust from farms)",
+    ],
+    pediatrics:
+      "Q fever is uncommon but not rare in children in rural/farming areas. Presentation is usually acute febrile illness with pneumonia or hepatitis, milder than in adults. Chronic Q fever endocarditis is rare in children. Doxycycline is the treatment of choice regardless of age (same AAP guidance as for rickettsial diseases). Serologic testing is diagnostic.",
+  },
+  {
+    id: "ehec-o157h7",
+    name: "Escherichia coli O157:H7",
+    etymology:
+      "Named for Theodor Escherich (1885) + O157 = somatic (LPS) antigen serotype + H7 = flagellar antigen serotype — the prototypical enterohemorrhagic E. coli (EHEC) serotype",
+    aliases: [
+      "o157:h7",
+      "o157",
+      "ehec",
+      "e. coli o157:h7",
+      "enterohemorrhagic e. coli",
+      "ehec o157:h7",
+      "e coli o157",
+      "stec",
+      "shiga toxin-producing e. coli",
+    ],
+    type: "gram-negative-rod",
+    definition:
+      "Enterohemorrhagic E. coli (EHEC) serotype O157:H7 — Shiga toxin-producing E. coli (STEC) that causes hemorrhagic colitis (bloody diarrhea without fever) and is the most common infectious cause of hemolytic uremic syndrome (HUS), especially in children.",
+    mnemonic:
+      "O157:H7 = 'Oh, 157 Hemorrhagic 7-Up (clear/bloody) diarrhea' → HUS (Hemolysis, Uremia, low plateletS)",
+    morphology: [
+      "Gram-negative rod — lactose fermenter (but ferments slowly on MacConkey) → pink colonies eventually",
+      "Does NOT ferment sorbitol — colorless colonies on sorbitol-MacConkey (SMAC) agar (most other E. coli ferment sorbitol → pink)",
+    ],
+    virulenceFactors: [
+      "Shiga toxin (Stx1, Stx2) — AB₅ toxin; B pentamer binds Gb3 on endothelial cells → A subunit cleaves 28S rRNA (N-glycosidase) → halts protein synthesis → endothelial death → HUS; Stx2 more strongly associated with HUS",
+      "Intimin + Tir (translocated intimin receptor) — injected via Type III secretion system → attaching and effacing (A/E) lesion on intestinal epithelium; pedestal formation",
+      "LEE pathogenicity island (locus of enterocyte effacement) — encodes T3SS, intimin, Tir, and other effectors",
+      "Does NOT produce LT or ST (those are ETEC toxins, not EHEC)",
+    ],
+    transmission: [
+      "Undercooked ground beef (hamburger) — cattle are the primary reservoir (asymptomatic carriers)",
+      "Unpasteurized milk and juice, contaminated water, raw produce (spinach, lettuce outbreaks)",
+      "Person-to-person (fecal-oral) — very low infectious dose (~10–100 organisms)",
+      "Petting zoos, farm animal contact",
+    ],
+    diseases: [
+      "Hemorrhagic colitis — bloody diarrhea (grossly bloody stools) WITHOUT fever (or minimal fever); abdominal cramps; 3–8 days after ingestion",
+      "Hemolytic uremic syndrome (HUS) — microangiopathic hemolytic anemia (schistocytes) + thrombocytopenia + acute renal failure; occurs 5–10 days after diarrhea onset, especially in children <5",
+    ],
+    classicPresentation: [
+      "Child with bloody diarrhea after eating undercooked hamburger → 5–10 days later develops pallor, petechiae, decreased urine output → HUS",
+      "Peripheral smear: schistocytes (helmet cells, fragmented RBCs) → microangiopathic hemolytic anemia",
+    ],
+    diagnosis: [
+      "Stool culture on sorbitol-MacConkey (SMAC) agar — O157:H7 does NOT ferment sorbitol (colorless colonies); most E. coli ferment sorbitol (pink)",
+      "Shiga toxin assay (EIA or PCR) from stool — detects Stx1/Stx2; can identify non-O157 STEC strains too",
+      "Peripheral blood smear — schistocytes, ↓ platelets, ↑ LDH, ↑ indirect bilirubin, ↓ haptoglobin if HUS develops",
+      "BUN/creatinine ↑ — renal failure in HUS",
+    ],
+    treatment: [
+      "Supportive care — IV fluids, electrolyte management, transfusion if needed",
+      "Do NOT give antibiotics — antibiotic-induced bacterial lysis releases more Shiga toxin → ↑ HUS risk",
+      "Do NOT give anti-motility agents (loperamide) — prolongs toxin exposure",
+      "Dialysis for severe renal failure in HUS",
+      "Eculizumab (anti-C5 complement inhibitor) considered for atypical HUS or severe cases",
+    ],
+    distinguishFrom: [
+      "ETEC (enterotoxigenic E. coli) — produces LT/ST → watery (NOT bloody) traveler's diarrhea; no HUS",
+      "EPEC (enteropathogenic E. coli) — attaching/effacing lesions (like EHEC) but NO Shiga toxin → watery diarrhea in infants; no HUS",
+      "EIEC (enteroinvasive E. coli) — invades colonic mucosa like Shigella → dysentery-like bloody diarrhea with fever; no HUS",
+      "Shigella dysenteriae — also produces Shiga toxin (original Shiga toxin); causes bacillary dysentery WITH fever (vs EHEC which is afebrile); can cause HUS",
+      "C. difficile — pseudomembranous colitis; bloody diarrhea possible; associated with antibiotic use, not food",
+      "Intussusception — bloody 'currant jelly' stools in infants; abdominal mass; different mechanism",
+    ],
+    boardsPearls: [
+      "EHEC O157:H7: bloody diarrhea WITHOUT fever + ground beef exposure → DO NOT give antibiotics (↑ HUS risk)",
+      "HUS triad: microangiopathic hemolytic anemia (schistocytes) + thrombocytopenia + acute renal failure — most common cause of acute renal failure in children",
+      "Sorbitol-MacConkey (SMAC) agar: O157:H7 = colorless (no sorbitol fermentation); normal E. coli = pink",
+      "Shiga toxin targets Gb3 receptors → concentrated on renal glomerular endothelium → explains renal tropism of HUS",
+      "Stx2 > Stx1 for HUS risk — Stx2 binds Gb3 more efficiently",
+      "Antibiotics CONTRAINDICATED — bacterial lysis → Shiga toxin release → ↑ HUS risk; boards loves this point",
+      "Low infectious dose (~10–100 organisms) — easily transmitted person-to-person and from contaminated food",
+    ],
+    pediatrics:
+      "HUS is the most common cause of acute renal failure in children, typically ages 6 months to 5 years. Classic scenario: bloody diarrhea after eating undercooked hamburger → 5–10 days later pallor, petechiae, oliguria. Most children recover renal function with supportive care. Do NOT give antibiotics or anti-diarrheals. Monitor for hypertension, seizures, and CNS involvement. Long-term follow-up for chronic kidney disease.",
+  },
+  {
+    id: "calicivirus",
+    name: "Caliciviridae",
+    etymology:
+      "Latin calix = cup/chalice — named for the cup-shaped depressions (calices) visible on EM of the viral surface",
+    aliases: [
+      "calicivirus",
+      "caliciviridae",
+      "norovirus",
+      "sapovirus",
+      "norwalk virus",
+      "norwalk-like virus",
+      "winter vomiting bug",
+    ],
+    type: "virus",
+    definition:
+      "Family of small, non-enveloped, +ssRNA viruses that are the most common cause of viral gastroenteritis worldwide. Includes two medically important genera: Norovirus (formerly Norwalk virus — #1 cause of epidemic gastroenteritis in all ages) and Sapovirus (primarily causes gastroenteritis in children).",
+    mnemonic:
+      "CUP of misery — Calicivirus = Chalice (cup-shaped), Unenveloped, Positive-sense ssRNA. 'NoroVIRUS = NO Rest, Vomiting In Relentless Uncontrollable Surges'",
+    morphology: [
+      "Small (27–40 nm), icosahedral, non-enveloped",
+      "+ssRNA, single-stranded, positive-sense, non-segmented",
+      "Cup-shaped surface depressions visible on electron microscopy (hence 'calici-')",
+      "Extremely stable in the environment — resistant to freezing, heating to 60°C, chlorine at standard water treatment levels, and many common disinfectants",
+    ],
+    virulenceFactors: [
+      "Extremely low infectious dose (~18 viral particles) — highly contagious",
+      "Environmental stability — survives on surfaces, in water, and in food for extended periods",
+      "Resistance to common disinfectants — alcohol-based hand sanitizers are INEFFECTIVE; requires bleach or hydrogen peroxide-based disinfectants",
+      "Rapid and abundant shedding — viral particles shed in both vomit and stool; projectile vomiting creates aerosol spread",
+      "Antigenic diversity and drift — frequent mutation prevents lasting immunity; no long-term protective immunity after infection",
+    ],
+    transmission: [
+      "Fecal-oral route — contaminated water, shellfish (raw oysters), food handled by infected workers",
+      "Person-to-person contact — daycare, nursing homes, cruise ships, hospitals",
+      "Aerosolized vomitus — projectile vomiting generates infectious aerosol particles",
+      "Fomites — virus persists on surfaces; hand contamination → oral inoculation",
+      "Waterborne — contaminated drinking/recreational water",
+    ],
+    diseases: [
+      "Acute viral gastroenteritis — sudden-onset profuse vomiting, watery non-bloody diarrhea, abdominal cramps, nausea; incubation 12–48 h; duration 24–72 h; self-limited",
+      "Epidemic gastroenteritis — explosive outbreaks in closed/semi-closed settings (cruise ships, nursing homes, hospitals, daycare, military barracks, restaurants)",
+    ],
+    classicPresentation: [
+      "Sudden onset of profuse, projectile vomiting + watery diarrhea after 12–48 h incubation",
+      "Outbreak setting — multiple people ill simultaneously (cruise ship, restaurant, nursing home)",
+      "Brief duration (24–72 h) — self-limited in immunocompetent hosts",
+      "Low-grade or no fever; no bloody stools (non-inflammatory)",
+      "Winter seasonality — 'winter vomiting bug' (though occurs year-round)",
+    ],
+    diagnosis: [
+      "Clinical diagnosis in outbreak setting — ≥50% vomiting, mean incubation 24–48 h, mean illness 12–60 h, no bacterial pathogen identified = Kaplan criteria for Norovirus",
+      "RT-PCR of stool — gold standard confirmatory test; highly sensitive and specific",
+      "Electron microscopy — historically used; shows 27 nm particles with cup-shaped depressions; largely replaced by RT-PCR",
+      "Stool culture is NEGATIVE — Norovirus does not grow in standard cell culture; negative stool culture in outbreak supports viral etiology",
+    ],
+    treatment: [
+      "Supportive care — oral/IV rehydration, antiemetics (ondansetron); no specific antiviral therapy",
+      "Nitazoxanide — has shown some efficacy in immunocompromised patients with prolonged Norovirus infection (off-label use)",
+      "Infection control — bleach disinfection of surfaces, strict hand hygiene with SOAP AND WATER (not alcohol gel), isolation of symptomatic patients, exclusion of food handlers for 48 h after symptom resolution",
+    ],
+    distinguishFrom: [
+      "Rotavirus — dsRNA, segmented; primarily infants/toddlers; vaccine available (RV1/RV5); Norovirus is #1 in ALL ages",
+      "Bacterial gastroenteritis (Salmonella, Shigella, Campylobacter) — longer incubation, higher fever, bloody stools possible; stool culture positive",
+      "ETEC (traveler's diarrhea) — watery diarrhea in travelers; heat-labile and heat-stable toxins; treated with fluoroquinolones/azithromycin",
+      "Astrovirus — small RNA virus; gastroenteritis in young children; less common than Norovirus",
+      "Adenovirus 40/41 — enteric adenoviruses; diarrhea in children; dsDNA virus; longer illness (5–12 days)",
+    ],
+    boardsPearls: [
+      "Norovirus = #1 cause of viral gastroenteritis in ALL age groups worldwide; #1 cause of epidemic/outbreak gastroenteritis",
+      "Rotavirus = #1 in infants/young children (pre-vaccine); Norovirus = #1 in adults and overall",
+      "+ssRNA, non-enveloped, icosahedral — the key virology classification facts",
+      "Extremely low infectious dose (~18 particles) + environmental stability + aerosol from vomit = explosive outbreaks",
+      "Alcohol hand sanitizer does NOT kill Norovirus — must use soap and water + bleach for surfaces",
+      "Cruise ship outbreak + vomiting + self-limited diarrhea = Norovirus until proven otherwise",
+      "Stool culture is NEGATIVE — if boards says 'outbreak gastroenteritis, negative stool culture' → think Norovirus",
+      "No vaccine available (rapid antigenic variation prevents lasting immunity); Rotavirus has a vaccine, Norovirus does not",
+      "Shellfish (raw oysters) = classic food vehicle — filter-feeders concentrate virus from contaminated water",
+    ],
+    pediatrics:
+      "Norovirus is a leading cause of gastroenteritis in children of all ages and the most common cause of healthcare-associated gastroenteritis in pediatric wards. Unlike Rotavirus (which peaks at 6–24 months), Norovirus affects all pediatric ages. Dehydration risk is highest in infants and young children. ORT is first-line. There is no Norovirus vaccine (unlike Rotavirus). Daycare outbreaks are common. Immunocompromised children (transplant recipients) can develop chronic Norovirus shedding and protracted diarrhea.",
+  },
 ];
 
 const microbiologyById = new Map(

@@ -22,7 +22,7 @@ Where relevant, include common acronyms in aliases (e.g. `rbc`, `wbc`). Store al
 
 ## Data Types
 
-When new entries are specified for data, if it makes sense to establish a new data type for them (a new file), then please do so
+When new entries are specified for data, if it makes sense to establish a new data type for them (a new file), then please do so. Avoid asking the user, just make your best judgement.
 
 ## Mnemonics
 

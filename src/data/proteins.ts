@@ -9791,6 +9791,128 @@ export const PROTEINS: ProteinEntry[] = [
       "Galactosemia — cannot metabolize galactose (galactose-1-phosphate uridylyltransferase deficiency); different from inability to cleave lactose",
     ],
   },
+  {
+    id: "hemagglutinin",
+    name: "Hemagglutinin",
+    etymology:
+      "Greek haima = blood + Latin agglutinare = to glue together — viral surface glycoprotein that agglutinates (clumps) red blood cells by binding sialic acid residues",
+    aliases: [
+      "hemagglutinin",
+      "ha",
+      "influenza hemagglutinin",
+      "ha protein",
+      "haemagglutinin",
+    ],
+    gene: "HA gene (segmented RNA genome segment 4)",
+    location:
+      "Influenza virus envelope surface — trimeric spike glycoprotein; ~500 copies per virion",
+    function:
+      "Mediates viral attachment to host respiratory epithelial cells by binding sialic acid (neuraminic acid) residues on cell surface glycoproteins/glycolipids → triggers receptor-mediated endocytosis → in the acidic endosome, HA undergoes conformational change exposing the fusion peptide → fusion of viral envelope with endosomal membrane → release of viral ribonucleoproteins (vRNPs) into host cytoplasm for replication.",
+    mutationCauses: [
+      "Antigenic drift — point mutations in HA gene → gradual change in HA antigen → seasonal epidemics (immune evasion of existing antibodies)",
+      "Antigenic shift — reassortment of HA gene segments between different influenza A subtypes in a host co-infected with two strains (e.g., human + avian in pig) → novel HA subtype → pandemic (no pre-existing population immunity)",
+      "18 HA subtypes (H1–H18) identified in influenza A; H1, H2, H3 most common in human pandemics",
+      "H1N1 — 1918 Spanish flu pandemic, 2009 swine flu pandemic",
+      "H2N2 — 1957 Asian flu pandemic",
+      "H3N2 — 1968 Hong Kong flu pandemic",
+      "H5N1 — avian influenza (bird flu); high mortality in humans but limited human-to-human transmission",
+    ],
+    boardsPearls: [
+      "HA binds sialic acid → viral entry; neuraminidase (NA) cleaves sialic acid → viral release — HA gets you IN, NA gets you OUT",
+      "Antigenic drift = minor mutations in HA/NA → epidemics (annual flu); antigenic shift = major reassortment of HA/NA segments → pandemics",
+      "Antigenic shift only in Influenza A — requires segmented genome + animal reservoir for reassortment; Influenza B/C lack animal reservoirs for shift",
+      "Mnemonic: DRIFT = minor, gradual (D for 'Dinky' mutations); SHIFT = major, sudden (S for 'Seismic' reassortment → pandemic)",
+      "Hemagglutination inhibition (HAI) assay — measures antibodies against HA; used for flu vaccine strain selection and serotyping",
+      "Flu vaccine targets HA primarily — annual reformulation needed because of antigenic drift",
+      "Oseltamivir and zanamivir target neuraminidase (NOT hemagglutinin) — block viral release from infected cells",
+      "Amantadine/rimantadine target M2 ion channel (NOT HA) — no longer recommended due to widespread resistance",
+    ],
+    distinguishFrom: [
+      "Neuraminidase (NA) — the other major influenza surface glycoprotein; cleaves sialic acid for viral release (opposite function of HA)",
+      "M2 protein — influenza A ion channel that acidifies virion interior for uncoating; target of amantadine/rimantadine",
+      "Hemagglutinin-esterase (HE) — found on Influenza C and some coronaviruses; different protein with esterase activity",
+      "Lectin — broad term for carbohydrate-binding proteins; HA is technically a sialic acid-binding lectin",
+      "Fusion protein (paramyxovirus F protein) — mediates membrane fusion in paramyxoviruses (RSV, measles, parainfluenza); distinct from influenza HA",
+    ],
+  },
+  {
+    id: "filamentous-hemagglutinin",
+    name: "Filamentous Hemagglutinin",
+    etymology:
+      "Latin filum = thread (filamentous shape) + Greek haima = blood + Latin agglutinare = to glue together — long rod-shaped surface adhesin of Bordetella pertussis that agglutinates red blood cells",
+    aliases: [
+      "filamentous hemagglutinin",
+      "fha",
+      "filamentous haemagglutinin",
+      "bordetella fha",
+    ],
+    gene: "fhaB (encodes FhaB precursor → processed to mature FHA by FhaC outer membrane transporter)",
+    location:
+      "Bordetella pertussis cell surface and secreted — large (220 kDa) filamentous surface protein that extends from the bacterial outer membrane",
+    function:
+      "Primary adhesin of B. pertussis — mediates attachment to ciliated respiratory epithelial cells by binding integrin CR3 (complement receptor 3) on macrophages and sulfated glycolipids on respiratory epithelia → critical first step in colonization of the upper respiratory tract. Also acts as an immunomodulatory molecule: promotes IL-10 production → suppresses Th1 responses → helps B. pertussis evade immune clearance. Component of acellular pertussis vaccines (DTaP/Tdap).",
+    mutationCauses: [
+      "Loss of FHA → dramatically reduced colonization of respiratory tract in animal models — FHA is essential for initial adherence",
+      "FHA is one of 3–5 antigens in acellular pertussis vaccines (along with pertussis toxoid, pertactin ± fimbriae) — anti-FHA antibodies contribute to vaccine-induced protection",
+      "Pertactin-deficient and FHA-variant B. pertussis strains emerging — potential contributor to waning vaccine effectiveness (antigenic evolution)",
+    ],
+    boardsPearls: [
+      "FHA = primary adhesin of B. pertussis — binds ciliated respiratory epithelium; without it, pertussis cannot colonize",
+      "Acellular pertussis vaccine (DTaP/Tdap) contains: pertussis toxoid + FHA ± pertactin ± fimbriae — vs whole-cell vaccine (DTP) which used killed organisms",
+      "B. pertussis virulence factors: pertussis toxin (ADP-ribosylates Giα → ↑ cAMP), FHA (adhesion), adenylate cyclase toxin (↑ cAMP in phagocytes → impairs killing), tracheal cytotoxin (damages ciliated cells), pertactin (adhesin)",
+      "FHA binds CR3 on macrophages → promotes bacterial uptake WITHOUT oxidative burst activation → intracellular survival",
+      "FHA induces IL-10 → immunosuppressive → helps pertussis evade adaptive immunity",
+      "Whooping cough stages: catarrhal (1–2 wk, most contagious) → paroxysmal (2–8 wk, inspiratory whoop) → convalescent (weeks–months, gradual improvement)",
+      "Pertussis diagnosis: PCR or culture on Bordet-Gengou agar (potato-glycerol-blood agar) or Regan-Lowe agar",
+      "Lymphocytosis in pertussis — pertussis toxin inhibits chemokine receptor signaling → lymphocytes cannot leave bloodstream → absolute lymphocytosis",
+    ],
+    distinguishFrom: [
+      "Hemagglutinin (influenza HA) — influenza surface glycoprotein that binds sialic acid for viral entry; completely different protein despite similar name",
+      "Pertussis toxin — secreted AB₅ toxin that ADP-ribosylates Giα; separate virulence factor from FHA; both are vaccine antigens",
+      "Pertactin — another B. pertussis surface adhesin (autotransporter); distinct from FHA; pertactin-deficient strains are emerging",
+      "Tracheal cytotoxin — peptidoglycan fragment from B. pertussis; damages ciliated cells; not a protein adhesin",
+      "Pili/fimbriae — thin proteinaceous appendages for adhesion; FHA is a large surface-associated protein, not a pilus",
+    ],
+  },
+  {
+    id: "aggregative-adherence-fimbriae",
+    name: "Aggregative Adherence Fimbriae",
+    etymology:
+      "Latin aggregare = to flock together + Latin adhaerere = to stick to + Latin fimbriae = fringe/threads — fimbrial adhesins that mediate the characteristic 'stacked-brick' aggregative adherence pattern of EAEC on intestinal epithelium",
+    aliases: [
+      "aggregative adherence fimbriae",
+      "aaf",
+      "aaf/i",
+      "aaf/ii",
+      "aaf/iii",
+      "eaec fimbriae",
+    ],
+    gene: "aaf genes on pAA virulence plasmid (AAF/I encoded by aggA, AAF/II by aafA, AAF/III by agg3A); regulated by AggR transcriptional activator",
+    location:
+      "Surface of enteroaggregative E. coli (EAEC) — flexible bundle-forming fimbriae extending from bacterial cell surface",
+    function:
+      "Primary adhesins of EAEC — mediate the characteristic 'stacked-brick' aggregative adherence pattern on intestinal mucosa and on HEp-2 cells in culture. AAFs bind extracellular matrix proteins (fibronectin, laminin) and intestinal mucosa → biofilm formation on mucosal surface → mucus-trapping → persistent colonization → mucosal inflammation and secretory diarrhea. Three major variants: AAF/I, AAF/II, AAF/III with different receptor specificities.",
+    mutationCauses: [
+      "Loss of AAF → abolishes aggregative adherence pattern and reduces intestinal colonization in animal models",
+      "AAF expression is regulated by AggR (master transcriptional activator on pAA plasmid) — AggR-positive EAEC strains are more virulent",
+      "AAF/II variant was present in the 2011 German E. coli O104:H4 outbreak strain (EAEC/STEC hybrid producing Shiga toxin + aggregative adherence → severe HUS)",
+    ],
+    boardsPearls: [
+      "EAEC = enteroaggregative E. coli — 'stacked-brick' adherence pattern on HEp-2 cells; persistent watery diarrhea (>14 days); common cause of traveler's diarrhea and chronic diarrhea in HIV patients",
+      "AAFs mediate the defining 'stacked-brick' (aggregative) adherence → biofilm on intestinal mucosa → persistent colonization",
+      "E. coli diarrheagenic pathotypes: ETEC (LT/ST → watery), EHEC (Shiga toxin → bloody/HUS), EPEC (A/E lesion → watery, infants), EIEC (invasion → dysentery), EAEC (AAF → persistent watery)",
+      "2011 Germany O104:H4 outbreak — hybrid EAEC/STEC strain with AAF/II + Shiga toxin → aggregative adherence + Shiga toxin production → severe HUS in adults (unusual); ~4,000 cases, ~50 deaths",
+      "EAEC produces EAST-1 (enteroaggregative heat-stable toxin 1) — functionally similar to ETEC STa (activates guanylyl cyclase)",
+      "Chronic diarrhea in AIDS patients — EAEC is a leading cause; AAF-mediated persistent colonization in immunocompromised host",
+    ],
+    distinguishFrom: [
+      "Type 1 fimbriae (E. coli) — bind D-mannose on uroepithelium; mediate UTI, not enteric disease",
+      "P fimbriae (pyelonephritis-associated pili) — bind Gal-Gal on renal epithelium; uropathogenic E. coli, not EAEC",
+      "Bundle-forming pili (BFP) — EPEC adhesin; different from AAF; localized adherence pattern (not aggregative)",
+      "Intimin/Tir — EPEC/EHEC attaching and effacing proteins; not fimbriae",
+      "Filamentous hemagglutinin (FHA) — B. pertussis adhesin; large surface protein, not a fimbria; respiratory, not enteric",
+    ],
+  },
 ];
 
 const proteinById = new Map(PROTEINS.map((p) => [p.id, p]));

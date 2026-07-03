@@ -28442,6 +28442,221 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     pediatrics:
       "DTaP series prevents pediatric tetanus; neonatal tetanus from umbilical infection remains a cause of infant mortality where maternal immunization and clean cord care are inadequate.",
   },
+  {
+    id: "type-iii-secretion-system",
+    name: "Type III Secretion System",
+    etymology:
+      "Type III = third of several numbered bacterial secretion systems + Latin secretio = separation + systema = organized whole — molecular syringe that injects bacterial effector proteins directly into host cell cytoplasm",
+    aliases: [
+      "type iii secretion system",
+      "type 3 secretion system",
+      "t3ss",
+      "injectisome",
+      "molecular syringe",
+      "needle complex",
+    ],
+    definition:
+      "Needle-like multiprotein apparatus used by Gram-negative bacteria to translocate virulence effector proteins directly from the bacterial cytoplasm through both bacterial membranes and the host cell membrane into the host cytosol — bypasses the extracellular space entirely, enabling subversion of host cell signaling, cytoskeletal dynamics, and immune responses.",
+    examples: [
+      "Salmonella — SPI-1 T3SS triggers macropinocytosis for invasion of intestinal epithelium; SPI-2 T3SS promotes intracellular survival inside macrophages",
+      "Shigella — injects IpaB/C/D effectors → triggers host actin rearrangement → bacterial uptake by colonic epithelial cells; intracellular actin-based motility via IcsA",
+      "Yersinia (Y. pestis, Y. enterocolitica, Y. pseudotuberculosis) — injects Yop effectors (YopH, YopE, YopJ) → inhibits phagocytosis, blocks NF-κB signaling, induces macrophage apoptosis",
+      "Enteropathogenic E. coli (EPEC) / Enterohemorrhagic E. coli (EHEC) — injects Tir → pedestal formation (attaching and effacing lesion) on intestinal epithelium",
+      "Pseudomonas aeruginosa — injects ExoS, ExoT, ExoU, ExoY → cytotoxicity, disrupts actin cytoskeleton, inhibits phagocytosis",
+      "Chlamydia — uses T3SS to inject effectors that promote inclusion body formation and prevent phagolysosome fusion",
+      "Bordetella pertussis — T3SS contributes to immune evasion (though pertussis toxin and other virulence factors are secreted by other systems)",
+    ],
+    boardsPearls: [
+      "T3SS = 'molecular syringe' — injects effector proteins directly into host cytoplasm; contact-dependent (must touch host cell)",
+      "Gram-negative only — spans inner membrane, peptidoglycan, outer membrane, AND host membrane",
+      "Structurally related to bacterial flagellar assembly system — evolutionary origin",
+      "EPEC pedestal: T3SS injects Tir → inserted into host membrane → binds bacterial intimin → recruits host actin → pedestal (attaching and effacing lesion on biopsy)",
+      "Yersinia Yops — YopH (phosphatase, blocks phagocytosis), YopE (GAP, disrupts actin), YopJ (blocks NF-κB + MAPK → macrophage apoptosis)",
+      "Salmonella has TWO T3SSs — SPI-1 for invasion, SPI-2 for intracellular survival; different effectors for different stages",
+      "vs Type IV secretion system — T4SS injects DNA (Agrobacterium, H. pylori CagA) or proteins; some overlap in function",
+    ],
+    distinguishFrom: [
+      "Type II secretion system — sec-dependent; secretes folded proteins through outer membrane pore (cholera toxin, elastase); does NOT inject into host cytoplasm",
+      "Type IV secretion system (T4SS) — related to conjugation pili; transfers DNA or proteins into host cells (H. pylori CagA, Bordetella pertussis toxin, Agrobacterium T-DNA); different structure from T3SS",
+      "Type VI secretion system (T6SS) — contractile phage tail-like apparatus; used for interbacterial competition (killing neighboring bacteria) + some anti-host functions",
+      "Two-component regulatory system — signal transduction (sensor kinase + response regulator) that REGULATES gene expression; not a secretion apparatus",
+      "AB toxin — protein toxin that binds externally and enters by endocytosis; T3SS bypasses extracellular space entirely",
+    ],
+    pediatrics:
+      "T3SS-utilizing pathogens are major causes of pediatric diarrheal disease worldwide (Salmonella, Shigella, EPEC). Shigella dysentery is especially severe in young children in developing countries. EPEC is a leading cause of infant diarrhea in resource-limited settings.",
+  },
+  {
+    id: "hektoen-enteric-agar",
+    name: "Hektoen Enteric Agar",
+    etymology:
+      "Named for the Hektoen Institute of Medical Research in Chicago (founded 1902, named for pathologist Ludvig Hektoen) + enteric (Greek enterikos = of the intestines) + agar (Malay agar-agar = seaweed gel)",
+    aliases: [
+      "hektoen enteric agar",
+      "hektoen agar",
+      "he agar",
+      "hek agar",
+    ],
+    definition:
+      "Selective and differential agar designed to isolate Salmonella and Shigella from stool specimens — inhibits growth of normal fecal flora (coliforms) while differentiating enteric pathogens by lactose/sucrose/salicin fermentation and hydrogen sulfide (H₂S) production.",
+    examples: [
+      "Salmonella on HE agar — blue-green colonies with black centers (H₂S production precipitates ferric ammonium citrate → black FeS)",
+      "Shigella on HE agar — blue-green colonies WITHOUT black centers (Shigella does not produce H₂S)",
+      "Lactose-fermenting coliforms (E. coli, Klebsiella) — orange/salmon-pink colonies (acid production turns indicators yellow-orange); growth is partially inhibited by bile salts",
+      "Mechanism: bile salts inhibit Gram-positives and slow coliform growth; bromthymol blue and acid fuchsin indicators turn orange/pink with acid (fermentation) and blue-green without (non-fermenters)",
+    ],
+    boardsPearls: [
+      "Blue-green colonies + black center on HE agar = Salmonella (H₂S producer, does not ferment lactose)",
+      "Blue-green colonies WITHOUT black center = Shigella (no H₂S, does not ferment lactose)",
+      "Orange/salmon colonies = lactose fermenters (normal flora like E. coli) — partially inhibited",
+      "HE agar vs MacConkey agar — both selective/differential; MacConkey selects Gram-negatives (bile salts + crystal violet) and differentiates lactose fermenters (pink) from non-fermenters (clear); HE adds H₂S detection for Salmonella",
+      "HE agar vs XLD agar — both used for Salmonella/Shigella; XLD also detects H₂S (black centers) and xylose/lysine decarboxylation",
+      "HE agar vs SS agar (Salmonella-Shigella agar) — SS is more inhibitory but may also suppress some Shigella strains",
+      "Stool culture workup: HE or MacConkey or XLD agar for enteric pathogens → colony morphology → biochemical testing → serotyping",
+    ],
+    distinguishFrom: [
+      "MacConkey agar — selects Gram-negatives (bile salts + crystal violet), differentiates lactose fermenters (pink) vs non-fermenters (clear); does NOT detect H₂S",
+      "Blood agar — enriched, non-selective; shows hemolysis patterns (α, β, γ) but does not select for enteric pathogens",
+      "EMB agar (Eosin-Methylene Blue) — selects Gram-negatives; E. coli gives green metallic sheen (strong lactose fermenter); no H₂S detection",
+      "Thayer-Martin agar — selective chocolate agar for Neisseria gonorrhoeae/meningitidis (VCN antibiotics); not for enteric pathogens",
+      "XLD agar (Xylose Lysine Deoxycholate) — similar purpose to HE; Salmonella = black center + red colonies; Shigella = red colonies, no black center",
+    ],
+  },
+  {
+    id: "acellular-vaccine",
+    name: "Acellular Vaccine",
+    etymology:
+      "Latin a- = without + Latin cellula = small room/cell — vaccine prepared from purified antigenic components of an organism rather than killed or live whole cells",
+    aliases: [
+      "acellular vaccine",
+      "acellular pertussis vaccine",
+      "dtap",
+      "tdap",
+      "subunit vaccine",
+      "component vaccine",
+    ],
+    definition:
+      "Vaccine containing purified protein antigens (subunits) of a pathogen rather than whole killed or live organisms — the acellular pertussis vaccine (aP) in DTaP/Tdap is the prototypical example, containing 1–5 purified B. pertussis antigens (pertussis toxoid, filamentous hemagglutinin, pertactin ± fimbriae types 2 and 3) instead of whole killed B. pertussis cells (wP in the older DTP vaccine).",
+    examples: [
+      "DTaP (diphtheria-tetanus-acellular pertussis) — pediatric formulation; higher antigen dose; given at 2, 4, 6, 15–18 months, and 4–6 years",
+      "Tdap (tetanus-diphtheria-acellular pertussis) — adult/adolescent booster; lower diphtheria and pertussis antigen dose; single booster at age 11–12 then once in adulthood + every pregnancy (27–36 weeks)",
+      "Acellular pertussis components: pertussis toxoid (PT), filamentous hemagglutinin (FHA), pertactin (PRN), fimbriae (FIM2/3) — number of components varies by manufacturer",
+      "Other subunit/acellular vaccines (same concept, different pathogens): hepatitis B (HBsAg), HPV (L1 capsid VLPs), influenza (HA/NA subunit or split-virion), meningococcal conjugate, pneumococcal conjugate",
+    ],
+    boardsPearls: [
+      "DTaP replaced DTP (whole-cell pertussis) because whole-cell vaccine had higher reactogenicity — fever, local reactions, and rare encephalopathy reports (though causality debated)",
+      "Acellular = fewer side effects but potentially less durable immunity → pertussis resurgence partly attributed to waning aP immunity (vs more durable wP immunity)",
+      "DTaP (capital D, capital P) = pediatric; Tdap (lowercase d, lowercase p) = adult/adolescent — lower antigen doses to reduce adverse effects in older recipients",
+      "Pregnant women receive Tdap at 27–36 weeks gestation → passive anti-pertussis antibodies protect newborn until DTaP series begins at 2 months",
+      "Cocoon strategy — vaccinate close contacts of newborns (parents, siblings, grandparents) with Tdap to protect infants too young for DTaP",
+      "Subunit vaccines are safe in immunocompromised patients — no live organism → no risk of vaccine-derived infection (unlike live attenuated vaccines: MMR, varicella, BCG, OPV, rotavirus, yellow fever, intranasal flu)",
+      "Toxoid = inactivated toxin (formalin-treated pertussis toxin, diphtheria toxin, tetanus toxin) — retains immunogenicity but not toxicity",
+      "Conjugate vaccines (PCV13, Hib, meningococcal) are also acellular/subunit — polysaccharide antigen conjugated to protein carrier → T-cell-dependent response in infants",
+    ],
+    distinguishFrom: [
+      "Whole-cell pertussis vaccine (wP/DTP) — contains killed whole B. pertussis organisms; more reactogenic but possibly more durable immunity; still used in many developing countries",
+      "Live attenuated vaccines — contain weakened live organisms (MMR, varicella, BCG, Sabin OPV, rotavirus, yellow fever, intranasal flu); contraindicated in immunocompromised",
+      "Inactivated/killed vaccines — whole organisms killed by heat or formalin (Salk IPV, rabies, hepatitis A, influenza injection); NOT acellular (still whole cells, just dead)",
+      "Toxoid vaccines — subset of acellular/subunit; specifically inactivated toxins (diphtheria, tetanus); the 'D' and 'T' in DTaP are toxoids",
+      "Conjugate vaccines — polysaccharide antigen + protein carrier; technically subunit/acellular; enables T-cell-dependent response for encapsulated organisms",
+    ],
+    pediatrics:
+      "DTaP is given at 2, 4, 6, 15–18 months, and 4–6 years. Tdap booster at age 11–12 years. Waning acellular pertussis immunity is a concern — pertussis outbreaks have increased since the switch from DTP to DTaP. Maternal Tdap each pregnancy (27–36 weeks) is the most effective strategy for protecting neonates. Preterm infants follow the same schedule by chronological age.",
+  },
+  {
+    id: "fecal-oral-transmission",
+    name: "Fecal-oral transmission",
+    etymology:
+      "Latin faeces = dregs/sediment + Latin oralis = of the mouth — route of infectious disease transmission where pathogens shed in feces are ingested orally",
+    aliases: [
+      "fecal-oral",
+      "fecal-oral transmission",
+      "fecal-oral route",
+      "fecal oral",
+      "feco-oral",
+      "oral-fecal",
+      "enteric transmission",
+    ],
+    definition:
+      "Route of pathogen transmission in which organisms shed in the feces of an infected individual are ingested by a new host — via contaminated water, food, fomites, or direct person-to-person contact. The hallmark transmission route of enteric infections.",
+    examples: [
+      "Viruses: Hepatitis A (HAV), Hepatitis E (HEV), Norovirus, Rotavirus, Poliovirus, Enteroviruses (Coxsackie, Echovirus), Adenovirus 40/41",
+      "Bacteria: Salmonella, Shigella, Vibrio cholerae, E. coli (ETEC, EHEC, EIEC, EAEC), Campylobacter, C. difficile (spores), Yersinia enterocolitica, Listeria (foodborne)",
+      "Protozoa: Giardia lamblia, Entamoeba histolytica, Cryptosporidium parvum, Cyclospora cayetanensis",
+      "Helminths: Ascaris lumbricoides, Enterobius vermicularis (pinworm), Trichuris trichiura (whipworm)",
+      "Vehicles: contaminated water (cholera, typhoid), undercooked food (Salmonella, E. coli), shellfish (HAV, Vibrio), daycare/person-to-person (Shigella, Rotavirus, pinworm, Giardia)",
+    ],
+    boardsPearls: [
+      "Hepatitis A and E = fecal-oral ('the vowels that hit the bowels'); Hepatitis B, C, D = parenteral/blood-borne",
+      "Mnemonic: 'Eating Another's Excrement' → HAV, HEV transmitted fecal-orally",
+      "Shigella has very low infectious dose (~10 organisms) → person-to-person fecal-oral spread in daycare, institutions, MSM",
+      "Cholera = contaminated water; very high infectious dose (~10⁸) unless achlorhydric → classic waterborne fecal-oral",
+      "Rotavirus = #1 cause viral gastroenteritis in children <5 worldwide; fecal-oral; prevented by oral vaccine",
+      "Poliovirus = fecal-oral; Sabin OPV (oral vaccine) mimics natural route → mucosal IgA immunity → interrupts fecal-oral spread",
+      "Giardia = fecal-oral via contaminated water (hikers/campers/daycare); cysts survive chlorination",
+      "Entamoeba histolytica = fecal-oral; cysts in water/food → amebic dysentery, liver abscess",
+      "Prevention triad: clean water, proper sanitation, hand hygiene — 'wash hands, boil water, cook food'",
+      "Fecal-oral pathogens must survive gastric acid → acid-resistant forms (cysts, spores) or high inoculum needed",
+    ],
+    distinguishFrom: [
+      "Respiratory/droplet transmission — inhalation or mucosal contact (TB, influenza, measles, pertussis); different portal of entry",
+      "Parenteral/blood-borne transmission — via blood or body fluids (HBV, HCV, HIV); needles, transfusions, sexual contact",
+      "Vector-borne transmission — arthropod intermediary (malaria, dengue, Lyme, Rickettsia); insect bite required",
+      "Zoonotic transmission — animal-to-human (rabies, brucellosis); may overlap with fecal-oral if from animal feces",
+      "Vertical transmission — mother-to-child (TORCH infections); transplacental or perinatal",
+    ],
+    pediatrics:
+      "Fecal-oral transmission is disproportionately important in pediatrics: Rotavirus (daycare, <5 yo), Shigella (daycare outbreaks — low inoculum), HAV (daycare, often asymptomatic in children), Giardia (daycare/water), Pinworm (perianal scratching → fecal-oral autoinfection). Poor hand hygiene in children drives daycare outbreaks. Rotavirus vaccine (RV1 or RV5, oral, live attenuated) is the key prevention measure. Oral rehydration therapy (ORT) is the cornerstone treatment for fecal-oral diarrheal diseases in children.",
+  },
+  {
+    id: "supportive-care",
+    name: "Supportive care",
+    etymology:
+      "Latin supportare = to carry/sustain + Latin cura = care/attention — treatment that maintains vital functions and manages symptoms without directly targeting the underlying disease etiology",
+    aliases: [
+      "supportive care",
+      "supportive treatment",
+      "supportive therapy",
+      "supportive management",
+      "symptomatic treatment",
+      "conservative management",
+      "best supportive care",
+      "bsc",
+    ],
+    definition:
+      "Treatment strategy focused on maintaining physiologic function, relieving symptoms, and preventing complications without directly treating the underlying cause — used when no specific curative therapy exists (most viral infections), as adjunctive care alongside definitive treatment, or as the primary modality when the disease is self-limited.",
+    examples: [
+      "IV fluids and electrolyte replacement — dehydration from gastroenteritis, cholera, DKA",
+      "Oral rehydration therapy (ORT) — WHO-recommended first-line for diarrheal dehydration, especially in children",
+      "Antipyretics (acetaminophen, ibuprofen) — fever management in viral infections",
+      "Antiemetics (ondansetron) — symptom relief in viral gastroenteritis",
+      "Mechanical ventilation — respiratory failure (ARDS, severe pneumonia, neuromuscular disease)",
+      "Vasopressors (norepinephrine) — hemodynamic support in septic shock",
+      "Nutritional support (enteral/parenteral) — ICU patients, prolonged illness, failure to thrive",
+      "Pain management — analgesics for symptom palliation",
+      "Wound care, pressure ulcer prevention, DVT prophylaxis — inpatient supportive measures",
+      "Most viral infections (common cold, viral gastroenteritis, many childhood exanthems) — self-limited; supportive care is THE treatment",
+    ],
+    boardsPearls: [
+      "'Supportive care' as correct boards answer = virus or self-limited condition with no specific antiviral/therapy available",
+      "Norovirus gastroenteritis → supportive care (fluids, antiemetics); no antiviral",
+      "Most rhinovirus/common cold → supportive care; antibiotics are WRONG answer",
+      "Viral meningitis (enterovirus) → supportive care; vs bacterial meningitis → emergent antibiotics",
+      "Ebola → largely supportive care (fluids, electrolytes, monitoring); some monoclonal antibodies (mAb114) now available",
+      "Hand-foot-mouth disease (Coxsackie A16) → supportive care; self-limited in immunocompetent children",
+      "Roseola (HHV-6) → supportive care; febrile seizures may occur but roseola itself is benign",
+      "Supportive ≠ 'doing nothing' — aggressive fluid resuscitation, ventilator management, and hemodynamic support save lives",
+      "When boards says 'best initial management' and no specific therapy exists → supportive care (hydration, monitor, symptom relief)",
+      "ORT is one of the most important medical interventions in global health — reduces childhood diarrheal mortality dramatically",
+    ],
+    distinguishFrom: [
+      "Definitive/curative therapy — directly targets and eliminates the disease cause (antibiotics for bacterial infection, surgery for appendicitis)",
+      "Empiric therapy — starting treatment before confirmatory diagnosis based on clinical suspicion (e.g., empiric antibiotics for suspected meningitis)",
+      "Palliative care — comfort-focused care in serious illness; overlaps with supportive care but specifically implies goals-of-care discussion, often in terminal illness",
+      "Watchful waiting/observation — monitoring without active intervention; supportive care actively manages symptoms",
+    ],
+    pediatrics:
+      "Supportive care is the mainstay for the majority of pediatric infectious diseases (most are viral and self-limited). ORT is the single most important supportive intervention in pediatric gastroenteritis worldwide. Antipyretics (acetaminophen/ibuprofen — NOT aspirin due to Reye syndrome risk) for fever. IV fluids with appropriate maintenance calculations (Holliday-Segar formula: 4-2-1 rule). Bronchiolitis (RSV) in infants is managed with supportive care (nasal suctioning, supplemental O₂, hydration) — no role for bronchodilators, steroids, or antibiotics in typical cases.",
+  },
 ];
 
 const pathogenesisById = new Map(

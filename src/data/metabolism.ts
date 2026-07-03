@@ -5816,6 +5816,162 @@ export const METABOLISM: MetabolismEntry[] = [
     pediatrics:
       "Newborns receive vitamin K injection at birth to prevent hemorrhagic disease of the newborn (VKDB). CF children need lifelong ADEK supplementation with pancreatic enzymes. Celiac disease in children can present with ADEK deficiency signs (rickets, bleeding, night blindness). Vitamin A supplementation reduces measles mortality in deficient populations.",
   },
+  {
+    id: "adp-ribose",
+    name: "ADP-Ribose",
+    etymology:
+      "Abbreviation of adenosine diphosphate-ribose — adenosine (Greek aden = gland + -ine) + di- (Greek = two) + phosphate (Greek phosphoros = light-bearing) + ribose (German, rearrangement of arabinose)",
+    aliases: [
+      "adp-ribose",
+      "adp ribose",
+      "adenosine diphosphate ribose",
+      "adpr",
+    ],
+    definition:
+      "Adenine nucleotide derivative formed by cleavage of NAD⁺; serves as a substrate for ADP-ribosylation — a post-translational modification central to bacterial toxin mechanisms, DNA damage signaling (PARP), and regulation of ion channels.",
+    pathway: [
+      "NAD⁺ → nicotinamide + ADP-ribose — catalyzed by NAD⁺-glycohydrolases, sirtuins, PARPs, and bacterial ADP-ribosyltransferases",
+      "Mono-ADP-ribosylation — single ADP-ribose unit transferred to target protein; bacterial toxins (cholera, pertussis, diphtheria/Exotoxin A) use this to hijack host signaling",
+      "Poly-ADP-ribosylation (PARylation) — PARP enzymes add chains of ADP-ribose at DNA damage sites → recruits repair machinery; PARP inhibitors (olaparib) trap PARP on DNA → synthetic lethality in BRCA-mutant cancers",
+      "Cyclic ADP-ribose (cADPR) — second messenger that mobilizes Ca²⁺ from ryanodine-sensitive stores, especially in immune and smooth muscle cells",
+      "Free ADP-ribose — activates TRPM2 cation channels → Ca²⁺ influx → involved in oxidative stress sensing and immune cell activation",
+    ],
+    boardsPearls: [
+      "Cholera toxin — ADP-ribosylates Gsα → constitutive adenylyl cyclase activation → ↑ cAMP → secretory diarrhea",
+      "Pertussis toxin — ADP-ribosylates Giα → Gi cannot inhibit adenylyl cyclase → ↑ cAMP → whooping cough pathogenesis",
+      "Diphtheria toxin / Pseudomonas Exotoxin A — ADP-ribosylate EF-2 → halt protein synthesis → cell death",
+      "PARP inhibitors (olaparib, niraparib) — block poly-ADP-ribosylation at DNA breaks → synthetic lethality with BRCA1/2 mutations (can't do homologous recombination either)",
+      "NAD⁺ is the ADP-ribose donor in ALL ADP-ribosylation reactions — toxin or endogenous",
+      "Mnemonic: ADP-Ribose = 'A Deadly Protein-Ribosylating' molecule — toxins add it, PARP chains it",
+    ],
+    distinguishFrom: [
+      "NAD⁺ — the intact coenzyme and donor of ADP-ribose; ADP-ribose is the product after nicotinamide is cleaved off",
+      "cAMP — a different second messenger (cyclic adenosine monophosphate); cholera/pertussis toxins ↑ cAMP via ADP-ribosylation of G proteins",
+      "Ubiquitin — another post-translational tag, but a 76-residue protein; ADP-ribose is a small-molecule modification",
+      "Phosphorylation — kinase-mediated PTM adding phosphate; ADP-ribosylation adds a bulky nucleotide moiety",
+    ],
+  },
+  {
+    id: "nad-plus",
+    name: "NAD<sup>+</sup>",
+    etymology:
+      "Abbreviation of nicotinamide adenine dinucleotide — nicotinamide (Latin nicotiana = tobacco plant + amide) + adenine + dinucleotide; '+' denotes the oxidized form",
+    aliases: [
+      "nad+",
+      "nad",
+      "nicotinamide adenine dinucleotide",
+      "oxidized nad",
+      "nadh precursor",
+    ],
+    definition:
+      "Essential redox coenzyme that shuttles electrons as a hydride carrier (NAD⁺/NADH) in catabolic pathways and serves as the ADP-ribose donor for ADP-ribosylation reactions including bacterial toxin mechanisms and PARP-mediated DNA repair.",
+    pathway: [
+      "Synthesis — from dietary niacin (vitamin B₃) or tryptophan via the kynurenine pathway; salvage pathway recycles nicotinamide back to NAD⁺ via NAMPT → NMN → NAD⁺",
+      "Redox role — NAD⁺ + 2e⁻ + H⁺ → NADH; carries electrons from glycolysis, pyruvate dehydrogenase, TCA cycle, and β-oxidation to Complex I of ETC",
+      "Substrate for ADP-ribosylation — NAD⁺ cleaved to nicotinamide + ADP-ribose by mono-ADP-ribosyltransferases (bacterial toxins) and PARPs",
+      "Substrate for sirtuins — NAD⁺-dependent deacetylases (SIRT1–7) that regulate metabolism, aging, and stress responses; consume NAD⁺ → nicotinamide + O-acetyl-ADP-ribose",
+      "NAD⁺/NADH ratio — reflects cellular redox state; high ratio favors oxidative metabolism; low ratio (excess NADH) in alcohol metabolism → ↑ lactate, ↑ fatty acid synthesis, ↓ gluconeogenesis",
+    ],
+    boardsPearls: [
+      "Niacin (B₃) deficiency → pellagra (diarrhea, dermatitis, dementia) — because NAD⁺ synthesis requires niacin or tryptophan",
+      "Hartnup disease — defective neutral amino acid transporter → ↓ tryptophan absorption → pellagra-like symptoms despite adequate diet",
+      "Carcinoid syndrome — tryptophan diverted to serotonin → ↓ available for NAD⁺ synthesis → pellagra-like symptoms",
+      "Alcohol metabolism — ethanol → acetaldehyde (alcohol dehydrogenase, uses NAD⁺) → acetate (aldehyde dehydrogenase, uses NAD⁺) → excess NADH shifts redox → ↑ lactate (lactic acidosis), ↓ gluconeogenesis (hypoglycemia), ↑ fat synthesis (fatty liver)",
+      "NAD⁺ is consumed (not just reduced) in ADP-ribosylation and sirtuin reactions — these deplete the NAD⁺ pool",
+      "NADH delivers electrons to Complex I (NADH dehydrogenase) → yields ~2.5 ATP per NADH via oxidative phosphorylation",
+      "Mnemonic: NAD⁺ = 'Niacin-Attached Dinucleotide' — need B₃ to make it; pellagra = the 3 D's when you can't",
+    ],
+    distinguishFrom: [
+      "NADP⁺/NADPH — phosphorylated form used in anabolic pathways (fatty acid synthesis, cholesterol synthesis) and antioxidant defense (glutathione reductase); NOT interchangeable with NAD⁺/NADH",
+      "FAD/FADH₂ — flavin-based coenzyme (from vitamin B₂/riboflavin); delivers electrons to Complex II; yields ~1.5 ATP",
+      "ADP-ribose — the fragment released when NAD⁺ is cleaved; ADP-ribose is the modification added to proteins",
+      "Coenzyme A — another coenzyme (from pantothenate/B₅); carries acyl groups, not electrons",
+    ],
+  },
+  {
+    id: "17-alpha-hydroxylase",
+    name: "17α-Hydroxylase",
+    etymology:
+      "17 = carbon position on steroid skeleton + Greek alpha = stereochemistry + Greek hydro = water + Latin -ase = enzyme — cytochrome P450 enzyme (CYP17A1) that hydroxylates steroids at the C17 position and has 17,20-lyase activity",
+    aliases: [
+      "17α-hydroxylase",
+      "17-alpha-hydroxylase",
+      "17 alpha hydroxylase",
+      "cyp17a1",
+      "cyp17",
+      "17-hydroxylase",
+      "p450c17",
+      "17,20-lyase",
+      "17,20-desmolase",
+    ],
+    definition:
+      "Dual-function cytochrome P450 enzyme (CYP17A1) in the adrenal cortex and gonads — has both 17α-hydroxylase activity (converts pregnenolone → 17-OH-pregnenolone and progesterone → 17-OH-progesterone) and 17,20-lyase activity (converts 17-OH-pregnenolone → DHEA and 17-OH-progesterone → androstenedione). Required for glucocorticoid and sex steroid synthesis but NOT mineralocorticoid synthesis.",
+    pathway: [
+      "17α-Hydroxylase activity: pregnenolone → 17-OH-pregnenolone; progesterone → 17-OH-progesterone (adds –OH at C17)",
+      "17,20-Lyase activity: 17-OH-pregnenolone → DHEA; 17-OH-progesterone → androstenedione (cleaves C17–C20 side chain → enters androgen pathway)",
+      "Present in zona fasciculata (glucocorticoids) and zona reticularis (androgens) — ABSENT in zona glomerulosa (mineralocorticoids don't need C17 hydroxylation)",
+      "Also present in gonads — required for testosterone and estrogen biosynthesis",
+      "17α-Hydroxylase deficiency → blocks cortisol AND sex steroid synthesis → ↑ ACTH (no cortisol feedback) → shunts precursors into mineralocorticoid pathway → ↑ 11-deoxycorticosterone (DOC) and corticosterone",
+    ],
+    boardsPearls: [
+      "17α-Hydroxylase deficiency: ↓ cortisol + ↓ sex steroids + ↑ mineralocorticoids (DOC, corticosterone) → hypertension + hypokalemia + XY phenotypic females (ambiguous or female external genitalia) + XX delayed puberty with no secondary sex characteristics",
+      "↑ DOC and corticosterone act as mineralocorticoids → Na⁺/water retention → HTN + hypokalemia → aldosterone is actually LOW (DOC provides mineralocorticoid effect, ↑ DOC suppresses renin → ↓ aldosterone)",
+      "XY individuals: no androgens → female external genitalia (phenotypic female with testes); XX individuals: no androgens/estrogens → absent secondary sex characteristics, primary amenorrhea",
+      "vs 21-hydroxylase deficiency — most common CAH; ↓ cortisol + ↓ aldosterone + ↑ androgens → virilization of XX, salt-wasting; opposite sex steroid pattern from 17α-hydroxylase deficiency",
+      "vs 11β-hydroxylase deficiency — ↓ cortisol + ↑ 11-deoxycortisol + ↑ DOC → HTN + hypokalemia + virilization (androgens still made because 17α-hydroxylase is intact)",
+      "Key distinction: 17α-hydroxylase deficiency = HTN + hypoK + NO virilization; 11β-hydroxylase = HTN + hypoK + virilization; 21-hydroxylase = hypotension + hyperK + virilization",
+    ],
+    distinguishFrom: [
+      "21-Hydroxylase (CYP21A2) — most common CAH; converts 17-OH-progesterone → 11-deoxycortisol (cortisol path) and progesterone → 11-deoxycorticosterone (mineralocorticoid path); deficiency → ↓ cortisol, ↓ aldosterone, ↑ androgens (virilization + salt-wasting)",
+      "11β-Hydroxylase (CYP11B1) — converts 11-deoxycortisol → cortisol and 11-DOC → corticosterone; deficiency → HTN (↑ DOC) + virilization (↑ androgens) — similar HTN pattern to 17α-hydroxylase but WITH virilization",
+      "Aromatase (CYP19A1) — converts androgens → estrogens; deficiency → virilization of XX fetus, maternal virilization during pregnancy",
+      "5α-Reductase — converts testosterone → DHT; deficiency → ambiguous genitalia at birth, virilization at puberty; not an adrenal enzyme",
+    ],
+    pediatrics:
+      "17α-Hydroxylase deficiency presents at puberty with absent secondary sexual development in both XX and XY individuals. XY patients are often raised as girls (female external genitalia with undescended testes found incidentally). Hypertension and hypokalemia in an adolescent without secondary sex characteristics should prompt evaluation for this rare CAH variant. Treatment: glucocorticoid replacement (suppresses ACTH → normalizes DOC levels) + sex hormone replacement at puberty.",
+  },
+  {
+    id: "11-deoxycorticosterone",
+    name: "11-Deoxycorticosterone",
+    etymology:
+      "11 = carbon position + deoxy = lacking oxygen (–OH not yet added at C11) + corticosterone (Latin cortex = bark + sterone = steroid ketone) — mineralocorticoid precursor one step before corticosterone in the steroid pathway",
+    aliases: [
+      "11-deoxycorticosterone",
+      "deoxycorticosterone",
+      "doc",
+      "11-doc",
+      "desoxycorticosterone",
+      "21-hydroxyprogesterone",
+    ],
+    definition:
+      "Steroid intermediate in the mineralocorticoid synthesis pathway — produced by 21-hydroxylase acting on progesterone → DOC → (11β-hydroxylase) → corticosterone → (aldosterone synthase) → aldosterone. DOC has intrinsic mineralocorticoid activity (binds mineralocorticoid receptor) and accumulates pathologically in 17α-hydroxylase deficiency and 11β-hydroxylase deficiency, causing hypertension and hypokalemia.",
+    pathway: [
+      "Cholesterol → pregnenolone → progesterone → 11-deoxycorticosterone (DOC) [via 21-hydroxylase/CYP21A2]",
+      "DOC → corticosterone [via 11β-hydroxylase/CYP11B1] → aldosterone [via aldosterone synthase/CYP11B2]",
+      "DOC has intrinsic mineralocorticoid activity — binds mineralocorticoid receptor (MR) → Na⁺ reabsorption, K⁺ secretion, H₂O retention",
+      "DOC accumulates in 17α-hydroxylase deficiency — precursors shunted to mineralocorticoid pathway (cortisol and sex steroid paths blocked) → ↑ DOC → HTN + hypokalemia",
+      "DOC accumulates in 11β-hydroxylase deficiency — 11β-hydroxylase cannot convert DOC → corticosterone → ↑ DOC → HTN + hypokalemia",
+      "In both deficiencies, ↑ DOC suppresses renin → ↓ aldosterone (DOC provides sufficient mineralocorticoid effect independently)",
+    ],
+    boardsPearls: [
+      "DOC = weak mineralocorticoid — when accumulated, acts like aldosterone → Na⁺ retention + K⁺ wasting → hypertension + hypokalemia + metabolic alkalosis",
+      "↑ DOC → suppresses RAAS → aldosterone is LOW even though mineralocorticoid effect is HIGH — boards trick: low aldosterone does NOT equal low mineralocorticoid activity when DOC is elevated",
+      "17α-hydroxylase deficiency: ↑ DOC + ↑ corticosterone → HTN + hypoK + NO virilization (no sex steroids)",
+      "11β-hydroxylase deficiency: ↑ DOC + ↑ 11-deoxycortisol → HTN + hypoK + virilization (androgens still made)",
+      "21-hydroxylase deficiency: ↓ DOC (can't make it) → salt-wasting + hypotension (opposite of 17α/11β patterns)",
+      "DOC acetate (DOCA) — historically used as mineralocorticoid replacement in Addison disease before fludrocortisone",
+      "Mnemonic for CAH with HTN: '17 and 11 → DOC up → BP up'; 21-hydroxylase → DOC down → BP down + salt-wasting",
+    ],
+    distinguishFrom: [
+      "Aldosterone — the primary endogenous mineralocorticoid; produced in zona glomerulosa; more potent than DOC; regulated by RAAS and K⁺",
+      "Cortisol — glucocorticoid from zona fasciculata; also binds MR but normally inactivated by 11β-HSD2 in the kidney (converts cortisol → cortisone)",
+      "Corticosterone — product of 11β-hydroxylase acting on DOC; precursor to aldosterone; weak glucocorticoid/mineralocorticoid",
+      "11-Deoxycortisol — the glucocorticoid pathway equivalent of DOC; substrate for 11β-hydroxylase → cortisol; accumulates in 11β-hydroxylase deficiency (measured by metyrapone test)",
+      "Fludrocortisone — synthetic mineralocorticoid used for Addison disease and orthostatic hypotension; replaced DOCA therapeutically",
+    ],
+    pediatrics:
+      "DOC elevation causes hypertension in 17α-hydroxylase and 11β-hydroxylase deficiency forms of CAH — hypertension in a child with ambiguous genitalia or delayed puberty should prompt evaluation. Glucocorticoid replacement suppresses ACTH → normalizes DOC → resolves hypertension and hypokalemia. Newborn screening detects 21-hydroxylase deficiency (elevated 17-OH-progesterone) but does NOT screen for 17α-hydroxylase or 11β-hydroxylase deficiency.",
+  },
 ];
 
 const metabolismById = new Map(METABOLISM.map((entry) => [entry.id, entry]));

@@ -5851,6 +5851,26 @@ export const ORGANS: OrganEntry[] = [
     pediatrics:
       "Neonatal perineal care and diaper dermatitis affect this region. Congenital anomalies include hypospadias/epispadias (anterior perineum) and imperforate anus (posterior perineum). Straddle injuries in children may cause perineal hematoma or urethral trauma.",
   },
+  {
+    id: "liver-capsule",
+    name: "Liver Capsule",
+    etymology:
+      "Latin iecur = liver + Latin capsula = small box/container; also called Glisson's capsule after Francis Glisson (1654), who first described the fibrous sheath",
+    aliases: [
+      "liver capsule",
+      "glisson's capsule",
+      "glisson capsule",
+      "hepatic capsule",
+      "capsula fibrosa perivascularis",
+    ],
+    germLayer: "Mesoderm",
+    origin:
+      "Derives from the mesenchyme of the septum transversum — the same mesodermal tissue that gives rise to the liver's connective tissue stroma; covered externally by visceral peritoneum (mesothelium) except at the bare area where the liver contacts the diaphragm.",
+    derivatives: [
+      "Portal triads (periportal connective tissue sheaths extending inward from the capsule)",
+      "Hepatic fibrous septa (in cirrhosis, fibrosis extends from portal triads and capsular stroma)",
+    ],
+  },
 ];
 
 const ORGAN_DETAILS: Record<
@@ -8167,6 +8187,27 @@ const ORGAN_DETAILS: Record<
     pediatrics:
       "Teething does not cause high fever; gingival bleeding in children should raise hygiene, platelet, leukemia, or vitamin C considerations depending context.",
   },
+  "liver-capsule": {
+    functionSummary:
+      "Thin fibrous connective tissue layer (Glisson's capsule) enclosing the hepatic parenchyma — provides structural support, transmits portal triad vasculature via periportal sheaths, and is richly innervated by nociceptive fibers (explains pain with rapid hepatic distension). Covered externally by visceral peritoneum except at the bare area (diaphragmatic attachment).",
+    commonPathologies: [
+      "Fitz-Hugh-Curtis syndrome — perihepatitis with violin string adhesions on the capsular surface (PID complication)",
+      "Hepatic capsular distension — stretching of Glisson's capsule from acute hepatic congestion (right heart failure), hepatic abscess, or rapidly enlarging hepatic mass causes RUQ pain",
+      "Subcapsular hematoma — rupture of capsule (trauma, HELLP syndrome, hepatic adenoma rupture) → hemoperitoneum",
+      "Peritoneal carcinomatosis — metastatic implants on the capsular peritoneal surface",
+      "Cirrhosis — progressive fibrosis extends along portal triad sheaths (extensions of Glisson's capsule) → nodular regeneration",
+    ],
+    step1Pearls: [
+      "Glisson's capsule is innervated by phrenic nerve (C3–C5) and lower intercostal nerves → hepatic distension causes referred pain to right shoulder (phrenic nerve)",
+      "Liver pain = capsular stretch — hepatic parenchyma itself is insensitive; only the capsule has nociceptors",
+      "Bare area of the liver — posterior surface not covered by peritoneum; attached directly to diaphragm; blood from liver laceration at bare area tracks retroperitoneally",
+      "Violin string adhesions on capsular surface = Fitz-Hugh-Curtis (perihepatitis from PID — Chlamydia > GC)",
+      "HELLP syndrome — subcapsular hematoma → capsule rupture → catastrophic hemoperitoneum in pregnancy",
+      "Portal triad sheaths are inward extensions of Glisson's capsule — carry hepatic artery, portal vein, bile duct",
+    ],
+    pediatrics:
+      "Hepatic capsular rupture from birth trauma (large-for-gestational-age, breech delivery) can cause neonatal hemoperitoneum. Subcapsular hematoma should be considered in a newborn with unexplained anemia and abdominal distension. Blunt abdominal trauma in children (bicycle handlebar injury) can lacerate the capsule.",
+  },
 };
 
 const ORGAN_METASTASIS: Record<string, string[]> = {
@@ -8631,6 +8672,10 @@ const ORGAN_METASTASIS: Record<string, string[]> = {
     "Cervical lymph nodes (mandibular/maxillary drainage)",
     "Local invasion of alveolar bone and floor of mouth",
     "Lung when advanced (oral squamous cell carcinoma)",
+  ],
+  "liver-capsule": [
+    "Not a primary malignancy site (connective tissue layer)",
+    "Peritoneal carcinomatosis can seed capsular surface from ovarian, colorectal, gastric, or pancreatic primaries",
   ],
 };
 

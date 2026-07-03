@@ -455,6 +455,59 @@ export const MICROBIAL_CLASSIFICATION: MicrobialClassificationEntry[] = [
     pediatrics:
       "Giardia trophozoite attachment to jejunal villi causes malabsorption and failure to thrive in children (daycare outbreaks). Plasmodium trophozoites in pediatric cerebral malaria cause diffuse capillary sequestration. Neonatal exposure to Trichomonas trophozoites during delivery can cause vaginal discharge or respiratory symptoms.",
   },
+  {
+    id: "ssrna-virus",
+    name: "ssRNA virus",
+    etymology:
+      "ss = single-stranded + RNA = ribonucleic acid — viruses whose genome consists of a single strand of RNA",
+    aliases: [
+      "ssrna",
+      "ssrna virus",
+      "single-stranded rna virus",
+      "single-stranded rna",
+      "single stranded rna",
+    ],
+    definition:
+      "Viruses with a genome composed of single-stranded RNA. Divided into positive-sense (+ssRNA, genome directly serves as mRNA for translation) and negative-sense (−ssRNA, genome must first be transcribed into complementary mRNA by viral RNA-dependent RNA polymerase). This distinction determines whether the virus carries its own polymerase in the virion.",
+    examples: [
+      "+ssRNA (positive-sense): Picornaviridae (Poliovirus, Rhinovirus, HAV, Coxsackie, Echovirus), Flaviviridae (HCV, Dengue, Zika, West Nile, Yellow Fever), Togaviridae (Rubella, Eastern/Western equine encephalitis), Coronaviridae (SARS-CoV-2), Caliciviridae (Norovirus, HEV), Retroviridae (HIV — +ssRNA but uses reverse transcriptase)",
+      "−ssRNA (negative-sense): Orthomyxoviridae (Influenza), Paramyxoviridae (Measles, Mumps, RSV, Parainfluenza), Rhabdoviridae (Rabies), Filoviridae (Ebola, Marburg), Bunyavirales (Hantavirus, Rift Valley Fever), Arenaviridae (LCMV, Lassa)",
+      "Segmented −ssRNA: Orthomyxoviridae (Influenza — 8 segments), Bunyavirales (3 segments), Arenaviridae (2 segments)",
+    ],
+    clinicalSignificance: [
+      "+ssRNA = genome is ready-to-translate mRNA → naked +ssRNA is infectious on its own (can hijack ribosomes immediately upon entry)",
+      "−ssRNA = genome is antisense → must carry RNA-dependent RNA polymerase (RdRp) in virion to make mRNA → naked −ssRNA is NOT infectious",
+      "Segmented genomes allow reassortment (antigenic shift) — Influenza segments reassort in co-infected cells → pandemic strains",
+      "RNA viruses have high mutation rates (no proofreading by RdRp) → antigenic drift, drug resistance, quasispecies",
+      "Retroviruses (HIV) are +ssRNA but unique: reverse transcriptase → dsDNA → integrates into host genome",
+    ],
+    identification: [
+      "+ssRNA: genome directly translatable; naked RNA is infectious; polymerase NOT in virion (except Retroviruses)",
+      "−ssRNA: genome needs transcription first; naked RNA NOT infectious; RdRp MUST be carried in virion",
+      "Segmented vs non-segmented: key for reassortment potential (segmented = can swap gene segments between strains in co-infection)",
+    ],
+    mnemonic:
+      "Positive-sense = 'Positive attitude, ready to go' — genome directly translates like mRNA. Negative-sense = 'Negative, needs work first' — must be converted to mRNA before translation. 'Always Bring Polymerase for Negative feelings' — negative-sense viruses MUST Bring their own Polymerase.",
+    boardsPearls: [
+      "+ssRNA naked genome is infectious (acts as mRNA) — −ssRNA naked genome is NOT infectious (needs polymerase to make mRNA first)",
+      "−ssRNA viruses MUST carry RdRp in virion — without it, genome is useless; this is a classic boards distinction",
+      "Segmented −ssRNA viruses: 'BOAR' — Bunyavirales, Orthomyxo (Influenza), Arenaviridae, Reoviridae (dsRNA but segmented too)",
+      "Influenza antigenic shift = reassortment of 8 genome segments in co-infected host (pig = 'mixing vessel') → pandemic",
+      "Antigenic drift = point mutations from RdRp errors → seasonal flu; applies to all RNA viruses",
+      "Retroviruses (HIV) break the +ssRNA rule — carry reverse transcriptase, not standard RdRp; genome → dsDNA → integration",
+      "All −ssRNA viruses are enveloped — there are NO naked −ssRNA viruses (need envelope + polymerase to be viable)",
+      "Caliciviridae (Norovirus) and Picornaviridae are +ssRNA, naked (no envelope), icosahedral — classic non-enveloped +ssRNA",
+    ],
+    distinguishFrom: [
+      "dsRNA virus — double-stranded RNA; Reoviridae (Rotavirus, Coltivirus); segmented; carries RdRp like −ssRNA",
+      "dsDNA virus — double-stranded DNA; most DNA viruses (Herpes, Adeno, Papilloma, Pox); replicate in nucleus (except Poxvirus)",
+      "ssDNA virus — single-stranded DNA; Parvoviridae (Parvovirus B19); smallest DNA virus",
+      "+ssRNA vs −ssRNA — the single most tested virology classification distinction on boards",
+      "Retrovirus — technically +ssRNA but uses reverse transcriptase → dsDNA → integration; does NOT follow standard +ssRNA lifecycle",
+    ],
+    pediatrics:
+      "Many key pediatric pathogens are ssRNA: RSV (−ssRNA, #1 cause bronchiolitis), Rotavirus (dsRNA but related concept), Measles/Mumps/Rubella (−ssRNA paramyxo/toga), Coxsackievirus (hand-foot-mouth, +ssRNA picorna), Rhinovirus (+ssRNA, common cold). Understanding +ssRNA vs −ssRNA helps predict which viruses can be targeted by polymerase inhibitors and why some viral genomes are more mutagenic.",
+  },
 ];
 
 const microbialClassificationById = new Map(

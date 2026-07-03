@@ -6964,6 +6964,109 @@ export const PROCEDURES: ProcedureEntry[] = [
     pediatrics:
       "Febrile infant (especially <2–3 months) requires urine culture via catheter or suprapubic aspiration — bag urine culture has high contamination and is inadequate for diagnosis in young infants. Lower colony count thresholds apply in symptomatic children. Vesicoureteral reflux workup follows confirmed UTI per age-based guidelines.",
   },
+  {
+    id: "arthrocentesis",
+    name: "Arthrocentesis",
+    etymology:
+      "Greek arthron = joint + kentesis = puncture — percutaneous needle aspiration of synovial fluid from a joint space",
+    aliases: [
+      "arthrocentesis",
+      "joint aspiration",
+      "joint tap",
+      "joint-tap",
+      "synovial fluid aspiration",
+      "joint paracentesis",
+    ],
+    definition:
+      "Percutaneous needle insertion into a joint space to aspirate synovial fluid for diagnostic analysis (cell count, crystal examination, Gram stain, culture) and/or therapeutic drainage — the gold standard for evaluating an acutely swollen joint and the essential first step in suspected septic arthritis.",
+    indications: [
+      "Acute monoarthritis — must rule out septic arthritis (medical emergency) vs crystal arthropathy (gout, pseudogout)",
+      "Suspected septic arthritis — aspirate BEFORE antibiotics whenever possible",
+      "Differentiate inflammatory vs non-inflammatory effusion (WBC count, differential)",
+      "Crystal analysis — needle-shaped negatively birefringent (gout/MSU) vs rhomboid positively birefringent (pseudogout/CPPD)",
+      "Therapeutic — relieve tense effusion causing pain/limited ROM",
+      "Intra-articular injection — corticosteroid or viscosupplementation delivery",
+      "Hemarthrosis evaluation — trauma, coagulopathy, pigmented villonodular synovitis",
+    ],
+    keyMeasurements: [
+      "Normal: clear, colorless-to-pale-yellow, viscous; WBC <200/μL",
+      "Non-inflammatory (e.g., osteoarthritis): clear-to-slightly-turbid; WBC 200–2,000/μL",
+      "Inflammatory (e.g., RA, gout, pseudogout): turbid/yellow; WBC 2,000–50,000/μL with >50% PMNs",
+      "Septic: purulent/opaque; WBC >50,000/μL (often >100,000) with >75% PMNs; positive Gram stain/culture",
+      "Crystal analysis under polarized microscopy — MSU (gout): needle-shaped, negatively birefringent (yellow parallel to compensator); CPPD (pseudogout): rhomboid, positively birefringent (blue parallel)",
+      "Glucose — markedly low in septic arthritis (>25 mg/dL below serum glucose)",
+      "Gram stain sensitivity ~50–75% for non-gonococcal septic arthritis; culture ~90%",
+    ],
+    complications: [
+      "Iatrogenic joint infection (<0.01% with sterile technique)",
+      "Hemarthrosis from needle trauma to synovial vessels",
+      "Post-procedure pain/swelling (usually self-limited)",
+      "Vasovagal syncope during procedure",
+      "Tendon/cartilage damage (improper needle placement)",
+    ],
+    boardsPearls: [
+      "Aspirate BEFORE antibiotics in suspected septic arthritis — but do NOT delay antibiotics if aspiration will be delayed",
+      "WBC >50,000 with >75% PMNs = septic until proven otherwise — but ALWAYS check for crystals (gout can coexist with infection)",
+      "Negatively birefringent needle-shaped crystals = gout (MSU); positively birefringent rhomboid crystals = pseudogout (CPPD)",
+      "Mnemonic: 'Negative = Needles = gout'; 'Positive = Pseudogout = rhomboid (Pleasing shape)'",
+      "Knee is most commonly aspirated joint; approach via superolateral or medial parapatellar",
+      "Contraindications: overlying cellulitis/skin infection (risk of inoculating joint), severe coagulopathy (relative), prosthetic joint (refer to orthopedics)",
+      "Lipid droplets (fat globules) in aspirate suggest intra-articular fracture",
+      "Bloody aspirate (hemarthrosis) — trauma, coagulopathy (hemophilia), PVNS, or fracture through joint",
+    ],
+    pediatrics:
+      "Arthrocentesis of the pediatric hip is critical when Kocher criteria suggest septic arthritis (fever >38.5°C, non-weight-bearing, ESR >40, WBC >12,000). Hip aspiration in children is typically performed under ultrasound guidance or in the OR. Must differentiate septic arthritis from transient synovitis — the former requires urgent surgical drainage. In neonates, septic arthritis may be multifocal; aspirate any clinically suspicious joint.",
+  },
+  {
+    id: "surgical-debridement",
+    name: "Surgical Debridement",
+    etymology:
+      "French débrider = to unbridle/remove constrictions + Latin surgere = to rise/act — surgical removal of devitalized, necrotic, contaminated, or infected tissue from a wound to promote healing",
+    aliases: [
+      "surgical debridement",
+      "debridement",
+      "wound debridement",
+      "sharp debridement",
+      "operative debridement",
+      "excisional debridement",
+    ],
+    definition:
+      "Operative removal of necrotic, devitalized, contaminated, or infected tissue from a wound — the cornerstone of treatment for necrotizing soft tissue infections, gas gangrene, open fractures, burn wounds, and chronic non-healing wounds. Goal is to convert a contaminated/necrotic wound into a clean wound bed capable of healing.",
+    indications: [
+      "Necrotizing fasciitis — emergent; the single most important life-saving intervention; wide excision of all necrotic fascia and tissue; re-exploration every 24–48 h",
+      "Gas gangrene (clostridial myonecrosis) — emergent; remove all necrotic muscle until viable bleeding tissue encountered",
+      "Open (compound) fractures — remove contaminated/devitalized tissue and bone fragments to prevent osteomyelitis",
+      "Burn wound debridement — excise eschar (dead burned tissue) to prevent burn wound sepsis; early tangential excision + skin grafting",
+      "Diabetic foot ulcers — remove callus and necrotic tissue to promote wound healing and assess wound depth",
+      "Chronic non-healing wounds — remove biofilm and senescent tissue to restart healing cascade",
+      "Fournier gangrene — aggressive perineal/genital debridement",
+      "Infected prosthetic material — removal of hardware with debridement of surrounding infected tissue",
+    ],
+    keyMeasurements: [
+      "Adequacy assessed by: viable bleeding tissue at wound margins ('the four C's' — color, consistency, contractility, capacity to bleed)",
+      "Necrotizing fasciitis: dishwater-gray necrotic fascia, lack of tissue plane resistance ('finger test' — finger dissects through fascial planes easily), absence of bleeding",
+      "Gas gangrene: non-contractile, discolored muscle that does not bleed when cut = necrotic → must excise",
+      "Must extend debridement until only viable, bleeding tissue remains — incomplete debridement is the leading cause of failed treatment",
+    ],
+    complications: [
+      "Bleeding — extensive debridement may cause significant blood loss requiring transfusion",
+      "Tissue loss requiring reconstruction — skin grafting, flap coverage, or secondary intention healing",
+      "Amputation — may be necessary for extremity necrotizing fasciitis or gas gangrene when tissue destruction is too extensive",
+      "Damage to vital structures (nerves, vessels, tendons) in aggressive debridement",
+      "Wound infection recurrence if debridement is inadequate — necessitates re-exploration",
+    ],
+    boardsPearls: [
+      "Necrotizing fasciitis: debridement is THE definitive treatment — antibiotics alone are insufficient; mortality doubles with each hour of delay",
+      "'Finger test' for necrotizing fasciitis — gloved finger easily dissects through necrotic fascial planes with no resistance (normal fascia resists dissection)",
+      "Gas gangrene: debride until muscle is viable (contracts when stimulated, bleeds, normal color) — everything that doesn't respond is necrotic and must go",
+      "Open fractures: Gustilo-Anderson classification determines urgency — Type III requires emergent debridement + IV antibiotics within hours",
+      "Burn debridement: early tangential excision (within 72 h for deep burns) reduces sepsis and mortality vs delayed debridement",
+      "Do NOT close contaminated wounds primarily — leave open for delayed primary closure or secondary intention after debridement",
+      "Serial debridement ('second look' at 24–48 h) is standard for necrotizing infections — necrosis may progress beyond initial margins",
+    ],
+    pediatrics:
+      "Debridement principles are the same in children. Necrotizing fasciitis post-varicella (GAS superinfection) requires emergent debridement. Open fractures in children follow Gustilo-Anderson classification and require emergent washout and debridement. Burns in children have greater body surface area relative to weight — fluid resuscitation and early eschar excision are critical. Tissue-sparing approaches are preferred in children when possible due to growth considerations.",
+  },
 ];
 
 const procedureById = new Map(PROCEDURES.map((entry) => [entry.id, entry]));

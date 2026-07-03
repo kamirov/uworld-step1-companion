@@ -25552,6 +25552,49 @@ export const SYMPTOMS: SymptomEntry[] = [
     pediatrics:
       "Gowers sign in a boy with delayed running/climbing and calf pseudohypertrophy is classic Duchenne muscular dystrophy — check CK and DMD gene. Presents between ages 2–5. Distinct from infantile SMA which shows hypotonia and areflexia without myopathic hand-climb pattern.",
   },
+  {
+    id: "crepitus",
+    name: "Crepitus",
+    etymology:
+      "Latin crepitus = crackling/rattling (from crepare = to crack/rattle) — palpable or audible crackling/popping sensation in tissue or joints",
+    aliases: [
+      "crepitus",
+      "subcutaneous crepitus",
+      "subcutaneous emphysema",
+      "crepitation",
+      "tissue crepitus",
+    ],
+    definition:
+      "Crackling, popping, or grating sensation detected on palpation (or auscultation) — caused by gas in subcutaneous tissues (subcutaneous emphysema), gas-producing infections (gas gangrene, necrotizing fasciitis), or bone/cartilage irregularities (fractures, osteoarthritis). In infectious contexts, crepitus indicates gas-forming organisms and warrants emergent evaluation.",
+    mechanism:
+      "Infectious crepitus: anaerobic or gas-forming bacteria (Clostridium perfringens, mixed anaerobes, E. coli) produce gas (CO₂, H₂, H₂S, N₂) via fermentation of tissue sugars → gas dissects through soft tissue planes → palpable crackling ('bubble wrap' sensation under skin). Non-infectious crepitus: air leaks from damaged airways (pneumomediastinum → subcutaneous emphysema) or gas accumulates from bone/cartilage friction (fracture crepitus, articular crepitus in OA).",
+    thinkOf: [
+      "Gas gangrene (clostridial myonecrosis) — C. perfringens; crepitus + rapidly progressive myonecrosis + systemic toxicity; surgical emergency",
+      "Necrotizing fasciitis — crepitus when gas-forming organisms involved (not always present; absence does NOT rule out NF)",
+      "Subcutaneous emphysema (non-infectious) — pneumothorax, pneumomediastinum, rib fracture, mechanical ventilation barotrauma; air tracks from thorax to neck/chest wall",
+      "Boerhaave syndrome — esophageal rupture → pneumomediastinum → cervical subcutaneous emphysema (Hamman crunch on auscultation)",
+      "Fracture crepitus — bony grinding at fracture site on palpation/movement; do NOT deliberately elicit (painful, can worsen injury)",
+      "Osteoarthritis — joint crepitus from roughened cartilage surfaces grinding during ROM; painless or mildly painful; chronic",
+      "Fournier gangrene — perineal/scrotal crepitus in necrotizing perineal infection",
+    ],
+    pairWith: [
+      "Crepitus + rapidly progressive wound necrosis + foul smell + systemic toxicity → gas gangrene (C. perfringens) → emergent debridement",
+      "Crepitus + pain out of proportion + dusky skin → necrotizing fasciitis with gas-forming organisms → emergent debridement",
+      "Cervical/chest wall crepitus + chest pain + Hamman crunch → pneumomediastinum (consider Boerhaave, pneumothorax)",
+      "Crepitus at fracture site + deformity + point tenderness → fracture (X-ray to confirm)",
+      "Joint crepitus + morning stiffness <30 min + Heberden/Bouchard nodes → osteoarthritis",
+      "Scrotal crepitus + perineal pain + fever in diabetic → Fournier gangrene → surgical emergency",
+    ],
+    distinguishFrom: [
+      "Subcutaneous emphysema (non-infectious) — benign air tracking from pneumothorax/pneumomediastinum; no wound, no necrosis; treat underlying cause",
+      "Fracture crepitus — bony grating, not soft tissue gas; localized to fracture site; X-ray confirms",
+      "Joint crepitus (OA) — chronic, mild, during ROM; cartilage roughening; no infection/gas",
+      "Tendon snapping/clicking — tendons gliding over bony prominences; mechanical, not gas",
+      "Hamman sign (mediastinal crunch) — auscultatory crepitus synchronous with heartbeat in pneumomediastinum; not palpable soft tissue gas",
+    ],
+    pediatrics:
+      "Subcutaneous emphysema in children most commonly results from asthma exacerbation (pneumomediastinum) or trauma (pneumothorax). Infectious crepitus (gas gangrene, NF) is rare in children but can complicate compound fractures or post-varicella GAS superinfection. Neonatal subcutaneous emphysema may indicate ventilator-associated barotrauma. Always assess for underlying source of air leak.",
+  },
 ];
 
 const symptomById = new Map(SYMPTOMS.map((s) => [s.id, s]));

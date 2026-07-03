@@ -844,6 +844,53 @@ export const ECG_FINDINGS: EcgFindingEntry[] = [
     pediatrics:
       "STEMI is rare in children — consider Kawasaki with coronary aneurysm, ALCAPA, or myocarditis. Benign early repolarization with concave ST elevation is common in adolescents. Same territorial lead mapping applies when ischemic ST elevation is present.",
   },
+  {
+    id: "qt-prolongation",
+    name: "QT Prolongation",
+    etymology:
+      "Q and T = ECG waveform labels (Q = first downward deflection of QRS, T = ventricular repolarization wave) + prolongation = lengthening — abnormally delayed ventricular repolarization",
+    aliases: [
+      "qt prolongation",
+      "prolonged qt",
+      "long qt",
+      "qtc prolongation",
+      "prolonged qtc",
+      "long qt interval",
+      "long qt syndrome",
+      "lqts",
+    ],
+    interpretation:
+      "Corrected QT interval (QTc) >470 ms in males or >480 ms in females (Bazett formula: QTc = QT / √RR) — indicates delayed ventricular repolarization → vulnerable window for early afterdepolarizations (EADs) → risk of polymorphic ventricular tachycardia (Torsades de Pointes) → sudden cardiac death.",
+    territory: "Global (all leads) — QT interval measured best in leads II or V5–V6",
+    thinkOf: [
+      "Drug-induced — most common acquired cause: antiarrhythmics (Class IA: quinidine, procainamide, disopyramide; Class III: sotalol, dofetilide, amiodarone), macrolides (erythromycin, azithromycin), fluoroquinolones, antipsychotics (haloperidol, droperidol, ziprasidone), methadone, ondansetron, TCAs",
+      "Electrolyte abnormalities — hypokalemia (↓ K⁺ → delayed repolarization), hypomagnesemia, hypocalcemia",
+      "Congenital Long QT Syndrome — Romano-Ward (autosomal dominant, isolated cardiac; KCNQ1/LQT1, KCNH2/LQT2, SCN5A/LQT3), Jervell and Lange-Nielsen (autosomal recessive + sensorineural deafness)",
+      "Hypothermia, hypothyroidism, intracranial hemorrhage (subarachnoid), starvation/anorexia",
+      "Torsades de Pointes — polymorphic VT with 'twisting of the points' around the isoelectric baseline; occurs in the setting of prolonged QT",
+    ],
+    distinguishFrom: [
+      "Short QT syndrome — QTc <340 ms; also arrhythmogenic but much rarer; associated with AF and SCD",
+      "Brugada syndrome — ST elevation in V1–V3 (coved or saddle-back pattern) with normal QT; SCN5A mutation; SCD risk without QT prolongation",
+      "U wave — low-amplitude deflection after T wave; can mimic long QT if T and U waves merge; hypokalemia causes prominent U waves AND QT prolongation",
+      "Sinus bradycardia — slows heart rate and lengthens RR interval; QTc formula corrects for this",
+      "Wide QRS (bundle branch block) — lengthens QT mechanically; use JTc (JT interval corrected) in the setting of BBB",
+    ],
+    boardsPearls: [
+      "QTc >500 ms = high risk for Torsades de Pointes — stop offending drugs, correct electrolytes immediately",
+      "Torsades treatment: IV magnesium (first-line even if Mg is normal), overdrive pacing (temporary pacemaker or isoproterenol) to shorten repolarization",
+      "Do NOT give Class IA/III antiarrhythmics for Torsades — they prolong QT further and worsen arrhythmia",
+      "Hypokalemia prolongs QT → always check K⁺ and Mg²⁺ in any patient with prolonged QT",
+      "Congenital LQT1 (KCNQ1) — triggers: exercise (especially swimming); treatment: β-blockers",
+      "Congenital LQT2 (KCNH2/hERG) — triggers: auditory stimuli (alarm clock, phone ring); treatment: β-blockers + avoid QT drugs",
+      "Congenital LQT3 (SCN5A) — triggers: rest/sleep (events during bradycardia); β-blockers less effective; consider ICD",
+      "Jervell and Lange-Nielsen = LQT + bilateral sensorineural deafness (AR, KCNQ1 or KCNE1 homozygous) — more severe than Romano-Ward",
+      "Bazett formula: QTc = QT / √RR — overcorrects at high heart rates; Fridericia (QT / ∛RR) is preferred by some",
+      "Drug-induced QT prolongation is a top boards topic — know the drug classes that prolong QT",
+    ],
+    pediatrics:
+      "Congenital LQTS typically presents in childhood/adolescence with syncope, seizures, or sudden cardiac death during exercise or emotional stress. LQT1 is most common in children — swimming-triggered events are classic. Neonatal ECG screening is debated. Jervell and Lange-Nielsen syndrome presents in infancy with deafness + QT prolongation. β-blockers are first-line prevention; ICD for high-risk patients. Family screening with ECG and genetic testing is recommended when a proband is identified.",
+  },
 ];
 
 const ecgFindingById = new Map(ECG_FINDINGS.map((entry) => [entry.id, entry]));

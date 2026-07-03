@@ -8987,6 +8987,103 @@ export const LAB_VALUES: LabValueEntry[] = [
     pediatrics:
       "Drug-induced AIN occurs in children on antibiotics (especially β-lactams) and NSAIDs; eosinophiluria supports the diagnosis alongside fever, rash, and rising creatinine. Always correlate with urinalysis sediment and clinical context — eosinophiluria is supportive but not pathognomonic.",
   },
+  {
+    id: "synovial-fluid-analysis",
+    name: "Synovial Fluid Analysis",
+    etymology:
+      "Greek syn = together + Latin ovum = egg (synovial fluid resembles egg white) + Latin fluere = to flow + Greek analyein = to unloose/examine",
+    aliases: [
+      "synovial fluid analysis",
+      "synovial fluid",
+      "joint fluid analysis",
+      "joint fluid",
+      "synovial aspirate",
+    ],
+    measures:
+      "Multi-parameter analysis of aspirated joint fluid — appearance, viscosity, WBC count with differential, crystal examination under polarized microscopy, Gram stain, culture, and glucose — classifies effusion as normal, non-inflammatory, inflammatory, or septic.",
+    normalRange:
+      "Clear, colorless-to-pale-yellow, high viscosity (long string test); WBC <200/μL with <25% PMNs; no crystals; glucose within 10 mg/dL of serum; sterile Gram stain and culture",
+    increasedCauses: [
+      "WBC 200–2,000 (non-inflammatory) — osteoarthritis, trauma, early RA, avascular necrosis",
+      "WBC 2,000–50,000 with >50% PMNs (inflammatory) — gout, pseudogout, RA, reactive arthritis, psoriatic arthritis, SLE",
+      "WBC >50,000 with >75% PMNs (septic) — bacterial infection (S. aureus, N. gonorrhoeae, Streptococcus); can overlap with severe gout",
+      "WBC >100,000 — strongly suggests septic arthritis; treat as emergency",
+      "Crystals: MSU (gout) = needle-shaped, negatively birefringent; CPPD (pseudogout) = rhomboid, positively birefringent",
+      "Bloody (hemarthrosis) — trauma, coagulopathy (hemophilia), pigmented villonodular synovitis, intra-articular fracture",
+    ],
+    decreasedCauses: [
+      "Decreased glucose (>25 mg/dL below serum) — septic arthritis (bacteria consume glucose); also seen in RA and TB arthritis",
+      "Decreased viscosity — inflammatory and septic effusions destroy hyaluronic acid → thin, watery fluid (poor string test)",
+      "Low volume — early effusion, small joint, prior aspiration, or chronic joint disease with capsular fibrosis",
+    ],
+    boardsPearls: [
+      "Synovial WBC >50,000 with >75% PMNs = septic until proven otherwise — ALWAYS also check crystals (gout can coexist with septic arthritis)",
+      "Negatively birefringent needle-shaped crystals = gout (MSU); positively birefringent rhomboid = pseudogout (CPPD)",
+      "String test: normal synovial fluid forms a string >4 cm; inflammatory fluid drips like water (hyaluronidase from WBCs degrades hyaluronic acid)",
+      "Gram stain ~50–75% sensitive for non-gonococcal septic joint; culture ~90% — gonococcal culture often negative → use NAAT from mucosal sites",
+      "Cloudy/turbid fluid → inflammatory or septic; clear → non-inflammatory or normal",
+      "Fat globules (lipohemarthrosis) in bloody aspirate → intra-articular fracture",
+      "Septic arthritis with concurrent crystal disease = boards favorite — always send for BOTH crystal analysis AND culture",
+    ],
+    pairWith: [
+      "Acute monoarticular hot swollen joint + WBC >50,000 → septic arthritis",
+      "Podagra (1st MTP) + negatively birefringent needles → gout",
+      "Elderly knee + positively birefringent rhomboids + chondrocalcinosis on X-ray → pseudogout (CPPD)",
+      "Migratory polyarthralgia → settled monoarthritis + tenosynovitis + pustular rash → gonococcal arthritis (culture often negative)",
+      "Bloody aspirate + hemophilia history → hemophilic arthropathy",
+    ],
+    pediatrics:
+      "Synovial fluid analysis is critical to distinguish septic arthritis from transient synovitis in children with hip pain. Septic aspirate in pediatric hip shows WBC >50,000 with >75% PMNs. Kocher criteria guide decision to aspirate. In neonates, Group B Strep and S. aureus are common causes. Crystal arthropathies are rare in children.",
+  },
+  {
+    id: "sterile-pyuria",
+    name: "Sterile Pyuria",
+    etymology:
+      "Latin sterilis = barren/unfruitful + Greek pyon = pus + Greek ouron = urine — white blood cells in urine without positive standard bacterial culture",
+    aliases: [
+      "sterile pyuria",
+      "culture-negative pyuria",
+      "abacterial pyuria",
+    ],
+    measures:
+      "Presence of ≥10 WBC/hpf on urinalysis microscopy (or positive leukocyte esterase on dipstick) with a negative standard urine culture — indicates urinary tract inflammation without detectable typical bacterial growth.",
+    normalRange:
+      "Normal urine: <5 WBC/hpf on microscopy; negative leukocyte esterase; sterile culture. Sterile pyuria = pyuria (≥10 WBC/hpf) with sterile standard culture.",
+    increasedCauses: [
+      "Urinary tuberculosis — renal TB is the classic boards cause of sterile pyuria; suspect in immigrant or immunocompromised patient with chronic dysuria, hematuria, and negative standard cultures → send AFB cultures and urine PCR",
+      "Chlamydia trachomatis urethritis — obligate intracellular → won't grow on standard culture; NAAT positive",
+      "Interstitial nephritis (acute or chronic) — drug-induced AIN: WBCs (including eosinophils) in urine without infection",
+      "Prior antibiotic use — partially treated UTI clears bacteria but WBCs persist",
+      "Urinary tract foreign body — indwelling catheter, ureteral stent → chronic sterile inflammation",
+      "Nephrolithiasis — stone-associated inflammation without infection",
+      "Genitourinary malignancy — bladder cancer, renal cell carcinoma → sterile inflammation",
+      "Interstitial cystitis (painful bladder syndrome) — chronic suprapubic pain, urgency, frequency with sterile pyuria",
+      "Kawasaki disease — sterile pyuria is a supportive diagnostic criterion (urethral inflammation)",
+      "Appendicitis — inflamed appendix adjacent to ureter/bladder can cause reactive pyuria",
+    ],
+    decreasedCauses: [
+      "Resolution of underlying cause (stopping offending drug in AIN, treating TB, removing foreign body)",
+      "False-negative: dilute urine or delayed specimen processing may undercount WBCs",
+    ],
+    boardsPearls: [
+      "Sterile pyuria + immigrant/immunocompromised + chronic urinary symptoms → think renal tuberculosis (classic boards answer)",
+      "TB pyuria: send three early-morning urine specimens for AFB culture (requires Löwenstein-Jensen or BACTEC media, NOT standard culture)",
+      "Chlamydia urethritis causes sterile pyuria — obligate intracellular, needs NAAT not culture",
+      "Drug-induced AIN: sterile pyuria ± eosinophiluria + rash + fever + rising creatinine → stop offending drug",
+      "Kawasaki disease — sterile pyuria from urethritis is a supportive finding in the diagnostic criteria (fever ≥5 days + 4/5 criteria)",
+      "Appendicitis can cause sterile pyuria when inflamed appendix irritates the ureter or bladder wall",
+      "Always consider partially treated UTI (prior antibiotics) as a mundane cause before exotic diagnoses",
+    ],
+    pairWith: [
+      "Chronic sterile pyuria + immigrant + weight loss + hematuria → renal TB (AFB urine cultures)",
+      "Young sexually active patient + dysuria + sterile pyuria → Chlamydia urethritis (NAAT)",
+      "New medication + rash + eosinophilia + sterile pyuria with eosinophiluria → AIN",
+      "Child with prolonged fever + sterile pyuria + conjunctivitis + rash → Kawasaki disease",
+      "Flank pain + hematuria + sterile pyuria + calcification on imaging → nephrolithiasis",
+    ],
+    pediatrics:
+      "Sterile pyuria in a febrile child with ≥5 days of fever is a supportive criterion for Kawasaki disease (urethral mucosal inflammation). In pediatric TB-endemic regions, renal TB should be considered in older children with chronic sterile pyuria. Contaminated bag urine specimens in infants can mimic pyuria — catheterized or suprapubic samples are needed for accurate results.",
+  },
 ];
 
 const labValueById = new Map(LAB_VALUES.map((l) => [l.id, l]));
