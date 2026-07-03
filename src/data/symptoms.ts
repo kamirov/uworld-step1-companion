@@ -15367,6 +15367,91 @@ export const SYMPTOMS: SymptomEntry[] = [
       "Peritonsillar abscess is common in adolescents with recurrent strep tonsillitis — trismus and uvular deviation are key exam findings. Tetanus lockjaw in unvaccinated children with puncture wounds is preventable with DTaP; neonatal tetanus from umbilical infection remains a risk where maternal immunization is lacking.",
   },
   {
+    id: "risus-sardonicus",
+    name: "Risus Sardonicus",
+    etymology:
+      "Latin risus = laugh/smile + sardonicus = scornful/cynical — sustained spasm of facial muscles producing a fixed grimace resembling a sardonic smile",
+    aliases: [
+      "risus sardonicus",
+      "risus sardonicuses",
+      "sardonic smile",
+      "sardonic grin",
+      "sardonicus",
+      "tetanus smile",
+      "tetanic smile",
+      "facial spasm tetanus",
+      "grimacing smile",
+    ],
+    definition:
+      "Sustained involuntary contraction of facial muscles (especially orbicularis oris, risorius, and levator anguli oris) producing a characteristic fixed grin or grimace — pathognomonic sign of generalized tetanus from tetanospasmin blocking inhibitory interneurons.",
+    mechanism:
+      "Tetanospasmin cleaves VAMP at inhibitory (GABA/glycine) interneuron synapses → loss of inhibition of motor neurons → unopposed sustained contraction of facial muscles of expression → fixed sardonic smile appearance; occurs with masseter spasm (trismus) in generalized tetanus.",
+    thinkOf: [
+      "Generalized tetanus — puncture wound, soil contamination, incomplete vaccination",
+      "Trismus (lockjaw) and opisthotonus in same patient",
+      "Cephalic tetanus — cranial nerve involvement with facial spasm",
+      "Strychnine poisoning — similar spastic picture; different exposure history",
+    ],
+    pairWith: [
+      "Risus sardonicus + trismus + opisthotonus + wound → tetanus",
+      "Facial grimace + hyperreflexia + no flaccid weakness → spastic paralysis (tetanus not botulism)",
+      "Risus sardonicus without wound — still consider tetanus; wound may be trivial or healed",
+      "Trismus alone without facial spasm → peritonsillar abscess, TMJ, not classic tetanus tetrad",
+    ],
+    distinguishFrom: [
+      "Trismus — jaw muscle spasm only; risus sardonicus is facial expression spasm",
+      "Opisthotonus — arching of back from paraspinal spasm; different muscle group",
+      "Bell palsy — flaccid facial weakness (LMN), not sustained spastic grin",
+      "Dystonic reaction — acute drug-induced; responds to benztropine; no wound history",
+      "Seizure — episodic cortical activity; risus sardonicus is sustained tetanic spasm",
+      "Normal smile — voluntary, relaxed; risus sardonicus is fixed involuntary grimace",
+    ],
+    pediatrics:
+      "Generalized tetanus in unvaccinated children presents with risus sardonicus, lockjaw, and opisthotonus — DTaP prevents disease. Neonatal tetanus from umbilical stump infection can show facial spasm and inability to suck.",
+  },
+  {
+    id: "opisthotonus",
+    name: "Opisthotonus",
+    etymology:
+      "Greek opisthen = behind + tonos = tension — sustained arching of the back from paraspinal and extensor muscle spasm, with neck hyperextension",
+    aliases: [
+      "opisthotonus",
+      "opisthotonos",
+      "opisthotonic posturing",
+      "opisthotonic posture",
+      "arching of the back",
+      "back arching spasm",
+      "tetanic arching",
+    ],
+    definition:
+      "Sustained rigid hyperextension of the neck and spine with arching of the back — caused by unopposed contraction of extensor muscles from loss of inhibitory interneuron input; classic sign of generalized tetanus and seen in severe meningoencephalitis, strychnine poisoning, and decerebrate posturing.",
+    mechanism:
+      "Tetanospasmin (or strychnine glycine receptor blockade) → ↓ inhibitory glycine/GABA input to motor neurons → sustained extensor muscle contraction → characteristic backward arching; in tetanus occurs with trismus and risus sardonicus as part of generalized spastic paralysis.",
+    thinkOf: [
+      "Generalized tetanus — trismus, risus sardonicus, puncture wound",
+      "Strychnine poisoning — similar spastic paralysis without wound history",
+      "Bacterial meningitis/encephalitis — severe irritative posturing",
+      "Decerebrate posturing — brainstem lesion; arms extended, legs extended",
+      "Kernicterus or severe neonatal bilirubin encephalopathy — arching in infancy",
+    ],
+    pairWith: [
+      "Opisthotonus + trismus + risus sardonicus + wound → tetanus",
+      "Opisthotonus + fever + neck stiffness → meningitis with irritative posturing",
+      "Opisthotonus + hyperreflexia + spasticity → UMN/spastic process, not flaccid botulism",
+      "Opisthotonus without fever in infant with poor feeding → consider tetanus or severe metabolic encephalopathy",
+    ],
+    distinguishFrom: [
+      "Risus sardonicus — facial muscle spasm; opisthotonus is truncal extensor spasm",
+      "Trismus — jaw masseter spasm; opisthotonus involves spine",
+      "Decorticate posturing — arms flexed, legs extended; brain lesion above red nucleus",
+      "Decerebrate posturing — arms and legs extended; more severe brainstem injury",
+      "Flaccid paralysis — botulism causes weakness without sustained extensor arching",
+      "Seizure — episodic; opisthotonus in tetanus is sustained between stimuli",
+    ],
+    pediatrics:
+      "Neonatal tetanus from umbilical infection causes opisthotonus, inability to suck, and generalized rigidity — preventable with maternal Tdap and clean cord care. DTaP prevents pediatric tetanus after puncture wounds.",
+  },
+  {
     id: "carpal-spasm",
     name: "Carpal Spasm",
     etymology: "Latin carpus = wrist + Greek spasmos = convulsion",
@@ -21341,6 +21426,8 @@ export const SYMPTOMS: SymptomEntry[] = [
       "low muscle tone",
       "floppy infant",
       "floppy baby",
+      "infantile hypotonia",
+      "neonatal hypotonia",
     ],
     definition:
       "Reduced resting muscle tension — limbs feel floppy on passive movement; the infant feels like a rag doll when held under the arms.",
@@ -21369,7 +21456,49 @@ export const SYMPTOMS: SymptomEntry[] = [
       "Normal neonatal tone — mild physiologic hypotonia in preterm infants",
     ],
     pediatrics:
-      "Floppy infant is a neonatal emergency workup — karyotype, newborn screen (hypothyroidism), CK, SMN1 testing, and brain MRI when dysmorphic features or seizures present. Down syndrome and congenital hypothyroidism are highest-yield Step 1 associations.",
+      "Floppy infant is a neonatal emergency workup — karyotype, newborn screen (hypothyroidism), CK, SMN1 testing, and brain MRI when dysmorphic features or seizures present. Down syndrome and congenital hypothyroidism are highest-yield Step 1 associations. Infant botulism presents as floppy baby with constipation, weak cry, and poor feeding — honey contraindicated before age 1.",
+  },
+  {
+    id: "floppy-baby-syndrome",
+    name: "Floppy Baby Syndrome",
+    etymology:
+      "English floppy = lacking rigidity + baby = infant + syndrome = constellation of findings — neonatal presentation of marked hypotonia resembling a rag doll",
+    aliases: [
+      "floppy baby syndrome",
+      "floppy baby syndromes",
+      "floppy infant syndrome",
+      "floppy infant",
+      "rag doll baby",
+      "rag doll infant",
+    ],
+    definition:
+      "Clinical descriptor for a neonate or young infant with profound hypotonia, poor head control, and limp posture on handling — not a single disease but a presenting syndrome whose differential includes infant botulism, spinal muscular atrophy, Down syndrome, congenital hypothyroidism, and metabolic/neuromuscular disorders.",
+    mechanism:
+      "Reduced resting muscle tone from LMN disease (SMA), neuromuscular junction blockade (infant botulism toxin), congenital myopathy, central hypotonia (Down syndrome, Prader-Willi, hypothyroidism), or metabolic encephalopathy → infant cannot maintain posture against gravity and feels floppy when supported under the axillae.",
+    thinkOf: [
+      "Infant botulism — constipation, weak suck, weak cry, descending flaccid paralysis; honey exposure",
+      "Spinal muscular atrophy (SMN1) — tongue fasciculations, areflexia, progressive weakness",
+      "Down syndrome — upslanting fissures, single palmar crease, congenital heart disease",
+      "Congenital hypothyroidism — macroglossia, prolonged jaundice, umbilical hernia",
+      "Prader-Willi syndrome — neonatal hypotonia then hyperphagia",
+      "Zellweger / peroxisomal disorders — severe hypotonia, seizures, dysmorphic features",
+    ],
+    pairWith: [
+      "Floppy baby + constipation + weak cry + honey ingestion → infant botulism",
+      "Floppy baby + tongue fasciculations + areflexia → spinal muscular atrophy",
+      "Floppy baby + macroglossia + prolonged jaundice → congenital hypothyroidism",
+      "Floppy baby + upslanting fissures + single palmar crease → Down syndrome",
+      "Floppy baby + poor suck + hypotonia → urgent SMN1, newborn screen, CK",
+    ],
+    distinguishFrom: [
+      "Hypotonia — broader term; floppy baby syndrome is the clinical neonatal presentation pattern",
+      "Flaccid paralysis — active weakness; floppy baby emphasizes low tone at rest",
+      "Spasticity/hypertonia — increased tone; opposite presentation (tetanus, cerebral palsy)",
+      "Normal preterm tone — mild physiologic hypotonia resolving with maturity",
+      "Lethargy — decreased alertness; floppy baby is primarily motor tone finding",
+    ],
+    pediatrics:
+      "Floppy baby syndrome mandates urgent neonatal neuromuscular workup — SMN1 deletion testing, newborn screen, TSH, CK, and karyotype. Infant botulism from ingested C. botulinum spores (honey) causes classic floppy baby with constipation — treat with BIG-IV. Avoid honey before age 1.",
   },
   {
     id: "dystonia",

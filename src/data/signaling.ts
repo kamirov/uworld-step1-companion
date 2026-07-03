@@ -7117,6 +7117,60 @@ export const SIGNALING_MOLECULES: SignalingEntry[] = [
       "Neurofibromatosis type 1 presents in childhood with café-au-lait macules, neurofibromas, and learning issues from NF1 (Ras-GAP) loss. Noonan syndrome causes short stature, pulmonic stenosis, and facial dysmorphism from Ras pathway gain-of-function. Same MAPK cascade logic across ages.",
   },
   {
+    id: "mapkk",
+    name: "MAPKK",
+    etymology:
+      "Mitogen-Activated Protein Kinase Kinase — dual-specificity kinase that phosphorylates and activates MAPK (ERK); also called MEK",
+    aliases: [
+      "mapkk",
+      "map kinase kinase",
+      "mapk kinase",
+      "mek",
+      "mek1",
+      "mek2",
+      "map2k",
+      "map2k1",
+      "map2k2",
+      "mitogen activated protein kinase kinase",
+      "mitogen-activated protein kinase kinase",
+      "dual specificity map kinase kinase",
+    ],
+    type: "Signaling pathway",
+    source:
+      "Activated by Raf (MAPKKK) after growth factor stimulation of receptor tyrosine kinases → Ras-GTP recruits Raf to membrane",
+    receptor:
+      "MEK1/MEK2 (MAP2K1/MAP2K2) — dual-specificity kinases phosphorylating both threonine and tyrosine residues on ERK (MAPK)",
+    function:
+      "Middle tier of the Ras–MAPK cascade — Raf (MAPKKK) phosphorylates and activates MEK (MAPKK), which in turn phosphorylates ERK (MAPK) on Thr and Tyr in activation loop → active ERK translocates to nucleus and phosphorylates transcription factors (ELK-1, c-Fos) → cell proliferation, differentiation, and survival.",
+    clinicalRelevance: [
+      "BRAF V600E melanoma — constitutively active Raf → ↑ MEK → ↑ ERK; MEK inhibitors (trametinib) used with BRAF inhibitors",
+      "KRAS/NRAS mutations — upstream of MEK; MEK inhibition less effective when Ras is mutant",
+      "Cardiac hypertrophy — chronic MAPKK/ERK activation in pressure overload",
+      "Noonan syndrome — gain-of-function in Ras pathway components upstream of MEK",
+      "MEK inhibitor paradox — in BRAF wild-type contexts can activate MAPK via RAF dimerization",
+    ],
+    boardsPearls: [
+      "MAPKK = MEK — dual-specificity kinase between Raf and ERK",
+      "Ras → Raf (MAPKKK) → MEK (MAPKK) → ERK (MAPK) — memorize cascade order",
+      "MEK phosphorylates both Tyr and Thr on ERK — dual-specificity, not tyrosine kinase only",
+      "Trametinib — MEK inhibitor for BRAF-mutant melanoma (often combined with vemurafenib)",
+      "vs MAPKKK (Raf) — Raf activates MEK; MEK activates ERK",
+      "vs MAPK (ERK) — terminal kinase in classic cascade; MEK is one step upstream",
+      "vs PI3K/Akt — parallel RTK branch; not same kinase tier",
+    ],
+    distinguishFrom: [
+      "MAPKKK (Raf) — kinase upstream of MEK; BRAF mutations constitutively activate this tier",
+      "MAPK (ERK) — terminal mitogen-activated protein kinase phosphorylated by MEK",
+      "Ras — small GTPase switch recruiting Raf; not a kinase",
+      "Ras-MAPK pathway — full cascade; MAPKK is the MEK tier within it",
+      "PI3K — lipid kinase activating Akt; parallel RTK signaling",
+      "JAK — cytokine receptor–associated tyrosine kinase; not Ras-MAPK tier",
+      "Tyrosine kinase — RTKs phosphorylate Tyr; MEK is dual-specificity Ser/Thr + Tyr on ERK",
+    ],
+    pediatrics:
+      "Noonan syndrome and neurofibromatosis type 1 illustrate developmental consequences of dysregulated Ras-MAPK signaling upstream of MEK in children. Same MEK/ERK cascade logic applies across ages.",
+  },
+  {
     id: "endogenous-opioid",
     name: "Endogenous Opioid",
     etymology:

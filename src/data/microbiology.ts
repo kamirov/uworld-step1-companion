@@ -7526,6 +7526,92 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
       "BCG vaccine given in endemic countries — causes PPD positivity without latent TB. Nontuberculous mycobacterial cervical lymphadenitis is common in children 1–5 years. Neonatal TB and congenital infection are rare but severe.",
   },
   {
+    id: "nocardia",
+    name: "Nocardia",
+    etymology:
+      "Named for Edmond Nocard + -ia = bacterial genus suffix — aerobic actinomycete with branching filamentous morphology",
+    aliases: [
+      "nocardia",
+      "nocardia species",
+      "nocardia spp",
+      "nocardia asteroides",
+      "n. asteroides",
+      "n asteroides",
+      "nocardiosis",
+      "nocardioses",
+      "nocardial infection",
+      "partially acid-fast nocardia",
+      "weakly acid-fast nocardia",
+    ],
+    type: "acid-fast",
+    definition:
+      "Weakly acid-fast aerobic Gram-positive branching filamentous rod — soil saprophyte causing pulmonary, cutaneous, and CNS infections especially in immunocompromised hosts (chronic steroids, transplant, CGD); treated with sulfonamides (TMP-SMX), not penicillin.",
+    mnemonic:
+      "Nocardia = aerobic, weakly acid-fast, branching filaments — Sulfonamides (not penicillin like Actinomyces); think immunocompromised lung/CNS abscess",
+    morphology: [
+      "Gram-positive branching filamentous rods (beaded filaments)",
+      "Weakly/partially acid-fast on modified Kinyoun stain — KEY vs Actinomyces",
+      "Strict aerobe (vs facultative anaerobe Actinomyces)",
+      "Catalase positive",
+      "Slow-growing; may require prolonged culture",
+    ],
+    virulenceFactors: [
+      "Soil organism — inhaled or traumatic inoculation",
+      "Chronic granulomatous inflammation with abscess formation",
+      "Hematogenous spread to brain (cerebral abscess) in disseminated disease",
+      "Opportunistic in cell-mediated immunity defects — CGD, steroids, malignancy",
+      "No sulfur granules (vs Actinomyces)",
+    ],
+    transmission: [
+      "Inhalation of soil-contaminated dust — pulmonary nocardiosis",
+      "Traumatic cutaneous inoculation — mycetoma, lymphocutaneous (sporotrichoid) spread",
+      "Not person-to-person",
+    ],
+    diseases: [
+      "Pulmonary nocardiosis — cavitary pneumonia, empyema in immunocompromised",
+      "Cerebral abscess — disseminated spread from lung",
+      "Cutaneous nocardiosis — cellulitis, abscess, sporotrichoid lymphangitis",
+      "Disseminated nocardiosis — multiorgan in severely immunosuppressed",
+    ],
+    classicPresentation: [
+      "Immunocompromised patient (steroids, transplant, CGD) with subacute cavitary pneumonia",
+      "Brain abscess with fever and focal neurologic deficits after pulmonary disease",
+      "Cutaneous nodule with ascending lymphangitis along lymphatics (sporotrichoid pattern)",
+      "Fails to improve on penicillin — think Nocardia vs Actinomyces",
+    ],
+    diagnosis: [
+      "Gram stain — branching G+ filaments; weakly acid-fast on modified acid-fast stain",
+      "Culture on standard media — aerobic; may take days to weeks",
+      "Tissue biopsy — suppurative granulomas without sulfur granules",
+      "Imaging — cavitary lung lesions; ring-enhancing brain abscess",
+    ],
+    treatment: [
+      "Trimethoprim-sulfamethoxazole (TMP-SMX) — drug of choice",
+      "Alternative: imipenem, amikacin, minocycline, linezolid for resistant or CNS disease",
+      "Prolonged therapy (months) — often 6–12 months; CNS disease longer",
+      "Surgical drainage of abscesses when feasible",
+      "NOT penicillin — unlike Actinomyces",
+    ],
+    distinguishFrom: [
+      "Actinomyces — NOT acid-fast, anaerobic/facultative, sulfur granules, penicillin-responsive",
+      "Mycobacterium tuberculosis — strongly acid-fast, caseating granulomas; different treatment",
+      "Rhodococcus — partially acid-fast coccobacillus, not branching filaments",
+      "Sporothrix — fungal sporotrichoid lymphangitis; KOH/culture grows fungus",
+      "Streptomyces — soil actinomycete; rare human pathogen",
+    ],
+    boardsPearls: [
+      "Nocardia — weakly acid-fast branching G+ filaments; aerobic",
+      "TMP-SMX treatment — NOT penicillin (Actinomyces gets penicillin)",
+      "CGD patients susceptible — along with Serratia, Staph aureus, Burkholderia, Aspergillus",
+      "Pulmonary + brain abscess in immunocompromised — classic disseminated pattern",
+      "Sporotrichoid lymphangitis — also Sporothrix (fungus); Nocardia is bacterial differential",
+      "vs Actinomyces — acid-fast status, aerobe vs anaerobe, sulfonamides vs penicillin",
+      "Partially acid-fast — modified Kinyoun; not as strongly AFB+ as M. tuberculosis",
+    ],
+    pediatrics:
+      "Chronic granulomatous disease increases risk of Nocardia pulmonary and disseminated infection — part of CGD organism mnemonic. Cutaneous inoculation can cause sporotrichoid spread in immunocompetent children after soil trauma.",
+  },
+  {
     id: "actinomyces",
     name: "Actinomyce",
     etymology:

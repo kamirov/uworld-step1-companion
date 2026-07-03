@@ -9558,6 +9558,53 @@ export const PROTEINS: ProteinEntry[] = [
     ],
   },
   {
+    id: "ef-2",
+    name: "EF-2",
+    etymology:
+      "Elongation Factor 2 — eukaryotic translation elongation factor (eEF2) that translocates the ribosome along mRNA during protein synthesis",
+    aliases: [
+      "ef-2",
+      "ef2",
+      "ef 2",
+      "eef2",
+      "eukaryotic elongation factor 2",
+      "eukaryotic elongation factor-2",
+      "elongation factor 2",
+      "elongation factor-2",
+      "elongation factor ii",
+      "translation elongation factor 2",
+    ],
+    gene: "EEF2",
+    location:
+      "Cytoplasm — associates with ribosome during translocation step of elongation; GTP-dependent movement of peptidyl-tRNA from A site to P site and mRNA advancement by one codon",
+    function:
+      "GTPase elongation factor catalyzing ribosomal translocation during eukaryotic translation — after peptide bond formation, EF-2·GTP drives movement of tRNA–mRNA complex through the ribosome; GTP hydrolysis resets EF-2 for next elongation cycle.",
+    mutationCauses: [
+      "Diphtheria toxin — ADP-ribosylates EF-2 on diphthamide-modified histidine → blocks translocation → protein synthesis arrest",
+      "Pseudomonas aeruginosa exotoxin A — same EF-2 ADP-ribosylation target as diphtheria toxin",
+      "Diphthamide modification on EF-2 is unique eukaryotic target — explains selective toxicity of diphtheria toxin",
+      "Not a classic inherited disease gene on Step 1 — primarily taught as bacterial toxin target",
+    ],
+    boardsPearls: [
+      "EF-2 (eEF2) — eukaryotic elongation factor; moves ribosome along mRNA",
+      "Diphtheria toxin ADP-ribosylates EF-2 → stops protein synthesis → pseudomembrane",
+      "Pseudomonas exotoxin A — same EF-2 target as diphtheria toxin",
+      "vs EF-Tu — prokaryotic elongation factor delivering aminoacyl-tRNA; not toxin target on boards",
+      "vs eIF4 — initiation factor at 5′ cap; toxins target elongation (EF-2), not initiation",
+      "Diphthamide — unique histidine derivative on EF-2 required for ADP-ribosylation",
+      "DTaP diphtheria toxoid immunization prevents toxin-mediated EF-2 inactivation",
+    ],
+    distinguishFrom: [
+      "eIF4 — translation initiation at mRNA cap; not diphtheria toxin target",
+      "eIF2 — initiator tRNA delivery to 40S ribosome; regulated by integrated stress response",
+      "EF-Tu — prokaryotic elongation factor (bacterial); diphtheria toxin does not target bacterial translation",
+      "Ribosome — translational machinery; EF-2 is accessory factor, not ribosomal RNA/protein subunit",
+      "Diphtheria toxin — exotoxin that inactivates EF-2; not the factor itself",
+      "ADP-ribosylation — modification mechanism inactivating EF-2; not the elongation factor",
+      "Pseudomembrane — clinical consequence of EF-2 blockade in diphtheria pharynx",
+    ],
+  },
+  {
     id: "glucose-transporter",
     name: "Glucose Transporter (GLUT)",
     etymology:
