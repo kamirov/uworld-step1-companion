@@ -63949,6 +63949,75 @@ export const CONDITIONS: ConditionEntry[] = [
     pediatrics:
       "Solitary juvenile polyp is the most common GI polyp in children (painless hematochezia, rectosigmoid); juvenile polyposis syndrome requires multiple polyps or family history with germline mutation. Surveillance begins in childhood/adolescence for mutation carriers. Intussusception from large hamartomatous polyp is a classic complication in young children.",
   },
+  {
+    id: "hyper-igm-syndrome",
+    name: "Hyper-IgM syndrome",
+    etymology:
+      "Greek hyper = over/above + Ig = immunoglobulin + M = class M — elevated IgM with deficient class-switched immunoglobulins due to failed isotype switching",
+    aliases: [
+      "hyper-igm syndrome",
+      "hyper-igm",
+      "hyper igm syndrome",
+      "hyper igm",
+      "higm syndrome",
+      "immunoglobulin class switch deficiency",
+      "cd40 ligand deficiency",
+      "cd40l deficiency",
+    ],
+    definition:
+      "Primary immunodeficiency characterized by normal or elevated IgM with markedly decreased IgG, IgA, and IgE due to defective class switch recombination. Most commonly X-linked (CD40L/CD154 mutation on T helper cells), preventing the T cell–B cell interaction required for isotype switching in germinal centers.",
+    pathophysiology:
+      "Class switch recombination requires CD40L (on activated Tfh/CD4+ T cells) binding CD40 (on B cells) → activates AID (activation-induced cytidine deaminase) → somatic hypermutation + class switching from IgM to IgG/IgA/IgE. CD40L deficiency (X-linked, most common) or AID deficiency (autosomal recessive) blocks this process → B cells can only produce IgM → no IgG/IgA/IgE → humoral immunodeficiency + impaired germinal center reactions.",
+    classicPresentation: [
+      "Male infant/child (X-linked) with recurrent sinopulmonary infections (encapsulated organisms — S. pneumoniae, H. influenzae)",
+      "Opportunistic infections — Pneumocystis jirovecii pneumonia, Cryptosporidium diarrhea (CD40L also important for macrophage activation)",
+      "Lymphadenopathy with hyperplastic IgM-producing lymphoid tissue",
+      "Chronic diarrhea (Cryptosporidium — no T cell–macrophage CD40 signal to clear intracellular pathogens)",
+    ],
+    keyFindings: [
+      "↑ IgM (normal or elevated), ↓↓ IgG, ↓↓ IgA, ↓↓ IgE",
+      "Normal or elevated B-cell count (B cells are present but cannot class switch)",
+      "Normal T-cell count but impaired Tfh function (CD40L deficiency)",
+      "Absent germinal centers on lymph node biopsy",
+    ],
+    keyLabs: [
+      "Quantitative immunoglobulins: ↑ IgM, ↓ IgG, ↓ IgA, ↓ IgE",
+      "Flow cytometry: absent CD40L (CD154) on activated T cells (X-linked form)",
+      "Genetic testing: TNFSF5 (CD40LG) mutation (X-linked); AICDA (AID) mutation (autosomal recessive)",
+      "Normal B-cell count (CD19+/CD20+) — distinguishes from Bruton agammaglobulinemia (no B cells)",
+    ],
+    complications: [
+      "Autoimmune cytopenias (hemolytic anemia, thrombocytopenia, neutropenia)",
+      "Sclerosing cholangitis from Cryptosporidium (biliary tract infection)",
+      "Lymphoma risk (particularly in AID-deficient forms)",
+      "Chronic liver disease from cryptosporidial cholangitis",
+    ],
+    distinguishFrom: [
+      "Bruton agammaglobulinemia (XLA) — no mature B cells (BTK mutation); all Ig classes low including IgM",
+      "Common variable immunodeficiency (CVID) — low IgG ± IgA/IgM but later onset (adolescence/adulthood); B cells present",
+      "Selective IgA deficiency — only IgA low; IgG and IgM normal; most common primary immunodeficiency",
+      "Transient hypogammaglobulinemia of infancy — physiologic nadir of maternal IgG at 3–6 months; resolves",
+      "Waldenström macroglobulinemia — IgM monoclonal spike (neoplastic), not polyclonal; adults with hyperviscosity",
+    ],
+    treatment: [
+      "IVIG (intravenous immunoglobulin) replacement — provides IgG; lifelong therapy",
+      "TMP-SMX prophylaxis for Pneumocystis jirovecii",
+      "Avoid Cryptosporidium exposure (filtered/boiled water)",
+      "Hematopoietic stem cell transplant (HSCT) — curative for X-linked form; considered for severe disease",
+      "G-CSF for associated neutropenia",
+    ],
+    boardsPearls: [
+      "Hyper-IgM = ↑ IgM + ↓ IgG/IgA/IgE — failed class switching",
+      "X-linked (most common) = CD40L deficiency on T cells → cannot signal B cells to class switch",
+      "Autosomal recessive = AID deficiency → cannot perform somatic hypermutation or class switching (B-cell intrinsic)",
+      "CD40L also activates macrophages → loss explains susceptibility to Pneumocystis and Cryptosporidium (cell-mediated defect on top of humoral)",
+      "vs Bruton — Bruton has NO B cells (BTK blocks B-cell maturation); hyper-IgM HAS B cells but they can't switch",
+      "vs CVID — CVID presents later (teens/adults); hyper-IgM presents in infancy; both have low IgG",
+      "Normal B-cell count with ↑ IgM and ↓ IgG → think hyper-IgM; absent B cells with ↓ all Ig → think Bruton",
+    ],
+    pediatrics:
+      "X-linked hyper-IgM typically presents in first 1–2 years of life with recurrent bacterial infections and Pneumocystis pneumonia. Cryptosporidial sclerosing cholangitis is a major cause of morbidity. HSCT is curative when performed early. AID deficiency (AR) presents later with primarily humoral defects and less opportunistic infection risk.",
+  },
 ];
 
 const conditionById = new Map(CONDITIONS.map((c) => [c.id, c]));

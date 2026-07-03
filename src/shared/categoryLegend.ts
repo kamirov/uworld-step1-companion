@@ -18,6 +18,8 @@ import {
   Radio,
   Stethoscope,
   Syringe,
+  Tags,
+  TriangleAlert,
   type IconNode,
 } from "lucide";
 
@@ -40,7 +42,9 @@ export type PopoverCategory =
   | "pathogenesis"
   | "metabolism"
   | "microbiology"
-  | "musculoskeletal";
+  | "musculoskeletal"
+  | "microbial-classification"
+  | "toxin";
 
 export type CategoryLegendEntry = {
   id: PopoverCategory;
@@ -70,6 +74,8 @@ export const CATEGORY_ICONS: Record<PopoverCategory, IconNode> = {
   metabolism: Atom,
   microbiology: Microscope,
   musculoskeletal: Bone,
+  "microbial-classification": Tags,
+  toxin: TriangleAlert,
 };
 
 export const CATEGORY_LEGEND: CategoryLegendEntry[] = [
@@ -92,6 +98,8 @@ export const CATEGORY_LEGEND: CategoryLegendEntry[] = [
   { id: "metabolism", label: "Metabolism", chipClass: "usmle-metabolism-chip", color: "#047857", icon: Atom },
   { id: "microbiology", label: "Microbiology", chipClass: "usmle-microbiology-chip", color: "#0f766e", icon: Microscope },
   { id: "musculoskeletal", label: "Musculoskeletal", chipClass: "usmle-musculoskeletal-chip", color: "#475569", icon: Bone },
+  { id: "microbial-classification", label: "Microbial classification", chipClass: "usmle-microbial-classification-chip", color: "#9333ea", icon: Tags },
+  { id: "toxin", label: "Toxin", chipClass: "usmle-toxin-chip", color: "#dc2626", icon: TriangleAlert },
 ];
 
 const CATEGORY_LABELS = Object.fromEntries(

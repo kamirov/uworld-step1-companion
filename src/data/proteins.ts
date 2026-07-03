@@ -9754,6 +9754,43 @@ export const PROTEINS: ProteinEntry[] = [
       "Troponin — Ca²⁺ sensor on thin filament; downstream of RyR release",
     ],
   },
+  {
+    id: "lactase",
+    name: "Lactase",
+    etymology:
+      "Latin lac = milk + -ase = enzyme suffix — enzyme that cleaves the milk sugar lactose",
+    aliases: [
+      "lactase",
+      "lactase-phlorizin hydrolase",
+      "lph",
+      "beta-galactosidase",
+      "β-galactosidase",
+    ],
+    gene: "LCT",
+    location: "Brush border of small intestinal enterocytes (highest activity in jejunum)",
+    function:
+      "Disaccharidase that hydrolyzes lactose (milk sugar) into glucose + galactose at the intestinal brush border, enabling absorption of these monosaccharides. Expression is high in infancy and declines after weaning in most human populations (lactase non-persistence).",
+    mutationCauses: [
+      "Primary lactase deficiency (lactase non-persistence) — normal developmental downregulation of LCT after weaning; most common cause of lactose intolerance worldwide (prevalence >65% globally)",
+      "Secondary lactase deficiency — transient loss from villous damage: viral gastroenteritis (rotavirus), celiac disease, Crohn's disease, tropical sprue, giardiasis",
+      "Congenital lactase deficiency — rare autosomal recessive LCT mutations; severe osmotic diarrhea in neonates fed breast milk/formula",
+      "Lactase persistence — dominant MCM6 enhancer variant (C/T-13910) maintains lactase into adulthood; common in Northern European and some African/Middle Eastern pastoralist populations",
+    ],
+    boardsPearls: [
+      "Lactose intolerance symptoms: bloating, flatulence, osmotic diarrhea after dairy — undigested lactose draws water into lumen and is fermented by colonic bacteria → gas + acid",
+      "Stool osmotic gap >125 mOsm/kg with low stool pH (<6) suggests carbohydrate malabsorption (lactose)",
+      "Hydrogen breath test: oral lactose → colonic bacterial fermentation of unabsorbed lactose → ↑ breath H₂",
+      "Secondary lactase deficiency after rotavirus gastroenteritis is the classic boards scenario for transient lactose intolerance in children",
+      "Lactase is the rate-limiting step for lactose absorption — other brush border disaccharidases: sucrase-isomaltase, maltase-glucoamylase, trehalase",
+      "Lactase persistence is a positive selection example — arose independently in dairy-farming populations",
+    ],
+    distinguishFrom: [
+      "Sucrase-isomaltase deficiency — congenital; diarrhea with sucrose/starch intake, not lactose",
+      "Cow's milk protein allergy — immune-mediated (IgE or non-IgE); not enzyme deficiency; can cause bloody stools in infants",
+      "Celiac disease — gluten-triggered villous atrophy; may cause secondary lactase deficiency",
+      "Galactosemia — cannot metabolize galactose (galactose-1-phosphate uridylyltransferase deficiency); different from inability to cleave lactose",
+    ],
+  },
 ];
 
 const proteinById = new Map(PROTEINS.map((p) => [p.id, p]));

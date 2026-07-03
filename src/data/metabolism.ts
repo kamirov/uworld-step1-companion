@@ -5774,6 +5774,48 @@ export const METABOLISM: MetabolismEntry[] = [
     pediatrics:
       "Neonatal respiratory distress syndrome from insufficient surfactant phosphatidylcholine (especially DPPC) in premature lungs — treat with exogenous surfactant. Lamellar body phosphatidylcholine storage matures late gestation.",
   },
+  {
+    id: "fat-soluble-vitamins",
+    name: "Fat-soluble vitamins (ADEK)",
+    etymology:
+      "Latin vita = life + amine (originally thought to be amines) — A, D, E, K are lipid-soluble vitamins stored in fat and liver",
+    aliases: [
+      "adek",
+      "fat-soluble vitamin",
+      "fat soluble vitamin",
+      "fat-soluble vitamins",
+      "fat soluble vitamins",
+      "lipid-soluble vitamin",
+      "vitamin adek",
+    ],
+    definition:
+      "The four vitamins (A, D, E, K) that are absorbed with dietary fat through bile salt–dependent micelle formation in the small intestine and stored in adipose tissue and liver. Malabsorption of fat → deficiency of all four (ADEK deficiency).",
+    pathway: [
+      "Dietary fat + bile salts → mixed micelles incorporate fat-soluble vitamins → absorption in jejunum/ileum",
+      "Vitamin A (retinol) — vision (retinal in rhodopsin), epithelial differentiation, immune function; deficiency → night blindness, Bitot's spots, xerophthalmia, squamous metaplasia",
+      "Vitamin D (cholecalciferol) — Ca²⁺/PO₄ homeostasis; 25-OH-D (liver) → 1,25-(OH)₂D (kidney); deficiency → rickets (children), osteomalacia (adults)",
+      "Vitamin E (α-tocopherol) — antioxidant protecting cell membranes from lipid peroxidation; deficiency → hemolytic anemia, posterior column/spinocerebellar degeneration, peripheral neuropathy",
+      "Vitamin K (phylloquinone/menaquinone) — γ-carboxylation of clotting factors II, VII, IX, X, protein C, protein S; deficiency → bleeding, ↑ PT/INR",
+      "Absorption requires: (1) bile salts for micelle formation, (2) intact intestinal mucosa, (3) pancreatic lipase for fat digestion",
+    ],
+    boardsPearls: [
+      "'ADEK' = fat-soluble vitamins — any fat malabsorption state can cause combined deficiency",
+      "Classic ADEK deficiency causes: cystic fibrosis, celiac disease, cholestasis, short bowel syndrome, chronic pancreatitis, Crohn's disease (ileum), bile acid sequestrants (cholestyramine), orlistat",
+      "Vitamin A excess → pseudotumor cerebri (↑ ICP), teratogenic (isotretinoin), hepatotoxicity",
+      "Vitamin D excess → hypercalcemia, metastatic calcification (kidneys, vessels)",
+      "Vitamin E excess → ↑ bleeding risk (inhibits vitamin K–dependent carboxylation)",
+      "Vitamin K is the antidote for warfarin overdose; also given prophylactically to all newborns (IM at birth)",
+      "CF patients require pancreatic enzyme replacement + ADEK supplementation",
+      "Water-soluble vitamins (B complex, C) are NOT stored — deficiency develops faster but absorption is independent of fat",
+    ],
+    distinguishFrom: [
+      "Water-soluble vitamins (B₁, B₂, B₃, B₅, B₆, B₇, B₉, B₁₂, C) — absorbed without bile/micelles; not stored in fat; excreted renally",
+      "Steatorrhea — clinical sign of fat malabsorption; ADEK deficiency is a consequence",
+      "Cholestasis — impaired bile flow → ↓ bile salts in gut → ↓ micelle formation → ADEK malabsorption",
+    ],
+    pediatrics:
+      "Newborns receive vitamin K injection at birth to prevent hemorrhagic disease of the newborn (VKDB). CF children need lifelong ADEK supplementation with pancreatic enzymes. Celiac disease in children can present with ADEK deficiency signs (rickets, bleeding, night blindness). Vitamin A supplementation reduces measles mortality in deficient populations.",
+  },
 ];
 
 const metabolismById = new Map(METABOLISM.map((entry) => [entry.id, entry]));

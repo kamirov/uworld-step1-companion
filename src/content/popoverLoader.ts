@@ -106,6 +106,16 @@ async function loadRenderer(kind: string): Promise<PopoverRenderer> {
       renderer = mod.renderMusculoskeletalPopover;
       break;
     }
+    case "microbial-classification": {
+      const mod = await import("./popovers/microbialClassification");
+      renderer = mod.renderMicrobialClassificationPopover;
+      break;
+    }
+    case "toxin": {
+      const mod = await import("./popovers/toxin");
+      renderer = mod.renderToxinPopover;
+      break;
+    }
     default:
       return () => false;
   }
@@ -164,6 +174,12 @@ export function getChipPopoverTarget(chip: HTMLElement): ChipPopoverTarget | nul
   }
   if (chip.dataset.musculoskeletalId) {
     return { kind: "musculoskeletal", id: chip.dataset.musculoskeletalId };
+  }
+  if (chip.dataset.microbialClassificationId) {
+    return { kind: "microbial-classification", id: chip.dataset.microbialClassificationId };
+  }
+  if (chip.dataset.toxinId) {
+    return { kind: "toxin", id: chip.dataset.toxinId };
   }
   return null;
 }

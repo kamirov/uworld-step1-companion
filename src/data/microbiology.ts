@@ -7624,6 +7624,9 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
       "actinomycoses",
       "actinomycotic infection",
       "sulfur granule bacteria",
+      "cervicofacial mycetoma",
+      "mycetoma",
+      "actinomycetoma",
     ],
     type: "gram-positive-rod",
     definition:
@@ -7982,6 +7985,84 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
     ],
     pediatrics:
       "PCP in infants with severe combined immunodeficiency, malnutrition, or perinatal HIV before immune reconstitution; TMP-SMX prophylaxis in high-risk pediatric HIV when CD4 thresholds met.",
+  },
+  {
+    id: "trichomonas-vaginalis",
+    name: "Trichomonas vaginalis",
+    etymology:
+      "Greek trichos = hair + monas = single unit — single-celled organism with hair-like flagella + Latin vaginalis = of the vagina",
+    aliases: [
+      "trichomonas vaginalis",
+      "trichomonas",
+      "trichomoniasis",
+      "trich",
+      "t. vaginalis",
+    ],
+    type: "parasite",
+    definition:
+      "Flagellated pear-shaped protozoan that causes trichomoniasis, the most common non-viral sexually transmitted infection worldwide. Has NO cyst stage — exists only as a trophozoite, requiring direct mucosal contact for transmission.",
+    mnemonic:
+      "TRICHomonas = TRICKy green discharge with strawberry cervix; no cyst form → needs direct contact (STI only)",
+    morphology: [
+      "Pear-shaped trophozoite with 4 anterior flagella + 1 recurrent flagellum forming undulating membrane",
+      "Anterior axostyle (rigid rod) extends through body and protrudes posteriorly",
+      "No cyst stage — trophozoite only (fragile, cannot survive in environment)",
+      "Larger than WBCs on wet mount (~10–20 µm)",
+    ],
+    virulenceFactors: [
+      "Adhesins (AP65, AP51) for attachment to vaginal epithelium",
+      "Contact-dependent cytolysis of epithelial cells",
+      "Cysteine proteases degrade IgA, complement, and extracellular matrix",
+      "Phagocytosis of vaginal bacteria and host cells",
+      "No intracellular stage — extracellular parasite",
+    ],
+    transmission: [
+      "Sexual contact (exclusively STI — no environmental survival due to lack of cyst form)",
+      "Rarely via fomites (wet towels) — trophozoite is fragile but can survive briefly in moist environments",
+    ],
+    diseases: [
+      "Vaginitis — malodorous yellow-green frothy discharge, vulvar pruritus, dysuria",
+      "Cervicitis — strawberry cervix (colpitis macularis): punctate hemorrhagic spots on cervix",
+      "Male urethritis — usually asymptomatic carrier; can cause mild urethritis or prostatitis",
+    ],
+    classicPresentation: [
+      "Woman with foul-smelling yellow-green frothy vaginal discharge",
+      "Vaginal pH >4.5 (alkaline, similar to bacterial vaginosis)",
+      "Strawberry cervix on colposcopy (punctate hemorrhages)",
+      "Male partner often asymptomatic",
+    ],
+    diagnosis: [
+      "Wet mount (saline prep) — motile, flagellated, pear-shaped trophozoites with jerky motility",
+      "NAAT (nucleic acid amplification test) — most sensitive; now preferred over wet mount",
+      "Rapid antigen test (OSOM Trichomonas rapid test)",
+      "Culture (Diamond medium) — gold standard historically but slow",
+      "Vaginal pH >4.5; many WBCs on microscopy",
+    ],
+    treatment: [
+      "Metronidazole (oral, single dose or 7-day course) — first-line",
+      "Tinidazole — alternative nitroimidazole; single dose",
+      "MUST treat sexual partners simultaneously (test-of-cure at 3 months)",
+      "Avoid alcohol with metronidazole (disulfiram-like reaction)",
+      "Safe in pregnancy (metronidazole at any trimester for symptomatic infection)",
+    ],
+    distinguishFrom: [
+      "Bacterial vaginosis — thin grayish discharge, fishy amine odor (positive whiff test), clue cells; NOT an STI in classic sense; NOT inflammatory (few WBCs)",
+      "Vulvovaginal candidiasis — thick white cottage-cheese discharge, pruritus; pH normal (<4.5); KOH shows pseudohyphae",
+      "Gonorrhea/Chlamydia cervicitis — purulent discharge; NAAT positive; no motile organisms on wet mount",
+      "Giardia lamblia — also flagellated protozoan but GI pathogen, not vaginal",
+    ],
+    boardsPearls: [
+      "Trichomoniasis = most common non-viral STI worldwide",
+      "No cyst form → cannot survive in environment → sexual transmission only (vs Giardia which has cyst → fecal-oral)",
+      "Wet mount: motile pear-shaped organisms with jerky movements; many WBCs (inflammatory)",
+      "Strawberry cervix = colpitis macularis — pathognomonic but seen in only ~2% on routine exam (more with colposcopy)",
+      "pH >4.5 in both Trichomonas AND bacterial vaginosis (vs Candida pH normal)",
+      "Whiff test (KOH): positive in BV, sometimes weakly positive in Trichomonas",
+      "Can cause false-positive leukocyte esterase on urinalysis",
+      "Associated with ↑ risk of HIV acquisition (mucosal inflammation)",
+    ],
+    pediatrics:
+      "Trichomoniasis in a prepubertal child should raise concern for sexual abuse. Neonatal trichomoniasis (vaginal discharge, respiratory infection) can occur via vertical transmission during delivery but is uncommon.",
   },
 ];
 

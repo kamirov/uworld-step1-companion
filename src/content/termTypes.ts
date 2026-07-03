@@ -17,7 +17,9 @@ export type TermKind =
   | "pathogenesis"
   | "metabolism"
   | "microbiology"
-  | "musculoskeletal";
+  | "musculoskeletal"
+  | "microbial-classification"
+  | "toxin";
 
 export interface TermMatch {
   alias: string;

@@ -47,7 +47,9 @@ const PATHOGENESIS_CHIP_CLASS = "usmle-pathogenesis-chip";
 const METABOLISM_CHIP_CLASS = "usmle-metabolism-chip";
 const MICROBIOLOGY_CHIP_CLASS = "usmle-microbiology-chip";
 const MUSCULOSKELETAL_CHIP_CLASS = "usmle-musculoskeletal-chip";
-const CHIP_SELECTOR = `.${ORGAN_CHIP_CLASS}, .${HEART_SOUND_CHIP_CLASS}, .${HEART_MURMUR_CHIP_CLASS}, .${HEMODYNAMIC_CHIP_CLASS}, .${SYMPTOM_CHIP_CLASS}, .${MEDICATION_CHIP_CLASS}, .${LAB_CHIP_CLASS}, .${NEPHRON_CHIP_CLASS}, .${CONDITION_CHIP_CLASS}, .${PROTEIN_CHIP_CLASS}, .${SIGNALING_CHIP_CLASS}, .${ECG_CHIP_CLASS}, .${PROCEDURE_CHIP_CLASS}, .${CLINICAL_STRATEGY_CHIP_CLASS}, .${CELL_CHIP_CLASS}, .${PATHOGENESIS_CHIP_CLASS}, .${METABOLISM_CHIP_CLASS}, .${MICROBIOLOGY_CHIP_CLASS}, .${MUSCULOSKELETAL_CHIP_CLASS}`;
+const MICROBIAL_CLASSIFICATION_CHIP_CLASS = "usmle-microbial-classification-chip";
+const TOXIN_CHIP_CLASS = "usmle-toxin-chip";
+const CHIP_SELECTOR = `.${ORGAN_CHIP_CLASS}, .${HEART_SOUND_CHIP_CLASS}, .${HEART_MURMUR_CHIP_CLASS}, .${HEMODYNAMIC_CHIP_CLASS}, .${SYMPTOM_CHIP_CLASS}, .${MEDICATION_CHIP_CLASS}, .${LAB_CHIP_CLASS}, .${NEPHRON_CHIP_CLASS}, .${CONDITION_CHIP_CLASS}, .${PROTEIN_CHIP_CLASS}, .${SIGNALING_CHIP_CLASS}, .${ECG_CHIP_CLASS}, .${PROCEDURE_CHIP_CLASS}, .${CLINICAL_STRATEGY_CHIP_CLASS}, .${CELL_CHIP_CLASS}, .${PATHOGENESIS_CHIP_CLASS}, .${METABOLISM_CHIP_CLASS}, .${MICROBIOLOGY_CHIP_CLASS}, .${MUSCULOSKELETAL_CHIP_CLASS}, .${MICROBIAL_CLASSIFICATION_CHIP_CLASS}, .${TOXIN_CHIP_CLASS}`;
 const OUR_CHIP_CLASSES = [
   ORGAN_CHIP_CLASS,
   HEART_SOUND_CHIP_CLASS,
@@ -68,6 +70,8 @@ const OUR_CHIP_CLASSES = [
   METABOLISM_CHIP_CLASS,
   MICROBIOLOGY_CHIP_CLASS,
   MUSCULOSKELETAL_CHIP_CLASS,
+  MICROBIAL_CLASSIFICATION_CHIP_CLASS,
+  TOXIN_CHIP_CLASS,
 ] as const;
 const POPOVER_CLASS = "usmle-organ-popover";
 const POPOVER_TITLE_SELECTOR = ".usmle-organ-popover__title";
@@ -269,6 +273,10 @@ function chipSelectorForTerm(term: TermMatch): string {
       return `[data-microbiology-id="${CSS.escape(term.id)}"]`;
     case "musculoskeletal":
       return `[data-musculoskeletal-id="${CSS.escape(term.id)}"]`;
+    case "microbial-classification":
+      return `[data-microbial-classification-id="${CSS.escape(term.id)}"]`;
+    case "toxin":
+      return `[data-toxin-id="${CSS.escape(term.id)}"]`;
     default:
       return `[data-organ-id="${CSS.escape(term.id)}"]`;
   }
@@ -535,6 +543,12 @@ function createChip(
   } else if (term.kind === "musculoskeletal") {
     button.className = MUSCULOSKELETAL_CHIP_CLASS;
     button.dataset.musculoskeletalId = term.id;
+  } else if (term.kind === "microbial-classification") {
+    button.className = MICROBIAL_CLASSIFICATION_CHIP_CLASS;
+    button.dataset.microbialClassificationId = term.id;
+  } else if (term.kind === "toxin") {
+    button.className = TOXIN_CHIP_CLASS;
+    button.dataset.toxinId = term.id;
   } else {
     button.className = ORGAN_CHIP_CLASS;
     button.dataset.organId = term.id;

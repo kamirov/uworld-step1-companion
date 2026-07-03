@@ -14205,6 +14205,148 @@ export const MEDICATIONS: MedicationEntry[] = [
     pediatrics:
       "Not recommended for pediatric depression; drug interactions and serotonin syndrome risk apply if used. Adolescents on OCPs or transplant immunosuppressants are at particular risk from CYP3A4 induction lowering drug levels.",
   },
+  {
+    id: "methacholine",
+    name: "Methacholine",
+    etymology:
+      "Methyl + acetylcholine — synthetic methylated analog of acetylcholine",
+    aliases: [
+      "methacholine",
+      "methacholine chloride",
+      "provocholine",
+      "methacholine challenge",
+      "methacholine challenge test",
+    ],
+    drugClass: "Direct-acting muscarinic agonist (cholinomimetic)",
+    mechanism:
+      "Synthetic choline ester that directly activates muscarinic receptors (M3 on bronchial smooth muscle → bronchoconstriction via Gq → IP3/DAG → ↑ intracellular Ca²⁺). More resistant to acetylcholinesterase hydrolysis than ACh. Used diagnostically, not therapeutically — inhaled methacholine provokes bronchoconstriction in hyperreactive airways (asthma) at low doses that would not affect normal airways.",
+    indications: [
+      "Methacholine challenge test (bronchoprovocation) — diagnose asthma when spirometry is normal and diagnosis is uncertain",
+      "Positive test: ≥20% fall in FEV₁ (PC₂₀ <4 mg/mL) after inhaled methacholine → confirms bronchial hyperreactivity",
+      "High sensitivity (~95%) for asthma — a negative test effectively rules out asthma",
+    ],
+    adverseEffects: [
+      "Bronchoconstriction (intended effect in testing; can be severe → must have bronchodilator available)",
+      "Cholinergic effects: wheezing, cough, chest tightness, dyspnea",
+      "Contraindicated: FEV₁ <60–65% predicted, recent MI/stroke, uncontrolled hypertension, aortic aneurysm",
+    ],
+    boardsPearls: [
+      "Methacholine challenge = gold standard provocative test for diagnosing asthma when PFTs are normal",
+      "High sensitivity, moderate specificity — negative test rules OUT asthma; positive test supports but does not confirm (also positive in COPD, CF, allergic rhinitis)",
+      "PC₂₀ = provocative concentration causing 20% FEV₁ drop; <4 mg/mL = positive (hyperreactive)",
+      "Always have short-acting β₂-agonist (albuterol) ready to reverse bronchoconstriction",
+      "Methacholine acts on muscarinic M3 receptors → bronchoconstriction; normal airways tolerate higher doses",
+      "vs exercise challenge — alternative provocative test; less sensitive but more specific for exercise-induced bronchoconstriction",
+    ],
+  },
+  {
+    id: "carbachol",
+    name: "Carbachol",
+    etymology:
+      "Carbamoyl + choline — carbamate ester of choline; resistant to cholinesterase hydrolysis",
+    aliases: [
+      "carbachol",
+      "carbamylcholine",
+      "miostat",
+      "isopto carbachol",
+    ],
+    drugClass: "Direct-acting cholinergic agonist (muscarinic + nicotinic)",
+    mechanism:
+      "Synthetic choline ester (carbamic acid ester) that directly activates both muscarinic AND nicotinic acetylcholine receptors. Highly resistant to acetylcholinesterase and butyrylcholinesterase (carbamic acid ester bond not efficiently hydrolyzed). In the eye: activates M3 on pupillary sphincter → miosis + ciliary muscle contraction → ↓ intraocular pressure by opening trabecular meshwork outflow.",
+    indications: [
+      "Glaucoma — topical ophthalmic to reduce intraocular pressure (miosis opens trabecular meshwork drainage)",
+      "Intraoperative miosis — injected into anterior chamber during cataract surgery to constrict pupil",
+      "Rarely: urinary retention (largely replaced by bethanechol for this use)",
+    ],
+    adverseEffects: [
+      "Miosis (small pupil), accommodative spasm (difficulty focusing on distant objects)",
+      "Brow ache, eye irritation, decreased night vision",
+      "Systemic cholinergic effects if absorbed: salivation, lacrimation, urination, defecation, GI upset, emesis (SLUDGE)",
+      "Bradycardia, bronchoconstriction (rare with topical ophthalmic use)",
+    ],
+    boardsPearls: [
+      "Carbachol = muscarinic + nicotinic agonist; bethanechol = muscarinic only — both resist AChE",
+      "Carbachol primarily used in ophthalmology; bethanechol primarily for urinary retention/ileus",
+      "Direct agonists: bethanechol, carbachol, pilocarpine, methacholine — all are cholinomimetics",
+      "Carbachol and bethanechol are choline esters resistant to AChE → longer duration than ACh",
+      "Mnemonic for direct muscarinic agonists: 'Beth Can't Mop the Pile' — Bethanechol, Carbachol, Methacholine, Pilocarpine",
+      "vs pilocarpine — also used for glaucoma (miosis); pilocarpine is a naturally occurring alkaloid, carbachol is synthetic",
+    ],
+  },
+  {
+    id: "celecoxib",
+    name: "Celecoxib",
+    etymology:
+      "Cel- = selective + -ecox- = COX (cyclooxygenase) + -ib = inhibitor suffix — selective COX-2 inhibitor",
+    aliases: [
+      "celecoxib",
+      "celebrex",
+      "cox-2 inhibitor",
+      "cox2 inhibitor",
+      "selective cox-2 inhibitor",
+      "coxib",
+    ],
+    drugClass: "Selective COX-2 inhibitor (NSAID subclass)",
+    mechanism:
+      "Selectively inhibits cyclooxygenase-2 (COX-2), the inducible isoform upregulated at sites of inflammation → ↓ prostaglandin synthesis (PGE₂, PGI₂) at inflammatory sites. Spares COX-1 (constitutive isoform) → preserves gastric mucosal PGE₂ and platelet TXA₂ production. Does NOT inhibit platelet aggregation (no antiplatelet effect).",
+    indications: [
+      "Osteoarthritis and rheumatoid arthritis — anti-inflammatory with lower GI ulcer risk",
+      "Acute pain, primary dysmenorrhea",
+      "Familial adenomatous polyposis (FAP) adjunct — COX-2 drives adenoma growth via PGE₂",
+      "Patients with high GI bleeding risk who need chronic NSAID therapy",
+    ],
+    adverseEffects: [
+      "↑ Cardiovascular risk — MI, stroke, thrombotic events (COX-2 inhibition ↓ vascular PGI₂ without ↓ platelet TXA₂ → prothrombotic imbalance)",
+      "Sulfonamide allergy cross-reactivity (celecoxib contains a sulfonamide moiety)",
+      "Renal effects — ↓ renal PGE₂/PGI₂ → sodium retention, edema, ↓ GFR (same as non-selective NSAIDs)",
+      "Lower but not zero GI risk — still can cause ulcers, especially with concurrent aspirin",
+      "Hypertension exacerbation",
+    ],
+    boardsPearls: [
+      "COX-1 = constitutive (stomach, platelets, kidneys); COX-2 = inducible (inflammation) — celecoxib spares COX-1",
+      "Rofecoxib (Vioxx) withdrawn due to MI/stroke risk — celecoxib remains with cardiovascular black box warning",
+      "Prothrombotic mechanism: COX-2 inhibition ↓ endothelial PGI₂ (vasodilator/antiplatelet) while COX-1-derived TXA₂ (platelet aggregation) is preserved → tips balance toward thrombosis",
+      "GI-sparing advantage lost when combined with aspirin (aspirin inhibits COX-1 → GI protection lost)",
+      "Celecoxib contains sulfonamide group — use with caution in sulfa allergy (though cross-reactivity is debated and rare)",
+      "FAP adjunct: COX-2 → PGE₂ → adenoma proliferation; celecoxib ↓ polyp number (not first-line, adjunctive)",
+    ],
+  },
+  {
+    id: "tinidazole",
+    name: "Tinidazole",
+    etymology:
+      "Chemical name derivative — 1-(2-ethylsulfonylethyl)-2-methyl-5-nitroimidazole; -azole = imidazole ring",
+    aliases: [
+      "tinidazole",
+      "tindamax",
+      "fasigyn",
+    ],
+    drugClass: "Nitroimidazole antiprotozoal/antibacterial",
+    mechanism:
+      "Prodrug activated by reduction of its nitro group inside anaerobic/microaerophilic organisms → generates cytotoxic free radical intermediates that damage DNA → strand breakage → cell death. Same mechanism as metronidazole but longer half-life → allows single-dose or shorter-course treatment for many indications.",
+    indications: [
+      "Trichomoniasis — single 2g oral dose (alternative to metronidazole)",
+      "Giardiasis — single 2g dose; often better tolerated than multi-day metronidazole",
+      "Amebiasis — intestinal and amebic liver abscess (Entamoeba histolytica)",
+      "Bacterial vaginosis (off-label alternative)",
+      "Anaerobic bacterial infections (less commonly used than metronidazole for this)",
+    ],
+    adverseEffects: [
+      "Metallic taste — very common",
+      "Disulfiram-like reaction with alcohol (inhibits aldehyde dehydrogenase → acetaldehyde accumulation → flushing, nausea, vomiting, tachycardia)",
+      "GI upset — nausea, anorexia, dyspepsia (generally better tolerated than metronidazole)",
+      "Headache, dizziness",
+      "Peripheral neuropathy with prolonged use (rare at standard courses)",
+    ],
+    boardsPearls: [
+      "Tinidazole = same nitroimidazole class as metronidazole but longer t½ → single-dose regimens",
+      "Avoid alcohol during and for 72 hours after tinidazole (disulfiram-like reaction) — vs 48h for metronidazole",
+      "Better GI tolerability than metronidazole — preferred by some for Giardia/Trichomonas single-dose therapy",
+      "Both tinidazole and metronidazole require anaerobic activation → selectively toxic to anaerobes and protozoa",
+      "All nitroimidazoles: contraindicated in first trimester of pregnancy (teratogenic in animal studies, debated in humans)",
+      "Treat sexual partners for Trichomonas regardless of symptoms",
+    ],
+  },
 ];
 
 const medicationById = new Map(MEDICATIONS.map((m) => [m.id, m]));

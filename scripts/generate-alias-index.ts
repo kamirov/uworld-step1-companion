@@ -13,6 +13,8 @@ import { buildLabValueAliasIndex } from "../src/data/labValues.ts";
 import { buildMedicationAliasIndex } from "../src/data/medications.ts";
 import { buildMetabolismAliasIndex } from "../src/data/metabolism.ts";
 import { buildMicrobiologyAliasIndex } from "../src/data/microbiology.ts";
+import { buildMicrobialClassificationAliasIndex } from "../src/data/microbialClassification.ts";
+import { buildToxinAliasIndex } from "../src/data/toxins.ts";
 import { buildMusculoskeletalAliasIndex } from "../src/data/musculoskeletal.ts";
 import { buildNephronAliasIndex } from "../src/data/nephron.ts";
 import { buildAliasIndex } from "../src/data/organs.ts";
@@ -163,6 +165,21 @@ function buildTermIndex(): TermMatch[] {
       id: musculoskeletalId,
     }),
   );
+  const microbialClassificationMatches: TermMatch[] = buildMicrobialClassificationAliasIndex().map(
+    ({ alias, microbialClassificationId }) => ({
+      alias,
+      kind: "microbial-classification",
+      id: microbialClassificationId,
+    }),
+  );
+
+  const toxinMatches: TermMatch[] = buildToxinAliasIndex().map(
+    ({ alias, toxinId }) => ({
+      alias,
+      kind: "toxin",
+      id: toxinId,
+    }),
+  );
 
   const allMatches: TermMatch[] = [
     ...organMatches,
@@ -184,6 +201,8 @@ function buildTermIndex(): TermMatch[] {
     ...metabolismMatches,
     ...microbiologyMatches,
     ...musculoskeletalMatches,
+    ...microbialClassificationMatches,
+    ...toxinMatches,
   ];
 
   return allMatches.sort(

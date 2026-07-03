@@ -2,7 +2,7 @@ import { schedulePopoverRootScan } from "./organScanner";
 import { getChipPopoverTarget, renderChipPopover } from "./popoverLoader";
 
 const CHIP_SELECTOR =
-  ".usmle-organ-chip, .usmle-heart-sound-chip, .usmle-heart-murmur-chip, .usmle-hemodynamic-chip, .usmle-symptom-chip, .usmle-medication-chip, .usmle-lab-chip, .usmle-nephron-chip, .usmle-condition-chip, .usmle-protein-chip, .usmle-signaling-chip, .usmle-ecg-chip, .usmle-procedure-chip, .usmle-clinical-strategy-chip, .usmle-cell-chip, .usmle-pathogenesis-chip, .usmle-metabolism-chip, .usmle-microbiology-chip, .usmle-musculoskeletal-chip";
+  ".usmle-organ-chip, .usmle-heart-sound-chip, .usmle-heart-murmur-chip, .usmle-hemodynamic-chip, .usmle-symptom-chip, .usmle-medication-chip, .usmle-lab-chip, .usmle-nephron-chip, .usmle-condition-chip, .usmle-protein-chip, .usmle-signaling-chip, .usmle-ecg-chip, .usmle-procedure-chip, .usmle-clinical-strategy-chip, .usmle-cell-chip, .usmle-pathogenesis-chip, .usmle-metabolism-chip, .usmle-microbiology-chip, .usmle-musculoskeletal-chip, .usmle-microbial-classification-chip, .usmle-toxin-chip";
 const POPOVER_CLASS = "usmle-organ-popover";
 const STACK_OFFSET_PX = 14;
 

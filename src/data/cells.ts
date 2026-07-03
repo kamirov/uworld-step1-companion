@@ -12900,6 +12900,85 @@ export const CELLS: CellEntry[] = [
     pediatrics:
       "Trophoblast is a developmental/placental structure — relevant to pediatrics mainly via gestational disease affecting the fetus (molar pregnancy complications) or neonatal outcomes of placental insufficiency. Elevated β-hCG in a prepubertal male suggests testicular germ cell tumor, not physiologic trophoblast.",
   },
+  {
+    id: "m-cell",
+    name: "M cell",
+    etymology:
+      "M = microfold — named for the microfolds (not microvilli) on the apical surface",
+    aliases: [
+      "m cell",
+      "microfold cell",
+    ],
+    definition:
+      "Specialized epithelial cell found in the follicle-associated epithelium (FAE) overlying Peyer's patches and other mucosa-associated lymphoid tissue (MALT). M cells sample luminal antigens via transcytosis and deliver them to underlying dendritic cells, macrophages, and lymphocytes to initiate mucosal immune responses.",
+    characteristics: [
+      "Lack the dense brush border microvilli of absorptive enterocytes — instead have short, irregular microfolds",
+      "Thin glycocalyx allows close contact with luminal antigens and microorganisms",
+      "Deep basolateral invagination (intraepithelial pocket) harboring lymphocytes and antigen-presenting cells",
+      "Transcytose intact antigens, particles, and microorganisms from lumen → subepithelial immune cells",
+      "No lysosomes in transcytotic pathway — antigens reach immune cells relatively intact",
+    ],
+    clinicalRelevance: [
+      "Exploited as portal of entry by Salmonella typhi, Shigella, Yersinia, poliovirus, reovirus, and prions",
+      "Shigella uses IpaB/IpaC to invade M cells → escapes into submucosa → spreads laterally through enterocytes",
+      "Oral vaccine delivery strategies target M cells to induce mucosal IgA responses",
+      "Critical for IgA class switching in Peyer's patches — M cell antigen sampling drives the mucosal immune response",
+    ],
+    boardsPearls: [
+      "M cells ≠ absorptive cells — they sample antigens, not nutrients",
+      "Peyer's patches (ileum) are the largest organized MALT; M cells are their gatekeepers",
+      "Pathogens that invade via M cells often cause bloody diarrhea (Shigella, Salmonella) — invasion triggers inflammation",
+      "IgA produced in Peyer's patches is secreted as sIgA into the lumen — M cell sampling is the first step",
+      "Type 1 poliovirus uses M cells → enters GALT → viremia → anterior horn motor neurons",
+    ],
+    distinguishFrom: [
+      "Enterocyte — absorptive cell with dense brush border microvilli; digests and absorbs nutrients",
+      "Goblet cell — mucus-secreting cell interspersed among enterocytes",
+      "Paneth cell — antimicrobial peptide-secreting cell at crypt base (defensins, lysozyme)",
+      "Dendritic cell — antigen-presenting cell that receives antigens FROM M cells in the subepithelial pocket",
+    ],
+    pediatrics:
+      "Peyer's patches are most prominent in childhood/adolescence. M cell-mediated uptake is relevant to oral polio vaccine (OPV) immunity — live attenuated virus enters via M cells to induce mucosal IgA.",
+  },
+  {
+    id: "60s-ribosome",
+    name: "60S ribosomal subunit",
+    etymology:
+      "60S = sedimentation coefficient in Svedberg units, named for Theodor Svedberg (Nobel 1926, ultracentrifugation)",
+    aliases: [
+      "60s ribosome",
+      "60s ribosomal subunit",
+      "60s subunit",
+      "large ribosomal subunit",
+    ],
+    definition:
+      "Large subunit of the eukaryotic 80S ribosome (60S + 40S = 80S). Contains 28S, 5.8S, and 5S rRNA plus ~49 proteins. Catalyzes peptide bond formation via peptidyl transferase activity (a ribozyme function of 28S rRNA).",
+    characteristics: [
+      "Peptidyl transferase center — catalyzes peptide bond formation (ribozyme: rRNA, not protein, is the catalyst)",
+      "Contains the A (aminoacyl), P (peptidyl), and E (exit) sites for tRNA binding",
+      "28S rRNA is the target of Shiga toxin and ricin (N-glycosidase cleavage → halts translation)",
+      "Assembles with 40S subunit + mRNA + initiator tRNA to form the 80S ribosome during translation initiation",
+    ],
+    clinicalRelevance: [
+      "Shiga toxin (Shigella, EHEC) — cleaves 28S rRNA in 60S subunit → stops protein synthesis → cell death → HUS",
+      "Ricin (castor bean) — same mechanism as Shiga toxin, cleaves 28S rRNA",
+      "Diphtheria toxin — ADP-ribosylates EF-2 (elongation factor on 60S) → halts translocation",
+      "Exotoxin A (Pseudomonas) — same EF-2 ADP-ribosylation mechanism as diphtheria toxin",
+      "Prokaryotic equivalent is 50S subunit — target of chloramphenicol, macrolides (erythromycin), clindamycin, linezolid",
+    ],
+    boardsPearls: [
+      "Eukaryotic: 80S = 60S + 40S; Prokaryotic: 70S = 50S + 30S (S values are not additive due to shape/mass differences)",
+      "Antibiotics targeting 50S (prokaryotic): 'Buy AT 30, CELL at 50' → Chloramphenicol, Erythromycin (macrolides), Linezolid, cLindamycin at 50S",
+      "Shiga toxin and ricin are both ribosome-inactivating proteins (RIPs) — depurinate a specific adenine in 28S rRNA",
+      "Diphtheria toxin does NOT cleave rRNA — it ADP-ribosylates EF-2, a different 60S-associated target",
+      "Peptidyl transferase is a ribozyme — supports the RNA world hypothesis",
+    ],
+    distinguishFrom: [
+      "40S subunit — small eukaryotic subunit; binds mRNA, contains 18S rRNA; target of no classic Step 1 toxins",
+      "50S subunit — large prokaryotic subunit; target of chloramphenicol, macrolides, clindamycin, linezolid",
+      "30S subunit — small prokaryotic subunit; target of aminoglycosides, tetracyclines",
+    ],
+  },
 ];
 
 const cellById = new Map(CELLS.map((entry) => [entry.id, entry]));

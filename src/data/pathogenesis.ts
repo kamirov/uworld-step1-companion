@@ -12236,6 +12236,7 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Latin bilis = bile + Old English sludg = muddy sediment — echogenic particulate material in gallbladder bile without formed calculi",
     aliases: [
       "biliary sludge",
+      "biliary sludging",
       "bile sludge",
       "gallbladder sludge",
       "microlithiasis",

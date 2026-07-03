@@ -558,6 +558,58 @@
   color: #475569;
 }
 
+.usmle-microbial-classification-chip {
+  display: inline;
+  margin: 0;
+  padding: 0 2px;
+  border: none;
+  border-radius: 3px;
+  background: rgba(147, 51, 234, 0.06);
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  text-decoration: underline dotted rgba(147, 51, 234, 0.35);
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.usmle-microbial-classification-chip:hover,
+.usmle-microbial-classification-chip:focus-visible {
+  background: rgba(147, 51, 234, 0.12);
+  outline: 1px solid rgba(147, 51, 234, 0.3);
+  outline-offset: 1px;
+}
+
+.usmle-organ-popover__title--microbial-classification {
+  color: #9333ea;
+}
+
+.usmle-toxin-chip {
+  display: inline;
+  margin: 0;
+  padding: 0 2px;
+  border: none;
+  border-radius: 3px;
+  background: rgba(220, 38, 38, 0.06);
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  text-decoration: underline dotted rgba(220, 38, 38, 0.35);
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.usmle-toxin-chip:hover,
+.usmle-toxin-chip:focus-visible {
+  background: rgba(220, 38, 38, 0.12);
+  outline: 1px solid rgba(220, 38, 38, 0.3);
+  outline-offset: 1px;
+}
+
+.usmle-organ-popover__title--toxin {
+  color: #dc2626;
+}
+
 .usmle-organ-popover__meaning {
   margin-bottom: 8px;
 }
