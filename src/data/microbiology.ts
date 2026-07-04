@@ -1406,7 +1406,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "hiv",
-    name: "Human Immunodeficiency Viru",
+    name: "Human Immunodeficiency Virus",
     etymology: "human host + immunis = protected + de- = lack + facere = make + Latin virus = poison/viral agent",
     aliases: [
       "human immunodeficiency virus",
@@ -2265,7 +2265,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "epstein-barr-virus",
-    name: "Epstein-Barr Viru",
+    name: "Epstein-Barr Virus",
     etymology: "eponyms: Epstein + Barr + Latin virus = poison/viral agent",
     aliases: [
       "epstein-barr virus",
@@ -2478,7 +2478,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "dengue-virus",
-    name: "Dengue Viru",
+    name: "Dengue Virus",
     etymology: "Swahili ka-dinga pepo = cramp-like seizure + Latin virus = poison/viral agent",
     aliases: [
       "dengue virus",
@@ -2554,7 +2554,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "chikungunya-virus",
-    name: "Chikungunya Viru",
+    name: "Chikungunya Virus",
     etymology: "Kimakonde chikungunya = to become contorted + Latin virus = poison/viral agent",
     aliases: [
       "chikungunya virus",
@@ -3148,7 +3148,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "herpes-simplex-virus",
-    name: "Herpes Simplex Viru",
+    name: "Herpes Simplex Virus",
     etymology: "Greek herpein = creep + Latin simplex = simple + Latin virus = poison/viral agent",
     aliases: [
       "herpes simplex virus",
@@ -3309,7 +3309,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "varicella-zoster-virus",
-    name: "Varicella-Zoster Viru",
+    name: "Varicella-Zoster Virus",
     etymology: "Latin varius = spotted/varied + Greek zoster = belt + Latin virus = poison/viral agent",
     aliases: [
       "varicella-zoster virus",
@@ -3383,7 +3383,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "measles-virus",
-    name: "Measles Viru",
+    name: "Measles Virus",
     etymology: "Middle English masel = spot + Latin virus = poison/viral agent",
     aliases: [
       "measles virus",
@@ -3467,7 +3467,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "mumps-virus",
-    name: "Mumps Viru",
+    name: "Mumps Virus",
     etymology: "mump = grimace/swollen cheek + Latin virus = poison/viral agent",
     aliases: [
       "mumps virus",
@@ -3545,7 +3545,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "rubella-virus",
-    name: "Rubella Viru",
+    name: "Rubella Virus",
     etymology: "Latin rubellus = reddish + Latin virus = poison/viral agent",
     aliases: [
       "rubella virus",
@@ -3624,7 +3624,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "respiratory-syncytial-virus",
-    name: "Respiratory Syncytial Viru",
+    name: "Respiratory Syncytial Virus",
     etymology: "Latin respirare = breathe + Greek syn = together + kytos = cell + Latin virus = poison/viral agent",
     aliases: [
       "respiratory syncytial virus",
@@ -3869,7 +3869,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "hepatitis-a-virus",
-    name: "Hepatitis A Viru",
+    name: "Hepatitis A Virus",
     etymology:
       "Greek hepar = liver + -itis = inflammation + Latin virus = poison + A = first named hepatitis virus — hepatotropic picornavirus",
     aliases: [
@@ -4198,7 +4198,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "jc-virus",
-    name: "Jc Viru",
+    name: "Jc Virus",
     etymology:
       "Named for John Cunningham (initials J.C.), patient from whom the virus was first isolated + Latin virus = viral agent",
     aliases: [
@@ -4509,7 +4509,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "influenza-virus",
-    name: "Influenza Viru",
+    name: "Influenza Virus",
     etymology: "Italian influenza = influence + virus = poison/viral agent",
     aliases: [
       "influenza virus",
@@ -4655,7 +4655,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "variola-virus",
-    name: "Variola Viru",
+    name: "Variola Virus",
     etymology: "Latin varius = spotted + Latin virus = poison/viral agent",
     aliases: [
       "variola virus",
@@ -4870,7 +4870,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "zika-virus",
-    name: "Zika Viru",
+    name: "Zika Virus",
     etymology: "Zika Forest geographic name + Latin virus = poison/viral agent",
     aliases: [
       "zika virus",
@@ -4950,7 +4950,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "yellow-fever-virus",
-    name: "Yellow Fever Viru",
+    name: "Yellow Fever Virus",
     etymology: "yellow = jaundice + fever = febrile illness + virus = viral agent",
     aliases: [
       "yellow fever virus",
@@ -5754,7 +5754,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "rabies-virus",
-    name: "Rabies Viru",
+    name: "Rabies Virus",
     etymology:
       "Latin rabies = madness/rage + Latin virus = poison/viral agent; genus Lyssavirus from Greek lyssa = rage/fury",
     aliases: [
@@ -7365,7 +7365,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "west-nile-virus",
-    name: "West Nile Viru",
+    name: "West Nile Virus",
     etymology: "West Nile district of Uganda + Latin virus = viral agent",
     aliases: [
       "west nile virus",

@@ -207,6 +207,7 @@ export function isInherentlySingularEndingInS(text: string): boolean {
   if (PLURALIZATION_SKIP.has(key)) return true;
 
   const lastWord = key.split(" ").pop() ?? key;
+  if (PLURALIZATION_SKIP.has(lastWord)) return true;
   if (LONG_SINGULAR_S_SUFFIX_RE.test(lastWord)) return true;
   if (lastWord.endsWith("ilis")) return true;
   if (lastWord.endsWith("sis")) {

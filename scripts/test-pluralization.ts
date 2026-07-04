@@ -67,6 +67,10 @@ assert(
 );
 
 assert(
+  singularizeName("Epstein-Barr Virus") === null,
+  "do not singularize virus in multi-word name",
+);
+assert(
   singularizeName("Neurosyphilis") === null,
   "do not singularize neurosyphilis",
 );
