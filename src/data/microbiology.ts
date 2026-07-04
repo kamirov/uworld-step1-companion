@@ -8453,6 +8453,241 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
     pediatrics:
       "Proteus UTIs are uncommon in healthy children but occur in boys with urinary tract anomalies (posterior urethral valves, vesicoureteral reflux) and in catheterized/neurogenic bladder patients. Struvite stones in a child should prompt urine culture for urease-producing organisms and imaging for structural abnormalities.",
   },
+  {
+    id: "paracoccidioides-brasiliensis",
+    name: "Paracoccidioides brasiliensis",
+    etymology:
+      "Greek para = beside + Coccidioides (which it morphologically resembles) + Latin brasiliensis = of Brazil",
+    aliases: [
+      "paracoccidioides brasiliensis",
+      "paracoccidioides",
+      "p. brasiliensis",
+      "paracoccidioidomycosis",
+      "south american blastomycosis",
+    ],
+    type: "fungus",
+    definition:
+      "Dimorphic fungus endemic to Latin America (especially Brazil). Mold in soil at 25°C; large yeast with multiple peripheral buds (pilot wheel/mariner's wheel) at 37°C. Causes chronic granulomatous pulmonary and mucocutaneous disease.",
+    mnemonic:
+      "Para-coccidioides = 'Pilot wheel' yeast with multiple buds budding all around the mother cell — think 'Captain's wheel in Brazil'.",
+    morphology: [
+      "Tissue/37°C: large yeast (10–60 µm) with multiple peripheral buds — 'pilot wheel' or 'mariner's wheel' appearance",
+      "Environment/25°C: septate hyphae with conidia",
+      "Much larger than Histoplasma; buds all around periphery (vs single broad-based bud in Blastomyces)",
+    ],
+    virulenceFactors: [
+      "Estrogen inhibits mold-to-yeast conversion — explains male predominance (13:1 M:F)",
+      "gp43 adhesin for attachment",
+      "α-1,3-glucan in yeast cell wall resists phagocytosis",
+    ],
+    transmission: [
+      "Inhalation of conidia from soil (rural agricultural workers in Latin America)",
+      "Not person-to-person",
+    ],
+    diseases: [
+      "Acute/juvenile paracoccidioidomycosis (reticuloendothelial system involvement)",
+      "Chronic/adult paracoccidioidomycosis (pulmonary + mucocutaneous — most common form)",
+      "Mulberry-like oral/nasal mucosal ulcers (moriform stomatitis)",
+      "Pulmonary fibrosis with chronic disease",
+    ],
+    classicPresentation: [
+      "Brazilian agricultural male worker with chronic cough + painful oral/nasal mucosal ulcers with hemorrhagic dots (mulberry/moriform lesions)",
+      "Large yeast with multiple peripheral buds on biopsy — pilot wheel",
+      "Cervical lymphadenopathy in juvenile form",
+    ],
+    diagnosis: [
+      "KOH or biopsy showing pilot wheel yeast (multiple peripheral buds)",
+      "Culture on Sabouraud agar (dimorphic — mold at 25°C, yeast at 37°C)",
+      "Serology (immunodiffusion, complement fixation)",
+      "gp43 antigen detection",
+    ],
+    treatment: [
+      "Mild-moderate: itraconazole (first line, 6–18 months)",
+      "Severe/disseminated: amphotericin B induction → itraconazole maintenance",
+      "TMP-SMX as alternative (especially in resource-limited settings)",
+    ],
+    distinguishFrom: [
+      "Blastomyces — single broad-based bud (not multiple peripheral buds)",
+      "Coccidioides — spherules with endospores; Southwest US, not Latin America",
+      "Histoplasma — small intracellular yeast in macrophages; no multiple buds",
+      "Cryptococcus — encapsulated narrow-based budding yeast; India ink positive",
+    ],
+    boardsPearls: [
+      "Pilot wheel / mariner's wheel = multiple peripheral buds = Paracoccidioides",
+      "Latin America (especially Brazil) endemic — 'Para-Brazil'",
+      "Male predominance 13:1 — estrogen blocks mold→yeast transition",
+      "Mulberry/moriform mucosal ulcers = classic oral finding",
+      "Dimorphic fungi — mold at 25°C, yeast at 37°C (Histoplasma, Blastomyces, Coccidioides, Paracoccidioides, Talaromyces/Sporothrix)",
+      "TMP-SMX alternative in resource-limited settings — unique among dimorphic fungi",
+    ],
+    pediatrics:
+      "Juvenile/acute form presents with reticuloendothelial involvement (lymphadenopathy, hepatosplenomegaly, bone marrow) rather than mucocutaneous disease of adults. More aggressive course; itraconazole or amphotericin B depending on severity.",
+  },
+  {
+    id: "malassezia-furfur",
+    name: "Malassezia furfur",
+    etymology:
+      "Named for Louis-Charles Malassez (French histologist) + Latin furfur = bran/dandruff (scaly appearance)",
+    aliases: [
+      "malassezia furfur",
+      "malassezia",
+      "m. furfur",
+      "pityrosporum",
+      "pityrosporum orbiculare",
+      "pityriasis versicolor",
+      "tinea versicolor",
+    ],
+    type: "fungus",
+    definition:
+      "Lipophilic yeast that is normal skin flora. Causes pityriasis (tinea) versicolor — hypo/hyperpigmented scaly macules on trunk. Also associated with seborrheic dermatitis, folliculitis, and catheter-related fungemia in TPN-dependent neonates.",
+    mnemonic:
+      "Malassezia = 'Multicolor-ssezia' — versicolor means 'changing colors' (hypo + hyper patches). Needs lipids to grow — 'greasy yeast on greasy skin'.",
+    morphology: [
+      "KOH: short hyphae + round yeast clusters — 'spaghetti and meatballs' appearance",
+      "Lipid-dependent — requires olive oil overlay on culture media",
+      "Normal flora of sebaceous (oily) skin areas",
+    ],
+    virulenceFactors: [
+      "Lipase production degrades skin lipids for nutrition",
+      "Azelaic acid production → inhibits melanocyte tyrosinase → hypopigmentation",
+      "Biofilm on intravascular catheters (especially with lipid infusions/TPN)",
+    ],
+    transmission: [
+      "Endogenous — overgrowth of normal skin flora in warm/humid/oily conditions",
+      "Not person-to-person in typical pityriasis versicolor",
+    ],
+    diseases: [
+      "Pityriasis (tinea) versicolor — hypo/hyperpigmented macules on trunk, shoulders",
+      "Seborrheic dermatitis / dandruff (Malassezia contributes)",
+      "Malassezia folliculitis (pruritic acneiform papules on trunk)",
+      "Catheter-related fungemia in neonates on lipid-containing TPN",
+    ],
+    classicPresentation: [
+      "Young adult with multiple hypo/hyperpigmented, finely scaly macules on trunk/shoulders that don't tan evenly — worsened by heat/humidity",
+      "KOH scraping shows 'spaghetti and meatballs'",
+      "Lesions fluoresce yellow-green under Wood lamp",
+      "Neonate on TPN with line sepsis → Malassezia catheter fungemia",
+    ],
+    diagnosis: [
+      "KOH of skin scraping — 'spaghetti and meatballs' (short hyphae + round yeast)",
+      "Wood lamp — yellow-green/copper-orange fluorescence",
+      "Clinical appearance often sufficient (characteristic distribution + scaling)",
+      "Culture requires lipid supplementation (olive oil overlay on Sabouraud agar)",
+    ],
+    treatment: [
+      "Topical: selenium sulfide shampoo, ketoconazole shampoo/cream, zinc pyrithione",
+      "Oral: fluconazole or itraconazole for extensive/recurrent disease",
+      "Catheter removal for line-related fungemia",
+      "Recurrence common — maintenance topical therapy in humid climates",
+    ],
+    distinguishFrom: [
+      "Vitiligo — depigmented (not hypopigmented), no scale, autoimmune",
+      "Dermatophyte tinea corporis — annular with raised border, KOH shows septate hyphae (no meatballs)",
+      "Post-inflammatory hypopigmentation — history of prior rash/inflammation",
+      "Candida — pseudohyphae and budding yeast; mucosal involvement, not trunk macules",
+    ],
+    boardsPearls: [
+      "'Spaghetti and meatballs' on KOH = Malassezia / pityriasis versicolor",
+      "Hypo/hyperpigmented patches on trunk that don't tan = tinea versicolor",
+      "Lipid-dependent yeast — TPN line sepsis in neonates",
+      "Azelaic acid from Malassezia → inhibits melanocyte tyrosinase → hypopigmentation",
+      "Wood lamp yellow-green fluorescence helps confirm",
+      "Not a true 'tinea' (not a dermatophyte) — name 'tinea versicolor' is a misnomer",
+    ],
+    pediatrics:
+      "Pityriasis versicolor less common pre-pubertally (less sebum). Main pediatric concern: catheter-related Malassezia fungemia in premature neonates on lipid-containing TPN — remove catheter and consider amphotericin B.",
+  },
+  {
+    id: "dermatophytes",
+    name: "Dermatophytes",
+    etymology:
+      "Greek derma = skin + phyton = plant — 'skin plants' (fungi that feed on keratin)",
+    aliases: [
+      "dermatophyte",
+      "dermatophytes",
+      "trichophyton",
+      "microsporum",
+      "epidermophyton",
+      "tinea",
+      "ringworm",
+      "onychomycosis",
+      "tinea unguium",
+      "tinea corporis",
+      "tinea pedis",
+      "tinea capitis",
+      "tinea cruris",
+      "athlete foot",
+      "jock itch",
+    ],
+    type: "fungus",
+    definition:
+      "Group of keratinophilic fungi (Trichophyton, Microsporum, Epidermophyton) that infect keratinized tissue — skin, hair, nails. Cause superficial 'tinea' infections named by body site. Onychomycosis (tinea unguium) = fungal nail infection, most commonly caused by Trichophyton rubrum.",
+    mnemonic:
+      "Three genera — TME: Trichophyton (hair/skin/nails — most versatile), Microsporum (hair/skin, NOT nails), Epidermophyton (skin/nails, NOT hair). 'T does all Three; M Misses nails; E Excludes hair'.",
+    morphology: [
+      "Septate, branching hyphae on KOH preparation of skin/nail scrapings",
+      "Arthroconidia may be seen within/around hair shaft (ectothrix vs endothrix)",
+      "Culture on Sabouraud agar with cycloheximide — colony morphology + microconidia/macroconidia identify genus/species",
+      "NOT dimorphic — mold form only",
+    ],
+    virulenceFactors: [
+      "Keratinases digest keratin (stratum corneum, nail plate, hair shaft)",
+      "Mannan in cell wall suppresses local immune response",
+      "Dermatophytid reaction (id reaction) — distant hypersensitivity to fungal antigens",
+    ],
+    transmission: [
+      "Direct contact with infected humans (anthropophilic), animals (zoophilic), or soil (geophilic)",
+      "Fomites — shared towels, combs, shower floors, wrestling mats",
+      "Warm moist environments predispose (athlete's foot, jock itch)",
+    ],
+    diseases: [
+      "Tinea corporis — annular, scaly, pruritic plaque with raised border and central clearing ('ringworm')",
+      "Tinea pedis — interdigital maceration, scaling of soles (athlete's foot)",
+      "Tinea cruris — erythematous scaly plaques in inguinal folds (jock itch)",
+      "Tinea capitis — scalp scaling, hair loss; kerion if severe inflammatory response",
+      "Tinea unguium (onychomycosis) — thickened, discolored, dystrophic nails",
+      "Tinea manuum — unilateral hand involvement (two feet–one hand syndrome)",
+    ],
+    classicPresentation: [
+      "Annular, erythematous, scaly plaque with central clearing and advancing border — 'ringworm'",
+      "Thickened, yellow, crumbly nail with subungual debris (onychomycosis)",
+      "Child with patchy alopecia + broken hairs + scalp scaling ± kerion (tinea capitis)",
+      "Interdigital toe web maceration + pruritus in athlete (tinea pedis)",
+      "Two feet–one hand syndrome (bilateral tinea pedis + unilateral tinea manuum)",
+    ],
+    diagnosis: [
+      "KOH preparation — septate branching hyphae (gold standard bedside test)",
+      "Fungal culture on Sabouraud dextrose agar (definitive species ID)",
+      "Dermatophyte test medium (DTM) — turns red with dermatophyte growth",
+      "Wood lamp: Microsporum canis/audouinii fluoresce blue-green (Trichophyton does NOT)",
+      "Nail clippings (PAS stain) for onychomycosis — hyphae in nail plate",
+    ],
+    treatment: [
+      "Topical azoles (clotrimazole, miconazole) or terbinafine for localized skin tinea",
+      "Oral terbinafine — first line for onychomycosis and tinea capitis",
+      "Oral griseofulvin — traditional for tinea capitis (especially Microsporum)",
+      "Oral itraconazole — alternative for nails (pulse dosing)",
+      "Tinea capitis REQUIRES systemic therapy (topical cannot penetrate hair follicle)",
+    ],
+    distinguishFrom: [
+      "Pityriasis versicolor (Malassezia) — hypo/hyperpigmented, non-annular; 'spaghetti and meatballs' on KOH",
+      "Nummular eczema — round plaques but no central clearing, no fungal elements on KOH",
+      "Psoriasis — silvery scale, nail pitting (vs subungual debris); no hyphae on KOH",
+      "Candida — pseudohyphae and budding yeast; favors moist intertriginous/mucosal areas",
+      "Granuloma annulare — annular papules without scale",
+    ],
+    boardsPearls: [
+      "KOH showing septate branching hyphae = dermatophyte infection",
+      "Trichophyton rubrum — most common dermatophyte causing tinea and onychomycosis worldwide",
+      "Tinea capitis in children requires oral antifungal (topical won't penetrate follicle)",
+      "Griseofulvin MOA: inhibits mitotic spindle microtubule assembly in fungi",
+      "Dermatophytid (id reaction) — vesicular eruption on hands from distant dermatophyte infection (don't treat with antifungals — treat the primary infection)",
+      "Wood lamp: blue-green fluorescence = Microsporum (not Trichophyton)",
+      "Onychomycosis — confirm with KOH/PAS/culture before committing to months of oral therapy",
+    ],
+    pediatrics:
+      "Tinea capitis is predominantly a pediatric disease — Trichophyton tonsurans most common in North America (no fluorescence). Requires oral griseofulvin or terbinafine for 6–8 weeks. Kerion (boggy inflammatory mass) treated with systemic antifungal ± short-course steroids for inflammation. Onychomycosis rare in young children.",
+  },
 ];
 
 const microbiologyById = new Map(
