@@ -160,7 +160,7 @@ export const MUSCULOSKELETAL: MusculoskeletalEntry[] = [
   },
   {
     id: "subscapularis",
-    name: "Subscapulari",
+    name: "Subscapularis",
     etymology: "Latin sub = under + scapula = shoulder blade",
     aliases: ["subscapularis", "subscapularis muscle", "subscapularis tendon"],
     definition:
@@ -5496,7 +5496,7 @@ export const MUSCULOSKELETAL: MusculoskeletalEntry[] = [
   },
   {
     id: "tunica-vaginalis",
-    name: "Tunica Vaginali",
+    name: "Tunica Vaginalis",
     etymology: "Latin tunica = coat + Latin vagina = sheath (covering)",
     aliases: [
       "tunica vaginalis",

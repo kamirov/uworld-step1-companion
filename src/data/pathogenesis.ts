@@ -3398,7 +3398,7 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
   },
   {
     id: "pleuritis",
-    name: "Pleuriti",
+    name: "Pleuritis",
     etymology:
       "Greek pleura = side/rib + -itis = inflammation — inflammation of the pleura, especially the parietal layer whose irritation causes pleuritic chest pain",
     aliases: [
@@ -7907,7 +7907,7 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
   },
   {
     id: "synovitis",
-    name: "Synoviti",
+    name: "Synovitis",
     etymology: "Greek syn = together + ovum-like fluid + -itis = inflammation",
     aliases: [
       "synovitis",
@@ -10875,7 +10875,7 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
   },
   {
     id: "obliterative-endarteritis",
-    name: "Obliterative Endarteriti",
+    name: "Obliterative Endarteritis",
     etymology:
       "Latin obliterare = erase/close + Greek endon = within + arteria = artery + -itis = inflammation",
     aliases: [
@@ -12026,7 +12026,7 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
   },
   {
     id: "large-vessel-arteritis",
-    name: "Large Vessel Arteriti",
+    name: "Large Vessel Arteritis",
     etymology:
       "Latin magnus = large + Latin vas = vessel + Greek angeion = vessel + -itis = inflammation — inflammatory disease affecting aorta and its major branches causing stenosis, occlusion, and ischemic stroke",
     aliases: [
@@ -15552,7 +15552,7 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
   },
   {
     id: "polyangiitis",
-    name: "Polyangiiti",
+    name: "Polyangiitis",
     etymology:
       "Greek poly = many + angeion = vessel + -itis = inflammation — inflammation involving multiple blood vessels, especially ANCA-associated small-vessel vasculitides tested on Step 1",
     aliases: [
@@ -25054,7 +25054,7 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
   },
   {
     id: "septal-panniculitis",
-    name: "Septal Panniculiti",
+    name: "Septal Panniculitis",
     etymology:
       "Latin septum = partition + panniculus = little blanket (subcutaneous fat) + Greek -itis = inflammation",
     aliases: [
@@ -25271,7 +25271,7 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
   },
   {
     id: "pancarditis",
-    name: "Pancarditi",
+    name: "Pancarditis",
     etymology:
       "Greek pan = all + kardia = heart + -itis = inflammation — inflammation involving all three layers of the heart wall: endocardium, myocardium, and pericardium",
     aliases: [

@@ -49,6 +49,9 @@ export const PLURALIZATION_SKIP = new Set([
   "atlas",
   "virus",
   "campus",
+  "facies",
+  "willis",
+  "erysipelas",
 ]);
 
 /** Singular alias -> irregular plural match forms (lowercase). */
@@ -152,7 +155,7 @@ const ES_SUFFIX_RE = /(?:s|ss|x|z|ch|sh)$/i;
 const CONSONANT_Y_RE = /[^aeiou]y$/i;
 
 /** Greek/Latin medical terms that are singular but end in "s". */
-const LONG_SINGULAR_S_SUFFIX_RE = /(?:osis|iasis|esis|asis|ysis)$/i;
+const LONG_SINGULAR_S_SUFFIX_RE = /(?:itis|osis|iasis|esis|asis|ysis)$/i;
 
 /** Short singular nouns ending in -sis (stem < 4 chars). */
 const SHORT_SIS_SINGULARS = new Set([
@@ -167,7 +170,7 @@ const SHORT_SIS_SINGULARS = new Set([
 ]);
 
 /** Truncated forms produced by incorrectly stripping one "s". */
-const TRUNCATED_SUFFIX_RE = /(?:si|osi|esi|asi|iasi|ysi|ili)$/i;
+const TRUNCATED_SUFFIX_RE = /(?:si|osi|esi|asi|iasi|ysi|ili|viru|iti|ali|ari)$/i;
 
 /** Truncated -ies plurals where "bodies" became "bodie" instead of "body". */
 const IE_TRUNCATED_SUFFIX_RE = /ie$/i;
@@ -209,7 +212,12 @@ export function isInherentlySingularEndingInS(text: string): boolean {
   const lastWord = key.split(" ").pop() ?? key;
   if (PLURALIZATION_SKIP.has(lastWord)) return true;
   if (LONG_SINGULAR_S_SUFFIX_RE.test(lastWord)) return true;
+  if (lastWord.endsWith("alis")) return true;
+  if (lastWord.endsWith("aris")) return true;
   if (lastWord.endsWith("ilis")) return true;
+  if (lastWord.endsWith("virus")) return true;
+  if (lastWord.endsWith("facies")) return true;
+  if (lastWord.endsWith("us") && !lastWord.endsWith("ss")) return true;
   if (lastWord.endsWith("sis")) {
     const stem = lastWord.slice(0, -3);
     return stem.length >= 4 || SHORT_SIS_SINGULARS.has(lastWord);

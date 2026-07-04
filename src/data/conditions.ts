@@ -472,7 +472,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "endocarditis",
-    name: "Endocarditi",
+    name: "Endocarditis",
     etymology: "Greek endon = within + kardia = heart + -itis = inflammation",
     aliases: [
       "endocarditis",
@@ -536,7 +536,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "infective-endocarditis",
-    name: "Infective Endocarditi",
+    name: "Infective Endocarditis",
     etymology:
       "infective = caused by infection + Greek endon = within + kardia = heart + -itis = inflammation",
     aliases: [
@@ -599,7 +599,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "pericarditis",
-    name: "Pericarditi",
+    name: "Pericarditis",
     etymology: "Greek peri = around + kardia = heart + -itis = inflammation",
     aliases: [
       "pericarditis",
@@ -745,7 +745,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "constrictive-pericarditis",
-    name: "Constrictive Pericarditi",
+    name: "Constrictive Pericarditis",
     etymology:
       "Latin constringere = bind tight + Greek peri = around + kardia = heart + -itis = inflammation — chronic rigid pericardium encasing the heart and limiting diastolic filling",
     aliases: [
@@ -822,7 +822,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "myocarditis",
-    name: "Myocarditi",
+    name: "Myocarditis",
     etymology: "Greek mys = muscle + kardia = heart + -itis = inflammation",
     aliases: [
       "myocarditis",
@@ -1917,7 +1917,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "cellulitis",
-    name: "Celluliti",
+    name: "Cellulitis",
     etymology:
       "Latin cellula = small cell/compartment + Greek -itis = inflammation",
     aliases: [
@@ -2210,7 +2210,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "infectious-flexor-tenosynovitis",
-    name: "Infectious Flexor Tenosynoviti",
+    name: "Infectious Flexor Tenosynovitis",
     etymology:
       "Latin inficere = to stain/infect + flexor = bending muscle/tendon + Greek tenon = tendon + syn = together + -itis = inflammation",
     aliases: [
@@ -2284,7 +2284,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "osteomyelitis",
-    name: "Osteomyeliti",
+    name: "Osteomyelitis",
     etymology: "Greek osteon = bone + myelos = marrow + -itis = inflammation",
     aliases: [
       "osteomyelitis",
@@ -2358,7 +2358,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "vertebral-osteomyelitis",
-    name: "Vertebral Osteomyeliti",
+    name: "Vertebral Osteomyelitis",
     etymology:
       "Latin vertebra = joint/turning + Greek osteon = bone + myelos = marrow + -itis = inflammation — infection of vertebral body and adjacent disc space",
     aliases: [
@@ -2438,7 +2438,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "lymphadenitis",
-    name: "Lymphadeniti",
+    name: "Lymphadenitis",
     etymology:
       "Latin lympha = clear water + Greek aden = gland + -itis = inflammation",
     aliases: [
@@ -8179,7 +8179,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "optic-neuritis",
-    name: "Optic Neuriti",
+    name: "Optic Neuritis",
     etymology:
       "Latin opticus = of sight + Greek neuron = nerve + -itis = inflammation",
     aliases: [
@@ -11499,7 +11499,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "mastitis",
-    name: "Mastiti",
+    name: "Mastitis",
     etymology:
       "Greek mastos = breast + -itis = inflammation — inflammatory infection of breast parenchyma, most often lactational",
     aliases: [
@@ -12111,7 +12111,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "lymphocytic-hypophysitis",
-    name: "Lymphocytic Hypophysiti",
+    name: "Lymphocytic Hypophysitis",
     etymology:
       "Latin lympha = water + Greek kytos = cell + Greek hypo = under + physis = growth (pituitary) + -itis = inflammation",
     aliases: [
@@ -12459,7 +12459,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "autoimmune-adrenalitis",
-    name: "Autoimmune Adrenaliti",
+    name: "Autoimmune Adrenalitis",
     etymology:
       "Greek autos = self + Latin immunis = exempt + Latin ad- + ren = kidney/near kidney + Greek -itis = inflammation",
     aliases: [
@@ -15116,7 +15116,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "ischemic-colitis",
-    name: "Ischemic Coliti",
+    name: "Ischemic Colitis",
     etymology:
       "Greek ischein = restrain + haima = blood + kolon = colon + -itis = inflammation",
     aliases: [
@@ -15183,7 +15183,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "ulcerative-colitis",
-    name: "Ulcerative Coliti",
+    name: "Ulcerative Colitis",
     etymology:
       "Latin ulcus = sore + Greek kolon = colon + -itis = inflammation",
     aliases: ["ulcerative colitis", "uc"],
@@ -15361,7 +15361,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "proctitis",
-    name: "Proctiti",
+    name: "Proctitis",
     etymology: "Greek proktos = anus/rectum + -itis = inflammation",
     aliases: [
       "proctitis",
@@ -16601,7 +16601,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "autoimmune-gastritis",
-    name: "Autoimmune Gastriti",
+    name: "Autoimmune Gastritis",
     etymology:
       "Greek autos = self + Latin immunitas = exemption + gaster = stomach + -itis = inflammation — chronic immune-mediated destruction of gastric oxyntic (fundic/body) mucosa",
     aliases: [
@@ -16682,7 +16682,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "atrophic-gastritis",
-    name: "Atrophic Gastriti",
+    name: "Atrophic Gastritis",
     etymology:
       "Greek a- = without + trophē = nourishment + gaster = stomach + -itis = inflammation — chronic gastric mucosal atrophy with loss of glandular tissue and achlorhydria",
     aliases: [
@@ -18625,7 +18625,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "sinusitis",
-    name: "Sinusiti",
+    name: "Sinusitis",
     etymology: "Latin sinus = hollow curve/cavity + -itis = inflammation",
     aliases: [
       "sinusitis",
@@ -18842,7 +18842,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "rhinitis",
-    name: "Rhiniti",
+    name: "Rhinitis",
     etymology: "Greek rhis = nose + -itis = inflammation",
     aliases: [
       "rhinitis",
@@ -18984,7 +18984,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "nasal-vestibulitis",
-    name: "Nasal Vestibuliti",
+    name: "Nasal Vestibulitis",
     etymology:
       "Latin nasus = nose + vestibulum = entrance/forecourt + -itis = inflammation — infection or irritation of the anterior nasal vestibule (nares and nasal sill)",
     aliases: [
@@ -19064,7 +19064,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "atopic-dermatitis",
-    name: "Atopic Dermatiti",
+    name: "Atopic Dermatitis",
     etymology:
       "Greek a- = not + topos = place + derma = skin + -itis = inflammation",
     aliases: [
@@ -19300,7 +19300,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "allergic-contact-dermatitis",
-    name: "Allergic Contact Dermatiti",
+    name: "Allergic Contact Dermatitis",
     etymology:
       "Greek allos = other + ergon = reaction/work + Latin contactus = touching + derma = skin + -itis = inflammation",
     aliases: [
@@ -19444,7 +19444,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "venous-stasis-dermatitis",
-    name: "Venous Stasis Dermatiti",
+    name: "Venous Stasis Dermatitis",
     etymology:
       "Latin vena = vein + Greek stasis = standing still + derma = skin + -itis = inflammation",
     aliases: [
@@ -19578,7 +19578,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "seborrheic-dermatitis",
-    name: "Seborrheic Dermatiti",
+    name: "Seborrheic Dermatitis",
     etymology:
       "Latin sebum = tallow/grease + Greek rhoia = flow + derma = skin + -itis = inflammation",
     aliases: [
@@ -19649,7 +19649,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "psoriatic-arthritis",
-    name: "Psoriatic Arthriti",
+    name: "Psoriatic Arthritis",
     etymology:
       "Greek psora = itch + Latin arthr = joint + Greek -itis = inflammation",
     aliases: [
@@ -19781,7 +19781,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "pemphigus-vulgaris",
-    name: "Pemphigus Vulgari",
+    name: "Pemphigus Vulgaris",
     etymology: "Greek pemphix = blister + Latin vulgaris = common",
     aliases: ["pemphigus vulgaris", "pemphigus", "pemphis vulgaris", "pv"],
     definition:
@@ -20034,7 +20034,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "mastoiditis",
-    name: "Mastoiditi",
+    name: "Mastoiditis",
     etymology:
       "Greek mastos = breast/nipple (shape of mastoid process) + -itis = inflammation",
     aliases: [
@@ -22740,7 +22740,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "bronchitis",
-    name: "Bronchiti",
+    name: "Bronchitis",
     etymology: "Greek bronchos = windpipe/airway + -itis = inflammation",
     aliases: [
       "bronchitis",
@@ -22810,7 +22810,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "chronic-bronchitis",
-    name: "Chronic Bronchiti",
+    name: "Chronic Bronchitis",
     etymology:
       "Greek chronos = time + bronchos = airway + -itis = inflammation",
     aliases: ["chronic bronchitis"],
@@ -22850,7 +22850,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "glomerulonephritis",
-    name: "Glomerulonephriti",
+    name: "Glomerulonephritis",
     etymology:
       "Latin glomerulus = small ball + Greek nephros = kidney + -itis = inflammation",
     aliases: [
@@ -24164,7 +24164,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "ankylosing-spondylitis",
-    name: "Ankylosing Spondyliti",
+    name: "Ankylosing Spondylitis",
     etymology:
       "Greek ankylos = bent/stiff + spondylos = vertebra + -itis = inflammation",
     aliases: [
@@ -24246,7 +24246,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "reactive-arthritis",
-    name: "Reactive Arthriti",
+    name: "Reactive Arthritis",
     etymology:
       "Latin re- = again + actus = act/do + arthritis = joint inflammation — sterile inflammatory arthritis following distant infection",
     aliases: [
@@ -24323,7 +24323,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "juvenile-idiopathic-arthritis",
-    name: "Juvenile Idiopathic Arthriti",
+    name: "Juvenile Idiopathic Arthritis",
     etymology:
       "Latin juvenilis = youthful + Greek idios = one's own + pathos = suffering + Greek arthron = joint + -itis = inflammation",
     aliases: [
@@ -24401,7 +24401,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "rheumatoid-arthritis",
-    name: "Rheumatoid Arthriti",
+    name: "Rheumatoid Arthritis",
     etymology:
       "Greek rheuma = flow + -oid = resembling + arthron = joint + -itis = inflammation",
     aliases: [
@@ -24478,7 +24478,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "osteoarthritis",
-    name: "Osteoarthriti",
+    name: "Osteoarthritis",
     etymology: "Greek osteon = bone + arthron = joint + -itis = inflammation",
     aliases: [
       "osteoarthritis",
@@ -25475,7 +25475,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "lupus-nephritis",
-    name: "Lupus Nephriti",
+    name: "Lupus Nephritis",
     etymology:
       "Latin lupus = wolf + Greek nephros = kidney + -itis = inflammation",
     aliases: [
@@ -25551,7 +25551,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "giant-cell-arteritis",
-    name: "Giant Cell Arteriti",
+    name: "Giant Cell Arteritis",
     etymology:
       "Latin cellula = small room + Greek angeion = vessel + -itis = inflammation — granulomatous large-vessel vasculitis with multinucleated giant cells on biopsy, classically affecting cranial branches of the carotid artery",
     aliases: [
@@ -25628,7 +25628,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "takayasu-arteritis",
-    name: "Takayasu Arteriti",
+    name: "Takayasu Arteritis",
     etymology:
       "eponym: Mikito Takayasu + Latin arteria = artery + -itis = inflammation — granulomatous large-vessel vasculitis of the aorta and its major branches",
     aliases: [
@@ -25784,7 +25784,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "vasculitis",
-    name: "Vasculiti",
+    name: "Vasculitis",
     etymology: "Latin vasculum = small vessel + -itis = inflammation",
     aliases: [
       "vasculitis",
@@ -25861,7 +25861,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "granulomatosis-with-polyangiitis",
-    name: "Granulomatosis With Polyangiiti",
+    name: "Granulomatosis With Polyangiitis",
     etymology:
       "Latin granulum = small grain + Greek -oma = mass + poly = many + angeion = vessel + -itis = inflammation",
     aliases: [
@@ -25935,7 +25935,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "microscopic-polyangiitis",
-    name: "Microscopic Polyangiiti",
+    name: "Microscopic Polyangiitis",
     etymology:
       "Greek mikros = small + skopein = to view + poly = many + angeion = vessel + -itis = inflammation — pauci-immune small-vessel vasculitis identified on microscopic renal biopsy without granulomatous upper airway disease",
     aliases: [
@@ -26007,7 +26007,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "eosinophilic-granulomatosis-with-polyangiitis",
-    name: "Eosinophilic Granulomatosis With Polyangiiti",
+    name: "Eosinophilic Granulomatosis With Polyangiitis",
     etymology:
       "Greek eos = dawn-red + philos = loving + granulum = small grain + poly = many + angeion = vessel + -itis = inflammation",
     aliases: [
@@ -26066,7 +26066,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "iga-vasculitis",
-    name: "Iga Vasculiti",
+    name: "Iga Vasculitis",
     etymology:
       "IgA = immunoglobulin A + Latin vasculum = small vessel + -itis = inflammation",
     aliases: [
@@ -30862,7 +30862,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "appendicitis",
-    name: "Appendiciti",
+    name: "Appendicitis",
     etymology: "Latin appendere = hang from + Greek -itis = inflammation",
     aliases: [
       "appendicitis",
@@ -30937,7 +30937,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "perforated-appendicitis",
-    name: "Perforated Appendiciti",
+    name: "Perforated Appendicitis",
     etymology:
       "Latin perforare = to pierce through + appendere = hang from + Greek -itis = inflammation",
     aliases: [
@@ -31010,7 +31010,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "diverticulitis",
-    name: "Diverticuliti",
+    name: "Diverticulitis",
     etymology: "Latin divertere = turn aside/outpouch + -itis = inflammation",
     aliases: [
       "diverticulitis",
@@ -31222,7 +31222,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "pneumonitis",
-    name: "Pneumoniti",
+    name: "Pneumonitis",
     etymology: "Greek pneumon = lung + -itis = inflammation",
     aliases: [
       "pneumonitis",
@@ -31670,7 +31670,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "aspiration-pneumonitis",
-    name: "Aspiration Pneumoniti",
+    name: "Aspiration Pneumonitis",
     etymology:
       "Latin aspirare = breathe in + Greek pneumon = lung + -itis = inflammation",
     aliases: [
@@ -31947,7 +31947,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "acute-bacterial-prostatitis",
-    name: "Acute Bacterial Prostatiti",
+    name: "Acute Bacterial Prostatitis",
     etymology:
       "Latin acutus = sharp/sudden + Latin bacterium = small rod + Greek prostatēs = one standing before + -itis = inflammation",
     aliases: [
@@ -32026,7 +32026,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "prostatitis",
-    name: "Prostatiti",
+    name: "Prostatitis",
     etymology: "Greek prostatēs = one standing before + -itis = inflammation",
     aliases: [
       "prostatitis",
@@ -32303,7 +32303,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "orchitis",
-    name: "Orchiti",
+    name: "Orchitis",
     etymology: "Greek orchis = testis + -itis = inflammation",
     aliases: [
       "orchitis",
@@ -33275,7 +33275,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "pyelonephritis",
-    name: "Pyelonephriti",
+    name: "Pyelonephritis",
     etymology:
       "Greek pyelos = renal pelvis/basin + nephros = kidney + -itis = inflammation",
     aliases: [
@@ -33352,7 +33352,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "xanthogranulomatous-pyelonephritis",
-    name: "Xanthogranulomatous Pyelonephriti",
+    name: "Xanthogranulomatous Pyelonephritis",
     etymology:
       "Greek xanthos = yellow + granulum = small grain + Greek pyelos = renal pelvis + nephros = kidney + -itis = inflammation (yellow granulomatous renal inflammation)",
     aliases: [
@@ -33432,7 +33432,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "emphysematous-pyelonephritis",
-    name: "Emphysematous Pyelonephriti",
+    name: "Emphysematous Pyelonephritis",
     etymology:
       "Greek emphysa = inflate/blown in + Greek pyelos = renal pelvis + nephros = kidney + -itis = inflammation (gas-forming renal infection)",
     aliases: [
@@ -33585,7 +33585,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "primary-biliary-cholangitis",
-    name: "Primary Biliary Cholangiti",
+    name: "Primary Biliary Cholangitis",
     etymology:
       "Latin primarius = first + bilis = bile + Greek cholangeion = bile vessel + -itis = inflammation",
     aliases: [
@@ -33651,7 +33651,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "primary-sclerosing-cholangitis",
-    name: "Primary Sclerosing Cholangiti",
+    name: "Primary Sclerosing Cholangitis",
     etymology:
       "Latin primarius = first + Greek skleros = hard + cholangeion = bile vessel + -itis = inflammation",
     aliases: [
@@ -33716,7 +33716,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "acute-cholangitis",
-    name: "Acute Cholangiti",
+    name: "Acute Cholangitis",
     etymology:
       "Latin acutus = sharp/sudden + Greek cholangeion = bile vessel + -itis = inflammation",
     aliases: [
@@ -33850,7 +33850,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "cholecystitis",
-    name: "Cholecystiti",
+    name: "Cholecystitis",
     etymology:
       "Greek chole = bile + kystis = bladder + -itis = inflammation — acute inflammation of the gallbladder, usually from cystic duct obstruction",
     aliases: [
@@ -34518,7 +34518,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "gastroenteritis",
-    name: "Gastroenteriti",
+    name: "Gastroenteritis",
     etymology:
       "Greek gaster = stomach + enteron = intestine + -itis = inflammation",
     aliases: [
@@ -36763,7 +36763,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "cervicitis",
-    name: "Cerviciti",
+    name: "Cervicitis",
     etymology: "Latin cervix = neck + Greek -itis = inflammation",
     aliases: [
       "cervicitis",
@@ -36903,7 +36903,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "urethritis",
-    name: "Urethriti",
+    name: "Urethritis",
     etymology:
       "Greek ouron = urine + thraúō = to rub/wear + -itis = inflammation",
     aliases: [
@@ -36985,7 +36985,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "chlamydial-urethritis",
-    name: "Chlamydial Urethriti",
+    name: "Chlamydial Urethritis",
     etymology:
       "Greek chlamys = cloak + Latin urethra = urine passage + -itis = inflammation — urethritis caused by Chlamydia trachomatis",
     aliases: [
@@ -37784,7 +37784,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "dermatomyositis",
-    name: "Dermatomyositi",
+    name: "Dermatomyositis",
     etymology: "Greek derma = skin + mys = muscle + -itis = inflammation",
     aliases: [
       "dermatomyositis",
@@ -37866,7 +37866,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "polymyositis",
-    name: "Polymyositi",
+    name: "Polymyositis",
     etymology: "Greek poly = many + mys = muscle + -itis = inflammation",
     aliases: [
       "polymyositis",
@@ -37944,7 +37944,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "meningitis",
-    name: "Meningiti",
+    name: "Meningitis",
     etymology: "Greek meninx = membrane + -itis = inflammation",
     aliases: [
       "meningitis",
@@ -38115,7 +38115,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "bacterial-meningitis",
-    name: "Bacterial Meningiti",
+    name: "Bacterial Meningitis",
     etymology:
       "Greek bakterion = small staff + Latin meninges = membranes + Greek -itis = inflammation",
     aliases: [
@@ -38194,7 +38194,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "tuberculous-meningitis",
-    name: "Tuberculous Meningiti",
+    name: "Tuberculous Meningitis",
     etymology:
       "Latin tuberculum = small swelling + Greek meninges = membranes + -itis = inflammation — meningeal infection by Mycobacterium tuberculosis",
     aliases: [
@@ -38278,7 +38278,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "encephalitis",
-    name: "Encephaliti",
+    name: "Encephalitis",
     etymology: "Greek enkephalos = brain + -itis = inflammation",
     aliases: [
       "encephalitis",
@@ -38503,7 +38503,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "herpes-labialis",
-    name: "Herpes Labiali",
+    name: "Herpes Labialis",
     etymology: "Greek herpein = to creep + Latin labium = lip",
     aliases: [
       "herpes labialis",
@@ -38855,7 +38855,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "gingivitis",
-    name: "Gingiviti",
+    name: "Gingivitis",
     etymology: "Latin gingiva = gum + Greek -itis = inflammation",
     aliases: [
       "gingivitis",
@@ -39012,7 +39012,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "glossitis",
-    name: "Glossiti",
+    name: "Glossitis",
     etymology: "Greek glossa = tongue + -itis = inflammation",
     aliases: [
       "glossitis",
@@ -39518,7 +39518,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "cystitis",
-    name: "Cystiti",
+    name: "Cystitis",
     etymology: "Greek kystis = bladder + -itis = inflammation",
     aliases: [
       "cystitis",
@@ -39655,7 +39655,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "interstitial-cystitis",
-    name: "Interstitial Cystiti",
+    name: "Interstitial Cystitis",
     etymology:
       "Latin interstitium = space between tissues + Greek kystis = bladder + -itis = inflammation",
     aliases: [
@@ -39739,7 +39739,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "vaginitis",
-    name: "Vaginiti",
+    name: "Vaginitis",
     etymology: "Latin vagina = sheath/scabbard + Greek -itis = inflammation",
     aliases: [
       "vaginitis",
@@ -40770,7 +40770,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "hashimoto-thyroiditis",
-    name: "Hashimoto Thyroiditi",
+    name: "Hashimoto Thyroiditis",
     etymology:
       "eponym: Hakaru Hashimoto + Greek thyreos = shield-shaped gland + -itis = inflammation",
     aliases: [
@@ -41154,7 +41154,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "rapidly-progressive-glomerulonephritis",
-    name: "Rapidly Progressive Glomerulonephriti",
+    name: "Rapidly Progressive Glomerulonephritis",
     etymology:
       "Latin rapidus = seizing + Latin progressus = advance + glomerulus + nephros + -itis",
     aliases: [
@@ -41478,7 +41478,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "tracheitis",
-    name: "Tracheiti",
+    name: "Tracheitis",
     etymology: "Greek trachys = rough + -itis = inflammation",
     aliases: [
       "tracheitis",
@@ -41675,7 +41675,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "epiglottitis",
-    name: "Epiglottiti",
+    name: "Epiglottitis",
     etymology:
       "Greek epi = upon + glottis = tongue/tongue-shaped laryngeal structure + -itis = inflammation",
     aliases: [
@@ -43108,7 +43108,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "hepatitis",
-    name: "Hepatiti",
+    name: "Hepatitis",
     etymology: "Greek hepar = liver + -itis = inflammation",
     aliases: [
       "hepatitis",
@@ -44034,7 +44034,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "acute-interstitial-nephritis",
-    name: "Acute Interstitial Nephriti",
+    name: "Acute Interstitial Nephritis",
     etymology:
       "Latin acutus = sudden + Latin inter = between + Latin stitium = standing + Greek nephros = kidney + -itis = inflammation",
     aliases: [
@@ -45453,7 +45453,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "peritonitis",
-    name: "Peritoniti",
+    name: "Peritonitis",
     etymology: "Greek peri = around + teinein = stretch + -itis = inflammation",
     aliases: [
       "peritonitis",
@@ -46029,7 +46029,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "steatohepatitis",
-    name: "Steatohepatiti",
+    name: "Steatohepatitis",
     etymology: "Greek steat = fat + hēpar = liver + -itis = inflammation",
     aliases: [
       "steatohepatitis",
@@ -46090,7 +46090,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "nonalcoholic-steatohepatitis",
-    name: "Nonalcoholic Steatohepatiti",
+    name: "Nonalcoholic Steatohepatitis",
     etymology:
       "Latin non = not + alcohol + Greek steat = fat + hēpar = liver + -itis = inflammation",
     aliases: [
@@ -46154,7 +46154,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "viral-hepatitis",
-    name: "Viral Hepatiti",
+    name: "Viral Hepatitis",
     etymology:
       "Latin virus = poison + Greek hepar = liver + -itis = inflammation",
     aliases: [
@@ -46297,7 +46297,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "autoimmune-hepatitis",
-    name: "Autoimmune Hepatiti",
+    name: "Autoimmune Hepatitis",
     etymology:
       "Greek auto = self + Latin immunitas = exemption + Greek hepar = liver + -itis = inflammation",
     aliases: [
@@ -46815,7 +46815,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "acute-pancreatitis",
-    name: "Acute Pancreatiti",
+    name: "Acute Pancreatitis",
     etymology: "Greek pan = all + kreas = flesh + -itis = inflammation",
     aliases: [
       "acute pancreatitis",
@@ -47102,7 +47102,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "pharyngitis",
-    name: "Pharyngiti",
+    name: "Pharyngitis",
     etymology: "Greek pharynx = throat + -itis = inflammation",
     aliases: [
       "pharyngitis",
@@ -60401,7 +60401,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "esophagitis",
-    name: "Esophagiti",
+    name: "Esophagitis",
     etymology:
       "Greek oisophagos = esophagus + -itis = inflammation — mucosal inflammation of the esophagus from reflux, infection, allergy, medication injury, or other insults",
     aliases: [
@@ -60480,7 +60480,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "infective-endocarditis",
-    name: "Infective Endocarditi",
+    name: "Infective Endocarditis",
     etymology:
       "Latin infectio = staining/contamination + Greek endon = within + kardia = heart + -itis = inflammation",
     aliases: [
@@ -60656,7 +60656,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "reflux-esophagitis",
-    name: "Reflux Esophagiti",
+    name: "Reflux Esophagitis",
     etymology:
       "Latin refluere = to flow back + Greek oisophagos = esophagus + -itis = inflammation — erosive mucosal injury of the esophagus from chronic exposure to refluxed gastric acid and pepsin",
     aliases: [
@@ -61140,7 +61140,7 @@ export const CONDITIONS: ConditionEntry[] = [
   },
   {
     id: "enterococcal-endocarditis",
-    name: "Enterococcal Endocarditi",
+    name: "Enterococcal Endocarditis",
     etymology:
       "Greek enteron = intestine + kokkos = berry + Greek endon = within + kardia = heart + -itis = inflammation — infective endocarditis caused by Enterococcus species",
     aliases: [

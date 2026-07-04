@@ -7490,7 +7490,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "dactylitis",
-    name: "Dactyliti",
+    name: "Dactylitis",
     etymology: "Greek daktylos = finger/toe + -itis = inflammation",
     aliases: [
       "dactylitis",
@@ -7656,7 +7656,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "dermatitis",
-    name: "Dermatiti",
+    name: "Dermatitis",
     etymology:
       "Greek derma = skin + -itis = inflammation",
     aliases: [
@@ -7701,7 +7701,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "keratitis",
-    name: "Keratiti",
+    name: "Keratitis",
     etymology:
       "Greek keras = horn (cornea) + -itis = inflammation",
     aliases: [
@@ -7797,7 +7797,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "circinate-balanitis",
-    name: "Circinate Balaniti",
+    name: "Circinate Balanitis",
     etymology:
       "Latin circinatus = ring-shaped + Greek balanos = acorn/glans penis + -itis = inflammation — annular erosive lesions of the glans in reactive arthritis",
     aliases: [
@@ -10618,7 +10618,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "sacroiliitis",
-    name: "Sacroiliiti",
+    name: "Sacroiliitis",
     etymology:
       "Latin sacrum = sacred bone + Greek ilion = flank/hip + -itis = inflammation — inflammation of the sacroiliac joint",
     aliases: [
@@ -10664,7 +10664,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "enthesitis",
-    name: "Enthesiti",
+    name: "Enthesitis",
     etymology:
       "Greek enthesis = insertion + -itis = inflammation — inflammation at tendon or ligament attachment to bone",
     aliases: [
@@ -11038,7 +11038,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "nodular-lymphangitis",
-    name: "Nodular Lymphangiti",
+    name: "Nodular Lymphangitis",
     etymology: "Latin nodulus = little knot + Latin lympha = clear fluid + Greek angeion = vessel + -itis = inflammation",
     aliases: [
       "nodular lymphangitis",
@@ -11404,7 +11404,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "uveitis",
-    name: "Uveiti",
+    name: "Uveitis",
     etymology:
       "Latin uva = grape + -itis = inflammation — inflammation of the uveal tract (iris, ciliary body, choroid)",
     aliases: [
@@ -11463,7 +11463,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "chorioretinitis",
-    name: "Chorioretiniti",
+    name: "Chorioretinitis",
     etymology:
       "Greek chorion = membrane + Latin retina = net + -itis = inflammation — inflammation of the choroid and retina (posterior uveitis involving the fundus)",
     aliases: [
@@ -18212,7 +18212,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "arthritis",
-    name: "Arthriti",
+    name: "Arthritis",
     etymology: "Greek arthron = joint + -itis = inflammation",
     aliases: [
       "arthritis",
@@ -18248,7 +18248,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "deforming-polyarthritis",
-    name: "Deforming Polyarthriti",
+    name: "Deforming Polyarthritis",
     etymology:
       "Latin de- = away from + forma = shape + Greek polys = many + arthron = joint + -itis = inflammation — inflammatory arthritis of multiple joints with progressive structural deformity",
     aliases: [
@@ -18665,7 +18665,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "oligoarthritis",
-    name: "Oligoarthriti",
+    name: "Oligoarthritis",
     etymology:
       "Greek oligos = few + arthron = joint + -itis = inflammation — arthritis affecting a small number of joints",
     aliases: [
@@ -22581,7 +22581,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "conjunctivitis",
-    name: "Conjunctiviti",
+    name: "Conjunctivitis",
     etymology:
       "Latin conjunctiva = joined together + -itis = inflammation",
     aliases: [
@@ -23386,7 +23386,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "lipemia-retinalis",
-    name: "Lipemia Retinali",
+    name: "Lipemia Retinalis",
     etymology:
       "Greek lipos = fat + haima = blood + Latin retinalis = of the retina — creamy discoloration of retinal vessels from lipoprotein-rich blood",
     aliases: [
@@ -23964,7 +23964,7 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "migratory-arthritis",
-    name: "Migratory Arthriti",
+    name: "Migratory Arthritis",
     etymology:
       "Latin migrare = to move + Greek arthron = joint + -itis = inflammation — inflammatory arthritis that shifts from one joint to another over days, resolving in previously involved joints as new ones become affected",
     aliases: [

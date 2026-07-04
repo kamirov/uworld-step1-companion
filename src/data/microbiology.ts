@@ -669,7 +669,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "moraxella-catarrhalis",
-    name: "Moraxella Catarrhali",
+    name: "Moraxella Catarrhalis",
     etymology:
       "eponym: Victor Morax + Greek katarrheo = flow down (mucus/catarrh) + Latin -alis = pertaining to",
     aliases: [
@@ -2176,7 +2176,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "herpesvirus",
-    name: "Herpesviru",
+    name: "Herpesvirus",
     etymology:
       "Greek herpein = to creep + Latin virus = poison/viral agent — family Herpesviridae of large enveloped dsDNA viruses that establish lifelong latency after primary infection",
     aliases: [
@@ -2334,7 +2334,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "cytomegalovirus",
-    name: "Cytomegaloviru",
+    name: "Cytomegalovirus",
     etymology: "Greek kytos = cell + megas = large + virus = viral agent",
     aliases: [
       "cytomegalovirus",
@@ -3218,7 +3218,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "human-papillomavirus",
-    name: "Human Papillomaviru",
+    name: "Human Papillomavirus",
     etymology:
       "Latin humanus = human + Latin papilla = nipple/projection + Latin virus = poison/viral agent",
     aliases: [
@@ -3723,7 +3723,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "picornavirus",
-    name: "Picornaviru",
+    name: "Picornavirus",
     etymology:
       "Latin pico = small + RNA = ribonucleic acid + virus = viral agent — family of small RNA viruses",
     aliases: [
@@ -3801,7 +3801,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "rhinovirus",
-    name: "Rhinoviru",
+    name: "Rhinovirus",
     etymology: "Greek rhis = nose + virus = viral agent",
     aliases: [
       "rhinovirus",
@@ -4027,7 +4027,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "enterovirus",
-    name: "Enteroviru",
+    name: "Enterovirus",
     etymology: "Greek enteron = intestine + virus = viral agent",
     aliases: [
       "enterovirus",
@@ -4117,7 +4117,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "polyomavirus",
-    name: "Polyomaviru",
+    name: "Polyomavirus",
     etymology:
       "Greek poly = many + oma = tumor + Latin virus = viral agent — family Polyomaviridae of small non-enveloped dsDNA viruses originally associated with tumors in animals; human members include JC and BK viruses",
     aliases: [
@@ -4277,7 +4277,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "norovirus",
-    name: "Noroviru",
+    name: "Norovirus",
     etymology: "Norwalk, Ohio outbreak name + virus = viral agent",
     aliases: [
       "norovirus",
@@ -4348,7 +4348,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "rotavirus",
-    name: "Rotaviru",
+    name: "Rotavirus",
     etymology:
       "Latin rota = wheel + virus = viral agent — wheel-shaped appearance on electron microscopy from the double-layered capsid",
     aliases: [
@@ -4585,7 +4585,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "adenovirus",
-    name: "Adenoviru",
+    name: "Adenovirus",
     etymology: "Greek aden = gland + virus = viral agent",
     aliases: [
       "adenovirus",
@@ -4726,7 +4726,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "poxvirus",
-    name: "Poxviru",
+    name: "Poxvirus",
     etymology: "Latin pox = pustule/blister + Latin virus = poison/viral agent",
     aliases: [
       "poxvirus",
@@ -5091,7 +5091,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "paramyxovirus",
-    name: "Paramyxoviru",
+    name: "Paramyxovirus",
     etymology: "Greek para = beside + myxa = mucus + Latin virus = poison",
     aliases: [
       "paramyxovirus",
@@ -6190,7 +6190,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "coccidioides-immitis",
-    name: "Coccidioides Immiti",
+    name: "Coccidioides Immitis",
     etymology: "Greek kokkos = berry + -oides = resembling + Latin immitis = harsh/not mild",
     aliases: [
       "coccidioides immitis",
@@ -6441,7 +6441,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "strongyloides-stercoralis",
-    name: "Strongyloides Stercorali",
+    name: "Strongyloides Stercoralis",
     etymology: "Greek strongylos = round + -oides = resembling + Latin stercus = feces",
     aliases: [
       "strongyloides stercoralis",
@@ -7274,7 +7274,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "poliovirus",
-    name: "Polioviru",
+    name: "Poliovirus",
     etymology: "Greek polios = gray + myelos = marrow + Latin virus = viral agent",
     aliases: [
       "poliovirus",

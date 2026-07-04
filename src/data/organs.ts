@@ -2653,7 +2653,7 @@ export const ORGANS: OrganEntry[] = [
   },
   {
     id: "zona-reticularis",
-    name: "Zona Reticulari",
+    name: "Zona Reticularis",
     etymology:
       "Latin zona = belt/band + reticulum = network (anastomosing cell cords)",
     aliases: [
@@ -5236,7 +5236,7 @@ export const ORGANS: OrganEntry[] = [
   },
   {
     id: "crista-terminalis",
-    name: "Crista Terminali",
+    name: "Crista Terminalis",
     etymology: "Latin crista = crest/ridge + terminalis = at the end/boundary",
     aliases: [
       "crista terminalis",
