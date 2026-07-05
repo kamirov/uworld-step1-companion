@@ -470,7 +470,7 @@ export const MICROBIAL_CLASSIFICATION: MicrobialClassificationEntry[] = [
     definition:
       "Viruses with a genome composed of single-stranded RNA. Divided into positive-sense (+ssRNA, genome directly serves as mRNA for translation) and negative-sense (−ssRNA, genome must first be transcribed into complementary mRNA by viral RNA-dependent RNA polymerase). This distinction determines whether the virus carries its own polymerase in the virion.",
     examples: [
-      "+ssRNA (positive-sense): Picornaviridae (Poliovirus, Rhinovirus, HAV, Coxsackie, Echovirus), Flaviviridae (HCV, Dengue, Zika, West Nile, Yellow Fever), Togaviridae (Rubella, Eastern/Western equine encephalitis), Coronaviridae (SARS-CoV-2), Caliciviridae (Norovirus, HEV), Retroviridae (HIV — +ssRNA but uses reverse transcriptase)",
+      "+ssRNA (positive-sense): Picornaviridae (Poliovirus, Rhinovirus, HAV, Coxsackie, Echovirus), Flaviviridae (HCV, Dengue, Zika, West Nile, Yellow Fever), Togaviridae (Alphavirus: Chikungunya, EEE, WEE), Matonaviridae (Rubella), Coronaviridae (SARS-CoV-2), Caliciviridae (Norovirus, HEV), Retroviridae (HIV — +ssRNA but uses reverse transcriptase)",
       "−ssRNA (negative-sense): Orthomyxoviridae (Influenza), Paramyxoviridae (Measles, Mumps, RSV, Parainfluenza), Rhabdoviridae (Rabies), Filoviridae (Ebola, Marburg), Bunyavirales (Hantavirus, Rift Valley Fever), Arenaviridae (LCMV, Lassa)",
       "Segmented −ssRNA: Orthomyxoviridae (Influenza — 8 segments), Bunyavirales (3 segments), Arenaviridae (2 segments)",
     ],
@@ -506,7 +506,261 @@ export const MICROBIAL_CLASSIFICATION: MicrobialClassificationEntry[] = [
       "Retrovirus — technically +ssRNA but uses reverse transcriptase → dsDNA → integration; does NOT follow standard +ssRNA lifecycle",
     ],
     pediatrics:
-      "Many key pediatric pathogens are ssRNA: RSV (−ssRNA, #1 cause bronchiolitis), Rotavirus (dsRNA but related concept), Measles/Mumps/Rubella (−ssRNA paramyxo/toga), Coxsackievirus (hand-foot-mouth, +ssRNA picorna), Rhinovirus (+ssRNA, common cold). Understanding +ssRNA vs −ssRNA helps predict which viruses can be targeted by polymerase inhibitors and why some viral genomes are more mutagenic.",
+      "Many key pediatric pathogens are ssRNA: RSV (−ssRNA, #1 cause bronchiolitis), Rotavirus (dsRNA but related concept), Measles/Mumps (−ssRNA paramyxovirus), Rubella (+ssRNA matonavirus), Coxsackievirus (hand-foot-mouth, +ssRNA picorna), Rhinovirus (+ssRNA, common cold). Understanding +ssRNA vs −ssRNA helps predict which viruses can be targeted by polymerase inhibitors and why some viral genomes are more mutagenic.",
+  },
+  {
+    id: "togavirus",
+    name: "Togavirus",
+    etymology:
+      "Latin toga = cloak + Latin virus = poison — enveloped +ssRNA virus family (Togaviridae) named for viral envelope resembling a cloak",
+    aliases: [
+      "togavirus",
+      "togaviruses",
+      "togaviridae",
+      "togavirus family",
+      "alpha virus family",
+    ],
+    definition:
+      "Family of enveloped positive-sense single-stranded RNA viruses — clinically important genus Alphavirus includes mosquito-borne arboviruses causing fever, rash, and arthralgia; replicate in cytoplasm; not segmented.",
+    examples: [
+      "Alphavirus — Chikungunya virus (severe arthralgia), Eastern equine encephalitis (EEE), Western equine encephalitis (WEE), Venezuelan equine encephalitis (VEE)",
+      "Rubella — reclassified to Matonaviridae (Rubivirus); NOT Togaviridae on current taxonomy but historically grouped",
+      "Sindbis virus — prototype alphavirus",
+    ],
+    clinicalSignificance: [
+      "Alphaviruses transmitted by Aedes and other mosquitoes — arboviral febrile illness",
+      "Chikungunya — debilitating symmetric polyarthralgia; Aedes vector (overlaps dengue geography)",
+      "Equine encephalitides — EEE has high mortality; WEE milder; mosquito-borne CNS disease",
+      "+ssRNA enveloped — genome directly translatable as mRNA",
+    ],
+    identification: [
+      "Serology (IgM/IgG) or PCR for specific alphavirus",
+      "Travel/endemic exposure history — geographic association",
+      "CSF pleocytosis in encephalitic presentations",
+    ],
+    mnemonic:
+      "RNA · ss · enveloped · (+) sense — Togaviridae Alphavirus: Chikungunya, EEE, WEE (rubella is Matonaviridae now)",
+    boardsPearls: [
+      "Togaviridae = Alphavirus genus high-yield — Chikungunya, EEE, WEE",
+      "Chikungunya — Aedes-borne; fever + rash + severe arthralgia (vs dengue flavivirus)",
+      "Rubella is NOT Togaviridae — now Matonaviridae (Rubivirus)",
+      "vs Flaviviridae — dengue, Zika, West Nile, HCV; also +ssRNA enveloped but different family",
+      "vs Paramyxovirus — measles/mumps are −ssRNA enveloped, not togavirus",
+      "Arbovirus = arthropod-borne; many alphaviruses are arboviruses",
+    ],
+    distinguishFrom: [
+      "Matonaviridae — rubella (Rubivirus); formerly classified with togaviruses",
+      "Flaviviridae — dengue, Zika, West Nile, yellow fever, HCV; +ssRNA enveloped arboviruses",
+      "Paramyxoviridae — measles, mumps, RSV; −ssRNA enveloped",
+      "Picornaviridae — enterovirus, rhinovirus; +ssRNA naked",
+      "Alphavirus — genus within Togaviridae; chikungunya and equine encephalitis viruses",
+    ],
+    pediatrics:
+      "Chikungunya causes significant arthralgia in children during outbreaks. EEE can cause severe pediatric encephalitis with high morbidity. Rubella (matonavirus, not togavirus) teratogenicity is the classic congenital infection boards topic.",
+  },
+  {
+    id: "matonavirus",
+    name: "Matonavirus",
+    etymology:
+      "matrix + RNA + virus — family name Matonaviridae for enveloped +ssRNA viruses including rubella (Rubivirus genus)",
+    aliases: [
+      "matonavirus",
+      "matonaviruses",
+      "matonaviridae",
+      "matonavirus family",
+      "rubivirus family",
+    ],
+    definition:
+      "Family of enveloped positive-sense single-stranded RNA viruses — genus Rubivirus contains rubella virus (German measles); distinct from paramyxoviruses (measles/rubeola) and from Togaviridae (alphaviruses).",
+    examples: [
+      "Rubivirus — rubella virus (German measles, three-day measles)",
+      "Congenital rubella syndrome from maternal primary infection",
+    ],
+    clinicalSignificance: [
+      "Rubella — mild acquired exanthem with postauricular lymphadenopathy",
+      "Teratogenic if maternal primary infection in first trimester — congenital rubella syndrome (cataracts, PDA, deafness)",
+      "MMR vaccine includes rubella (live attenuated) — prevents CRS",
+      "NOT paramyxovirus — rubella is +ssRNA; measles (rubeola) is −ssRNA paramyxovirus",
+    ],
+    identification: [
+      "Rubella IgM — acute infection",
+      "Maternal rubella IgG — immunity documentation in pregnancy",
+      "PCR/serology for congenital infection workup",
+    ],
+    mnemonic:
+      "RNA · ss · enveloped · (+) sense — Matonaviridae: Rubella (German measles); NOT rubeola (measles = paramyxovirus)",
+    boardsPearls: [
+      "Matonaviridae = rubella virus family (Rubivirus)",
+      "German measles (rubella) ≠ rubeola (measles) — different families and severity",
+      "Congenital rubella triad: cataracts + sensorineural deafness + PDA",
+      "MMR prevents rubella; vaccine contraindicated in pregnancy",
+      "vs Togaviridae — rubella reclassified out of togaviruses into Matonaviridae",
+      "vs Paramyxoviridae — measles (rubeola) and mumps are paramyxoviruses, not matonaviruses",
+      "Acquired rubella mild; teratogenicity is boards-critical distinction",
+    ],
+    distinguishFrom: [
+      "Togaviridae — alphaviruses (chikungunya, EEE, WEE); rubella no longer classified here",
+      "Paramyxoviridae — measles (rubeola), mumps, RSV; −ssRNA enveloped",
+      "Measles (rubeola) — severe paramyxovirus exanthem with Koplik spots; not rubella",
+      "Parvovirus B19 — fifth disease; ssDNA non-enveloped",
+      "Rubivirus — genus containing rubella within Matonaviridae",
+    ],
+    pediatrics:
+      "Congenital rubella syndrome from maternal first-trimester infection — classic pediatric boards triad. MMR at 12–15 months prevents CRS. Acquired rubella is mild in children; arthritis more common in adolescent females.",
+  },
+  {
+    id: "coronavirus",
+    name: "Coronavirus",
+    etymology:
+      "Latin corona = crown + virus = poison — enveloped viruses with club-shaped spike peplomers resembling a solar corona on electron microscopy",
+    aliases: [
+      "coronavirus",
+      "coronaviruses",
+      "coronaviridae",
+      "coronavirus family",
+      "cov",
+    ],
+    definition:
+      "Family of enveloped positive-sense single-stranded RNA viruses (Coronaviridae) with the largest RNA virus genomes — four genera include alphacoronaviruses (common cold HCoV-229E, NL63) and betacoronaviruses (SARS-CoV, SARS-CoV-2, MERS-CoV, HCoV-OC43); clinically important for COVID-19, SARS, MERS, and endemic URI.",
+    examples: [
+      "SARS-CoV-2 — COVID-19 pandemic; ACE2 receptor; spike protein vaccine target",
+      "SARS-CoV (SARS-CoV-1) — 2003 SARS outbreak; ACE2 receptor",
+      "MERS-CoV — Middle East respiratory syndrome; DPP4 (CD26) receptor; camel reservoir",
+      "HCoV-OC43, HCoV-229E — endemic common cold coronaviruses",
+      "HCoV-NL63, HCoV-HKU1 — additional endemic human coronaviruses",
+    ],
+    clinicalSignificance: [
+      "Endemic coronaviruses — mild URI, reinfection common (partial immunity)",
+      "SARS-CoV-2 — pandemic respiratory disease; anosmia, hypoxemia, ARDS, MIS-C",
+      "SARS-CoV — high mortality 2003 outbreak; contained",
+      "MERS-CoV — high mortality; camel zoonosis; healthcare clusters",
+      "Spike (S) protein determines receptor tropism — ACE2 vs DPP4",
+    ],
+    identification: [
+      "RT-PCR from respiratory specimens — diagnostic for SARS-CoV-2, SARS, MERS",
+      "Serology — exposure and vaccine response assessment",
+      "Chest imaging — bilateral ground-glass in severe COVID-19",
+    ],
+    mnemonic:
+      "RNA · ss · enveloped · (+) sense — Coronavirus: crown-like spikes; largest +ssRNA genome",
+    boardsPearls: [
+      "Coronavirus = RNA, ss, enveloped, positive sense — crown spikes on EM",
+      "SARS-CoV-2 and SARS-CoV use ACE2; MERS-CoV uses DPP4 (CD26)",
+      "COVID-19 vaccine targets spike protein — mRNA and protein subunit platforms",
+      "vs Paramyxovirus F protein — coronavirus uses spike (S) for attachment/fusion, not paramyxovirus F",
+      "vs Influenza — orthomyxovirus (−ssRNA segmented); coronavirus +ssRNA non-segmented",
+      "Largest RNA virus genome (~30 kb) — high recombination potential in co-infection",
+    ],
+    distinguishFrom: [
+      "Paramyxovirus — −ssRNA enveloped; F and H/HN proteins; measles, RSV, mumps",
+      "Orthomyxovirus — influenza; segmented −ssRNA; HA and NA",
+      "Picornavirus — naked +ssRNA; rhinovirus common cold",
+      "SARS-CoV-2 — specific betacoronavirus; not synonymous with all coronaviruses",
+      "Spike protein — coronavirus entry protein; distinct from paramyxovirus F protein",
+    ],
+    pediatrics:
+      "Endemic coronaviruses cause frequent mild URI in children. COVID-19 usually milder in children than adults; MIS-C is a unique post-infectious hyperinflammatory complication. MERS and SARS predominantly severe in adults with comorbidities.",
+  },
+  {
+    id: "orthomyxoviridae",
+    name: "Orthomyxoviridae",
+    etymology:
+      "Greek orthos = straight + myxa = mucus + Latin -idae = family suffix — true influenza virus family, distinguished from paramyxoviruses by segmented genome and nuclear replication",
+    aliases: [
+      "orthomyxoviridae",
+      "orthomyxovirus family",
+      "influenza virus family",
+    ],
+    definition:
+      "Family of enveloped negative-sense segmented single-stranded RNA viruses — includes influenza A, B, and C; defined by hemagglutinin (HA) and neuraminidase (NA) surface glycoproteins, antigenic drift and shift (influenza A), and annual seasonal epidemics with pandemic potential.",
+    examples: [
+      "Influenza A — H1N1, H3N2, H5N1 (avian); undergoes antigenic drift and shift",
+      "Influenza B — seasonal epidemics; no antigenic shift (no animal reservoir)",
+      "Influenza C — mild respiratory illness; less clinically prominent",
+      "Hemagglutinin (HA) and neuraminidase (NA) — subtype antigens (H1N1, H3N2)",
+      "M2 proton channel — influenza A only; target of amantadine (obsolete)",
+    ],
+    clinicalSignificance: [
+      "Seasonal influenza epidemics every winter — abrupt fever, myalgias, cough",
+      "Antigenic drift — point mutations in HA/NA → seasonal epidemics; requires annual vaccine update",
+      "Antigenic shift — segment reassortment in influenza A → novel HA subtype → pandemic",
+      "Secondary bacterial pneumonia (S. aureus, S. pneumoniae) after influenza",
+      "Oseltamivir/zanamivir target neuraminidase; baloxavir inhibits cap-dependent endonuclease",
+    ],
+    identification: [
+      "Rapid influenza diagnostic test or RT-PCR from nasopharyngeal swab",
+      "Hemagglutination inhibition (HAI) assay — serotyping and vaccine strain selection",
+      "8-segment genome in influenza A/B — enables reassortment",
+    ],
+    mnemonic:
+      "RNA · ss · enveloped · (−) sense · segmented — Orthomyxoviridae: HA/NA spikes; replicates in nucleus",
+    boardsPearls: [
+      "Orthomyxoviridae = influenza viruses — RNA, ss, enveloped, negative sense, segmented",
+      "Influenza ≠ Haemophilus influenzae — classic boards name trap",
+      "Antigenic drift = point mutation → seasonal epidemic; shift = reassortment → pandemic (influenza A only)",
+      "HA binds sialic acid (entry); NA cleaves sialic acid (release)",
+      "Replicates in nucleus — cap-snatching from host pre-mRNA (unique among RNA viruses)",
+      "vs Paramyxoviridae — paramyxo non-segmented; orthomyxo segmented",
+      "Pig = mixing vessel for influenza A reassortment (human + avian co-infection)",
+    ],
+    distinguishFrom: [
+      "Paramyxoviridae — measles, mumps, RSV; −ssRNA enveloped but NON-segmented",
+      "Picornaviridae — rhinovirus, enterovirus; +ssRNA naked, non-segmented",
+      "Coronaviridae — +ssRNA enveloped; spike protein not HA/NA",
+      "Haemophilus influenzae — bacterium; unrelated to influenza virus",
+      "Orthomyxovirus — genus-level term; Orthomyxoviridae is the family",
+    ],
+    pediatrics:
+      "Annual influenza vaccine recommended ≥6 months. Children <5 at higher complication risk. Avoid salicylates during influenza (Reye syndrome). Oseltamivir weight-based for high-risk pediatric patients.",
+  },
+  {
+    id: "reoviridae",
+    name: "Reoviridae",
+    etymology:
+      "Respiratory Enteric Orphan + -idae = family suffix — family of non-enveloped double-stranded segmented RNA viruses; 'orphan' because early isolates lacked known disease association",
+    aliases: [
+      "reoviridae",
+      "reovirus family",
+    ],
+    definition:
+      "Family of non-enveloped double-stranded segmented RNA viruses with icosahedral double-shelled capsids — clinically important genus Rotavirus causes severe pediatric gastroenteritis; also includes Colorado tick fever virus and classic reovirus serotypes.",
+    examples: [
+      "Rotavirus (genus Rotavirus) — wheel-shaped dsRNA virus; leading pediatric dehydrating diarrhea before vaccine",
+      "Colorado tick fever virus — biphasic febrile illness; erythrocyte-associated viremia",
+      "Classic reovirus serotypes — mild respiratory and GI illness",
+      "11-segment dsRNA genome in rotavirus — reassortment between strains possible",
+    ],
+    clinicalSignificance: [
+      "Rotavirus — historically #1 cause of severe dehydrating gastroenteritis in infants",
+      "Live oral rotavirus vaccine (RotaTeq, Rotarix) dramatically reduced hospitalizations",
+      "NSP4 enterotoxin — rotavirus viroporin driving secretory diarrhea",
+      "Colorado tick fever — reovirus transmitted by Dermacentor tick in western U.S.",
+      "Segmented dsRNA allows reassortment (rotavirus G/P serotype variation)",
+    ],
+    identification: [
+      "Rotavirus stool antigen (EIA) or PCR",
+      "Wheel-shaped virions on EM — rotavirus pathognomonic",
+      "dsRNA genome — requires viral polymerase in core; naked dsRNA not infectious alone",
+    ],
+    mnemonic:
+      "RNA · ds · naked · segmented — Reoviridae: double-shelled icosahedral capsid; rotavirus = wheel on EM",
+    boardsPearls: [
+      "Reoviridae = RNA, ds, naked (non-enveloped), segmented",
+      "Rotavirus — wheel shape on EM; live oral vaccine at 2, 4, 6 months",
+      "vs Picornaviridae — picorna = +ssRNA; reovirus = dsRNA",
+      "vs Orthomyxoviridae — influenza = −ssRNA enveloped; reovirus = dsRNA naked",
+      "Colorado tick fever — biphasic fever, leukopenia, thrombocytopenia; tick vector",
+      "Segmented genome allows reassortment — rotavirus G/P serotypes",
+    ],
+    distinguishFrom: [
+      "Picornaviridae — ssRNA, non-segmented; rhinovirus, enterovirus, HAV",
+      "Caliciviridae — norovirus; +ssRNA naked; all-age outbreaks",
+      "Orthomyxoviridae — influenza; −ssRNA enveloped segmented",
+      "Rotavirus — genus within Reoviridae; most clinically important member",
+      "Reovirus — common name for family members; Reoviridae is formal family",
+    ],
+    pediatrics:
+      "Rotavirus vaccine (2, 4, 6 months) is core pediatric immunization; contraindicated in SCID. Transient lactose intolerance after rotavirus infection common. Colorado tick fever can affect children in endemic Rocky Mountain regions.",
   },
   {
     id: "systemic-fungi",

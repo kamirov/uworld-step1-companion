@@ -2917,6 +2917,58 @@ export const CELLS: CellEntry[] = [
       "Aminoglycosides target bacterial 30S ribosomes in neonatal sepsis but carry ototoxicity/nephrotoxicity — same mechanism as adults with dose adjustments for immature renal function.",
   },
   {
+    id: "30s-ribosomal-subunit",
+    name: "30S Ribosomal Subunit",
+    etymology:
+      "30 Svedberg sedimentation units + ribosomal = RNA-protein translation machinery — small subunit of the 70S bacterial ribosome containing 16S rRNA that decodes mRNA",
+    aliases: [
+      "30s ribosomal subunit",
+      "30s subunit",
+      "30s ribosome subunit",
+      "30s ribosomal",
+      "30s rna",
+      "30s ribosomal rna",
+      "small ribosomal subunit prokaryotic",
+      "bacterial 30s subunit",
+    ],
+    definition:
+      "Small subunit of the 70S prokaryotic ribosome composed of 16S rRNA and ~21 ribosomal proteins — binds mRNA and initiator tRNA, aligns the Shine-Dalgarno sequence with the start codon, and provides the decoding center during translation; target of aminoglycosides and tetracyclines.",
+    characteristics: [
+      "70S ribosome = 30S small subunit + 50S large subunit (Svedberg units not additive)",
+      "16S rRNA — binds Shine-Dalgarno sequence on bacterial mRNA for translation initiation",
+      "Decoding center — monitors codon–anticodon pairing during elongation",
+      "A site on 30S — accepts aminoacyl-tRNA during elongation (with 50S contribution)",
+      "Antibiotic binding sites: aminoglycosides (irreversible), tetracyclines (block A-site tRNA entry)",
+      "Eukaryotic equivalent is 40S subunit (18S rRNA) — different structure limits antibiotic cross-reactivity",
+    ],
+    clinicalRelevance: [
+      "Aminoglycosides (gentamicin, tobramycin, amikacin) — bind 30S → misreading of mRNA → bactericidal",
+      "Tetracyclines (doxycycline, minocycline) — bind 30S A site → block aminoacyl-tRNA attachment → bacteriostatic",
+      "Tetracycline chelation — divalent cations (Ca²⁺, Mg²⁺, Fe²⁺, Al³⁺) bind drug in gut → ↓ absorption",
+      "Resistance: ribosomal methylation, efflux pumps, aminoglycoside-modifying enzymes",
+      "Requires oxygen-dependent active transport for aminoglycoside entry — poor anaerobic activity",
+    ],
+    boardsPearls: [
+      "30S = small subunit of 70S bacterial ribosome — 50S is large subunit",
+      "Antibiotics at 30S: aminoglycosides (bactericidal), tetracyclines (bacteriostatic)",
+      "vs 50S — macrolides, clindamycin, chloramphenicol, linezolid bind large subunit",
+      "Aminoglycosides cause misreading of mRNA — same 30S target as tetracyclines but different mechanism",
+      "Tetracyclines — avoid with dairy/antacids (Ca²⁺ chelation ↓ absorption); teratogenic (discolored teeth)",
+      "Eukaryotic 40S subunit — most antibiotics selective for bacterial 30S",
+      "Mnemonic: Buy AT 30 (Aminoglycosides, Tetracyclines at 30S); Buy MLCL at 50 (Macrolides, Lincosamides, Chloramphenicol, Linezolid at 50S)",
+    ],
+    distinguishFrom: [
+      "50S ribosomal subunit — large subunit; peptidyl transferase center",
+      "40S subunit — eukaryotic small ribosomal subunit; not aminoglycoside target",
+      "Bacterial ribosome — complete 70S particle (30S + 50S); 30S is component",
+      "Shine-Dalgarno sequence — mRNA motif pairing with 16S rRNA; not ribosomal subunit itself",
+      "RNA polymerase — transcription enzyme; ribosome is translation machinery",
+      "Proteasome — protein degradation; not translation",
+    ],
+    pediatrics:
+      "Aminoglycosides (30S target) used cautiously in neonatal sepsis — ototoxicity and nephrotoxicity risk with immature kidneys. Tetracyclines avoided in children <8 (tooth enamel discoloration) except doxycycline exceptions for rickettsial disease in older children per guidelines.",
+  },
+  {
     id: "50s-ribosomal-subunit",
     name: "50S Ribosomal Subunit",
     etymology:
@@ -2968,6 +3020,55 @@ export const CELLS: CellEntry[] = [
     ],
     pediatrics:
       "Chloramphenicol (50S inhibitor) causes gray baby syndrome in neonates from immature hepatic glucuronidation — avoid in newborns. Macrolides and clindamycin commonly used in pediatric respiratory infections targeting bacterial 50S.",
+  },
+  {
+    id: "bacterial-23s-rrna",
+    name: "Bacterial 23S rRNA",
+    etymology:
+      "23 = Svedberg sedimentation coefficient + S = Svedberg unit + rRNA = ribosomal RNA — largest rRNA component of the bacterial 50S ribosomal subunit housing the peptidyl transferase catalytic center",
+    aliases: [
+      "bacterial 23s rrna",
+      "23s rrna",
+      "23s ribosomal rna",
+      "23s rna",
+      "bacterial 23s rna",
+      "23s rrna bacterial",
+    ],
+    definition:
+      "Large ribosomal RNA molecule (~2900 nucleotides) of the bacterial 50S subunit — forms the core structural and catalytic framework of the peptidyl transferase center (ribozyme) that synthesizes peptide bonds during translation; target site for MLS resistance via 23S rRNA methylase-mediated methylation.",
+    characteristics: [
+      "Component of 50S large subunit alongside 5S rRNA and ~34 ribosomal proteins",
+      "Peptidyl transferase center — catalytic rRNA ribozyme activity (not a protein enzyme)",
+      "A, P, and E tRNA binding sites structurally integrated with 23S rRNA framework",
+      "Eukaryotic counterpart is 28S rRNA in 60S subunit — similar catalytic peptidyl transferase function",
+      "MLS resistance — erm gene methylates 23S rRNA → blocks macrolides, clindamycin, streptogramins",
+      "Linezolid binds 23S rRNA region involved in initiation complex formation on 50S",
+    ],
+    clinicalRelevance: [
+      "Chloramphenicol — inhibits peptidyl transferase activity at 23S rRNA region of 50S",
+      "Clindamycin — blocks peptide bond formation at 50S/23S peptidyl transferase center",
+      "Macrolides — bind 23S rRNA and block translocation step on 50S",
+      "Linezolid — binds 23S rRNA; covers MRSA; mitochondrial 23S-like rRNA → lactic acidosis risk",
+      "Erm methylase — modifies 23S rRNA → cross-resistance to macrolides, lincosamides, streptogramins",
+    ],
+    boardsPearls: [
+      "23S rRNA = catalytic core of bacterial 50S peptidyl transferase center (ribozyme)",
+      "vs 16S rRNA (30S) — decoding/Shine-Dalgarno; aminoglycoside and tetracycline target",
+      "vs 28S rRNA (eukaryotic 60S) — Shiga toxin and ricin cleave 28S, not bacterial 23S",
+      "Peptidyl transferase activity resides in rRNA — supports RNA world hypothesis",
+      "MLS resistance methylates 23S rRNA — macrolides, clindamycin, streptogramins lose binding",
+      "50S subunit contains 23S + 5S rRNA — antibiotics at 50S often act via 23S rRNA",
+    ],
+    distinguishFrom: [
+      "16S rRNA — 30S small subunit rRNA; Shine-Dalgarno pairing and decoding center",
+      "5S rRNA — also in 50S subunit; structural, not peptidyl transferase catalytic core",
+      "28S rRNA — eukaryotic large subunit; ricin/Shiga toxin target",
+      "18S rRNA — eukaryotic small subunit counterpart to 16S",
+      "Peptidyl transferase — catalytic activity housed within 23S rRNA; not separate molecule",
+      "50S ribosomal subunit — protein-RNA complex containing 23S rRNA as component",
+    ],
+    pediatrics:
+      "Chloramphenicol acting on 23S rRNA peptidyl transferase center causes gray baby syndrome in neonates — immature hepatic clearance. Macrolides binding 23S rRNA commonly treat pediatric atypical pneumonia and pertussis.",
   },
   {
     id: "bacterial-ribosome",
@@ -5510,6 +5611,101 @@ export const CELLS: CellEntry[] = [
     ],
     pediatrics:
       "Pediatric TB granulomas may show Langhans giant cells; distinguish from LCH (CD1a⁺ Langerhans cell proliferation, not granulomatous TB).",
+  },
+  {
+    id: "reed-sternberg-cell",
+    name: "Reed-Sternberg Cell",
+    etymology:
+      "eponym: Dorothy Reed and Carl Sternberg (early 20th-century pathologists) — large abnormal B cell defining Hodgkin lymphoma",
+    aliases: [
+      "reed-sternberg cell",
+      "reed sternberg cell",
+      "reed-sternberg cells",
+      "rs cell",
+      "rs cells",
+      "hodgkin cell",
+      "hodgkin reed sternberg cell",
+    ],
+    definition:
+      "Large abnormal B lymphocyte with bilobed or multinucleate appearance and prominent eosinophilic nucleoli — the diagnostic cell of Hodgkin lymphoma, found in a background of reactive inflammatory cells.",
+    characteristics: [
+      "Large cell with mirror-image binucleate appearance or multinucleated forms",
+      "Prominent eosinophilic 'owl-eye' nucleoli — NOT the same as CMV intranuclear inclusions",
+      "Immunophenotype: CD15⁺, CD30⁺, CD45⁻ (leukocyte common antigen negative)",
+      "Derived from germinal center B cells; often CD20 variable",
+      "Background infiltrate: lymphocytes, eosinophils, histiocytes, plasma cells",
+    ],
+    clinicalRelevance: [
+      "Hodgkin lymphoma — presence of Reed-Sternberg cells in lymph node biopsy is diagnostic",
+      "Nodular sclerosis subtype — lacunar RS cells in fibrotic bands; mediastinal disease in young adults",
+      "Mixed cellularity — many classic RS cells; EBV association",
+      "Lymphocyte-predominant — popcorn (LP) cells variant; CD20⁺, better prognosis",
+    ],
+    boardsPearls: [
+      "Reed-Sternberg cell = Hodgkin lymphoma — CD15⁺, CD30⁺, CD45⁻",
+      "Owl-eye nucleoli on RS cells ≠ CMV owl's eye intranuclear inclusions",
+      "Young adult + mediastinal mass + cervical LAD → excisional biopsy for RS cells",
+      "vs NHL — no Reed-Sternberg cells; non-contiguous spread",
+      "Contiguous nodal spread pattern — classic Hodgkin staging behavior",
+      "EBV associated especially in mixed cellularity and lymphocyte-depleted subtypes",
+    ],
+    distinguishFrom: [
+      "Owl's eye inclusion (CMV) — intranuclear viral inclusion with clear halo in infected cells; not a malignant lymphocyte",
+      "Atypical lymphocytes — infectious mononucleosis (EBV); not RS morphology or immunophenotype",
+      "Anaplastic large cell lymphoma — CD30⁺ but ALK⁺, no classic RS cells; NHL not Hodgkin",
+      "Hodgkin lymphoma — disease entity defined by RS cells; RS cell is the diagnostic cell type",
+      "Popcorn (LP) cell — lymphocyte-predominant Hodgkin variant; CD20⁺, CD15/CD30 often negative",
+    ],
+    pediatrics:
+      "Hodgkin lymphoma occurs in adolescents and young adults; same Reed-Sternberg diagnostic criteria. Nodular sclerosis common in teens. ABVD-based therapy with fertility preservation considerations.",
+  },
+  {
+    id: "owls-eye-inclusion",
+    name: "Owl's Eye Inclusion",
+    etymology:
+      "Descriptive pathology — enlarged intranuclear inclusion with clear halo resembling an owl's eye; pathognomonic for cytomegalovirus infection on histology",
+    aliases: [
+      "owl's eye inclusion",
+      "owls eye inclusion",
+      "owl eye inclusion",
+      "owl's eye inclusions",
+      "owls eye inclusions",
+      "owl eye inclusions",
+      "owl's eye intranuclear inclusion",
+      "cmv owl's eye",
+    ],
+    definition:
+      "Large eosinophilic intranuclear inclusion surrounded by a clear halo in CMV-infected cells — classic cytopathic effect seen on biopsy of affected tissue in congenital CMV, transplant disease, and AIDS-related CMV organ involvement.",
+    characteristics: [
+      "Intranuclear (not nucleolar) — viral replication factory in host cell nucleus",
+      "Eosinophilic central inclusion with surrounding clear halo ('owl's eye')",
+      "May see smaller basophilic cytoplasmic inclusions in same infected cell",
+      "Seen in endothelial, epithelial, and stromal cells infected by CMV",
+      "Distinct from Reed-Sternberg owl-eye nucleoli (prominent nucleoli in malignant lymphocyte)",
+    ],
+    clinicalRelevance: [
+      "CMV pneumonia, esophagitis, colitis, retinitis in AIDS (CD4 <50)",
+      "Congenital CMV — periventricular calcifications, hearing loss, hepatosplenomegaly",
+      "Transplant CMV disease — tissue-invasive with owl's eye inclusions on biopsy",
+      "Ganciclovir/valganciclovir treats CMV; foscarnet for resistant strains",
+    ],
+    boardsPearls: [
+      "Owl's eye intranuclear inclusion = CMV on boards",
+      "CMV = DNA · ds · enveloped herpesvirus (HHV-5)",
+      "vs Reed-Sternberg owl-eye nucleoli — Hodgkin lymphoma cell, not viral inclusion",
+      "Congenital CMV — periventricular (not diffuse) calcifications; hearing loss",
+      "AIDS retinitis + owl's eye on biopsy = CMV — treat with ganciclovir",
+      "Heterophile-negative mono-like illness in adult → consider CMV",
+    ],
+    distinguishFrom: [
+      "Reed-Sternberg cell — owl-eye nucleoli in malignant binucleate B cell; CD15⁺/CD30⁺; Hodgkin lymphoma",
+      "Cowdry type A inclusion (HSV) — eosinophilic intranuclear inclusion without classic owl's eye halo; margination of chromatin",
+      "Negri bodies (rabies) — cytoplasmic eosinophilic inclusions in neurons",
+      "Guarnieri bodies (poxvirus) — cytoplasmic eosinophilic inclusions",
+      "Koilocyte — perinuclear vacuolization in HPV-infected keratinocyte; not CMV",
+    ],
+    pediatrics:
+      "Congenital CMV is leading infectious cause of congenital sensorineural hearing loss; owl's eye inclusions on placental or tissue biopsy support diagnosis. Urine/saliva PCR within 3 weeks of birth confirms congenital infection. Valganciclovir may improve hearing outcomes when started early.",
   },
   {
     id: "dendritic-cell",

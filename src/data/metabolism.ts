@@ -533,6 +533,81 @@ export const METABOLISM: MetabolismEntry[] = [
       "Bile acid synthesis defects (rare) can cause cholestatic liver disease in infancy. Familial hypercholesterolemia reflects LDL receptor defects, not primary CYP7A1 deficiency on boards — but bile acid metabolism is relevant to neonatal jaundice and fat malabsorption.",
   },
   {
+    id: "squalene",
+    name: "Squalene",
+    etymology:
+      "Latin squalus = shark + -ene = hydrocarbon suffix — 30-carbon acyclic triterpene intermediate in cholesterol and steroid synthesis; historically isolated from shark liver oil",
+    aliases: [
+      "squalene",
+      "squalenes",
+    ],
+    definition:
+      "Acyclic 30-carbon triterpene lipid — key intermediate in the mevalonate/cholesterol biosynthesis pathway formed by head-to-head condensation of two farnesyl pyrophosphate units; precursor to lanosterol and ultimately cholesterol; also accumulates when squalene epoxidase is inhibited by terbinafine in fungi.",
+    pathway: [
+      "Acetyl-CoA → HMG-CoA → mevalonate → isoprenoids (FPP) → squalene (squalene synthase) → squalene epoxide (squalene epoxidase) → lanosterol → cholesterol",
+      "Squalene synthase — catalyzes FPP + FPP → squalene; committed step after isoprenoid branch point",
+      "Squalene epoxidase — converts squalene to 2,3-oxidosqualene → lanosterol in ergosterol/cholesterol pathways",
+      "Cholesterol synthesis occurs in cytosol/ER of hepatocytes and other cells — regulated by HMG-CoA reductase (statins)",
+      "Terbinafine inhibits fungal squalene epoxidase → squalene accumulation + ↓ ergosterol → fungal cell membrane disruption",
+    ],
+    boardsPearls: [
+      "Squalene = triterpene intermediate between farnesyl pyrophosphate and lanosterol in cholesterol synthesis",
+      "Mevalonate pathway: HMG-CoA reductase (statins) → … → squalene → lanosterol → cholesterol",
+      "Terbinafine inhibits squalene epoxidase in fungi → toxic squalene accumulation + ↓ ergosterol",
+      "vs Lanosterol — immediate precursor to cholesterol after squalene epoxidation",
+      "vs Farnesyl pyrophosphate — 15-carbon isoprenoid; two units condense to form squalene",
+      "Azoles inhibit lanosterol 14α-demethylase (later step) — different from terbinafine target",
+      "Squalene synthase inhibition conceptually lowers cholesterol synthesis downstream of statins",
+    ],
+    distinguishFrom: [
+      "Lanosterol — first sterol intermediate after squalene epoxidation; azole target is later (14α-demethylase)",
+      "Farnesyl pyrophosphate — 15-carbon isoprenoid; geranylgeranyl and farnesylation anchor proteins to membranes",
+      "Cholesterol — final sterol product of mevalonate pathway; HMG-CoA reductase rate-limiting step",
+      "Ergosterol — fungal membrane sterol analog of cholesterol; terbinafine disrupts via squalene epoxidase",
+      "Mevalonate — early isoprenoid after HMG-CoA reductase; not the 30-carbon squalene stage",
+    ],
+    pediatrics:
+      "Cholesterol synthesis is active in growing children; statins rarely used in pediatrics except familial hypercholesterolemia. Terbinafine for tinea capitis/onychomycosis inhibits fungal squalene epoxidase — same mechanism as in adults.",
+  },
+  {
+    id: "lanosterol",
+    name: "Lanosterol",
+    etymology:
+      "Latin lanatus = woolly + sterol = solid alcohol — first cyclic sterol intermediate formed after squalene epoxidation in the mevalonate pathway toward cholesterol (mammals) and ergosterol (fungi)",
+    aliases: [
+      "lanosterol",
+      "lanosterols",
+    ],
+    definition:
+      "First sterol intermediate in the mevalonate pathway — formed when squalene epoxide is cyclized to lanosterol, then converted via lanosterol 14α-demethylase (CYP51 in fungi) and subsequent steps to ergosterol in fungi or cholesterol in humans.",
+    pathway: [
+      "Squalene → (squalene epoxidase) → 2,3-oxidosqualene → lanosterol (cyclization)",
+      "Fungal pathway: lanosterol → (14α-demethylase/CYP51) → ergosterol — azole antifungal target step",
+      "Mammalian pathway: lanosterol → multiple demethylation/reduction steps → cholesterol",
+      "Mevalonate pathway summary: HMG-CoA → … → squalene → lanosterol → cholesterol/ergosterol",
+      "Azoles block conversion of lanosterol to ergosterol — accumulate toxic 14α-methyl sterols in fungi",
+      "Terbinafine acts upstream at squalene epoxidase — before lanosterol formation",
+    ],
+    boardsPearls: [
+      "Lanosterol = first sterol after squalene in mevalonate/ergosterol pathway",
+      "Fungal CYP51 (14α-demethylase) converts lanosterol toward ergosterol — azole target",
+      "Pathway: squalene → lanosterol → ergosterol (fungi) or cholesterol (humans)",
+      "vs Squalene — acyclic triterpene precursor; not yet cyclized to sterol ring",
+      "vs Ergosterol — final fungal membrane sterol product",
+      "Azoles inhibit step at lanosterol 14α-demethylase — not lanosterol itself",
+      "Allylamines (terbinafine) inhibit earlier step — squalene epoxidase",
+    ],
+    distinguishFrom: [
+      "Squalene — acyclic 30-carbon precursor before sterol ring cyclization",
+      "Ergosterol — fungal membrane sterol end product of pathway",
+      "Cholesterol — mammalian sterol end product",
+      "Lanosterol 14α-demethylase — enzyme acting on lanosterol; azole drug target",
+      "2,3-Oxidosqualene — epoxide intermediate immediately before lanosterol cyclization",
+    ],
+    pediatrics:
+      "Cholesterol synthesis from lanosterol is essential for growth and steroid hormone production in children. Antifungal azoles and terbinafine disrupt fungal lanosterol→ergosterol conversion without blocking human cholesterol synthesis at therapeutic doses.",
+  },
+  {
     id: "phenylalanine",
     name: "Phenylalanine",
     etymology: "phenyl = benzene ring + alanine = amino acid",
@@ -2031,6 +2106,136 @@ export const METABOLISM: MetabolismEntry[] = [
       "Primary carnitine deficiency presents in infancy with fasting hypoketotic hypoglycemia, skeletal myopathy, and dilated cardiomyopathy — treat with oral L-carnitine. Newborn screening may detect some fatty acid oxidation and carnitine transport defects.",
   },
   {
+    id: "oxidation",
+    name: "Oxidation",
+    etymology:
+      "Latin oxidare = to make acid + -ation = process — biochemical loss of electrons (or increase in oxidation state), often coupled to reduction in redox reactions",
+    aliases: [
+      "oxidation",
+      "biological oxidation",
+      "oxidative metabolism",
+      "oxidative reaction",
+      "oxidative reactions",
+    ],
+    definition:
+      "Biochemical process in which a molecule loses electrons (or increases oxidation number) — frequently mediated by NAD⁺, FAD, or cytochrome cofactors accepting those electrons and becoming reduced (NADH, FADH₂); central to catabolic fuel oxidation and energy extraction.",
+    pathway: [
+      "Glycolysis — glyceraldehyde-3-phosphate dehydrogenase oxidizes substrate using NAD⁺ → NADH",
+      "Pyruvate dehydrogenase and TCA cycle dehydrogenases — serial oxidations generating NADH and FADH₂",
+      "Fatty acid β-oxidation — acyl-CoA dehydrogenase (FAD) and β-hydroxyacyl-CoA dehydrogenase (NAD⁺) steps",
+      "Alcohol metabolism — alcohol dehydrogenase oxidizes ethanol → acetaldehyde (NAD⁺ → NADH)",
+      "Electron transport chain — NADH/FADH₂ re-oxidized as electrons pass to O₂ (oxidative phosphorylation)",
+      "Peroxisomal oxidation — VLCFA shortening and H₂O₂ generation",
+    ],
+    boardsPearls: [
+      "Oxidation = loss of electrons; reduction = gain of electrons (OIL RIG)",
+      "NAD⁺ and FAD are oxidized cofactors that accept electrons → NADH, FADH₂",
+      "Catabolic pathways oxidize fuels to extract energy; anabolic pathways often use reducing power (NADPH)",
+      "↑ NADH/NAD⁺ ratio (alcohol, fasting stress) shifts metabolism — inhibits gluconeogenesis and β-oxidation",
+      "vs reduction — paired redox half-reactions; cannot occur alone in closed metabolic systems",
+      "vs oxidative phosphorylation — specific ATP synthesis coupled to ETC re-oxidation of NADH/FADH₂",
+      "vs beta-oxidation — substrate-specific mitochondrial fatty acid oxidation pathway",
+    ],
+    distinguishFrom: [
+      "Reduction — gain of electrons; NADH and FADH₂ are reduced cofactors",
+      "Oxidative phosphorylation — ATP synthesis via chemiosmotic coupling to electron transport chain",
+      "Beta-oxidation — specific fatty acid catabolic pathway producing acetyl-CoA and reducing equivalents",
+      "Oxidative stress — pathologic ROS-mediated tissue damage, not routine fuel oxidation",
+      "Anabolism — biosynthetic pathways often consume NADPH (reducing agent), opposite net redox direction",
+    ],
+    pediatrics:
+      "Neonatal redox stress from birth transition and illness affects vulnerable pathways — G6PD deficiency causes hemolytic anemia after oxidative triggers (fava beans, sulfa drugs, infection). Fatty acid oxidation disorders fail to oxidize fat during fasting stress → hypoketotic hypoglycemia.",
+  },
+  {
+    id: "anabolic",
+    name: "Anabolic",
+    etymology:
+      "Greek ana = up + ballein = to throw + -ic = pertaining to — metabolic processes that build complex biomolecules from simpler precursors, consuming energy (ATP) and reducing equivalents (often NADPH)",
+    aliases: [
+      "anabolic",
+      "anabolism",
+      "anabolic metabolism",
+      "anabolic pathway",
+      "anabolic pathways",
+      "anabolic process",
+      "anabolic state",
+      "biosynthesis",
+    ],
+    definition:
+      "Class of metabolic pathways that synthesize macromolecules and storage fuels — including protein synthesis, glycogenesis, fatty acid synthesis, and cholesterol synthesis — typically active in the fed state under insulin signaling, requiring energy input and often NADPH as reducing power.",
+    pathway: [
+      "Protein synthesis — ribosomal translation of amino acids into polypeptides (insulin and amino acids stimulate)",
+      "Glycogenesis — glycogen synthase stores glucose as liver/muscle glycogen (insulin-activated)",
+      "Fatty acid synthesis — cytosolic lipogenesis from acetyl-CoA via malonyl-CoA (fed, insulin-high state)",
+      "Cholesterol and steroid synthesis — mevalonate pathway in liver and steroidogenic tissues",
+      "Pentose phosphate pathway — generates NADPH for anabolic/reductive biosynthesis",
+      "Urea cycle — incorporates ammonia into urea (uses ATP; anabolic disposal of nitrogen)",
+      "Bone anabolism — intermittent PTH (teriparatide) or IGF-1/GH signaling stimulates osteoblast-mediated bone formation",
+    ],
+    boardsPearls: [
+      "Anabolic = building up complex molecules; requires ATP and often NADPH",
+      "Fed state + insulin → promotes anabolic pathways (glycogenesis, lipogenesis, protein synthesis)",
+      "vs catabolic — catabolism breaks down fuels for energy; anabolism stores and builds",
+      "Teriparatide = anabolic bone therapy (↑ osteoblast activity); bisphosphonates are antiresorptive not anabolic",
+      "Anabolic steroids — synthetic androgens with muscle-building effect; suppress HPG axis",
+      "Glucocorticoids are catabolic (protein breakdown) despite being steroid hormones",
+      "NADPH fuels anabolic reactions; NADH from catabolism fuels ATP production",
+    ],
+    distinguishFrom: [
+      "Catabolic — breakdown pathways releasing energy; hormonal and functional opposite in fed vs fasted states",
+      "Protein synthesis — specific anabolic process building polypeptides",
+      "Gluconeogenesis — synthesizes glucose but uses catabolic precursors; sometimes grouped separately",
+      "Anabolic steroids — exogenous androgen drugs, not general metabolic term",
+      "Growth — physiologic outcome of anabolic signaling (GH/IGF-1), not the pathway class itself",
+    ],
+    pediatrics:
+      "Children require net anabolic metabolism for growth — chronic illness, malnutrition, or glucocorticoid excess shift toward catabolism and impair growth velocity. GH and IGF-1 mediate pediatric linear growth through anabolic effects on cartilage and bone.",
+  },
+  {
+    id: "catabolic",
+    name: "Catabolic",
+    etymology:
+      "Greek kata = down + ballein = to throw + -ic = pertaining to — metabolic processes that break down complex molecules into simpler units, releasing energy (ATP) and oxidized cofactors (NADH, FADH₂)",
+    aliases: [
+      "catabolic",
+      "catabolism",
+      "catabolic metabolism",
+      "catabolic pathway",
+      "catabolic pathways",
+      "catabolic process",
+      "catabolic state",
+    ],
+    definition:
+      "Class of metabolic pathways that degrade macromolecules and storage fuels to extract energy — including glycolysis, glycogenolysis, lipolysis, β-oxidation, and proteolysis — typically active in fasting, exercise, and stress states under glucagon, cortisol, and epinephrine signaling.",
+    pathway: [
+      "Glycolysis — glucose → pyruvate + ATP + NADH (cytoplasmic fuel catabolism)",
+      "Glycogenolysis — glycogen phosphorylase releases glucose-1-phosphate (early fasting)",
+      "Lipolysis — hormone-sensitive lipase in adipose releases free fatty acids and glycerol",
+      "Beta-oxidation — mitochondrial fatty acid breakdown → acetyl-CoA, NADH, FADH₂",
+      "TCA cycle and oxidative phosphorylation — oxidize acetyl-CoA to CO₂ and ATP",
+      "Proteolysis and amino acid catabolism — transamination/deamination → urea cycle + gluconeogenic/ketogenic carbon skeletons",
+      "Autophagy and proteasomal degradation — intracellular protein/organelle catabolism during starvation",
+    ],
+    boardsPearls: [
+      "Catabolic = breaking down fuels for energy; produces NADH/FADH₂ and ATP",
+      "Fasting/stress → glucagon, cortisol, epinephrine promote catabolic pathways",
+      "Cortisol promotes muscle protein catabolism → negative nitrogen balance",
+      "vs anabolic — insulin promotes storage/building; glucagon/cortisol promote breakdown",
+      "Cachexia — pathologic catabolic wasting from chronic illness (cytokine-driven)",
+      "Continuous PTH/hyperparathyroidism → catabolic bone resorption; intermittent PTH is anabolic",
+      "Starvation initially uses glycogen then shifts to fat and protein catabolism",
+    ],
+    distinguishFrom: [
+      "Anabolic — biosynthetic pathways consuming ATP/NADPH; opposite net direction in fed state",
+      "Oxidation — electron loss step within many catabolic pathways, not the whole process class",
+      "Protein catabolism — specific degradative pathway; subset of catabolic metabolism",
+      "Cachexia — clinical catabolic wasting syndrome, not the biochemical term itself",
+      "Apoptosis — programmed cell death; distinct from metabolic fuel catabolism",
+    ],
+    pediatrics:
+      "Infants have limited glycogen stores → fast progression to fat and protein catabolism during illness or fasting → hypoglycemia and ketosis risk. Kwashiorkor and marasmus reflect severe catabolic protein-energy malnutrition. Fatty acid oxidation disorders fail during fasting catabolic stress.",
+  },
+  {
     id: "beta-oxidation",
     name: "Beta-Oxidation",
     etymology:
@@ -2040,6 +2245,7 @@ export const METABOLISM: MetabolismEntry[] = [
       "beta oxidation",
       "β-oxidation",
       "β oxidation",
+      "fatty acid oxidation",
       "fatty acid beta-oxidation",
       "fatty acid beta oxidation",
       "fatty acid β-oxidation",
@@ -3669,6 +3875,90 @@ export const METABOLISM: MetabolismEntry[] = [
       "Folate deficiency in pregnancy impairs thymidylate synthase activity → defective DNA synthesis in rapidly dividing fetal neural tissue → neural tube defects; folic acid supplementation prevents NTDs.",
   },
   {
+    id: "paba",
+    name: "PABA",
+    etymology:
+      "para- = opposite/beyond + amino = NH₂ group + benzoic acid = benzene carboxylic acid — para-aminobenzoic acid, a bacterial folate synthesis precursor not used by human cells for de novo folate production",
+    aliases: [
+      "paba",
+      "para-aminobenzoic acid",
+      "para aminobenzoic acid",
+      "p-aminobenzoic acid",
+      "p aminobenzoic acid",
+      "4-aminobenzoic acid",
+      "4 aminobenzoic acid",
+    ],
+    definition:
+      "Para-aminobenzoic acid (PABA) — substrate used by bacteria and some protozoa for de novo synthesis of folate (dihydropteroic acid → dihydrofolate → tetrahydrofolate); human cells rely on dietary folate rather than PABA-dependent folate synthesis, enabling selective toxicity of PABA analog drugs (sulfonamides, dapsone).",
+    pathway: [
+      "Bacterial folate synthesis: PABA + dihydropteridine pyrophosphate → (dihydropteroate synthase) → dihydropteroic acid",
+      "Dihydropteroic acid + glutamate → dihydrofolate → (DHFR) → tetrahydrofolate (THF)",
+      "THF — one-carbon carrier for purine and thymidylate (dTMP) synthesis",
+      "Sulfonamides and dapsone — structural PABA analogs → competitive inhibition of dihydropteroate synthase",
+      "Humans lack folate synthesis from PABA — take dietary folate/folic acid instead",
+    ],
+    boardsPearls: [
+      "PABA = bacterial folate precursor; humans use dietary folate — basis for sulfonamide selectivity",
+      "Sulfonamides are PABA analogs → block dihydropteroate synthase",
+      "Dapsone — sulfone PABA analog; same folate pathway target",
+      "TMP-SMX sequential block: sulfonamide (PABA step) + trimethoprim (DHFR)",
+      "Procaine contains PABA — may reduce sulfonamide efficacy (historical boards point)",
+      "vs Folic acid — human vitamin; reduced to THF without PABA",
+    ],
+    distinguishFrom: [
+      "Folic acid (vitamin B9) — human dietary folate; not synthesized from PABA in humans",
+      "Tetrahydrofolate — active folate cofactor after DHFR reduction",
+      "Sulfonamide — PABA analog drug; not the natural substrate",
+      "Dihydropteroate synthase — enzyme using PABA; inhibited by sulfa drugs",
+      "Biotin — unrelated vitamin cofactor for carboxylase enzymes",
+    ],
+    pediatrics:
+      "Maternal folic acid supplementation prevents neural tube defects — humans depend on dietary folate, not PABA pathway. Sulfonamide kernicterus risk in neonates relates to bilirubin displacement, not PABA metabolism.",
+  },
+  {
+    id: "dihydropteroate-synthase",
+    name: "Dihydropteroate Synthase",
+    etymology:
+      "di- = two + hydro- = water + pteroate = pterin-containing acid + synthase = joining enzyme — bacterial enzyme condensing PABA with dihydropteridine pyrophosphate to form dihydropteroic acid in folate biosynthesis",
+    aliases: [
+      "dihydropteroate synthase",
+      "dihydropteroate synthetase",
+      "dhps",
+      "dhps enzyme",
+      "pteroate synthase",
+      "folp",
+      "folate synthesis enzyme dihydropteroate synthase",
+    ],
+    definition:
+      "Bacterial and protozoal enzyme catalyzing the condensation of para-aminobenzoic acid (PABA) with dihydropteridine pyrophosphate to form dihydropteroic acid — first committed step linking PABA to the folate pathway; inhibited by sulfonamides and dapsone (PABA structural analogs).",
+    pathway: [
+      "PABA + dihydropteridine pyrophosphate → dihydropteroic acid (DHPS enzyme)",
+      "Dihydropteroic acid + glutamate → dihydrofolate (DHF)",
+      "DHFR reduces DHF → tetrahydrofolate (THF) → purine and thymidylate synthesis",
+      "Sulfonamides (sulfamethoxazole, sulfadiazine) — competitive DHPS inhibitors",
+      "Dapsone — sulfone DHPS inhibitor (same folate step as sulfonamides)",
+      "Trimethoprim/pyrimethamine block DHFR downstream — sequential folate blockade when combined with sulfa drugs",
+    ],
+    boardsPearls: [
+      "Dihydropteroate synthase = sulfonamide and dapsone target",
+      "PABA analog drugs competitively inhibit DHPS → ↓ bacterial folate synthesis",
+      "TMP-SMX: sulfamethoxazole (DHPS) + trimethoprim (DHFR) — sequential blockade",
+      "Sulfadiazine + pyrimethamine — DHPS + DHFR blockade in toxoplasmosis",
+      "Human cells lack this bacterial folate synthesis pathway — selective drug toxicity",
+      "Mnemonic: Sulfa Stops folate Synthesis at dihydropteroate synthase",
+      "vs DHFR — downstream folate enzyme; trimethoprim/methotrexate target",
+    ],
+    distinguishFrom: [
+      "Dihydrofolate reductase (DHFR) — reduces DHF to THF; trimethoprim and methotrexate target",
+      "Thymidylate synthase — makes dTMP from dUMP; 5-FU inhibits",
+      "PABA — substrate for DHPS, not the enzyme",
+      "Dihydropteroic acid — product of DHPS reaction",
+      "Human folate metabolism — uses dietary folate; no de novo PABA-dependent synthesis",
+    ],
+    pediatrics:
+      "TMP-SMX blocks bacterial DHPS and DHFR in pediatric UTIs and PCP prophylaxis in HIV. Sulfonamide DHPS inhibition contributes to kernicterus risk in neonates (bilirubin displacement separate mechanism). Dapsone DHPS inhibition used in leprosy MDT.",
+  },
+  {
     id: "dihydrofolate-reductase",
     name: "Dihydrofolate Reductase",
     etymology:
@@ -4564,6 +4854,89 @@ export const METABOLISM: MetabolismEntry[] = [
     ],
     pediatrics:
       "Neonatal galactosemia presents with jaundice, vomiting, and E. coli sepsis after milk feeds — detect on newborn screening; requires lactose-free/galactose-free formula. Transient lactase deficiency after viral gastroenteritis causes temporary dairy intolerance in infants.",
+  },
+  {
+    id: "monosaccharide",
+    name: "Monosaccharide",
+    etymology:
+      "Greek monos = single + Latin saccharum = sugar — simplest carbohydrate unit that cannot be hydrolyzed to smaller sugars",
+    aliases: [
+      "monosaccharide",
+      "monosaccharides",
+      "simple sugar",
+      "simple sugars",
+      "single sugar",
+      "single sugars",
+    ],
+    definition:
+      "Single-unit carbohydrate (general formula (CH₂O)ₙ) — the absorbable end products of carbohydrate digestion, including aldoses (glucose, galactose) and ketoses (fructose) — transported into blood and metabolized via glycolysis, glycogenesis, or alternate pathways.",
+    pathway: [
+      "Digestion endpoint — disaccharidases and amylase ultimately yield monosaccharides",
+      "Intestinal absorption — SGLT1 cotransports glucose and galactose; GLUT5 absorbs fructose",
+      "Glycolysis — glucose and fructose enter glycolytic/gluconeogenic pathways (fructose via liver fructokinase)",
+      "Galactose — converted to glucose-1-phosphate via GALT (deficiency → galactosemia)",
+      "Glycogenesis — glucose stored as glycogen in liver and muscle",
+      "HMP shunt — glucose-6-phosphate → NADPH and ribose-5-phosphate",
+    ],
+    boardsPearls: [
+      "Monosaccharide = single sugar unit — glucose, fructose, galactose are major dietary hexoses",
+      "Brain and RBCs depend on glucose (monosaccharide) as primary fuel",
+      "Disaccharides and polysaccharides digested to monosaccharides before absorption",
+      "Galactosemia — cannot metabolize galactose monosaccharide from lactose",
+      "Essential fructosuria — benign fructokinase deficiency; hereditary fructose intolerance — aldolase B defect",
+      "vs disaccharide — two monosaccharide units linked by glycosidic bond",
+      "vs polysaccharide — many monosaccharide units (glycogen, starch, cellulose)",
+    ],
+    distinguishFrom: [
+      "Disaccharide — two monosaccharides (lactose, sucrose, maltose)",
+      "Polysaccharide — polymer of monosaccharides (glycogen, starch, cellulose)",
+      "Oligosaccharide — short chain of monosaccharides (2–10 units)",
+      "Carbohydrate — macronutrient class including mono-, di-, and polysaccharides",
+      "Sugar alcohol (polyol) — reduced monosaccharide (sorbitol, mannitol)",
+      "Amino sugar — nitrogen-containing monosaccharide (glucosamine, NAG)",
+    ],
+    pediatrics:
+      "Neonatal galactosemia presents after milk feeds when galactose monosaccharide cannot be metabolized — jaundice, vomiting, E. coli sepsis. Infants absorb monosaccharides efficiently; disaccharidase immaturity can cause transient carbohydrate malabsorption.",
+  },
+  {
+    id: "disaccharide",
+    name: "Disaccharide",
+    etymology:
+      "Greek dis = two + Latin saccharum = sugar — carbohydrate composed of two monosaccharide units joined by a glycosidic bond",
+    aliases: [
+      "disaccharide",
+      "disaccharides",
+      "double sugar",
+      "double sugars",
+    ],
+    definition:
+      "Carbohydrate dimer of two monosaccharides linked by a glycosidic bond — must be hydrolyzed by brush-border disaccharidases (or bacterial fermentation if undigested) before monosaccharide absorption; includes dietary sugars lactose, sucrose, and maltose plus therapeutic lactulose.",
+    pathway: [
+      "Dietary disaccharides — lactose (glucose + galactose), sucrose (glucose + fructose), maltose (glucose + glucose)",
+      "Brush-border hydrolysis — lactase, sucrase-isomaltase, maltase-glucoamylase → monosaccharides",
+      "Undigested disaccharide in colon → osmotic diarrhea + bacterial fermentation (gas, bloating)",
+      "Acarbose/miglitol — pharmacologic inhibition of α-glucosidases delays disaccharide/polysaccharide breakdown",
+      "Lactulose — synthetic non-absorbable disaccharide → osmotic laxative and ammonia-trapping in hepatic encephalopathy",
+    ],
+    boardsPearls: [
+      "Disaccharide = two monosaccharides — lactose, sucrose, maltose",
+      "Lactose intolerance — lactase deficiency → osmotic diarrhea after dairy",
+      "Congenital sucrase-isomaltase deficiency — sucrose/starch intolerance",
+      "α-glucosidase inhibitors (acarbose, miglitol) delay disaccharide absorption → ↓ postprandial glucose",
+      "Lactulose — synthetic disaccharide laxative; traps NH₃ in colon for hepatic encephalopathy",
+      "vs monosaccharide — disaccharide requires enzymatic cleavage before absorption",
+      "vs polysaccharide — starch/glycogen have many glucose units, not just two",
+    ],
+    distinguishFrom: [
+      "Monosaccharide — single sugar unit; absorbable without further hydrolysis",
+      "Polysaccharide — many monosaccharide units (starch, glycogen, cellulose)",
+      "Lactase — enzyme hydrolyzing lactose disaccharide; deficiency causes intolerance",
+      "Lactulose — synthetic non-absorbable disaccharide; therapeutic, not dietary",
+      "Oligosaccharide — short carbohydrate chain (typically 3–10 units)",
+      "Disaccharidase deficiency — clinical syndrome from impaired brush-border hydrolysis",
+    ],
+    pediatrics:
+      "Lactose intolerance and congenital sucrase-isomaltase deficiency present in childhood with osmotic diarrhea after specific carbohydrate ingestion. Breast milk and standard formula contain lactose disaccharide — galactosemia requires galactose-free nutrition, not just lactase supplementation.",
   },
   {
     id: "n-acetylglucosamine",
@@ -5971,6 +6344,174 @@ export const METABOLISM: MetabolismEntry[] = [
     ],
     pediatrics:
       "DOC elevation causes hypertension in 17α-hydroxylase and 11β-hydroxylase deficiency forms of CAH — hypertension in a child with ambiguous genitalia or delayed puberty should prompt evaluation. Glucocorticoid replacement suppresses ACTH → normalizes DOC → resolves hypertension and hypokalemia. Newborn screening detects 21-hydroxylase deficiency (elevated 17-OH-progesterone) but does NOT screen for 17α-hydroxylase or 11β-hydroxylase deficiency.",
+  },
+  {
+    id: "sialic-acid",
+    name: "Sialic Acid",
+    etymology:
+      "Greek sialon = saliva + -ic acid — family of nine-carbon acidic amino sugars (N-acetylneuraminic acid is the predominant form); originally isolated from salivary mucins",
+    aliases: [
+      "sialic acid",
+      "neuraminic acid",
+      "n-acetylneuraminic acid",
+      "nana",
+      "neu5ac",
+      "sialic acids",
+    ],
+    definition:
+      "Terminal acidic amino sugar (usually N-acetylneuraminic acid) on glycoproteins, glycolipids, and gangliosides — confers negative charge and mediates cell–cell recognition, immune evasion, and viral attachment; cleaved by neuraminidases (sialidases) during influenza virion release.",
+    pathway: [
+      "Synthesized from N-acetylmannosamine + phosphoenolpyruvate → CMP-sialic acid → transferred by sialyltransferases onto terminal galactose/N-acetylgalactosamine on glycoconjugates",
+      "Gangliosides — sialic acid–containing glycosphingolipids (GM1, GM2, GD3); GM2 accumulates in Tay-Sachs",
+      "Influenza hemagglutinin (HA) binds terminal sialic acid for attachment; neuraminidase (NA) cleaves sialic acid for virion release",
+      "E. coli K1 capsule — polysialic acid mimics human NCAM → immune evasion → neonatal meningitis",
+      "CD22 on B cells — sialic acid–binding lectin that negatively regulates BCR signaling",
+    ],
+    boardsPearls: [
+      "Sialic acid = terminal sugar on many glycoconjugates — negative charge, cell recognition, viral attachment",
+      "Influenza: HA binds sialic acid (entry); NA cleaves sialic acid (release) — oseltamivir blocks NA",
+      "GM2 ganglioside — sialic acid–containing substrate in Tay-Sachs (β-hexosaminidase A deficiency)",
+      "E. coli K1 polysialic acid capsule — molecular mimicry of NCAM → poor neonatal immune response",
+      "vs neuraminidase — enzyme that cleaves sialic acid, not the sugar itself",
+      "vs N-acetylglucosamine — different amino sugar in peptidoglycan and GAGs; lacks sialic acid's 9-carbon backbone and carboxyl group",
+    ],
+    distinguishFrom: [
+      "Neuraminidase — sialidase enzyme cleaving sialic acid residues, not the sugar",
+      "N-acetylglucosamine — hexosamine in peptidoglycan and hyaluronic acid; not a sialic acid",
+      "Galactose — common penultimate sugar beneath terminal sialic acid on glycoconjugates",
+      "Polysialic acid — polymer of sialic acid units (E. coli K1 capsule, NCAM)",
+    ],
+    pediatrics:
+      "E. coli K1 polysialic acid capsule is a leading cause of Gram-negative neonatal meningitis — molecular mimicry impairs neonatal opsonization. Tay-Sachs (GM2 ganglioside accumulation) presents in infancy with hypotonia, startle, cherry-red macula, and neurodegeneration.",
+  },
+  {
+    id: "5-deiodinase",
+    name: "5′-Deiodinase",
+    etymology:
+      "5′ = outer-ring carbon position + de- = removal + iodine + -ase = enzyme — selenocysteine-containing iodothyronine deiodinase that cleaves the 5′ iodine from T4 to generate active T3",
+    aliases: [
+      "5'-deiodinase",
+      "5′-deiodinase",
+      "5 deiodinase",
+      "type 1 deiodinase",
+      "type 2 deiodinase",
+      "d1",
+      "d2",
+      "iodothyronine deiodinase",
+      "peripheral deiodinase",
+      "outer ring deiodinase",
+    ],
+    definition:
+      "Selenoprotein enzymes (primarily type 1 [D1] and type 2 [D2] iodothyronine deiodinases) that catalyze outer-ring 5′-deiodination of thyroxine (T4) → triiodothyronine (T3) — the main source of circulating and tissue-active thyroid hormone outside the thyroid gland; inhibited by propylthiouracil (PTU).",
+    pathway: [
+      "D1 (type 1) — liver, kidney, thyroid; 5′-deiodinates T4 → T3 (activation) and 5-deiodinates T4 → rT3 (inactivation); PTU-sensitive",
+      "D2 (type 2) — brain, pituitary, brown fat, placenta; 5′-deiodinates T4 → T3 locally; PTU-insensitive; TSH feedback depends on pituitary D2",
+      "D3 (type 3) — placenta, fetal tissues; 5-deiodinates T4 → rT3 and T3 → T2 (inactivation) — opposite ring position from 5′-deiodinase",
+      "Selenium cofactor — incorporated as selenocysteine in active site; selenium deficiency impairs deiodinase activity",
+      "Euthyroid sick syndrome — ↓ D1/D2 (↓ T3) + ↑ D3 (↑ rT3) during critical illness",
+      "PTU — only thionamide that inhibits peripheral 5′-deiodinase → ↓ T4→T3 conversion; preferred in thyroid storm",
+    ],
+    boardsPearls: [
+      "5′-deiodinase = ACTIVATES T4 → T3 (outer ring); 5-deiodinase (D3) = INACTIVATES T4 → rT3 (inner ring)",
+      "D1 and D2 do 5′-deiodination; D3 does 5-deiodination — opposite fates for thyroid hormone",
+      "PTU inhibits 5′-deiodinase → ↓ T4→T3 — unique vs methimazole; preferred in thyroid storm",
+      "Levothyroxine (T4) requires peripheral 5′-deiodinase for activation; liothyronine (T3) bypasses this step",
+      "Euthyroid sick: ↓ T3, ↑ rT3 — peripheral deiodinase pattern shift (↓ D1/D2, ↑ D3)",
+      "Selenium deficiency → impaired deiodinase → thyroid hormone metabolism dysfunction",
+      "Mnemonic: 5′ = 'five prime' = prime/active hormone (T3); 5 (no prime) = reverse/inactive (rT3)",
+    ],
+    distinguishFrom: [
+      "Type 3 deiodinase (D3) — 5-deiodinase that inactivates T4 → rT3; opposite ring position",
+      "Iodotyrosine deiodinase (IYD) — recycles MIT/DIT within thyroid follicle, not peripheral T4→T3",
+      "Thyroid peroxidase — organifies iodine and couples iodotyrosines in thyroid; not deiodination",
+      "Propylthiouracil — drug that inhibits 5′-deiodinase, not the enzyme itself",
+    ],
+    pediatrics:
+      "Congenital hypothyroidism screening detects low T4/TSH elevation but does not directly test deiodinase activity. Rare DIO2 mutations can cause localized hypothyroidism in brain despite normal serum T4. PTU is avoided in pregnancy (teratogenicity) but used cautiously in pediatric thyroid storm when rapid ↓ T3 is needed.",
+  },
+  {
+    id: "pyrophosphate",
+    name: "Pyrophosphate",
+    etymology:
+      "Greek pyro = fire + phosphate — diphosphate anion (P₂O₇⁴⁻) formed by linking two phosphate groups via a phosphoanhydride bond; 'pyro' from early preparation by heating orthophosphates",
+    aliases: [
+      "pyrophosphate",
+      "pyrophosphates",
+      "diphosphate",
+      "ppi",
+      "inorganic pyrophosphate",
+      "pp",
+    ],
+    definition:
+      "Inorganic diphosphate (P₂O₇⁴⁻) — high-energy byproduct released during biosynthetic reactions (DNA/RNA polymerization, fatty acid chain elongation, nucleotide activation) and a regulator of biomineralization; bisphosphonates are stable pyrophosphate analogs; calcium pyrophosphate dihydrate crystals deposit in pseudogout.",
+    pathway: [
+      "DNA/RNA polymerization — nucleotide addition releases pyrophosphate (PPi); pyrophosphorolysis is reverse reaction",
+      "Fatty acid synthase — each elongation cycle releases PPi from malonyl-CoA",
+      "Mevalonate pathway — farnesyl pyrophosphate (FPP) and geranylgeranyl pyrophosphate (GGPP) for protein prenylation; bisphosphonates inhibit FPP synthase",
+      "Bone mineralization — alkaline phosphatase cleaves extracellular pyrophosphate → promotes hydroxyapatite crystal growth; ↑ PPi inhibits mineralization",
+      "Calcium pyrophosphate dihydrate (CPPD) — deposits in cartilage → chondrocalcinosis → pseudogout (positively birefringent rhomboid crystals)",
+      "Thiamine pyrophosphate (TPP) — vitamin B₁–derived organic pyrophosphate cofactor for α-keto acid decaroxylases (distinct from inorganic PPi)",
+    ],
+    boardsPearls: [
+      "Pyrophosphate (PPi) = inorganic diphosphate — released in polymerization and lipid synthesis",
+      "Bisphosphonates = pyrophosphate analogs with P–C–P backbone → resist enzymatic hydrolysis → taken up by osteoclasts",
+      "Farnesyl pyrophosphate synthase — bisphosphonate target in osteoclast mevalonate pathway",
+      "Calcium pyrophosphate crystals — pseudogout/chondrocalcinosis; positively birefringent rhomboids (vs negatively birefringent gout needles)",
+      "Alkaline phosphatase cleaves pyrophosphate → promotes bone mineralization; ↑ PPi inhibits hydroxyapatite formation",
+      "vs thiamine pyrophosphate (TPP) — organic B₁ cofactor, not inorganic PPi",
+      "vs bisphosphonates — drug class mimicking pyrophosphate structure, not the endogenous molecule",
+    ],
+    distinguishFrom: [
+      "Bisphosphonates — synthetic pyrophosphate analog drugs; P–C–P bond resists hydrolysis",
+      "Thiamine pyrophosphate (TPP) — organic vitamin B₁ cofactor for decarboxylases",
+      "Farnesyl pyrophosphate — organic isoprenoid pyrophosphate in cholesterol/mevalonate pathway",
+      "Phosphoribosyl pyrophosphate (PRPP) — activated ribose intermediate in nucleotide synthesis",
+      "Calcium pyrophosphate dihydrate — crystal form causing pseudogout, not free PPi",
+    ],
+  },
+  {
+    id: "hydroxyapatite",
+    name: "Hydroxyapatite",
+    etymology:
+      "Greek hydor = water + Latin apatite = deceiving stone (misidentified mineral) — calcium phosphate hydroxide crystal [Ca₁₀(PO₄)₆(OH)₂] forming the primary mineral phase of bone and tooth hard tissues",
+    aliases: [
+      "hydroxyapatite",
+      "hydroxy apatite",
+      "calcium hydroxyapatite",
+      "bone mineral",
+      "bone mineral crystal",
+      "ha",
+      "calcium phosphate hydroxide",
+    ],
+    definition:
+      "Crystalline calcium phosphate mineral [Ca₁₀(PO₄)₆(OH)₂] that nucleates within type I collagen osteoid matrix during bone mineralization — providing compressive strength to lamellar bone and dentin; dissolved by osteoclast acidification during resorption and targeted by bisphosphonates incorporated into bone mineral.",
+    pathway: [
+      "Bone mineralization — osteoblasts secrete osteoid → alkaline phosphatase cleaves pyrophosphate → hydroxyapatite crystals nucleate on collagen fibrils",
+      "Osteoclast resorption — H⁺-ATPase acidifies lacuna → dissolves hydroxyapatite → releases Ca²⁺ and phosphate",
+      "Bisphosphonates — bind hydroxyapatite crystal surface → taken up by osteoclasts during resorption",
+      "Fluoride — replaces hydroxyl group → fluorapatite (more acid-resistant; dental caries prevention)",
+      "Dentin and bone — type I collagen matrix mineralized with hydroxyapatite; enamel is mostly hydroxyapatite with less collagen",
+      "Dystrophic calcification — damaged tissues deposit calcium hydroxyapatite despite normal serum calcium",
+    ],
+    boardsPearls: [
+      "Hydroxyapatite = primary bone/tooth mineral — Ca₁₀(PO₄)₆(OH)₂ deposited in collagen matrix",
+      "Bone mineralization requires Ca²⁺, phosphate, ALP, vitamin D — rickets = unmineralized osteoid despite matrix synthesis",
+      "Osteoclasts dissolve hydroxyapatite via lacuna acidification (H⁺-ATPase)",
+      "Bisphosphonates bind hydroxyapatite → osteoclast uptake → ↓ resorption",
+      "Fluoride → fluorapatite — harder, more caries-resistant enamel",
+      "DEXA measures BMD — proxy for hydroxyapatite mineral content per area",
+      "vs calcium pyrophosphate — CPPD causes pseudogout; hydroxyapatite is normal bone mineral and dystrophic calcification product",
+      "vs osteoid — unmineralized organic matrix; hydroxyapatite is the mineral phase",
+    ],
+    distinguishFrom: [
+      "Calcium pyrophosphate dihydrate — crystal in pseudogout/chondrocalcinosis, not bone mineral",
+      "Osteoid — unmineralized organic bone matrix before hydroxyapatite deposition",
+      "Fluorapatite — fluoride-substituted hydroxyapatite in treated enamel",
+      "Calcification — pathologic tissue calcium salt deposit; hydroxyapatite is the usual crystal form",
+      "Bisphosphonates — drugs that bind hydroxyapatite, not the mineral itself",
+    ],
+    pediatrics:
+      "Rickets causes defective hydroxyapatite deposition in growing bone — widened physes and bowed legs despite osteoid production. Fluoride supplementation reduces dental caries by converting enamel hydroxyapatite to fluorapatite. Osteogenesis imperfecta is a collagen defect, not primary mineralization failure.",
   },
 ];
 

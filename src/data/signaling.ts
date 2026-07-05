@@ -2429,6 +2429,55 @@ export const SIGNALING_MOLECULES: SignalingEntry[] = [
       "Central DI in children may follow head trauma or craniopharyngioma; desmopressin is main therapy. SIADH occurs with CNS infection, pulmonary disease, and postoperative states.",
   },
   {
+    id: "v2-receptor",
+    name: "V₂ Receptor",
+    etymology:
+      "V = vasopressin + 2 = second receptor subtype + receptor = binding structure — Gs-coupled GPCR on renal collecting duct principal cells mediating antidiuretic (water-retaining) effects of ADH/vasopressin",
+    aliases: [
+      "v2 receptor",
+      "v2 receptors",
+      "v₂ receptor",
+      "v₂ receptors",
+      "vasopressin v2 receptor",
+      "vasopressin v2 receptors",
+      "vasopressin receptor 2",
+      "avpr2",
+      "v2 vasopressin receptor",
+      "antidiuretic hormone receptor",
+      "adh v2 receptor",
+    ],
+    type: "Signaling pathway",
+    source:
+      "Renal collecting duct principal cells (primary); also endothelial cells (V2-mediated vWF/factor VIII release)",
+    receptor:
+      "Gs-coupled GPCR (AVPR2) → adenylyl cyclase → ↑ cAMP → PKA phosphorylation → aquaporin-2 (AQP2) vesicle insertion into apical membrane",
+    function:
+      "Mediates vasopressin/ADH-induced free water reabsorption in the renal collecting duct — ligand binding → cAMP → aquaporin-2 trafficking to apical membrane → water reabsorption and concentrated urine; also triggers von Willebrand factor and factor VIII release from endothelial Weibel-Palade bodies.",
+    clinicalRelevance: [
+      "Central diabetes insipidus — deficient ADH → V2 pathway inactive → dilute polyuria",
+      "Nephrogenic DI — X-linked AVPR2 mutations or AQP2 defects → kidneys fail to respond to ADH despite V2 ligand",
+      "SIADH — excessive ADH → excessive V2 activation → euvolemic hyponatremia",
+      "Desmopressin (DDAVP) — selective V2 agonist for central DI and mild vWD",
+    ],
+    boardsPearls: [
+      "V2 = Gs → cAMP → aquaporin-2 insertion in collecting duct → water reabsorption",
+      "vs V1 receptor — V1 is Gq on vascular smooth muscle → vasoconstriction; V2 is renal water retention",
+      "Desmopressin = V2-selective ADH analog; vasopressin acts at both V1 and V2",
+      "Central DI responds to desmopressin; nephrogenic DI does not (receptor or AQP2 defect)",
+      "X-linked nephrogenic DI — AVPR2 (V2 receptor) mutations in males",
+      "Mnemonic: V2 = H₂O (water); V1 = vessel (vasoconstriction)",
+    ],
+    distinguishFrom: [
+      "V1 vasopressin receptor — Gq-coupled; vascular smooth muscle vasoconstriction",
+      "Aquaporin-2 — water channel inserted downstream of V2 signaling, not the receptor",
+      "Aldosterone receptor — mineralocorticoid-mediated Na⁺ retention, distinct from free water reabsorption",
+      "Desmopressin — synthetic V2 agonist drug, not the receptor",
+      "Oxytocin receptor — related peptide receptor for uterine contraction and milk ejection",
+    ],
+    pediatrics:
+      "Congenital nephrogenic DI from AVPR2 or AQP2 mutations presents in infancy with hypernatremic dehydration and dilute urine. Desmopressin treats central DI but not nephrogenic DI. Restrict fluids with DDAVP in enuresis to prevent hyponatremia.",
+  },
+  {
     id: "crh",
     name: "CRH",
     etymology: "CRH = corticotropin-releasing hormone (also called corticotropin-releasing factor, CRF)",

@@ -2788,6 +2788,55 @@ export const PROCEDURES: ProcedureEntry[] = [
       "Neonatal outcomes depend on stage 2 duration and fetal tolerance of labor — prolonged second stage or fetal distress increases risk of birth asphyxia, meconium aspiration, and need for resuscitation. Preterm labor uses the same staging framework at earlier gestational age.",
   },
   {
+    id: "intrapartum",
+    name: "Intrapartum",
+    etymology:
+      "Latin intra = within + partus = childbirth — the period during labor and delivery from onset of labor through birth of the infant and placenta",
+    aliases: [
+      "intrapartum",
+      "intra-partum",
+      "intrapartum period",
+      "intrapartum care",
+      "intrapartum management",
+      "during labor",
+      "during childbirth",
+    ],
+    definition:
+      "Obstetric interval from onset of labor through delivery of the fetus and placenta — encompasses fetal monitoring, labor augmentation or induction, analgesia, intrapartum antibiotic prophylaxis, and delivery interventions; distinct from antepartum (prenatal) and postpartum periods.",
+    indications: [
+      "Management of spontaneous or induced labor and vaginal or cesarean delivery",
+      "Intrapartum fetal heart rate monitoring and response to category II/III tracings",
+      "Intrapartum penicillin G or ampicillin for GBS-colonized mothers or risk factors — prevents early-onset neonatal GBS sepsis",
+      "Intrapartum treatment of chorioamnionitis, prolonged rupture of membranes, or labor dystocia",
+      "Emergency cesarean or operative vaginal delivery for fetal distress or obstructed labor",
+    ],
+    keyMeasurements: [
+      "Cervical dilation and effacement, fetal station, contraction pattern — see stage of labor",
+      "Category I/II/III fetal heart rate tracings — baseline, variability, accelerations, decelerations",
+      "Time from rupture of membranes — prolonged ROM ↑ chorioamnionitis and GBS transmission risk",
+      "GBS culture status (35–37 weeks) or intrapartum risk factors guiding antibiotic prophylaxis",
+      "Maternal temperature, WBC, fetal tachycardia — chorioamnionitis surveillance during labor",
+    ],
+    complications: [
+      "Early-onset neonatal GBS sepsis if intrapartum antibiotics omitted or delayed in colonized labor",
+      "Chorioamnionitis — maternal fever, fetal tachycardia, purulent amniotic fluid",
+      "Fetal distress, birth asphyxia, meconium aspiration during prolonged or complicated labor",
+      "Postpartum hemorrhage from uterine atony, lacerations, or retained placenta after delivery",
+      "Shoulder dystocia, uterine rupture (prior classical cesarean), cord prolapse — acute intrapartum emergencies",
+    ],
+    boardsPearls: [
+      "Intrapartum = during labor/delivery; antepartum = prenatal; postpartum = after delivery",
+      "GBS culture at 35–37 weeks → intrapartum penicillin G (or ampicillin) if positive — ↓ neonatal GBS sepsis",
+      "Give intrapartum antibiotics ≥4 hours before delivery for optimal GBS prophylaxis",
+      "Penicillin-allergic low-risk: cefazolin; high-risk anaphylaxis: clindamycin or vancomycin per susceptibility",
+      "GBS prophylaxis still indicated in labor even if planned cesarean once membranes ruptured",
+      "vs antepartum care — surveillance and screening before labor; intrapartum is active delivery management",
+      "Oxytocin augments labor; prostaglandins ripen cervix — both used intrapartum",
+    ],
+    pediatrics:
+      "Neonatal outcomes are directly tied to intrapartum events — GBS prophylaxis timing, chorioamnionitis, and fetal distress determine risk of early-onset sepsis, pneumonia, and encephalopathy. Preterm intrapartum management balances tocolysis vs delivery depending on gestational age and fetal status.",
+  },
+  {
     id: "vasectomy",
     name: "Vasectomy",
     etymology: "Latin vas = vessel/duct + Greek ektome = cutting out",
@@ -7066,6 +7115,57 @@ export const PROCEDURES: ProcedureEntry[] = [
     ],
     pediatrics:
       "Debridement principles are the same in children. Necrotizing fasciitis post-varicella (GAS superinfection) requires emergent debridement. Open fractures in children follow Gustilo-Anderson classification and require emergent washout and debridement. Burns in children have greater body surface area relative to weight — fluid resuscitation and early eschar excision are critical. Tissue-sparing approaches are preferred in children when possible due to growth considerations.",
+  },
+  {
+    id: "ziehl-neelsen-stain",
+    name: "Ziehl-Neelsen Stain",
+    etymology:
+      "eponym: Paul Ehrlich (initial carbol fuchsin method) refined by Franz Ziehl (German bacteriologist) + Friedrich Neelsen (German pathologist) — heat-acid-fast stain using carbol fuchsin retained by mycolic acid–rich cell walls after acid-alcohol decolorization",
+    aliases: [
+      "ziehl-neelsen stain",
+      "ziehl neelsen stain",
+      "ziehl-neelsen staining",
+      "ziehl neelsen staining",
+      "ziehl-neelsen",
+      "ziehl neelsen",
+      "zn stain",
+      "ziehl-neelsen method",
+      "ziehl neelsen method",
+    ],
+    definition:
+      "Classic acid-fast staining technique — heat-assisted carbol fuchsin penetrates waxy mycolic acid–rich bacterial cell walls, acid-alcohol removes dye from non–acid-fast cells, methylene blue counterstain applied — acid-fast organisms appear as red/pink rods against a blue background; primary stain for Mycobacterium tuberculosis on sputum smear.",
+    indications: [
+      "Suspected pulmonary or extrapulmonary tuberculosis — sputum, BAL, CSF, tissue smears",
+      "Suspected nontuberculous mycobacteria (MAC in AIDS)",
+      "Suspected Nocardia — weakly acid-fast branching filaments",
+      "Modified Ziehl-Neelsen (Kinyoun without heat) — alternative acid-fast method",
+      "Modified acid-fast of stool — Cryptosporidium oocysts (different clinical context)",
+    ],
+    keyMeasurements: [
+      "Heat-fixed smear flooded with carbol fuchsin and heated (Ziehl-Neelsen) or treated with detergent (Kinyoun cold method)",
+      "Acid-alcohol decolorization — mycolic acid retains carbol fuchsin in acid-fast organisms",
+      "Methylene blue counterstain — background and non–acid-fast cells stain blue",
+      "Report: number of acid-fast bacilli per field (semiquantitative for TB smears)",
+      "Sensitivity lower than culture — negative smear does not exclude TB",
+    ],
+    complications: [
+      "False negative — paucibacillary disease, improper technique, prior antibiotics",
+      "False positive — artifact, Nocardia misread as Mycobacterium without culture/speciation",
+      "Does not distinguish M. tuberculosis from NTM without culture/PCR",
+      "Modified acid-fast stool prep — different technique for oocysts, not mycobacteria",
+    ],
+    boardsPearls: [
+      "Ziehl-Neelsen = acid-fast stain — red AFB rods on blue background",
+      "Acid-fastness = mycolic acid in cell wall — M. tuberculosis does not Gram stain well",
+      "Heat fixes carbol fuchsin into mycolic acid (Ziehl-Neelsen); Kinyoun uses detergent without heat",
+      "Sputum AFB smear — rapid TB screen; culture/PCR gold standard for confirmation",
+      "Isoniazid targets mycolic acid synthesis (requires katG activation)",
+      "Nocardia — weakly acid-fast branching filaments; sulfonamide treatment",
+      "Modified acid-fast stool — Cryptosporidium oocysts (protozoan, not bacterium)",
+      "vs Gram stain — most bacteria; mycobacteria need acid-fast because waxy envelope resists decolorization",
+    ],
+    pediatrics:
+      "Pediatric TB diagnosed by culture/PCR and contact history; gastric aspirates used when sputum unavailable in young children. BCG vaccination causes positive PPD without active disease. AFB smear of induced sputum or gastric aspirate in suspected pediatric TB.",
   },
   {
     id: "koh-stain",

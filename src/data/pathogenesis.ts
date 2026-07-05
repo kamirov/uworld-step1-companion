@@ -881,6 +881,51 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Preterm infants have immature mucosal barrier (tight junctions, Paneth cells, mucus) — NEC risk rises with enteral feeds and bacterial colonization. Breast milk secretory IgA and oligosaccharides support barrier function. Vitamin K from gut flora delayed until colonization.",
   },
   {
+    id: "mucociliary-escalator",
+    name: "Mucociliary Escalator",
+    etymology:
+      "Latin mucus = slime + Latin cilia = eyelashes + escalator = moving stairway — coordinated mucus layer and ciliary beating that continuously transports trapped inhaled particles cephalad out of the lower respiratory tract",
+    aliases: [
+      "mucociliary escalator",
+      "mucociliary elevator",
+      "mucociliary clearance",
+      "mucociliary transport",
+      "mucociliary apparatus",
+      "mucociliary defense",
+      "ciliary escalator",
+    ],
+    definition:
+      "Primary innate airway defense mechanism in which goblet cells and submucosal glands secrete mucus that traps inhaled pathogens and particles, and motile cilia on respiratory epithelial cells beat metachronally toward the pharynx to move the mucus blanket upward for swallowing or expectoration — clearing the lower airways of debris.",
+    examples: [
+      "Respiratory pseudostratified ciliated columnar epithelium — cilia + mucus gel and sol layers",
+      "Cilia beat toward pharynx (cephalad) — effective stroke moves mucus against gravity",
+      "Smoking and air pollutants — toxic injury slows or destroys cilia → impaired clearance → chronic bronchitis",
+      "Cystic fibrosis — thick, dehydrated mucus overwhelms functional cilia despite normal axoneme structure",
+      "Primary ciliary dyskinesia (Kartagener) — dynein arm defects → immotile cilia → chronic sinusitis and bronchiectasis",
+      "Bordetella pertussis tracheal cytotoxin — damages ciliated epithelium → prolonged cough",
+      "Cold temperature — transiently slows ciliary beat frequency in upper airways",
+    ],
+    boardsPearls: [
+      "Mucociliary escalator = mucus traps particles + cilia move mucus up to pharynx",
+      "Cilia = 9+2 axoneme powered by dynein ATPase — NOT actin/myosin",
+      "Smoking impairs ciliary function → ↑ infection and chronic bronchitis risk",
+      "CF — cilia work but mucus too thick to transport effectively",
+      "PCD/Kartagener — immotile cilia; situs inversus in ~50%; bronchiectasis and infertility",
+      "vs cough reflex — escalator is continuous clearance; cough is forceful expulsion when overwhelmed",
+      "vs alveolar macrophages — escalator clears conducting airways; macrophages handle alveolar debris",
+    ],
+    distinguishFrom: [
+      "Cilia — microtubule-based motile structures; mucociliary escalator is the combined clearance system",
+      "Goblet cell — mucus-secreting cell; part of escalator but not the whole mechanism",
+      "Mucociliary clearance — synonymous process term",
+      "Cough — reflex expulsion when mucociliary clearance insufficient",
+      "Alveolar macrophage — phagocytosis in gas-exchange region, not conducting airway transport",
+      "Mucosal barrier — GI epithelial defense concept; escalator is respiratory-specific clearance",
+    ],
+    pediatrics:
+      "PCD presents in childhood with neonatal respiratory distress, chronic otitis/sinusitis, and bronchiectasis; situs inversus on CXR is a clue. CF causes thick mucus blocking escalator function despite structurally normal cilia. Whooping cough damages ciliated epithelium, prolonging cough for weeks.",
+  },
+  {
     id: "mucosal-disruption",
     name: "Mucosal Disruption",
     etymology:
@@ -1362,6 +1407,7 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "chelating agent",
       "chelator",
       "chelation treatment",
+      "chelate",
     ],
     definition:
       "Chemical process in which a chelating ligand with multiple binding sites encircles and sequesters a metal cation into a stable complex — used therapeutically to treat heavy metal poisoning and iron/copper overload, and exploited in vitro (citrate/EDTA) to prevent blood clotting.",
@@ -1396,6 +1442,135 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Lead screening and succimer chelation in symptomatic or high-level pediatric lead exposure prevents neurotoxicity. Thalassemia and sickle cell patients on chronic PRBC transfusion need iron chelation (deferasirox) starting early. Neonatal massive transfusion — monitor ionized calcium because citrate chelation causes hypocalcemic tetany.",
+  },
+  {
+    id: "chemical-photosensitization",
+    name: "Chemical Photosensitization",
+    etymology:
+      "Greek phos = light + Latin sensitivus = capable of sensation + chemical = exogenous substance — UV-activated cutaneous reaction mediated by a photosensitizing chemical (usually a drug) rather than endogenous porphyrin alone",
+    aliases: [
+      "chemical photosensitization",
+      "drug photosensitization",
+      "drug-induced photosensitivity",
+      "phototoxic drug reaction",
+      "photosensitizing drug",
+      "photosensitizing drugs",
+      "chemical photosensitivity",
+    ],
+    definition:
+      "Cutaneous photosensitivity caused by exogenous chemicals (most often drugs) that absorb ultraviolet light energy → formation of reactive oxygen species or photoproducts → direct tissue injury (phototoxic) or immune-mediated dermatitis (photoallergic) on sun-exposed skin.",
+    examples: [
+      "Tetracyclines (doxycycline, demeclocycline) — phototoxic rash on sun-exposed skin",
+      "Fluoroquinolones (ciprofloxacin, levofloxacin) — phototoxicity risk",
+      "Thiazide diuretics (hydrochlorothiazide) — photosensitive rash",
+      "Sulfonamides — phototoxic and photoallergic reactions",
+      "Amiodarone — blue-gray skin discoloration and photosensitivity",
+      "NSAIDs (piroxicam) — phototoxic reactions",
+      "Phytophotodermatitis — psoralens in lime/celery + UVA (plant chemical photosensitizer)",
+    ],
+    boardsPearls: [
+      "Chemical photosensitization = drug/chemical + UV → rash on sun-exposed areas",
+      "Phototoxic (type A) — direct cell injury like exaggerated sunburn; dose-dependent; no prior sensitization",
+      "Photoallergic (type IV) — immune-mediated; requires prior exposure; can spread beyond sun-exposed skin",
+      "Tetracyclines, fluoroquinolones, thiazides, sulfonamides, amiodarone — classic photosensitizing drugs",
+      "vs porphyria photosensitivity — endogenous porphyrin accumulation (PCT, EPP); check urine/erythrocyte porphyrins",
+      "vs polymorphous light eruption — idiopathic; not drug-linked",
+      "Sun protection and drug discontinuation/switch are management",
+    ],
+    distinguishFrom: [
+      "Porphyria cutanea tarda — endogenous uroporphyrin; blistering hands; ↑ urine porphyrins",
+      "Erythropoietic protoporphyria — painful burning without blisters; childhood; ↑ erythrocyte protoporphyrin",
+      "Polymorphous light eruption — idiopathic sun rash; no drug trigger",
+      "Subacute cutaneous lupus — annular plaques; anti-Ro/SSA; autoimmune not chemical",
+      "Pellagra — niacin deficiency casal necklace; nutritional not drug phototoxicity",
+      "Sunburn — normal UV injury without photosensitizing agent",
+      "Phytophotodermatitis — plant psoralen + sun; bizarre streaks from lime juice contact",
+    ],
+    pediatrics:
+      "Tetracyclines avoided in children <8 (tooth staining) but when used (e.g., rickettsial disease) photosensitivity risk remains — counsel sun protection. Fluoroquinolones rarely used in children; photosensitivity still tested concept on boards.",
+  },
+  {
+    id: "drug-cation-chelation",
+    name: "Drug–Cation Chelation",
+    etymology:
+      "Greek chele = claw + Latin catio = going/charge + drug — multidentate binding of oral drugs by metal cations in the GI lumen forming poorly absorbed complexes",
+    aliases: [
+      "chelate the drug",
+      "drug chelation",
+      "drug cation chelation",
+      "drug-metal chelation",
+      "chelated drug absorption",
+      "cation drug interaction",
+      "drug chelated by cations",
+    ],
+    definition:
+      "Formation of insoluble or poorly absorbed chelate complexes when certain oral drugs bind divalent/trivalent metal cations (Ca²⁺, Mg²⁺, Fe²⁺/Fe³⁺, Al³⁺, Zn²⁺) in the gut — dramatically reduces drug bioavailability unless dosing is separated from antacids, dairy, iron, or mineral supplements.",
+    examples: [
+      "Tetracyclines — chelated by Ca²⁺ (milk, antacids), Mg²⁺, Fe²⁺, Al³⁺ → ↓ absorption; separate by 2–4 hours",
+      "Fluoroquinolones — chelated by Ca²⁺, Mg²⁺, Fe²⁺, Al³⁺ → ↓ absorption; avoid concurrent antacids/dairy",
+      "Levothyroxine — ↓ absorption with calcium, iron, antacids — separate dosing",
+      "Ketoconazole — requires gastric acidity; antacids/H2 blockers/PPIs and cation chelation ↓ levels",
+      "Bisphosphonates — chelated by divalent cations; take on empty stomach with water",
+      "Ciprofloxacin + calcium-containing enteral feeds — classic ICU interaction",
+    ],
+    boardsPearls: [
+      "Cations chelate the drug in the gut → ↓ oral absorption (not therapeutic metal chelation)",
+      "Tetracyclines + dairy/antacids/iron = classic boards interaction",
+      "Fluoroquinolones — separate from Ca²⁺, Mg²⁺, Fe²⁺, Al³⁺ by 2–4 hours",
+      "vs therapeutic chelation — succimer/EDTA bind toxic metals for excretion; different mechanism",
+      "Empty stomach or separated dosing restores absorption",
+      "Al³⁺ in antacids and Fe²⁺/Fe³⁺ in supplements both impair tetracycline/FQ uptake",
+    ],
+    distinguishFrom: [
+      "Chelation therapy — therapeutic binding of toxic metals (lead, iron, copper) for excretion",
+      "Drug precipitation — pH-dependent insolubility (ketoconazole needs acid); related but distinct",
+      "Enterohepatic recirculation — drug reabsorbed from bile; not cation binding",
+      "CYP450 inhibition — metabolic interaction; not GI chelation",
+      "Protein binding displacement — plasma interaction; not gut cation chelation",
+    ],
+    pediatrics:
+      "Children on tetracyclines (when indicated) must avoid milk at dosing time. Iron supplementation for anemia — separate from tetracycline or fluoroquinolone by several hours. Calcium-fortified formulas reduce oral antibiotic absorption.",
+  },
+  {
+    id: "divalent-cation",
+    name: "Divalent Cation",
+    etymology:
+      "Latin di- = two + valentia = strength/capacity + cation = positively charged ion — metal ion with +2 charge (two positive charges)",
+    aliases: [
+      "divalent cation",
+      "divalent cations",
+      "divalent ion",
+      "divalent metal ion",
+      "2+ cation",
+      "bivalent cation",
+    ],
+    definition:
+      "Positively charged ion carrying two units of charge (+2) — physiologically important divalent cations include Ca²⁺, Mg²⁺, Fe²⁺, and Zn²⁺; serve as enzyme cofactors, structural components, and signaling ions; in pharmacology, gut cations chelate tetracyclines and fluoroquinolones reducing absorption.",
+    examples: [
+      "Ca²⁺ (calcium) — coagulation factor IV; muscle contraction; bone; chelated by citrate/EDTA in blood tubes",
+      "Mg²⁺ (magnesium) — ATP cofactor; torsades de pointes treated with IV magnesium",
+      "Fe²⁺ (ferrous iron) — heme synthesis; chelates tetracyclines in gut",
+      "Zn²⁺ (zinc) — numerous metalloenzymes; Wilson disease therapy blocks copper absorption",
+      "Cu²⁺ — physiologic trace element; Wilson disease copper overload",
+      "Tetracycline + Ca²⁺/Mg²⁺ in dairy/antacids → insoluble chelate → ↓ drug absorption",
+    ],
+    boardsPearls: [
+      "Divalent cation = +2 charge — Ca²⁺, Mg²⁺, Fe²⁺, Zn²⁺ most tested",
+      "Ca²⁺ required for coagulation cascade — citrate in blood tubes chelates Ca²⁺ → no clotting",
+      "Mg²⁺ — first-line for torsades de pointes (hypomagnesemia)",
+      "Divalent cations in gut chelate tetracyclines and fluoroquinolones → separate dosing 2–4 h",
+      "Al³⁺ (trivalent) and Fe³⁺ also chelate these antibiotics — boards groups with antacid interactions",
+      "vs monovalent cation — Na⁺, K⁺ carry +1; different physiologic roles",
+    ],
+    distinguishFrom: [
+      "Monovalent cation — Na⁺, K⁺, H⁺ carry +1 charge",
+      "Trivalent cation — Al³⁺, Fe³⁺ carry +3; also chelate tetracyclines in antacids",
+      "Chelation therapy — therapeutic metal binding; divalent cations here are interaction agents",
+      "Drug–cation chelation — specific GI absorption interaction with oral drugs",
+      "Ionized calcium — physiologic free Ca²⁺ fraction; distinct from total calcium measurement",
+    ],
+    pediatrics:
+      "Hypocalcemia in neonates from citrate in massive transfusion (chelated Ca²⁺) causes tetany — monitor ionized calcium. Iron and calcium supplements in children reduce oral tetracycline/fluoroquinolone absorption if given together.",
   },
   {
     id: "chemotaxis",
@@ -7283,6 +7458,44 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "DTaP immunization provides toxoid immunity against diphtheria and tetanus exotoxins. Infant botulism from ingested spores differs from foodborne preformed toxin. SSSS and TSS in children reflect staphylococcal exotoxins/superantigens.",
   },
   {
+    id: "heat-labile",
+    name: "Heat-labile",
+    etymology:
+      "Latin labilis = liable to slip/change — property of bacterial exotoxins and some enterotoxins destroyed by heating (~60°C); contrasts with heat-stable endotoxin (LPS) and ETEC heat-stable toxin (ST)",
+    aliases: [
+      "heat-labile",
+      "heat labile",
+      "heat-labile exotoxin",
+      "heat labile exotoxin",
+      "heat-labile toxin property",
+    ],
+    definition:
+      "Descriptor for bacterial protein toxins (exotoxins) inactivated by moderate heat — enables toxoid vaccine production and distinguishes from heat-stable endotoxin; also contrasts with ETEC heat-stable enterotoxin (ST).",
+    examples: [
+      "Diphtheria and tetanus toxins — heat-labile exotoxins inactivated for DTaP/Tdap toxoid vaccines",
+      "Botulinum toxin — heat-labile preformed toxin in improperly canned foods (boiling destroys)",
+      "C. perfringens enterotoxin — heat-labile; diarrheal food poisoning from reheated meat",
+      "ETEC heat-labile toxin (LT) — specific AB₅ enterotoxin; destroyed at 60°C (see dedicated toxin entry)",
+      "Endotoxin (LPS lipid A) — heat-STABLE; cannot be toxoided",
+    ],
+    boardsPearls: [
+      "Heat-labile = exotoxin property → can make toxoid vaccines (diphtheria, tetanus)",
+      "Heat-stable = endotoxin (LPS) → cannot toxoid; fever/shock via TLR4",
+      "ETEC: LT is heat-labile; ST is heat-stable — classic comparison",
+      "Botulinum preformed food toxin — heat-labile; proper cooking prevents foodborne botulism",
+      "vs heat-labile toxin (LT) — ETEC-specific enterotoxin name; LT is one example of heat-labile property",
+    ],
+    distinguishFrom: [
+      "Heat-labile toxin (LT) — specific ETEC enterotoxin ADP-ribosylating Gsα; dedicated toxin entry",
+      "Heat-stable toxin (ST) — ETEC peptide; survives boiling; ↑ cGMP",
+      "Endotoxin (LPS) — heat-stable gram-negative outer membrane component",
+      "Exotoxin — secreted protein toxin category; most (not all) are heat-labile",
+      "Toxoid — formalin-inactivated heat-labile exotoxin retaining immunogenicity",
+    ],
+    pediatrics:
+      "DTaP provides immunity against inactivated heat-labile diphtheria and tetanus toxins. Do not give honey <12 months (infant botulism — spores, not heat-labile preformed toxin). Proper food handling destroys heat-labile preformed toxins in staphylococcal and C. perfringens food poisoning.",
+  },
+  {
     id: "enterotoxin",
     name: "Enterotoxin",
     etymology:
@@ -7726,6 +7939,40 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Cord factor and related mycobacterial lipids contribute to granuloma formation in primary TB in children (Ghon complex). Disseminated miliary TB in infants reflects failure to contain infection despite granulomatous response.",
+  },
+  {
+    id: "sulfatides",
+    name: "Sulfatides",
+    etymology:
+      "sulfate = sulfur-oxygen acid group + -ide = chemical suffix — sulfated glycolipids on mycobacterial cell surface",
+    aliases: [
+      "sulfatide",
+      "mycobacterial sulfatides",
+      "tb sulfatides",
+      "sulfated glycolipids",
+    ],
+    definition:
+      "Sulfated glycolipids in the Mycobacterium tuberculosis cell envelope that inhibit phagosome–lysosome fusion in macrophages — key virulence factor enabling intracellular survival after phagocytosis.",
+    examples: [
+      "Mycobacterium tuberculosis — sulfatides block phagolysosome fusion; bacilli persist in macrophages",
+      "Works with lipoarabinomannan (LAM) and cord factor for intracellular evasion",
+      "Metachromatic leukodystrophy — different sulfatide (cerebroside sulfate) accumulates in myelin from arylsulfatase A deficiency",
+    ],
+    boardsPearls: [
+      "TB sulfatides = block phagosome–lysosome fusion → intracellular survival in macrophages",
+      "Classic M. tuberculosis virulence trio with cord factor and LAM",
+      "vs metachromatic leukodystrophy sulfatide — cerebroside sulfate storage disease, not bacterial virulence",
+      "Acid-fastness (mycolic acid) and sulfatides are distinct — wall lipid vs surface glycolipid virulence factor",
+    ],
+    distinguishFrom: [
+      "Cord factor (trehalose dimycolate) — surface glycolipid inducing granuloma formation; does not primarily block phagolysosome fusion",
+      "Lipoarabinomannan (LAM) — mannose-rich lipoglycan; also impairs phagolysosome maturation and IFN-γ response",
+      "Mycolic acid — structural cell-wall lipid conferring acid-fast staining; INH target, not phagolysosome blocker",
+      "Sulfatide (cerebroside sulfate) — myelin lipid substrate in metachromatic leukodystrophy (arylsulfatase A deficiency)",
+      "Sulfonamides — antimicrobial drugs for Nocardia; unrelated to sulfatide glycolipids",
+    ],
+    pediatrics:
+      "TB sulfatides contribute to intracellular persistence in primary pediatric TB (Ghon complex). Disseminated BCG or environmental mycobacterial disease in infancy suggests IL-12/IFN-γ pathway defects (MSMD), not sulfatide deficiency.",
   },
   {
     id: "oxidase",
@@ -10874,6 +11121,48 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Neonatal disseminated candidiasis often requires fungicidal echinocandins or amphotericin B rather than azole monotherapy. Tinea capitis in children uses griseofulvin (fungistatic) or terbinafine depending on organism and severity.",
   },
   {
+    id: "fungicidal",
+    name: "Fungicidal",
+    etymology:
+      "Latin fungus = mushroom + Latin caedere = to kill — antifungal effect that directly kills fungal organisms rather than merely inhibiting growth",
+    aliases: [
+      "fungicidal",
+      "fungicidal agent",
+      "fungicidal antifungal",
+      "fungicidal effect",
+      "fungicidal activity",
+      "cidal antifungal",
+      "fungicide",
+    ],
+    definition:
+      "Antifungal effect that kills fungi at therapeutic concentrations — organism viability is lost and clearance does not depend solely on host immune eradication of arrested organisms; contrast with fungistatic agents that suppress growth without reliable killing.",
+    examples: [
+      "Amphotericin B — binds ergosterol → membrane pores → fungicidal; broad spectrum for severe systemic mycoses",
+      "Echinocandins (caspofungin, micafungin) — inhibit β-(1,3)-glucan synthase → fungicidal against Candida and Aspergillus at standard doses",
+      "Terbinafine (allylamine) — inhibits squalene epoxidase → toxic squalene accumulation → fungicidal for dermatophytes",
+      "Flucytosine + amphotericin B — combination achieves fungicidal synergy in cryptococcal meningitis induction (flucytosine alone is fungistatic)",
+      "Nystatin — fungicidal locally against Candida at mucocutaneous sites",
+    ],
+    boardsPearls: [
+      "Fungicidal = kills fungus; fungistatic = stops growth only",
+      "Amphotericin B — classic fungicidal polyene; nephrotoxic but essential for severe disease",
+      "Echinocandins — fungicidal against many Candida/Aspergillus species",
+      "Immunocompromised hosts (HIV, neutropenia) often need fungicidal therapy or combinations for invasive mycoses",
+      "Azoles (fluconazole) — typically fungistatic at standard doses",
+      "Crypto meningitis induction — fungicidal amphotericin B + flucytosine; fluconazole maintenance (fungistatic)",
+      "vs bactericidal — same cidal concept for bacteria (β-lactams, aminoglycosides)",
+    ],
+    distinguishFrom: [
+      "Fungistatic — arrests growth without killing (azoles, griseofulvin, flucytosine alone)",
+      "Bactericidal — kills bacteria directly",
+      "Bacteriostatic — inhibits bacterial growth (macrolides, tetracyclines)",
+      "Fungal colonization — organisms present without tissue invasion; treatment depends on host and site",
+      "Disinfectant — kills organisms on surfaces; not systemic antifungal therapy",
+    ],
+    pediatrics:
+      "Neonatal disseminated candidiasis requires fungicidal echinocandins or amphotericin B rather than azole monotherapy. Terbinafine (fungicidal allylamine) is first-line oral therapy for pediatric tinea capitis caused by Trichophyton species.",
+  },
+  {
     id: "obliterative-endarteritis",
     name: "Obliterative Endarteritis",
     etymology:
@@ -11609,6 +11898,90 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Infants have ↑ minimum alveolar concentration (MAC) requirements relative to adults and faster desaturation during apnea — induction and airway management differ by weight and physiology.",
   },
   {
+    id: "neuromuscular-blockade",
+    name: "Neuromuscular Blockade",
+    etymology:
+      "Greek neuron = nerve + Latin musculus = muscle + Old French bloc = block — impaired transmission at the neuromuscular junction causing skeletal muscle paralysis",
+    aliases: [
+      "neuromuscular blockade",
+      "neuromuscular block",
+      "neuromuscular blocking",
+      "nmj blockade",
+      "motor end plate blockade",
+    ],
+    definition:
+      "Interruption of neuromuscular transmission at the motor end plate — pharmacologic (depolarizing or nondepolarizing paralytics), toxicologic (organophosphates, botulinum), or pathologic (myasthenia gravis) — resulting in flaccid paralysis without necessarily causing unconsciousness or analgesia.",
+    examples: [
+      "Nondepolarizing blockers (rocuronium, vecuronium, atracurium, pancuronium) — competitive nicotinic antagonism",
+      "Depolarizing blocker (succinylcholine) — persistent nicotinic activation → phase I then phase II block",
+      "Organophosphate poisoning — AChE inhibition → excess ACh → fasciculations then weakness/paralysis",
+      "Botulinum toxin — presynaptic SNARE cleavage → ↓ ACh release → flaccid paralysis",
+      "Myasthenia gravis — anti-AChR antibodies → postsynaptic blockade",
+      "Neostigmine reverses nondepolarizing block (not depolarizing phase I)",
+    ],
+    boardsPearls: [
+      "NM blockade = paralysis WITHOUT analgesia or unconsciousness — must pair with sedative/opioid",
+      "Nondepolarizing — competitive block; reversed by neostigmine + glycopyrrolate/atropine",
+      "Succinylcholine — depolarizing; NOT reversed by neostigmine in phase I; triggers malignant hyperthermia",
+      "Organophosphate — cholinergic crisis with SLUDGE before paralysis; atropine + pralidoxime",
+      "Botulinum — flaccid paralysis WITHOUT cholinergic secretions",
+      "Pseudocholinesterase deficiency prolongs succinylcholine block, not rocuronium",
+    ],
+    distinguishFrom: [
+      "Nondepolarizing neuromuscular blocker — specific pharmacologic subclass; competitive antagonists",
+      "Depolarizing neuromuscular blocker — succinylcholine mechanism; fasciculations first",
+      "Spinal cord transection — upper/lower motor neuron paralysis; not pharmacologic NMJ block",
+      "Guillain-Barré syndrome — ascending demyelinating neuropathy; not NMJ blockade",
+      "Anesthetized state — unconsciousness; NM blockade provides immobility only",
+    ],
+    pediatrics:
+      "Succinylcholine risk of hyperkalemia in burns/crush injury children. Infant botulism causes NM blockade via in vivo toxin. Avoid succinylcholine in malignant hyperthermia-susceptible patients.",
+  },
+  {
+    id: "nondepolarizing-neuromuscular-blocker",
+    name: "Nondepolarizing Neuromuscular Blocker",
+    etymology:
+      "Latin non = not + depolarization = loss of membrane potential + neuromuscular + blocker — competitive nicotinic antagonists at motor end plate that prevent depolarization without initial activation",
+    aliases: [
+      "nondepolarizing neuromuscular blocker",
+      "non-depolarizing neuromuscular blocker",
+      "nondepolarizing neuromuscular blockade",
+      "non-depolarizing neuromuscular blockade",
+      "nondepolarizing nmba",
+      "non-depolarizing nmba",
+      "nondepolarizing muscle relaxant",
+      "non-depolarizing muscle relaxant",
+      "competitive neuromuscular blocker",
+    ],
+    definition:
+      "Class of neuromuscular blocking agents that competitively antagonize acetylcholine at nicotinic receptors on the motor end plate → flaccid paralysis without initial fasciculations — reversed by anticholinesterases (neostigmine) that increase ACh to outcompete the blocker.",
+    examples: [
+      "Rocuronium, vecuronium — aminosteroid nondepolarizing agents; rocuronium for RSI alternative",
+      "Atracurium, cisatracurium — Hofmann elimination; organ-independent clearance",
+      "Pancuronium — vagolytic tachycardia; renal excretion",
+      "Curare derivatives — historical competitive NMJ antagonists",
+      "Reversal: neostigmine + glycopyrrolate or atropine (block muscarinic SLUDGE)",
+      "Sugammadex — encapsulates rocuronium/vecuronium for rapid reversal",
+    ],
+    boardsPearls: [
+      "Nondepolarizing = competitive nicotinic block — NO fasciculations",
+      "Reversed by neostigmine + antimuscarinic (never use neostigmine alone — bradycardia/secretions)",
+      "vs succinylcholine — depolarizing; fasciculations; not reversed in phase I",
+      "Paralysis without pain control — must combine with anesthetic and analgesic",
+      "Myasthenia gravis patients sensitive — avoid or reduce dose; may worsen block",
+      "Malignant hyperthermia — volatile anesthetics + succinylcholine trigger; nondepolarizing alone does not trigger MH",
+    ],
+    distinguishFrom: [
+      "Depolarizing neuromuscular blocker (succinylcholine) — agonist causing persistent depolarization",
+      "Neuromuscular blockade — broader term including depolarizing, toxic, and autoimmune causes",
+      "Organophosphate poisoning — excess ACh at NMJ; cholinergic toxidrome; not competitive antagonist drug",
+      "Botulinum toxin — presynaptic ↓ ACh release; not postsynaptic receptor blockade",
+      "Cholinesterase inhibitors — ↑ ACh; reverse nondepolarizing block but cause SLUDGE if used alone at NMJ",
+    ],
+    pediatrics:
+      "Rocuronium alternative to succinylcholine for RSI when succinylcholine contraindicated. Cisatracurium preferred when hepatic/renal impairment. Neostigmine reversal requires adequate spontaneous recovery first.",
+  },
+  {
     id: "aneurysm",
     name: "Aneurysm",
     etymology: "Greek aneurysma = dilation",
@@ -12187,6 +12560,85 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Primary hyperoxaluria types I–III cause nephrocalcinosis and renal failure in children; ethylene glycol ingestion is a pediatric emergency with oxalate crystaluria and AKI.",
+  },
+  {
+    id: "struvite",
+    name: "Struvite",
+    etymology:
+      "Named for Struv, Russia (1832 mineral discovery) — magnesium ammonium phosphate (MgNH₄PO₄·6H₂O); also called triple phosphate or infection stone",
+    aliases: [
+      "struvite",
+      "struvite stone",
+      "struvite calculus",
+      "magnesium ammonium phosphate",
+      "triple phosphate stone",
+      "infection stone",
+      "staghorn calculus",
+    ],
+    definition:
+      "Magnesium ammonium phosphate crystal that forms in alkaline urine, typically from urease-producing bacteria hydrolyzing urea to ammonia — produces large staghorn calculi filling the renal pelvis and calyces.",
+    examples: [
+      "Staghorn kidney stone — branching calculus filling renal pelvis/calyces; often struvite",
+      "Proteus mirabilis UTI — classic urease-positive organism → alkaline urine → struvite crystallization",
+      "Klebsiella, Ureaplasma, some Pseudomonas — other urease producers associated with infection stones",
+      "Chronic obstruction and recurrent UTIs from untreated staghorn calculus",
+      "Coffin-lid shaped crystals on urinalysis — pathognomonic struvite morphology",
+    ],
+    boardsPearls: [
+      "Struvite = magnesium ammonium phosphate = infection stone = staghorn calculus",
+      "Proteus urease → NH₃ → alkaline urine (pH >7) → struvite precipitation",
+      "CHUCK Pees on Urea — Cryptococcus, H. pylori, Ureaplasma, C(K)lebsiella, Proteus (urease-positive)",
+      "Radiopaque on X-ray — unlike uric acid stones",
+      "Antibiotics alone cannot cure staghorn struvite stones — surgical removal (PCNL) required",
+      "vs calcium oxalate — metabolic stone, most common overall; struvite is infection-related",
+    ],
+    distinguishFrom: [
+      "Calcium oxalate — most common stone type; envelope-shaped crystals; not urease-dependent",
+      "Uric acid — radiolucent; acidic urine; gout or high cell turnover",
+      "Cystine — hexagonal crystals; autosomal recessive cystinuria",
+      "Calcium phosphate — alkaline urine but not typically staghorn infection pattern",
+      "Staghorn calculus — morphologic description; struvite is the classic composition",
+    ],
+    pediatrics:
+      "Struvite stones uncommon in healthy children but occur with urinary tract anomalies, neurogenic bladder, or chronic catheterization. Prompt urine culture for urease-positive organisms and imaging for structural abnormalities.",
+  },
+  {
+    id: "stratum-corneum",
+    name: "Stratum Corneum",
+    etymology:
+      "Latin stratum = layer + corneum = horny — outermost avascular epidermal layer of anucleate keratinized corneocytes forming the skin barrier",
+    aliases: [
+      "stratum corneum",
+      "horny layer",
+      "cornified layer",
+    ],
+    definition:
+      "Outermost layer of the epidermis composed of flattened, anucleate corneocytes embedded in lipid lamellae — primary physical barrier against water loss, microbes, and environmental insults.",
+    examples: [
+      "Dermatophyte tinea — septate hyphae invade stratum corneum (KOH prep of skin scrapings)",
+      "Psoriasis — parakeratosis with retained nuclei in thickened stratum corneum; silvery scale",
+      "Ichthyosis vulgaris — defective filaggrin → impaired corneocyte aggregation → dry scaling",
+      "Atopic dermatitis — impaired barrier with ↑ transepidermal water loss",
+      "Griseofulvin deposits in keratin precursor tissues — new uninfected stratum corneum replaces infected keratin",
+      "Hyperkeratosis — pathologic thickening of stratum corneum (callus, actinic keratosis)",
+    ],
+    boardsPearls: [
+      "Stratum corneum = horny layer = barrier of dead keratinized cells + intercellular lipids",
+      "Epidermis layers (superficial → deep): corneum, granulosum, spinosum, basale — 'Come, Let's Get Sun'",
+      "Dermatophytes limited to keratinized structures — stratum corneum, hair, nails; do not invade living tissue",
+      "KOH dissolves keratin → reveals hyphae in stratum corneum for tinea diagnosis",
+      "Filaggrin aggregates keratin filaments in corneocytes — FLG mutations → atopic dermatitis, ichthyosis vulgaris",
+      "vs stratum granulosum — granular layer below corneum; contains keratohyalin granules",
+    ],
+    distinguishFrom: [
+      "Stratum granulosum — layer beneath corneum; keratohyalin granules; cells not fully cornified",
+      "Stratum spinosum — prickle cell layer with desmosomes",
+      "Stratum basale — deepest proliferative epidermal layer on basement membrane",
+      "Hyperkeratosis — histologic thickening of stratum corneum; stratum corneum is the normal layer itself",
+      "Dermis — connective tissue beneath epidermis; not keratinized",
+    ],
+    pediatrics:
+      "Neonatal skin has thinner stratum corneum → increased permeability and transepidermal water loss; prematurity further impairs barrier. Tinea capitis involves hair follicle invasion beyond superficial stratum corneum — requires systemic antifungals.",
   },
   {
     id: "supersaturated",
@@ -19294,7 +19746,7 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
   },
   {
     id: "translocation-to-the-nucleus",
-    name: "Translocation To The Nucleu",
+    name: "Translocation To The Nucleus",
     etymology:
       "Latin trans = across + locus = place + -ation + nucleus = kernel — movement of activated signaling proteins from cytoplasm into the nucleus to regulate gene transcription",
     aliases: [
@@ -19309,6 +19761,10 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "nuclear localization of signaling protein",
       "translocation into nucleus",
       "translocation into the nucleus",
+      "translocates",
+      "translocate",
+      "translocates to the nucleus",
+      "translocates to nucleus",
     ],
     definition:
       "Signal-dependent import of activated transcription factors or regulatory proteins from the cytoplasm into the nucleus through nuclear pore complexes — often requiring exposure of a nuclear localization signal (NLS) after phosphorylation, ligand binding, or proteolytic release — to bind DNA response elements and alter gene expression.",
@@ -19339,6 +19795,49 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "NFAT nuclear translocation drives IL-2 in T-cell activation — calcineurin inhibitors used in pediatric transplant. STAT5 nuclear signaling mediates growth hormone effects. Congenital adrenal hyperplasia and glucocorticoid therapy involve GR nuclear translocation.",
+  },
+  {
+    id: "glucocorticoid-response-elements",
+    name: "Glucocorticoid Response Elements",
+    etymology:
+      "Gluco- = glucose + cortico- = cortex + -oid = like + response = answer + element = component — specific DNA sequences in gene promoters/enhancers where ligand-bound glucocorticoid receptor binds to regulate transcription",
+    aliases: [
+      "glucocorticoid response element",
+      "glucocorticoid response elements",
+      "gre",
+      "gres",
+      "glucocorticoid-responsive element",
+      "glucocorticoid response element gre",
+      "glucocorticoid receptor binding site",
+    ],
+    definition:
+      "Palindromic DNA hexamer motifs (consensus sequence variations of 5′-GGTACAnnnTGTTCT-3′) in promoters and enhancers of target genes — bound by ligand-activated glucocorticoid receptor (GR) homodimers after GR translocates to the nucleus — mediating glucocorticoid-induced transcription of anti-inflammatory genes and transrepression of pro-inflammatory transcription factors such as NF-κB and AP-1.",
+    examples: [
+      "GRE in tyrosine aminotransferase promoter — classic glucocorticoid-inducible hepatic gene",
+      "GRE-mediated ↑ gluconeogenic enzymes — PEPCK, glucose-6-phosphatase (cortisol metabolic effects)",
+      "GR binds GRE → recruits coactivators (CBP/p300) → ↑ anti-inflammatory gene transcription",
+      "GR–NF-κB protein–protein interaction (transrepression) — ↓ cytokine genes without direct GRE binding",
+      "Dexamethasone/prednisone pharmacology — GR activation → GRE binding + NF-κB suppression",
+      "Synthetic glucocorticoids exploit same GRE pathway with higher potency and less mineralocorticoid activity",
+    ],
+    boardsPearls: [
+      "GRE = DNA binding site for activated glucocorticoid receptor homodimer in nucleus",
+      "Glucocorticoid pathway: ligand → GR dissociates from HSP90 → translocates to nucleus → binds GRE → alters transcription",
+      "Dual mechanism: GRE-mediated transactivation (↑ anti-inflammatory genes) + transrepression (↓ NF-κB, AP-1 without GRE)",
+      "vs mineralocorticoid response elements — MR binds different motifs for aldosterone target genes (ENaC, Na⁺/K⁺-ATPase)",
+      "vs estrogen/androgen response elements — other nuclear hormone receptor DNA motifs",
+      "Chronic glucocorticoid therapy side effects reflect widespread GRE-driven gene changes (gluconeogenesis, immunosuppression, catabolism)",
+      "Mnemonic: GRE = Glucocorticoid Receptor Elements — where GR grabs DNA after entering nucleus",
+    ],
+    distinguishFrom: [
+      "Glucocorticoid receptor — protein that binds ligand and GRE; not the DNA sequence itself",
+      "Translocation to the nucleus — GR must enter nucleus before GRE binding",
+      "NF-κB binding site (κB element) — pro-inflammatory DNA motif; GR transrepresses NF-κB without binding κB directly",
+      "Mineralocorticoid response element — aldosterone/cortisol MR target sequences in kidney",
+      "Estrogen response element (ERE) — estradiol-bound ER binding motif",
+    ],
+    pediatrics:
+      "Neonatal dexamethasone for preterm lung maturity and pediatric croup exploit GR→GRE anti-inflammatory signaling. Chronic glucocorticoids in pediatric asthma or nephrotic syndrome cause GRE-mediated catabolic and growth-suppressive effects — monitor growth velocity.",
   },
   {
     id: "transcription-factor-effect",
@@ -21019,6 +21518,8 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     name: "Acid-Fast Bacteria",
     etymology: "Latin acidus = sour + Old English fæst = firm/fixed + Latin bacterium = small rod",
     aliases: [
+      "acid-fast",
+      "acid fast",
       "acid-fast bacterium",
       "acid-fast bacilli",
       "acid-fast bacillus",
@@ -21350,6 +21851,54 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Accidental opioid ingestion (methadone, buprenorphine patches, caregiver prescriptions) causes rapid respiratory depression in toddlers — naloxone and airway management are emergent. Neonatal abstinence syndrome reflects chronic in utero exposure, not acute opioid toxidrome.",
   },
   {
+    id: "anticholinergic-toxicity",
+    name: "Anticholinergic Toxicity",
+    etymology:
+      "Greek anti- = against + chole = bile (historical) + ergon = work + Latin toxicum = poison — pathologic muscarinic receptor blockade from drug overdose or accumulation",
+    aliases: [
+      "anticholinergic toxicity",
+      "anticholinergic toxidrome",
+      "anticholinergic overdose",
+      "anticholinergic poisoning",
+      "anticholinergic syndrome",
+      "antimuscarinic toxicity",
+      "antimuscarinic toxidrome",
+      "antimuscarinic overdose",
+      "antimuscarinic poisoning",
+    ],
+    definition:
+      "Pathologic blockade of muscarinic acetylcholine receptors — from anticholinergic drug overdose or accumulation — producing the anticholinergic toxidrome: dry skin and mucosa, mydriasis with blurred vision, urinary retention, ileus, tachycardia, hyperthermia, and central delirium or agitation.",
+    examples: [
+      "Diphenhydramine or other sedating antihistamine overdose — dry mouth, mydriasis, urinary retention, confusion",
+      "Atropine or scopolamine excess — classic dry toxidrome with tachycardia and hyperthermia",
+      "Tricyclic antidepressant overdose — anticholinergic effects plus QRS widening and seizures (not pure anticholinergic)",
+      "Jimson weed (Datura) ingestion — plant anticholinergic alkaloids",
+      "Elderly polypharmacy — cumulative anticholinergic burden from oxybutynin, benztropine, TCAs",
+      "Pediatric accidental ingestion — diphenhydramine chewables or eye drops",
+    ],
+    boardsPearls: [
+      "Mnemonic: hot as a hare, dry as a bone, mad as a hatter, blind as a bat, red as a beet",
+      "Mydriasis + dry skin + urinary retention + delirium → anticholinergic (opposite of cholinergic SLUDGE)",
+      "Physostigmine — reversible AChE inhibitor crosses BBB; antidote for pure anticholinergic CNS toxicity",
+      "Contraindicate physostigmine in TCA overdose — can worsen cardiac conduction block and seizures",
+      "TCA overdose → sodium bicarbonate for wide QRS; supportive care, not physostigmine",
+      "vs sympathomimetic toxidrome — both may have mydriasis and agitation, but sympathomimetic often has diaphoresis not dry skin",
+      "vs serotonin syndrome — clonus and hyperreflexia; pupils often dilated but secretions not classically dry",
+      "Supportive care: benzodiazepines for agitation, cooling for hyperthermia, catheterize for retention",
+    ],
+    distinguishFrom: [
+      "Cholinergic toxidrome — miosis, bronchorrhea, SLUDGE, diarrhea (opposite secretory and pupillary pattern)",
+      "Sympathomimetic toxidrome — mydriasis, hypertension, diaphoresis, agitation",
+      "Opioid toxidrome — miosis, respiratory depression, not dry toxidrome",
+      "Neuroleptic malignant syndrome — dopamine blockade, lead-pipe rigidity, slow onset",
+      "Serotonin syndrome — clonus, hyperreflexia, hyperthermia; mixed autonomic picture",
+      "Hyperthermia from infection or heat stroke — lacks classic anticholinergic mydriasis and urinary retention pattern",
+      "Delirium without autonomic signs — metabolic, infectious, or primary psychiatric causes",
+    ],
+    pediatrics:
+      "Accidental diphenhydramine ingestion is common in toddlers — anticholinergic toxidrome at lower doses than adults; seizures can occur. Avoid physostigmine in TCA ingestion. Jimson weed exposures in adolescents produce classic delirium and mydriasis.",
+  },
+  {
     id: "cholinergic-overstimulation",
     name: "Cholinergic Overstimulation",
     etymology:
@@ -21477,6 +22026,89 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Congenital CMV — owl's-eye intranuclear inclusions on tissue exam; neonatal HSV encephalitis shows Cowdry type A inclusions. Chlamydia trachomatis conjunctivitis/pneumonia in neonates shows characteristic intracytoplasmic inclusions.",
+  },
+  {
+    id: "albuminocytologic-dissociation",
+    name: "Albuminocytologic Dissociation",
+    etymology:
+      "Latin albumen = egg white (serum protein) + Greek kytos = cell + Greek logos = study + Latin dis- = apart + associatio = connection — CSF finding of elevated protein with normal cell count, dissociating albumin (protein) from cytologic (cellular) elements",
+    aliases: [
+      "albuminocytologic dissociation",
+      "albuminocytological dissociation",
+      "albumin-cytologic dissociation",
+      "albumin cytologic dissociation",
+      "csf albuminocytologic dissociation",
+      "elevated csf protein normal cells",
+      "high protein normal cells csf",
+    ],
+    definition:
+      "Cerebrospinal fluid pattern characterized by elevated protein (especially albumin) with normal or near-normal white blood cell count — reflecting nerve root inflammation and increased blood-CSF barrier permeability without significant CNS infection or pleocytosis.",
+    examples: [
+      "Guillain-Barré syndrome — classic association; protein rises after first week while cells remain normal",
+      "Chronic inflammatory demyelinating polyneuropathy (CIDP) — persistent elevated CSF protein",
+      "Early viral meningitis — may show dissociation before pleocytosis develops",
+      "Spinal block (Froin syndrome) — very high protein below block from tumor or arachnoiditis",
+      "Diabetic radiculoplexus neuropathy — occasionally elevated CSF protein",
+      "Neurosarcoidosis and leptomeningeal carcinomatosis — may mimic with elevated protein",
+    ],
+    boardsPearls: [
+      "Albuminocytologic dissociation = ↑ CSF protein + normal WBC count",
+      "Guillain-Barré syndrome — pathognomonic CSF finding (may take ~1 week to develop)",
+      "GBS triad: ascending weakness + areflexia + albuminocytologic dissociation",
+      "Normal CSF early in GBS — repeat LP after 1 week if suspicion high",
+      "vs bacterial meningitis — meningitis has marked pleocytosis (thousands of WBCs) + ↑ protein",
+      "vs viral meningitis — viral meningitis has pleocytosis (lymphocytic) + modest ↑ protein",
+      "Froin syndrome — xanthochromic CSF with very high protein below spinal block (tumor)",
+    ],
+    distinguishFrom: [
+      "Guillain-Barré syndrome — condition classically showing this CSF pattern, not the pattern itself",
+      "Bacterial meningitis — neutrophilic pleocytosis + ↑ protein + ↓ glucose",
+      "Viral meningitis — lymphocytic pleocytosis with modest protein elevation",
+      "Multiple sclerosis — oligoclonal bands and sometimes mild pleocytosis, not classic dissociation",
+      "CSF pleocytosis — elevated WBC count; dissociation specifically means normal cells",
+    ],
+    pediatrics:
+      "GBS occurs in children post-Campylobacter or viral illness — same CSF pattern. Miller Fisher variant (ophthalmoplegia, ataxia, areflexia) in children also associated with albuminocytologic dissociation. IVIG is first-line treatment in pediatric GBS.",
+  },
+  {
+    id: "negri-bodies",
+    name: "Negri Bodies",
+    etymology:
+      "eponym: Adelchi Negri (Italian pathologist, 1876–1912) + bodies = intracellular aggregates — eosinophilic cytoplasmic viral inclusions in neurons of rabies encephalitis",
+    aliases: [
+      "negri bodies",
+      "negri body",
+      "negri's bodies",
+      "negri inclusion bodies",
+      "negri inclusions",
+    ],
+    definition:
+      "Eosinophilic intracytoplasmic neuronal inclusion bodies found in hippocampal pyramidal neurons and cerebellar Purkinje cells in rabies encephalitis — histopathologic hallmark of rabies virus infection, historically used for postmortem diagnosis.",
+    examples: [
+      "Rabies encephalitis — Negri bodies in hippocampus and cerebellum (Purkinje cells)",
+      "Postmortem brain biopsy — Negri bodies with direct fluorescent antibody (DFA) test for rabies",
+      "Furious rabies — inclusions in limbic system neurons",
+      "Paralytic rabies variant — same inclusions despite different clinical presentation",
+    ],
+    boardsPearls: [
+      "Negri bodies = eosinophilic cytoplasmic inclusions in neurons — rabies pathognomonic finding",
+      "Location: hippocampal pyramidal cells and cerebellar Purkinje cells",
+      "Postmortem diagnosis of rabies — Negri bodies + DFA on brain tissue",
+      "vs Cowdry type A inclusions — intranuclear (HSV, CMV, VZV); Negri bodies are cytoplasmic",
+      "vs Lewy bodies — alpha-synuclein in Parkinson disease; not viral",
+      "vs neurofibrillary tangles — tau in Alzheimer disease; not viral",
+      "Rabies PEP effective before symptoms — once Negri bodies form, disease is fatal",
+    ],
+    distinguishFrom: [
+      "Cowdry type A inclusion — intranuclear viral inclusion (HSV encephalitis, CMV); owl's-eye in CMV",
+      "Lewy body — alpha-synuclein cytoplasmic inclusion in Parkinson disease/LBD",
+      "Neurofibrillary tangle — intracellular tau paired helical filaments in Alzheimer disease",
+      "Guarnieri bodies — poxvirus cytoplasmic inclusions in smallpox/vaccinia",
+      "Mallory body — keratin intermediate filament aggregate in alcoholic hepatitis hepatocytes",
+      "Rabies virus — the pathogen; Negri bodies are the histologic finding",
+    ],
+    pediatrics:
+      "Same histopathology in pediatric rabies after animal bite exposure. PEP prevents development of Negri bodies and encephalitis if given before symptom onset. Bat bedroom exposure in children warrants PEP even without visible bite.",
   },
   {
     id: "neuronal-inclusion-bodies",
@@ -22360,6 +22992,50 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Fetal external genital development requires peripheral DHT from testosterone — 5α-reductase deficiency causes ambiguous genitalia despite normal testicular testosterone and Wolffian structures. Adrenarche increases adrenal precursors converted peripherally to androgens → pubic/axillary hair.",
   },
   {
+    id: "insulin-sensitivity",
+    name: "Insulin Sensitivity",
+    etymology:
+      "Latin insula = island (pancreatic islets) + Latin sensibilitas = capacity to perceive/respond — efficiency with which target tissues respond to insulin-mediated glucose uptake and metabolic signaling",
+    aliases: [
+      "insulin sensitivity",
+      "insulin-sensitive",
+      "tissue insulin sensitivity",
+      "peripheral insulin sensitivity",
+      "hepatic insulin sensitivity",
+      "improved insulin sensitivity",
+      "increased insulin sensitivity",
+      "enhanced insulin sensitivity",
+    ],
+    definition:
+      "Physiologic capacity of insulin target tissues (skeletal muscle, liver, adipose) to respond appropriately to insulin — promoting glucose uptake, glycogen synthesis, lipogenesis, and suppression of gluconeogenesis and lipolysis — with lower insulin concentrations required for euglycemia when sensitivity is high.",
+    examples: [
+      "Exercise and weight loss — ↑ AMPK activity and ↓ visceral fat → improved insulin sensitivity",
+      "Metformin — ↓ hepatic gluconeogenesis and improves peripheral insulin sensitivity via AMPK",
+      "Adiponectin — adipokine that enhances insulin sensitivity in muscle and liver",
+      "Thiazolidinediones (PPARγ agonists) — drive adipocyte differentiation and ↑ insulin sensitivity",
+      "GLUT4 translocation in muscle and adipose — insulin-stimulated glucose uptake reflects tissue sensitivity",
+      "Insulin resistance — pathologic state of reduced insulin sensitivity with compensatory hyperinsulinemia",
+    ],
+    boardsPearls: [
+      "High insulin sensitivity = normal/low insulin maintains euglycemia",
+      "Muscle — insulin stimulates GLUT4-mediated glucose uptake; liver — glycogen synthesis and gluconeogenesis suppression",
+      "Exercise, weight loss, and metformin improve insulin sensitivity — first-line in prediabetes/T2DM",
+      "TZDs (pioglitazone) and metformin both ↑ insulin sensitivity without stimulating insulin secretion",
+      "vs insulin resistance — inverse pathophysiologic state; resistance = ↓ sensitivity",
+      "vs insulin secretion — sensitivity is tissue response, not β-cell insulin output",
+      "Obesity and visceral adiposity ↓ insulin sensitivity via adipokines and free fatty acids",
+    ],
+    distinguishFrom: [
+      "Insulin resistance — impaired tissue response requiring higher insulin; opposite of high sensitivity",
+      "Hyperinsulinemia — elevated circulating insulin; may compensate for low sensitivity or reflect secretion",
+      "Insulin secretion — β-cell insulin release; distinct from target-tissue responsiveness",
+      "GLUT4 — transporter mediating insulin-stimulated uptake; sensitivity reflects signaling to GLUT4 translocation",
+      "Type 1 diabetes mellitus — absolute insulin deficiency, not primarily a sensitivity disorder",
+    ],
+    pediatrics:
+      "Physical activity and weight management improve insulin sensitivity in obese adolescents at risk for type 2 diabetes. Acanthosis nigricans signals declining sensitivity and hyperinsulinemia — screen early. Neonatal hypoglycemia from hyperinsulinism is a secretion disorder, not impaired sensitivity.",
+  },
+  {
     id: "insulin-resistance",
     name: "Insulin Resistance",
     etymology:
@@ -22375,6 +23051,7 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "reduced insulin sensitivity",
       "decreased insulin sensitivity",
       "impaired insulin sensitivity",
+      "loss of insulin sensitivity",
       "ir",
     ],
     definition:
@@ -24565,6 +25242,135 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Conjugate vaccines link polysaccharide to protein carrier so infant APCs can process carrier protein via MHC II — converting T-independent polysaccharide into T-dependent response.",
   },
   {
+    id: "syncytia",
+    name: "Syncytia",
+    etymology:
+      "Greek syn = together + kytos = cell — multinucleated mass formed when adjacent cells fuse and lose intervening membranes",
+    aliases: [
+      "syncytia",
+      "syncytium",
+      "syncytial cell",
+      "syncytial cells",
+      "multinucleated syncytia",
+      "viral syncytia",
+      "syncytial giant cells",
+      "syncytial formation",
+    ],
+    definition:
+      "Multinucleated cytoplasmic mass formed when virus-infected cells fuse with neighboring cells — viral fusion proteins (F, gp41, or other fusogens) merge plasma membranes, creating giant cells that spread infection cell-to-cell without release of free virions.",
+    examples: [
+      "RSV — F (fusion) protein mediates syncytia; names 'respiratory syncytial virus'",
+      "Measles — F protein syncytia and Warthin-Finkeldey giant cells in lymphoid tissue",
+      "HSV — multinucleated giant cells on Tzanck smear of vesicle base",
+      "Paramyxoviruses (mumps, parainfluenza, Nipah) — F protein-driven syncytia",
+      "HIV gp41 — mediates cell-cell fusion in culture (syncytia less prominent in vivo)",
+      "CMV — cytopathic syncytial changes in tissue culture",
+    ],
+    boardsPearls: [
+      "Syncytia = fused multinucleated cells from viral fusion proteins",
+      "RSV named for syncytia — F protein is fusion protein and palivizumab target",
+      "HSV Tzanck prep — multinucleated giant cells (syncytia) at vesicle base",
+      "Measles — Warthin-Finkeldey giant cells in lymph nodes",
+      "Cell-to-cell spread via syncytia may evade neutralizing antibody",
+      "vs Langhans giant cells — macrophage fusion in granulomas, not viral cytopathic effect",
+      "vs syncytiotrophoblast — placental trophoblast layer, physiologic not viral",
+    ],
+    distinguishFrom: [
+      "Multinucleated giant cell (Langhans type) — macrophage fusion in TB/sarcoid granulomas",
+      "Warthin-Finkeldey giant cell — measles-specific lymphoid syncytial giant cell subtype",
+      "Syncytiotrophoblast — outer placental trophoblast layer; physiologic multinucleated structure",
+      "Osteoclast — multinucleated bone-resorbing macrophage derivative",
+      "Tzanck smear giant cells — HSV/VZV cytopathic syncytia; diagnostic context",
+      "Virion — infectious particle; syncytia are fused host cells, not viral structure",
+    ],
+    pediatrics:
+      "RSV bronchiolitis in infants involves F-protein-mediated syncytia in respiratory epithelium — palivizumab (anti-F monoclonal) prevents severe disease in high-risk infants. HSV neonatal infection may show multinucleated cells on mucosal smears.",
+  },
+  {
+    id: "warthin-finkeldey-giant-cells",
+    name: "Warthin-Finkeldey Giant Cells",
+    etymology:
+      "eponym: Otto Warthin (American pathologist) + Gustav Finkeldey (German pathologist) + giant cells — multinucleated syncytial giant cells with eosinophilic intranuclear inclusions in lymphoid tissue of measles",
+    aliases: [
+      "warthin-finkeldey giant cells",
+      "warthin finkeldey giant cells",
+      "warthin-finkeldey giant cell",
+      "warthin finkeldey cells",
+      "warthin-finkeldey cells",
+    ],
+    definition:
+      "Multinucleated syncytial giant cells with eosinophilic intranuclear inclusions found in lymph nodes and other lymphoid tissue during measles (rubeola) infection — formed by measles virus F (fusion) protein-mediated cell fusion, representing a pathognomonic histologic finding of measles.",
+    examples: [
+      "Measles (rubeola) — Warthin-Finkeldey giant cells in lymph node biopsy during acute infection",
+      "Koplik spots and rash phase — lymphoid tissue shows syncytial giant cells with nuclear inclusions",
+      "Measles F protein — mediates membrane fusion → syncytia including Warthin-Finkeldey type",
+      "Rarely identified on lymph node biopsy when diagnosis uncertain in atypical measles",
+    ],
+    boardsPearls: [
+      "Warthin-Finkeldey giant cells = measles-specific lymph node finding",
+      "Multinucleated syncytial giant cells with eosinophilic intranuclear inclusions",
+      "Formed by measles virus F (fusion) protein — same family mechanism as RSV syncytia",
+      "Measles triad: 3 C's (Cough, Coryza, Conjunctivitis) + Koplik spots + cephalocaudal rash",
+      "vs Langhans giant cells — macrophage fusion in TB granulomas, not viral",
+      "vs HSV Tzanck smear giant cells — vesicle base cytopathic effect, not lymph node",
+      "MMR vaccine prevents measles and these pathologic findings",
+    ],
+    distinguishFrom: [
+      "Syncytia — general fused multinucleated cells; Warthin-Finkeldey is measles-specific lymphoid subtype",
+      "Langhans giant cell — horseshoe macrophage nuclei in granulomas (TB, sarcoid)",
+      "Osteoclast-like giant cells — bone tumors (GCT); neoplastic stromal cells recruit osteoclasts",
+      "HSV multinucleated giant cells — Tzanck smear of vesicle, not lymph node histology",
+      "RSV syncytia — respiratory epithelial fusion; different virus, different tissue",
+    ],
+    pediatrics:
+      "Measles causes severe complications in unvaccinated children (pneumonia, SSPE). Warthin-Finkeldey giant cells reflect active viral replication in lymphoid tissue during the prodrome and rash phases. MMR at 12–15 months prevents measles.",
+  },
+  {
+    id: "capsid",
+    name: "Capsid",
+    etymology:
+      "Latin capsa = box/container + -id = diminutive suffix — protein shell enclosing and protecting the viral genome",
+    aliases: [
+      "capsid",
+      "viral capsid",
+      "protein capsid",
+      "virus capsid",
+      "capsid protein",
+      "capsid proteins",
+      "nucleocapsid",
+    ],
+    definition:
+      "Protein coat that encloses the viral genome — assembled from one or more capsid proteins (capsomeres) into icosahedral, helical, or complex symmetry — protecting nucleic acid, mediating host cell attachment/entry, and defining whether a virus is enveloped or naked.",
+    examples: [
+      "Icosahedral capsid — adenovirus, poliovirus, rhinovirus, HPV (L1 capsid protein)",
+      "Helical nucleocapsid — influenza, rabies, measles, tobacco mosaic virus",
+      "HIV p24 — cone-shaped capsid protein surrounding diploid RNA genome",
+      "HPV L1 capsid — target of Gardasil 9 recombinant VLP vaccine (noninfectious capsid shells)",
+      "Rotavirus — double-layered capsid giving wheel appearance on EM",
+      "Herpesvirus — icosahedral capsid with tegument layer inside envelope",
+    ],
+    boardsPearls: [
+      "Capsid = protein shell around viral genome; naked viruses have capsid only, enveloped viruses have capsid + lipid envelope",
+      "Icosahedral vs helical capsid symmetry — boards viral classification",
+      "HPV vaccine = L1 capsid VLPs — subunit vaccine without viral DNA",
+      "HIV gag gene → p24 capsid protein (structural, not envelope gp120/gp41)",
+      "Naked (non-enveloped) capsid viruses more resistant to detergents than enveloped viruses",
+      "Uncoating — capsid disassembly after entry releases genome for replication",
+      "vs envelope — lipid bilayer derived from host membrane; capsid is protein shell beneath/without envelope",
+      "vs virion — virion is complete infectious particle (genome + capsid ± envelope)",
+    ],
+    distinguishFrom: [
+      "Virion — complete infectious extracellular virus particle including genome and capsid ± envelope",
+      "Viral envelope — host-derived lipid bilayer with viral glycoproteins; absent in naked viruses",
+      "Nucleocapsid — capsid associated with packaged genome (term often used for helical RNA viruses)",
+      "Viral uncoating — disassembly of capsid after cell entry, not the structure itself",
+      "VLP (virus-like particle) — capsid self-assembled without genome; used in HPV and HBV vaccines",
+      "Tegument — herpesvirus protein layer between capsid and envelope, not the capsid itself",
+    ],
+    pediatrics:
+      "Live attenuated vaccines (MMR, varicella, rotavirus) contain replication-competent virions with intact capsids. HPV Gardasil uses noninfectious L1 capsid VLPs — safe in adolescents before sexual exposure. Neonatal enteroviral infections involve standard picornavirus icosahedral capsid entry.",
+  },
+  {
     id: "viral-uncoating",
     name: "Viral Uncoating",
     etymology:
@@ -24654,6 +25460,123 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Virion structure mnemonics apply across pediatric viral illnesses — RSV, rotavirus, and enteroviruses are all defined by their virion architecture (envelope, genome type, capsid symmetry). Live attenuated vaccines (MMR, varicella) contain replication-competent virions.",
+  },
+  {
+    id: "protein-capsid",
+    name: "Protein Capsid",
+    etymology:
+      "Latin capsa = box + protein = primary macromolecule — protective protein shell enclosing viral genome; user term 'protein capsule' refers to this structure",
+    aliases: [
+      "protein capsid",
+      "viral capsid",
+      "capsid",
+      "capsid protein",
+      "viral protein capsid",
+    ],
+    definition:
+      "Protein shell composed of repeating capsomer subunits that encloses and protects the viral genome — defines icosahedral or helical symmetry; present in all viruses as part of the virion (naked or enveloped).",
+    examples: [
+      "Icosahedral capsid — adenovirus, poliovirus, HPV, herpesvirus nucleocapsid (20 triangular faces, 12 vertices)",
+      "Helical capsid — influenza, rabies, tobacco mosaic virus (capsomeres arranged in spiral around RNA)",
+      "HIV p24 — capsid protein surrounding RNA genome inside envelope",
+      "Naked viruses — capsid alone is outermost layer (resistant to ether/detergent)",
+      "Enveloped viruses — capsid (nucleocapsid) inside lipid envelope derived from host membrane",
+      "Uncoating — capsid disassembly releases genome for replication after cell entry",
+    ],
+    boardsPearls: [
+      "Capsid = protein coat around viral genome — all viruses have one",
+      "Naked (non-enveloped) = capsid is outer surface — more environmentally resistant",
+      "Enveloped = lipid envelope outside capsid — sensitive to ether, detergents, drying",
+      "Icosahedral vs helical capsid symmetry — classic virology classification",
+      "vs bacterial capsule — polysaccharide (or poly-D-glutamate in anthrax) outer layer on bacteria; NOT viral capsid",
+      "VCA (viral capsid antigen) — EBV capsid protein targeted in serology",
+      "Uncoating releases genome from capsid — target of amantadine (influenza M2)",
+    ],
+    distinguishFrom: [
+      "Bacterial capsule — polysaccharide (usually) anti-phagocytic layer; anthrax has poly-D-glutamate protein capsule",
+      "Virion — complete infectious particle = genome + capsid ± envelope",
+      "Viral envelope — lipid bilayer with glycoproteins; surrounds capsid in enveloped viruses",
+      "Nucleocapsid — capsid + enclosed genome together (helical or icosahedral core)",
+      "Tegument — herpesvirus protein layer between capsid and envelope",
+      "VCA — Epstein-Barr viral capsid antigen; serology marker, not the structure itself",
+    ],
+    pediatrics:
+      "Live attenuated pediatric vaccines (MMR, varicella, rotavirus) contain virions with intact capsids; inactivated vaccines may use killed whole virions or capsid subunits. Naked enterovirus capsids resist gastric acid — fecal-oral transmission in daycare outbreaks.",
+  },
+  {
+    id: "d-glutamate",
+    name: "D-Glutamate",
+    etymology:
+      "D- stereoisomer of glutamic acid (α-aminoglutaric acid) — D-amino acid enantiomer not incorporated into host proteins; polymerized into poly-D-glutamate in Bacillus anthracis capsule",
+    aliases: [
+      "d-glutamate",
+      "d glutamate",
+      "poly-d-glutamate",
+      "poly d glutamate",
+      "poly-d-glutamic acid",
+    ],
+    definition:
+      "The D-enantiomer of glutamic acid — unlike L-glutamate used in proteins and neurotransmission, D-glutamate is assembled into poly-D-glutamate polymers forming the unique peptide capsule of Bacillus anthracis.",
+    examples: [
+      "Bacillus anthracis capsule — poly-D-glutamate polymer of D-glutamate residues",
+      "Anti-phagocytic bacterial capsule — protein/peptide rather than polysaccharide",
+      "Capsule synthesis encoded by Bacillus anthracis capsule plasmid (pXO2)",
+      "Woolsorter's disease / inhalational anthrax — organism protected by D-glutamate capsule",
+    ],
+    boardsPearls: [
+      "Anthrax capsule = poly-D-glutamate = D-glutamate polymer — NOT polysaccharide",
+      "Only major bacterial capsule made of D-amino acid peptide (Step 1 classic exception)",
+      "vs L-glutamate — normal protein amino acid and neurotransmitter precursor",
+      "vs polysaccharide capsule (S. pneumoniae, H. influenzae) — sugar polymers; conjugate vaccines target those",
+      "Capsule + anthrax toxin (PA, EF, LF) = major virulence factors of B. anthracis",
+    ],
+    distinguishFrom: [
+      "L-glutamate — proteinogenic amino acid; excitatory neurotransmitter; not capsule component",
+      "Polysaccharide bacterial capsule — glucose/mannose polymers on most encapsulated bacteria",
+      "Peptide capsule — poly-D-glutamate structure composed of D-glutamate monomers",
+      "Glutamine — amide of L-glutamate; different amino acid",
+      "γ-aminobutyric acid (GABA) — decarboxylated L-glutamate inhibitory neurotransmitter",
+    ],
+    pediatrics:
+      "Anthrax capsule biology same in pediatric and adult infection. Poly-D-glutamate capsule is key boards distinction for B. anthracis in any age group.",
+  },
+  {
+    id: "peptide-capsule",
+    name: "Peptide Capsule",
+    etymology:
+      "Greek peptos = digested + Latin capsula = small box — outer anti-phagocytic layer composed of polypeptide rather than polysaccharide; classic example is poly-D-glutamate in Bacillus anthracis",
+    aliases: [
+      "peptide capsule",
+      "protein capsule",
+      "poly-d-glutamate capsule",
+      "anthrax capsule",
+      "d-amino acid capsule",
+    ],
+    definition:
+      "Bacterial capsule made of polypeptide (not polysaccharide) — Bacillus anthracis produces a poly-D-glutamate peptide capsule that inhibits phagocytosis; unique among common encapsulated pathogens on Step 1.",
+    examples: [
+      "Bacillus anthracis — poly-D-glutamate peptide capsule (pXO2 plasmid-encoded)",
+      "Cutaneous anthrax — black eschar with surrounding edema; capsule aids survival",
+      "Inhalational anthrax (woolsorter's disease) — encapsulated bacilli in mediastinal nodes",
+      "Most other encapsulated bacteria — polysaccharide capsules (pneumococcus, meningococcus, Hib)",
+    ],
+    boardsPearls: [
+      "Peptide/protein capsule = anthrax (poly-D-glutamate) — boards favorite exception",
+      "Most bacterial capsules are polysaccharide — SHiN (S. pneumoniae, H. influenzae, N. meningitidis)",
+      "Poly-D-glutamate capsule is NOT a target of polysaccharide conjugate vaccines",
+      "vs viral protein capsid — viral genome shell; not bacterial anti-phagocytic capsule",
+      "Capsule + anthrax exotoxin (PA + EF + LF) — combined virulence",
+      "Nonmotile G+ rod with peptide capsule → think B. anthracis",
+    ],
+    distinguishFrom: [
+      "Polysaccharide capsule — typical bacterial capsule; conjugate vaccines (Prevnar, Hib, MenACWY)",
+      "Protein capsid — viral protein coat around genome; not bacterial structure",
+      "D-glutamate — monomer building block of anthrax peptide capsule",
+      "Slime layer — loosely attached glycocalyx; capsule is firmly attached and anti-phagocytic",
+      "Biofilm — community of bacteria in matrix; distinct from capsule",
+    ],
+    pediatrics:
+      "Peptide capsule concept applies to anthrax in all ages. Pediatric anthrax is rare; cutaneous form more common than inhalational. Capsule structure explains why anthrax differs from polysaccharide-encapsulated organisms in vaccine and immunity discussions.",
   },
   {
     id: "injection-drug-use",
@@ -24832,6 +25755,129 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Annual influenza vaccine updates address antigenic drift. Infants lack durable immunity to capsular bacteria until conjugate vaccines generate T-dependent responses; serotype replacement (e.g., pneumococcus) reflects ongoing antigenic/ecologic variation in circulating strains.",
+  },
+  {
+    id: "antigenic-drift",
+    name: "Antigenic Drift",
+    etymology:
+      "Latin ante = before + -gen = producer + English drift = gradual movement — accumulation of point mutations in viral surface antigen genes causing gradual antigenic change",
+    aliases: [
+      "antigenic drift",
+      "influenza antigenic drift",
+      "antigenic drift mutation",
+      "ha na drift",
+      "hemagglutinin drift",
+    ],
+    definition:
+      "Gradual change in viral surface antigens from point mutations in the genome — classically influenza hemagglutinin (HA) and neuraminidase (NA) genes mutated by error-prone RNA-dependent RNA polymerase → partial escape from existing neutralizing antibodies → seasonal epidemics and need for annual influenza vaccine reformulation.",
+    examples: [
+      "Influenza A/B seasonal epidemics — minor HA/NA mutations each year",
+      "Annual influenza vaccine strain selection based on predicted drift variants",
+      "Oseltamivir resistance — NA point mutations (H275Y)",
+      "HIV env mutation — high RT error rate drives antigenic drift-like immune escape",
+      "SARS-CoV-2 spike mutations — variant emergence (conceptually similar point mutation)",
+    ],
+    boardsPearls: [
+      "Antigenic drift = minor point mutations → seasonal influenza epidemics",
+      "Caused by RNA polymerase errors in HA/NA genes — gradual immune escape",
+      "Annual flu vaccine updated for drift — not a one-time vaccine",
+      "vs antigenic shift — drift = mutation; shift = segment reassortment (pandemic)",
+      "Mnemonic: DRIFT = Dinky point mutations (seasonal); SHIFT = Seismic reassortment (pandemic)",
+      "Applies to influenza A and B; shift is influenza A only",
+      "Oseltamivir targets NA; vaccine targets HA primarily",
+    ],
+    distinguishFrom: [
+      "Antigenic shift — major reassortment of influenza genome segments → novel HA/NA subtype → pandemic",
+      "Reassortment — mechanism underlying antigenic shift, not drift",
+      "Antigenic variation — broader pathogen immune-evasion umbrella (gonorrhea pili, trypanosome VSG)",
+      "Antigenic (adjective) — general antigen-related descriptor",
+      "Recombination — exchange within homologous gene regions; distinct from drift point mutations",
+    ],
+    pediatrics:
+      "Children need annual influenza vaccination because drift changes circulating strains each season. Partial immunity from prior infection or vaccine may not protect against drifted variant.",
+  },
+  {
+    id: "antigenic-shift",
+    name: "Antigenic Shift",
+    etymology:
+      "Latin ante = before + -gen = producer + English shift = sudden change — major antigenic change from exchange of genome segments between influenza strains, not point mutation",
+    aliases: [
+      "antigenic shift",
+      "influenza antigenic shift",
+      "antigenic shift reassortment",
+      "pandemic influenza shift",
+      "ha na shift",
+    ],
+    definition:
+      "Major antigenic change in influenza A from reassortment of segmented RNA genome segments when two strains co-infect the same cell — progeny virions package mixed parental segments → novel hemagglutinin (HA) and/or neuraminidase (NA) subtype to which the population lacks immunity → pandemic influenza.",
+    examples: [
+      "1918 H1N1 Spanish flu pandemic",
+      "1957 H2N2 Asian flu pandemic — reassortment introduced novel HA",
+      "1968 H3N2 Hong Kong flu pandemic — HA shift",
+      "2009 H1N1 swine flu pandemic — swine-origin reassortant",
+      "Pig as mixing vessel — human + avian influenza co-infection enables reassortment",
+      "H5N1 avian influenza — zoonotic spillover; pandemic threat if reassorts with human strain",
+    ],
+    boardsPearls: [
+      "Antigenic shift = genome segment reassortment → pandemic — influenza A ONLY",
+      "Requires segmented genome + co-infection (pig = classic mixing vessel)",
+      "Novel HA/NA subtype → population immunologically naïve → pandemic",
+      "vs antigenic drift — shift = major reassortment; drift = minor point mutation (seasonal)",
+      "Mnemonic: SHIFT = Seismic reassortment (pandemic); DRIFT = Dinky mutations (seasonal)",
+      "Influenza B lacks animal reservoirs — no significant antigenic shift",
+      "2009 H1N1 = swine-origin reassortant — boards pandemic example",
+    ],
+    distinguishFrom: [
+      "Antigenic drift — point mutations in HA/NA; seasonal epidemics",
+      "Reassortment — underlying genetic mechanism; antigenic shift is the clinical/epidemiologic outcome",
+      "Rotavirus reassortment — dsRNA segment exchange; G/P serotype variation, not influenza pandemic",
+      "Antigenic variation — broader immune evasion concept across pathogens",
+      "Antigenic shift in non-influenza viruses — boards context is almost exclusively influenza A",
+    ],
+    pediatrics:
+      "Pandemic influenza strains from antigenic shift can affect children and young adults severely (e.g., 2009 H1N1). Novel strain means no prior immunity — vaccination once strain identified is critical.",
+  },
+  {
+    id: "reassortment",
+    name: "Reassortment",
+    etymology:
+      "re- = again + assort = to distribute/sort + -ment = process — exchange of genome segments between two strains co-infecting the same cell, producing progeny virions with mixed parental gene segments",
+    aliases: [
+      "reassortment",
+      "genome reassortment",
+      "viral reassortment",
+      "segment reassortment",
+      "genetic reassortment",
+      "antigenic reassortment",
+      "rna segment reassortment",
+    ],
+    definition:
+      "Genetic mechanism unique to segmented RNA viruses — when two different strains co-infect the same cell, progeny virions can package mixtures of genome segments from each parent → novel viral strains with new combinations of surface proteins and other genes without point mutation.",
+    examples: [
+      "Influenza A antigenic shift — human + avian/swine strain co-infect pig (mixing vessel) → novel HA/NA subtype → pandemic (1918 H1N1, 1957 H2N2, 1968 H3N2, 2009 H1N1)",
+      "Influenza A has 8 segments — reassortment swaps HA and/or NA genes → population lacks immunity → pandemic",
+      "Rotavirus — segmented dsRNA allows reassortment between strains → G/P serotype variation",
+      "Reovirus/rotavirus — 11-segment genome reassortment in co-infection",
+      "Bunyaviruses and arenaviruses — segmented genomes capable of reassortment (less boards focus than influenza)",
+    ],
+    boardsPearls: [
+      "Reassortment = segment exchange in co-infected cell — requires SEGMENTED viral genome",
+      "Influenza A antigenic shift = reassortment → pandemic; antigenic drift = point mutation → seasonal epidemic",
+      "Pig = mixing vessel — co-infection with human + avian influenza enables reassortment",
+      "2009 H1N1 pandemic — swine-origin reassortant strain",
+      "Influenza B/C — limited reassortment significance (no animal reservoirs for shift like influenza A)",
+      "vs antigenic drift — drift is minor point mutation; reassortment is major segment swap",
+      "Mnemonic: SHIFT = Seismic reassortment (pandemic); DRIFT = Dinky point mutations (seasonal)",
+    ],
+    distinguishFrom: [
+      "Antigenic drift — point mutations in existing genes; gradual change, not segment exchange",
+      "Antigenic shift — influenza-specific outcome of reassortment producing novel HA/NA subtype",
+      "Recombination — exchange of homologous DNA/RNA segments within same gene (HIV, HBV); distinct from packaging mixed segments",
+      "Transformation/transduction — bacterial horizontal gene transfer, not viral segment reassortment",
+      "Non-segmented viruses — cannot reassort (paramyxovirus, filovirus, retrovirus)",
+    ],
+    pediatrics:
+      "Annual influenza vaccination updated for drift; pandemic strains from reassortment can disproportionately affect children and young adults. Rotavirus vaccine covers common G/P serotypes but reassortment contributes to strain diversity.",
   },
   {
     id: "serotype",
@@ -25404,6 +26450,52 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Rheumatic fever cross-reactivity after strep pharyngitis is the classic pediatric autoimmune sequelae — penicillin prevents recurrence. EBV heterophile test uses cross-reacting antibodies in adolescents with infectious mononucleosis.",
+  },
+  {
+    id: "penicillin-r-group",
+    name: "R-Group (Penicillin)",
+    etymology:
+      "Letter R = remainder/substituent in organic chemistry + group = attached moiety — variable acyl side chain on the 6-aminopenicillanic acid β-lactam core that determines spectrum, β-lactamase stability, and allergy cross-reactivity",
+    aliases: [
+      "r-group",
+      "r group",
+      "r-group penicillin",
+      "r group penicillin",
+      "penicillin r-group",
+      "penicillin r group",
+      "penicillin side chain",
+      "acyl side chain penicillin",
+      "penicillin acyl side chain",
+      "6-aminopenicillanic acid side chain",
+    ],
+    definition:
+      "Variable acyl substituent attached to the 6-aminopenicillanic acid (6-APA) β-lactam nucleus in penicillin antibiotics — determines Gram-negative penetration, β-lactamase susceptibility, route of administration, and degree of cross-reactivity with cephalosporins in penicillin allergy.",
+    examples: [
+      "Penicillin G — benzyl R-group; narrow spectrum; acid-labile; hydrolyzed by staphylococcal penicillinase",
+      "Penicillin V — phenoxymethyl R-group; oral acid-stable; still penicillinase-sensitive",
+      "Methicillin/nafcillin — bulky R-group blocks staphylococcal β-lactamase access to β-lactam ring",
+      "Ampicillin/amoxicillin — amino R-group extends Gram-negative and Listeria coverage",
+      "Piperacillin — extended R-group for Pseudomonas and Gram-negative rods",
+      "Cephalosporin side chains — similar R-groups to penicillins ↑ risk of cross-reactivity in IgE-mediated allergy",
+    ],
+    boardsPearls: [
+      "R-group = side chain on 6-APA β-lactam core — not the β-lactam ring itself",
+      "Bulky R-group (methicillin, nafcillin, oxacillin) → resists staphylococcal penicillinase",
+      "Aminopenicillins (ampicillin, amoxicillin) — amino R-group improves Gram-negative penetration",
+      "Penicillin–cephalosporin cross-reactivity ~1–2% for anaphylaxis overall — higher if R-groups structurally similar",
+      "β-lactam allergy testing focuses on side chain similarity, not β-lactam ring alone",
+      "vs β-lactam ring — core warhead acylated by PBPs; R-group modulates pharmacology and resistance",
+      "MRSA resistance — mecA/PBP2a, not R-group change; methicillin itself now often ineffective due to PBP2a",
+    ],
+    distinguishFrom: [
+      "β-lactam ring — core four-membered cyclic amide targeted by PBPs and β-lactamases",
+      "6-aminopenicillanic acid (6-APA) — penicillin nucleus without R-group side chain",
+      "β-lactamase — enzyme hydrolyzing β-lactam ring; R-group bulk can sterically protect ring",
+      "Cephalosporin side chain — analogous substituent on cephem nucleus; relevant to cross-reactivity",
+      "Vancomycin — binds D-Ala-D-Ala; no R-group concept on penicillin scaffold",
+    ],
+    pediatrics:
+      "Amoxicillin rash in EBV (infectious mononucleosis) reflects immune complex/hypersensitivity pattern — not always true penicillin allergy; do not over-label without evaluation. Strep pharyngitis still treated with penicillin V or amoxicillin (distinct R-groups, both effective).",
   },
   {
     id: "denuded-epithelium",
@@ -26902,6 +27994,99 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Neonatal multidrug-resistant infections (ESBL E. coli, MRSA) often reflect hospital-acquired HGT-spread resistance genes. Vaccines targeting capsule (pneumococcus) work partly because transformation can switch serotype — serotype replacement after PCV is an epidemiologic HGT consequence.",
   },
   {
+    id: "beta-lactamase",
+    name: "β-Lactamase",
+    etymology:
+      "Greek beta (β) = second letter + lactam = cyclic amide + -ase = enzyme suffix — bacterial enzyme that hydrolyzes the β-lactam ring of penicillins and cephalosporins before they can bind PBPs",
+    aliases: [
+      "beta-lactamase",
+      "β-lactamase",
+      "β lactamase",
+      "beta lactamase",
+      "b-lactamase",
+      "b lactamase",
+      "penicillinase",
+      "penicillinase enzyme",
+      "cephalosporinase",
+    ],
+    definition:
+      "Bacterial enzyme (often plasmid- or chromosomally encoded) that hydrolytically cleaves the β-lactam ring of penicillins, cephalosporins, and related antibiotics — destroying drug activity before PBP binding — a major mechanism of β-lactam antibiotic resistance distinct from altered PBPs or efflux.",
+    examples: [
+      "Staphylococcus aureus penicillinase — destroys penicillin G; overcome by methicillin/nafcillin (bulky R-group) or MRSA (PBP2a, not just β-lactamase)",
+      "Haemophilus influenzae and Moraxella catarrhalis β-lactamase — amoxicillin failure in otitis; treat with amoxicillin-clavulanate",
+      "Bacteroides fragilis β-lactamase — penicillin G/ampicillin alone ineffective; use metronidazole or β-lactam/β-lactamase inhibitor",
+      "Extended-spectrum β-lactamases (ESBL) in E. coli and Klebsiella — hydrolyze penicillins and many cephalosporins; carbapenems often required",
+      "AmpC β-lactamase — chromosomal in Enterobacter, Citrobacter, Serratia; inducible; not reliably inhibited by clavulanate",
+      "Carbapenemases (KPC, NDM, OXA-48) — destroy carbapenems; multidrug-resistant Gram-negative crisis",
+      "Nitrocefin disk test — chromogenic substrate turns red when hydrolyzed; detects β-lactamase activity",
+    ],
+    boardsPearls: [
+      "β-lactamase = enzymatic drug destruction before PBP binding — classic resistance mechanism",
+      "vs altered PBP (MRSA PBP2a) — low-affinity target; drug intact but cannot bind effectively",
+      "vs efflux pump — active drug export; β-lactamase chemically inactivates drug",
+      "Penicillinase in S. aureus → penicillin G resistance; methicillin resists hydrolysis via side chain",
+      "Otitis media triad (S. pneumoniae, H. influenzae, M. catarrhalis) — latter two often β-lactamase+ → amoxicillin-clavulanate",
+      "β-lactamase inhibitors (clavulanate, sulbactam, tazobactam) protect partner β-lactam — suicidal mechanism",
+      "ESBL producers — avoid cephalosporins; carbapenems first line; spread on plasmids via HGT",
+      "AmpC and carbapenemases — not reliably covered by standard β-lactamase inhibitors alone",
+    ],
+    distinguishFrom: [
+      "Altered PBP (PBP2a in MRSA) — target modification; enzyme does not destroy drug",
+      "Efflux pump — removes intact antibiotic from cell",
+      "Porin loss — decreased drug entry into periplasm",
+      "β-lactamase inhibitor — protects β-lactam; does not hydrolyze partner drug when bound to enzyme",
+      "Lysozyme — host enzyme hydrolyzing peptidoglycan glycan backbone; different substrate",
+      "Vancomycin resistance — altered D-Ala-D-Lac; unrelated to β-lactam ring hydrolysis",
+    ],
+    pediatrics:
+      "Otitis media in young children frequently involves β-lactamase–producing H. influenzae or M. catarrhalis — amoxicillin monotherapy may fail. Neonatal ESBL E. coli sepsis requires carbapenems when ESBL confirmed.",
+  },
+  {
+    id: "transpeptidation",
+    name: "Transpeptidation",
+    etymology:
+      "Latin trans = across + peptidum = small peptide + -ation = process — enzymatic cross-linking of peptide side chains in bacterial peptidoglycan catalyzed by penicillin-binding protein (PBP) transpeptidases",
+    aliases: [
+      "transpeptidation",
+      "transpeptidation reaction",
+      "peptidoglycan transpeptidation",
+      "cell wall transpeptidation",
+      "dd-transpeptidation",
+      "d-d transpeptidation",
+      "amino-acyl transpeptidation",
+      "amino acyl transpeptidation",
+      "aminoacyl transpeptidation",
+    ],
+    definition:
+      "Final cross-linking step of bacterial peptidoglycan synthesis — PBP transpeptidases cleave the terminal D-Ala-D-Ala dipeptide of one pentapeptide stem and form a peptide bond to the lysine (or diaminopimelic acid) of an adjacent stem, strengthening the cell wall mesh; β-lactam antibiotics irreversibly inhibit this reaction.",
+    examples: [
+      "PBP transpeptidase cross-links NAM pentapeptide stems in growing peptidoglycan",
+      "β-lactam ring mimics D-Ala-D-Ala → acylates PBP active site → blocks transpeptidation → osmotic lysis",
+      "Vancomycin binds D-Ala-D-Ala substrate before transpeptidation can occur",
+      "Autolysin-mediated cell wall turnover still occurs when transpeptidation is blocked — bactericidal effect",
+      "MRSA — altered PBP2a still performs transpeptidation but resists β-lactam acylation",
+    ],
+    boardsPearls: [
+      "Transpeptidation = PBP cross-linking of peptidoglycan peptide bridges — β-lactam target step",
+      "β-lactams inhibit transpeptidation (not transglycosylase step alone) — cell wall fails under osmotic stress",
+      "D-Ala-D-Ala terminus — transpeptidase substrate; vancomycin binds here",
+      "vs peptidyl transferase — ribosomal peptide bond during translation; different enzyme and location",
+      "vs transglycosylase — polymerizes NAG-NAM chains; transpeptidation cross-links peptide stems",
+      "Actively dividing bacteria most susceptible — need ongoing cell wall synthesis",
+      "Penicillin-binding proteins = transpeptidases (and transglycosylases)",
+    ],
+    distinguishFrom: [
+      "Peptidyl transferase — ribosomal rRNA catalyzes peptide bonds between tRNAs during translation",
+      "Transglycosylase — elongates glycan chains; distinct PBP enzymatic activity",
+      "Vancomycin binding — blocks substrate access; does not acylate PBP like β-lactams",
+      "β-lactamase — destroys antibiotic before PBP transpeptidation inhibition",
+      "Proteasome — eukaryotic protein degradation; unrelated to bacterial cell wall",
+      "Ribosomal translocation — ribosome movement along mRNA during elongation; unrelated term",
+    ],
+    pediatrics:
+      "β-lactams blocking transpeptidation treat streptococcal pharyngitis and GBS disease in neonates — same cell wall mechanism across ages. MRSA with PBP2a bypasses β-lactam transpeptidation inhibition — use vancomycin or other non–β-lactam agents.",
+  },
+  {
     id: "efflux-pump",
     name: "Efflux Pump",
     etymology:
@@ -27040,6 +28225,87 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Heterophile tests have poor sensitivity in children under ~4 years even with EBV — use EBV VCA IgM. Adolescents with heterophile-positive mono need activity restriction until splenomegaly resolves (splenic rupture risk). Never give ampicillin/amoxicillin for pharyngitis without considering mono in teenagers.",
+  },
+  {
+    id: "ebv-vca",
+    name: "Viral Capsid Antigen (VCA)",
+    etymology:
+      "Latin virus = poison + Latin capsa = box + antigen = antibody generator — Epstein-Barr virus structural protein antigen from the viral capsid; target of IgM and IgG in EBV serology",
+    aliases: [
+      "viral capsid antigen",
+      "vca",
+      "ebv vca",
+      "ebv viral capsid antigen",
+      "vca igm",
+      "vca igg",
+      "vca antibody",
+    ],
+    definition:
+      "Epstein-Barr virus structural antigen from the viral capsid — basis of VCA IgM and VCA IgG serology used to diagnose acute and past EBV infection when heterophile (Monospot) testing is negative or unavailable.",
+    examples: [
+      "Acute EBV mono — VCA IgM positive (appears early in infection)",
+      "Acute/convalescent EBV — VCA IgG positive (appears early and persists for life)",
+      "Past EBV infection — VCA IgG positive, VCA IgM negative, EBNA IgG positive",
+      "Primary EBV in child <4 years — VCA IgM preferred over heterophile (Monospot often negative)",
+      "Reactivation — VCA IgG remains positive; IgM may or may not reappear",
+    ],
+    boardsPearls: [
+      "VCA IgM = acute EBV infection marker",
+      "VCA IgG = appears in acute infection and persists lifelong (does not distinguish acute vs past alone)",
+      "Acute EBV pattern: VCA IgM+, VCA IgG+, EBNA− (EBNA appears weeks later)",
+      "Past EBV: VCA IgG+, EBNA IgG+, VCA IgM−",
+      "Use VCA IgM when heterophile negative — especially children <4 years",
+      "vs heterophile antibody — cross-reacting IgM, not direct anti-VCA measurement",
+    ],
+    distinguishFrom: [
+      "EBNA (Epstein-Barr nuclear antigen) — appears 2–4 weeks after onset; marker of past infection",
+      "Heterophile antibody — Monospot screen; cross-reacts with RBCs, not VCA-specific",
+      "CMV IgM — heterophile-negative mono-like illness; CMV not EBV",
+      "Viral capsid (protein shell) — structural virology term; VCA is the antigen from that capsid",
+      "Early antigen (EA) — lytic cycle EBV antigen; less commonly tested on Step 1",
+    ],
+    pediatrics:
+      "Monospot heterophile test insensitive in children under ~4 years — EBV VCA IgM serology is preferred for diagnosing pediatric EBV. VCA IgG from maternal transfer can confound neonatal serology — use IgM or PCR for congenital/acute neonatal EBV.",
+  },
+  {
+    id: "ebna",
+    name: "Epstein-Barr Nuclear Antigen (EBNA)",
+    etymology:
+      "eponym: Epstein-Barr + Latin nucleus = kernel + antigen = antibody generator — latent-phase EBV nuclear protein; EBNA IgG indicates prior infection",
+    aliases: [
+      "epstein-barr nuclear antigen",
+      "ebna",
+      "ebna igg",
+      "ebna antibody",
+      "ebna-1",
+      "ebna 1",
+    ],
+    definition:
+      "Epstein-Barr virus nuclear antigen expressed during latent infection — EBNA IgG appears 2–4 weeks after primary infection and persists for life, serving as a serologic marker of past (not acute primary) EBV infection.",
+    examples: [
+      "Past EBV infection — EBNA IgG positive, VCA IgM negative",
+      "Acute primary mono (first 2 weeks) — EBNA IgG typically negative",
+      "Convalescent EBV — EBNA IgG becomes positive as infection enters latency",
+      "Serology panel interpretation: VCA IgM−, VCA IgG+, EBNA+ = remote past infection",
+      "Latency in memory B cells — EBNA maintains episomal viral genome",
+    ],
+    boardsPearls: [
+      "EBNA IgG appears 2–4 weeks after EBV onset — marker of past infection",
+      "Acute EBV: VCA IgM+, VCA IgG+, EBNA− (early primary infection)",
+      "Past EBV: VCA IgG+, EBNA IgG+, VCA IgM−",
+      "EBNA negative in early acute infection does NOT exclude EBV — check VCA IgM",
+      "EBNA proteins maintain latent EBV in B cells — associated with oncogenesis (LMP, EBNA in Burkitt/NPC)",
+      "vs VCA IgM — VCA IgM marks acute; EBNA IgG marks convalescent/past",
+    ],
+    distinguishFrom: [
+      "VCA (viral capsid antigen) — structural capsid antigen; VCA IgM marks acute infection",
+      "Heterophile antibody — Monospot; not EBNA-specific",
+      "EBV early antigen (EA) — lytic replication marker; transient in some reactivations",
+      "EBV nuclear antigen vs host cell nucleus — EBNA is viral protein in infected B-cell nucleus",
+      "CMV IgG — past CMV infection marker; different virus",
+    ],
+    pediatrics:
+      "Same serologic interpretation in children — EBNA IgG indicates prior EBV exposure. In young children with heterophile-negative mono, combine VCA IgM (acute) with EBNA timing to distinguish primary from past infection.",
   },
   {
     id: "intraerythrocytic-ring-form",
@@ -28608,6 +29874,53 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Fecal-oral transmission is disproportionately important in pediatrics: Rotavirus (daycare, <5 yo), Shigella (daycare outbreaks — low inoculum), HAV (daycare, often asymptomatic in children), Giardia (daycare/water), Pinworm (perianal scratching → fecal-oral autoinfection). Poor hand hygiene in children drives daycare outbreaks. Rotavirus vaccine (RV1 or RV5, oral, live attenuated) is the key prevention measure. Oral rehydration therapy (ORT) is the cornerstone treatment for fecal-oral diarrheal diseases in children.",
   },
   {
+    id: "self-limited",
+    name: "Self-Limited",
+    etymology:
+      "Latin se = by oneself + limitare = to bound + -ed = past participle — disease course that resolves spontaneously without specific treatment or permanent sequelae",
+    aliases: [
+      "self-limited",
+      "self limited",
+      "self-limiting",
+      "self limiting",
+      "self-limited illness",
+      "self-limited disease",
+      "self resolving",
+      "spontaneously resolving",
+    ],
+    definition:
+      "Clinical course descriptor for conditions that run a finite natural history and resolve without definitive disease-directed therapy — immune clearance, tissue repair, or removal of trigger restores normal function; supportive care may ease symptoms but does not alter the underlying resolution timeline.",
+    examples: [
+      "Viral upper respiratory infection (rhinovirus common cold) — resolves in 7–10 days",
+      "Norovirus gastroenteritis — 24–72 hours with hydration",
+      "Erythema infectiosum (parvovirus B19) — slapped-cheek rash fades over 1–2 weeks",
+      "Hand-foot-and-mouth disease — oral ulcers and vesicles resolve in 7–10 days",
+      "Roseola — fever then rash; self-limited in infants",
+      "Acute viral hepatitis A — self-limited without chronic carrier state",
+      "Transient synovitis of the hip — self-limited post-viral childhood synovitis",
+      "Molluscum contagiosum — often self-limited over months in immunocompetent children",
+    ],
+    boardsPearls: [
+      "Self-limited = resolves on its own — supportive care is often the correct treatment",
+      "Most viral infections in immunocompetent hosts are self-limited — antibiotics wrong answer",
+      "Norovirus, rhinovirus, HFMD, fifth disease, roseola — classic self-limited pediatric illnesses",
+      "vs chronic — self-limited has finite course; chronic persists months to years",
+      "vs fulminant — self-limited implies benign resolution; fulminant implies rapid severe progression",
+      "Supportive care pairs with self-limited illness on boards",
+      "Not the same as 'benign' — self-limited refers to duration/resolution, not absence of all morbidity",
+    ],
+    distinguishFrom: [
+      "Chronic disease — persists beyond acute phase (HBV, HCV, HIV, autoimmune disease)",
+      "Fulminant — rapid severe progression despite care (fulminant hepatic failure)",
+      "Supportive care — treatment approach for self-limited illness, not the course descriptor itself",
+      "Latent infection — pathogen persists after acute illness (HSV, VZV, TB latency)",
+      "Carrier state — asymptomatic pathogen persistence (chronic HBV)",
+      "Recurrent — relapsing episodes (HSV cold sores, migraine)",
+    ],
+    pediatrics:
+      "Most childhood viral exanthems and gastroenteritis are self-limited — parents need hydration and fever management guidance, not antibiotics. Exceptions requiring intervention: dehydration, bacterial superinfection, or severe complications (EV-A71 encephalitis, parvovirus aplastic crisis in sickle cell).",
+  },
+  {
     id: "supportive-care",
     name: "Supportive care",
     etymology:
@@ -28656,6 +29969,93 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Supportive care is the mainstay for the majority of pediatric infectious diseases (most are viral and self-limited). ORT is the single most important supportive intervention in pediatric gastroenteritis worldwide. Antipyretics (acetaminophen/ibuprofen — NOT aspirin due to Reye syndrome risk) for fever. IV fluids with appropriate maintenance calculations (Holliday-Segar formula: 4-2-1 rule). Bronchiolitis (RSV) in infants is managed with supportive care (nasal suctioning, supplemental O₂, hydration) — no role for bronchodilators, steroids, or antibiotics in typical cases.",
+  },
+  {
+    id: "peptidyl-transferase",
+    name: "Peptidyl Transferase",
+    etymology:
+      "Latin peptidum = small peptide + transferre = carry across + -ase = enzyme suffix — catalytic activity (rRNA ribozyme, not protein enzyme) that forms peptide bonds between amino acids during ribosomal translation elongation",
+    aliases: [
+      "peptidyl transferase",
+      "peptidyltransferase",
+      "peptidyl transferase center",
+      "peptidyl transferase activity",
+      "ribosomal peptidyl transferase",
+      "peptide bond formation ribosome",
+    ],
+    definition:
+      "Catalytic center within the large ribosomal subunit (23S rRNA in bacteria, 28S rRNA in eukaryotes) that catalyzes peptide bond formation — transferring the growing peptidyl chain from peptidyl-tRNA in the P site to the amino acid on aminoacyl-tRNA in the A site — an RNA ribozyme activity essential for protein synthesis elongation.",
+    examples: [
+      "Peptidyl transferase on bacterial 50S (23S rRNA) links amino acids during elongation",
+      "Chloramphenicol — inhibits peptidyl transferase at bacterial 50S",
+      "Clindamycin — blocks peptidyl transfer at 50S",
+      "Macrolides — block translocation at 50S (distinct step after peptide bond formation)",
+      "Eukaryotic 60S subunit — 28S rRNA provides peptidyl transferase ribozyme activity",
+      "Shiga toxin and ricin — cleave 28S rRNA → inactivate peptidyl transferase center",
+    ],
+    boardsPearls: [
+      "Peptidyl transferase = rRNA ribozyme on large ribosomal subunit — forms peptide bonds",
+      "Bacterial 23S rRNA (50S) and eukaryotic 28S rRNA (60S) catalytic cores",
+      "vs transpeptidation — PBP cross-links peptidoglycan in cell wall; not ribosomal",
+      "Chloramphenicol and clindamycin — inhibit peptidyl transferase at 50S",
+      "Aminoglycosides/tetracyclines — act at 30S (decoding/A-site), not peptidyl transferase center",
+      "Supports RNA world hypothesis — RNA catalysis without protein enzyme",
+      "Diphtheria toxin — targets EF-2 translocation, not peptidyl transferase directly",
+    ],
+    distinguishFrom: [
+      "Transpeptidation — PBP-mediated peptidoglycan cross-linking in bacterial cell wall",
+      "Ribosomal translocation — ribosome advances one codon after peptide bond; EF-G/EF-2 driven",
+      "Aminoacyl-tRNA synthetase — charges tRNA with correct amino acid before ribosome entry",
+      "Proteasome — degrades proteins; peptidyl transferase synthesizes them",
+      "Transpeptidase (PBP) — bacterial cell wall enzyme; homophone confusion on boards",
+      "Peptidyl transferase center vs A/P/E sites — center catalyzes bond; sites hold tRNAs",
+    ],
+    pediatrics:
+      "Chloramphenicol inhibition of bacterial peptidyl transferase causes gray baby syndrome in neonates from immature hepatic metabolism — avoid in newborns. Same ribozyme mechanism in all ages; antibiotic toxicity profiles differ in pediatrics.",
+  },
+  {
+    id: "ribosomal-translocation",
+    name: "Ribosomal Translocation",
+    etymology:
+      "Latin trans = across + locus = place + -ation = process + ribosomal = of the ribosome — GTP-driven movement of the ribosome one codon along mRNA after peptide bond formation, shifting tRNAs from A→P and P→E sites during translation elongation",
+    aliases: [
+      "ribosomal translocation",
+      "ribosome translocation",
+      "translocation ribosome",
+      "translocation (ribosomes)",
+      "translation translocation",
+      "elongation translocation",
+      "mrna translocation ribosome",
+    ],
+    definition:
+      "Elongation step after peptidyl transferase forms the peptide bond — elongation factor G (EF-G) in bacteria or EF-2 in eukaryotes hydrolyzes GTP to advance the ribosome one codon 3′ along mRNA, moving deacylated tRNA to the E site and peptidyl-tRNA to the P site while the mRNA–tRNA reading frame shifts.",
+    examples: [
+      "EF-G (bacterial) / EF-2 (eukaryotic) — GTP-dependent translocation during elongation",
+      "Diphtheria toxin — ADP-ribosylates EF-2 → blocks translocation → halts protein synthesis",
+      "Pseudomonas exotoxin A — same EF-2 ADP-ribosylation mechanism",
+      "Macrolides (erythromycin) — block translocation at bacterial 50S after peptide bond step",
+      "Diphtheria immunization — toxoid targets toxin that blocks EF-2 translocation",
+      "Translocation follows peptidyl transferase peptide bond formation each elongation cycle",
+    ],
+    boardsPearls: [
+      "Translocation = ribosome moves 3′ one codon; tRNAs shift A→P→E — requires GTP and EF-G/EF-2",
+      "Diphtheria toxin and Pseudomonas exotoxin A — ADP-ribosylate EF-2 → block translocation",
+      "vs peptidyl transferase — forms peptide bond; translocation is the next elongation step",
+      "Macrolides — inhibit translocation at 50S (not 30S)",
+      "vs nuclear translocation — transcription factor import to nucleus; unrelated ribosome step",
+      "vs chromosomal translocation — genetic rearrangement (BCR-ABL); homonym trap",
+      "EF-2 is eukaryotic equivalent of bacterial EF-G for translocation",
+    ],
+    distinguishFrom: [
+      "Peptidyl transferase — catalyzes peptide bond before translocation step",
+      "Nuclear translocation — protein movement into nucleus (NF-κB, STAT)",
+      "Chromosomal translocation — DNA rearrangement (Philadelphia chromosome, MYC-IgH)",
+      "Co-translational ER translocation — signal peptide insertion into ER; different meaning of translocation",
+      "Bacterial translocation — gut flora crossing mucosa into bloodstream",
+      "Macrolide binding — blocks translocation; aminoglycosides act at 30S decoding step",
+    ],
+    pediatrics:
+      "Diphtheria toxoid vaccination prevents toxin-mediated EF-2 blockade of ribosomal translocation — critical pediatric immunization. Macrolides (translocation inhibitors) commonly treat pertussis and atypical pneumonia in children.",
   },
 ];
 

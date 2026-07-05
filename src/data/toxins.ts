@@ -147,6 +147,50 @@ export const TOXINS: ToxinEntry[] = [
       "DTaP vaccine series (2, 4, 6, 15–18 months, 4–6 years) prevents diphtheria in children. Pharyngeal diphtheria in unimmunized children carries high risk of airway obstruction due to small caliber airways. Myocarditis is the most common cause of death. Bull neck appearance from cervical lymphadenopathy and soft tissue edema is a classic pediatric boards image.",
   },
   {
+    id: "pertussis-toxin",
+    name: "Pertussis Toxin",
+    etymology:
+      "Latin pertussis = violent cough + Latin toxicum = poison — AB₅ exotoxin of Bordetella pertussis encoded by ptx operon; inactivated pertussis toxoid is a core acellular vaccine antigen",
+    aliases: [
+      "pertussis toxin",
+      "ptx",
+      "pertussis toxoid",
+      "bordetella pertussis toxin",
+      "whooping cough toxin",
+    ],
+    source: "Bordetella pertussis — secreted AB₅ exotoxin; also produced by B. parapertussis (less potent)",
+    type: "AB₅ toxin (ADP-ribosyltransferase)",
+    mechanism:
+      "B pentamer binds surface receptors on many host cell types → endocytosis → A subunit ADP-ribosylates Giα subunit of inhibitory G protein → permanently inactivates Gi → adenylyl cyclase cannot be inhibited → ↑ intracellular cAMP → impaired chemokine receptor signaling, histamine sensitivity, and insulin secretion; marked absolute lymphocytosis from trapped lymphocytes in bloodstream.",
+    target: "Giα (inhibitory G-protein α subunit) — ADP-ribosylation at cysteine residue",
+    diseases: [
+      "Whooping cough (pertussis) — catarrhal, paroxysmal (inspiratory whoop), convalescent stages",
+      "Marked lymphocytosis — especially infants; can mimic leukemia",
+      "Contributed to ciliary dysfunction and immune dysregulation in pertussis pathogenesis",
+    ],
+    mnemonic:
+      "Pertussis toxin Permanently disables Gi — can't Inhibit adenylyl cyclase → ↑ cAMP → Lymphocytosis",
+    boardsPearls: [
+      "Pertussis toxin — ADP-ribosylates Giα → ↑ cAMP (opposite of cholera toxin on Gsα)",
+      "Classic finding: absolute lymphocytosis in infant with paroxysmal cough",
+      "vs cholera toxin — cholera ADP-ribosylates Gsα; pertussis ADP-ribosylates Giα — both ↑ cAMP",
+      "vs adenylate cyclase toxin (ACT) — ACT has intrinsic cyclase in phagocytes; pertussis toxin modifies Gi",
+      "DTaP/Tdap contains inactivated pertussis toxoid — not live toxin",
+      "Bordetella pertussis virulence: pertussis toxin, FHA, pertactin, ACT, tracheal cytotoxin",
+      "Diagnosis: PCR or culture (Bordet-Gengou, Regan-Lowe); macrolides (azithromycin) treat infection",
+    ],
+    distinguishFrom: [
+      "Cholera toxin — ADP-ribosylates Gsα → secretory diarrhea; intestinal not respiratory",
+      "Heat-labile toxin (ETEC) — same Gs mechanism as cholera",
+      "Adenylate cyclase toxin — intrinsic calmodulin-activated cyclase in phagocytes; not Gi ADP-ribosylation",
+      "Diphtheria toxin — ADP-ribosylates EF-2 → halts protein synthesis",
+      "Lymphocytosis in leukemia — blasts and abnormal cells; pertussis has mature lymphocytosis with cough history",
+      "Filamentous hemagglutinin — adhesin, not toxin; vaccine antigen but different function",
+    ],
+    pediatrics:
+      "Infants <6 months before completing DTaP series are highest risk for severe pertussis, apnea, and pneumonia. Marked lymphocytosis is classic in infants. Maternal Tdap in third trimester provides passive protection. Erythromycin/azithromycin treats index case and prophylaxis of contacts.",
+  },
+  {
     id: "adenylate-cyclase-toxin",
     name: "Adenylate cyclase toxin",
     etymology:
@@ -325,6 +369,221 @@ export const TOXINS: ToxinEntry[] = [
     ],
     pediatrics:
       "ST-producing ETEC is a major cause of dehydrating diarrhea in infants and young children in the developing world. ORS is life-saving. Zinc supplementation reduces duration and severity of diarrheal episodes in children. The pharmacologic GC-C agonist linaclotide (used for IBS-C in adults) exploits the same receptor that ST activates — illustrates toxin mechanism becoming therapeutic target.",
+  },
+  {
+    id: "botulinum-toxin",
+    name: "Botulinum Toxin",
+    etymology:
+      "Latin botulus = sausage + toxin = poison — neurotoxin from Clostridium botulinum; most potent known biological toxin",
+    aliases: [
+      "botulinum toxin",
+      "botulinum neurotoxin",
+      "botulinum",
+      "bont",
+      "botulism toxin",
+    ],
+    source: "Clostridium botulinum — seven serotypes (A–G); also used therapeutically as onabotulinumtoxinA (Botox)",
+    type: "Zinc-dependent metalloprotease neurotoxin (AB toxin family)",
+    mechanism:
+      "B subunit binds presynaptic cholinergic nerve terminals → A subunit (light chain) translocates into cytosol → zinc endopeptidase cleaves SNARE proteins (SNAP-25, VAMP/synaptobrevin, or syntaxin depending on serotype) → blocks acetylcholine vesicle fusion and release → flaccid paralysis at neuromuscular junction and autonomic ganglia.",
+    target: "SNARE proteins at presynaptic cholinergic terminals — SNAP-25 (types A, C, E), VAMP (B, D, F, G), syntaxin",
+    diseases: [
+      "Foodborne botulism — preformed heat-labile toxin in canned/fermented foods; descending flaccid paralysis",
+      "Infant botulism — spore ingestion (honey); in vivo toxin production in gut; floppy baby",
+      "Wound botulism — spore germination in devitalized tissue, especially injection drug use",
+      "Iatrogenic botulism — therapeutic or cosmetic overdose",
+    ],
+    mnemonic:
+      "Botulinum Blocks ACh — SNARE cleavage → ↓ ACh → Flaccid (vs tetanus Blocks inhibition → Spastic)",
+    boardsPearls: [
+      "Botulinum toxin cleaves SNAREs → ↓ ACh release → descending FLACCID paralysis",
+      "Tetanus toxin — same SNARE targets but blocks INHIBITORY release → SPASTIC paralysis",
+      "Foodborne toxin is heat-LABILE — boiling canned foods prevents (does not help infant botulism from spores)",
+      "Infant botulism — honey <12 months; treat with human botulism immune globulin (BIG-IV)",
+      "Most potent biological toxin — nanogram quantities can be lethal",
+      "Therapeutic use — focal chemodenervation (dystonia, spasticity, hyperhidrosis) via same SNARE mechanism",
+      "Antitoxin (heptavalent) for foodborne/wound botulism — does not reverse fixed paralysis",
+    ],
+    distinguishFrom: [
+      "Tetanus toxin (tetanospasmin) — also cleaves SNAREs but blocks inhibitory interneurons → spastic paralysis",
+      "Curare/ succinylcholine — postsynaptic NMJ blockade, not presynaptic SNARE cleavage",
+      "Organophosphates — inhibit acetylcholinesterase → ↑ ACh at cleft → cholinergic crisis",
+      "Guillain-Barré syndrome — ascending paralysis; immune demyelination, not toxin",
+      "Heat-labile toxin (ETEC LT) — enterotoxin ADP-ribosylating Gsα; GI secretion, not neuroparalysis",
+    ],
+    pediatrics:
+      "Infant botulism is the classic pediatric form — constipation, weak cry, hypotonia ('floppy baby'); BIG-IV is specific treatment. Avoid honey before age 1. Foodborne botulism in older children presents with cranial neuropathies then descending weakness — urgent antitoxin and respiratory support.",
+  },
+  {
+    id: "clostridium-difficile-toxin-a",
+    name: "Toxin A (C. diff)",
+    etymology:
+      "Latin toxicum = poison + A = first characterized C. difficile toxin (TcdA) — large glucosyltransferase enterotoxin from Clostridioides difficile",
+    aliases: [
+      "toxin a",
+      "toxin a c diff",
+      "toxin a (c diff)",
+      "c diff toxin a",
+      "c. diff toxin a",
+      "clostridium difficile toxin a",
+      "clostridioides difficile toxin a",
+      "tcda",
+      "tcd a",
+    ],
+    source: "Clostridioides (Clostridium) difficile — encoded on pathogenicity locus (PaLoc) with toxin B",
+    type: "Large clostridial glucosyltransferase (AB toxin family)",
+    mechanism:
+      "Binds intestinal epithelial receptors → translocates glucosyltransferase domain into cell → glucosylates and inactivates Rho family GTPases (Rho, Rac, Cdc42) → disrupts actin cytoskeleton → increased permeability, fluid secretion, neutrophil recruitment, and tissue damage. Enterotoxin activity causes secretory diarrhea and inflammation.",
+    target: "Rho, Rac, and Cdc42 GTPases in colonic epithelial cells",
+    diseases: [
+      "Antibiotic-associated diarrhea — watery stools with cramping",
+      "Pseudomembranous colitis — contributes to mucosal inflammation with toxin B",
+      "Component of C. difficile toxin assay in stool diagnosis",
+    ],
+    boardsPearls: [
+      "C. diff toxin A (TcdA) = enterotoxin — fluid secretion and inflammation",
+      "Both toxin A and B glucosylate Rho GTPases → actin cytoskeleton disruption",
+      "Toxin B is the essential virulence factor — toxin A augments disease",
+      "Antibiotic-associated pseudomembranous colitis — clindamycin, fluoroquinolones, cephalosporins",
+      "Oral vancomycin or fidaxomicin — treats colonic infection (not toxin neutralization)",
+      "vs toxin B — A is enterotoxin; B is primary cytotoxin/virulence",
+    ],
+    distinguishFrom: [
+      "Toxin B (C. diff) — primary cytotoxin; essential for full virulence in animal models",
+      "C. difficile binary toxin (CDT) — ADP-ribosyltransferase in hypervirulent NAP1/027 strains",
+      "Heat-labile toxin (ETEC) — ADP-ribosylates Gsα → ↑ cAMP; traveler's diarrhea",
+      "Shiga toxin — ribosome inactivation; bloody diarrhea/HUS",
+      "Clostridium difficile organism — bacterium producing toxins; separate microbiology entry",
+    ],
+    pediatrics:
+      "C. diff can colonize infants asymptomatically; treat toxin-positive symptomatic disease after antibiotics with oral vancomycin per pediatric guidelines. Same toxin mechanisms apply.",
+  },
+  {
+    id: "clostridium-difficile-toxin-b",
+    name: "Toxin B (C. diff)",
+    etymology:
+      "Latin toxicum = poison + B = second/main C. difficile cytotoxin (TcdB) — glucosyltransferase and primary virulence factor",
+    aliases: [
+      "toxin b",
+      "toxin b c diff",
+      "toxin b (c diff)",
+      "c diff toxin b",
+      "c. diff toxin b",
+      "clostridium difficile toxin b",
+      "clostridioides difficile toxin b",
+      "tcdb",
+      "tcd b",
+    ],
+    source: "Clostridioides (Clostridium) difficile — PaLoc pathogenicity locus; required for full virulence",
+    type: "Large clostridial glucosyltransferase (cytotoxin)",
+    mechanism:
+      "Glucosylates and inactivates Rho, Rac, and Cdc42 GTPases → collapse of actin cytoskeleton → cell rounding, apoptosis, loss of tight junctions → mucosal necrosis and pseudomembrane formation. More potent cytotoxin than toxin A; essential for severe disease.",
+    target: "Rho, Rac, and Cdc42 GTPases — actin cytoskeleton regulation in colonic epithelium",
+    diseases: [
+      "Pseudomembranous colitis — yellow-white plaques of fibrin, mucus, necrotic debris",
+      "Antibiotic-associated colitis — primary cytotoxin driving mucosal damage",
+      "Toxic megacolon and fulminant colitis in severe cases",
+      "Recurrent C. difficile infection",
+    ],
+    boardsPearls: [
+      "Toxin B = main C. diff virulence factor — glucosylates Rho → cytoskeletal damage",
+      "Pseudomembranous colitis = antibiotic-associated + C. diff toxins",
+      "Stool toxin B assay or PCR for toxin genes — diagnostic",
+      "Hypervirulent NAP1/BI/027 strain — increased toxin production",
+      "Oral vancomycin first line — not absorbed; treats infection in colon",
+      "Spores survive alcohol gel — soap and water handwashing",
+      "vs toxin A — B is essential cytotoxin; A is enterotoxin adjunct",
+    ],
+    distinguishFrom: [
+      "Toxin A (C. diff) — enterotoxin; also glucosylates Rho but less potent cytotoxin alone",
+      "C. difficile binary toxin (CDT) — separate ADP-ribosylating toxin in epidemic strains",
+      "C. difficile organism — bacterium; toxins are secreted virulence factors",
+      "Ulcerative colitis — chronic inflammatory bowel disease; no C. diff toxin",
+      "Diphtheria toxin — ADP-ribosylates EF-2; different mechanism",
+    ],
+    pediatrics:
+      "Confirmed toxin-positive colitis in children treated with oral vancomycin. Fulminant disease rare but requires colectomy consideration. Fecal microbiota transplant for recurrent infection in specialized centers.",
+  },
+  {
+    id: "malathion",
+    name: "Malathion",
+    etymology:
+      "Mal- (malic acid derivative) + athion (organophosphate suffix) — organophosphate insecticide bioactivated to malaoxon, an irreversible acetylcholinesterase inhibitor",
+    aliases: [
+      "malathion",
+      "malathion pesticide",
+      "malaoxon",
+    ],
+    source:
+      "Organophosphate insecticide — agricultural pesticide; also used topically for head lice/scabies (Ovide) at low concentration",
+    type: "Organophosphate (prodrug — requires metabolic activation to malaoxon)",
+    mechanism:
+      "Metabolically activated to malaoxon → phosphorylates serine on acetylcholinesterase → irreversible enzyme inactivation → ↑ ACh at muscarinic, nicotinic, and CNS synapses → cholinergic toxidrome. Rapidly detoxified by carboxylesterases in mammals → less acutely toxic than parathion at equivalent exposure.",
+    target: "Acetylcholinesterase (AChE) — serine active site phosphorylation",
+    diseases: [
+      "Organophosphate poisoning — SLUDGE, miosis, fasciculations, respiratory failure at toxic ingestion/inhalation",
+      "Agricultural/occupational exposure in farm workers",
+      "Accidental pediatric ingestion of concentrated formulations",
+      "Therapeutic: pediculosis capitis (head lice) — topical lotion at approved low concentration",
+    ],
+    boardsPearls: [
+      "Malathion = organophosphate pesticide → irreversible AChE inhibition (via malaoxon)",
+      "Less toxic than parathion — rapid mammalian detoxification by carboxylesterases",
+      "Cholinergic toxidrome: SLUDGE + miosis + fasciculations → atropine + pralidoxime",
+      "Pralidoxime before AChE aging — reactivates phosphorylated enzyme",
+      "vs carbamates — reversible AChE inhibition; shorter duration",
+      "Topical lice treatment at low dose — systemic poisoning from ingestion of concentrate",
+    ],
+    distinguishFrom: [
+      "Parathion — more toxic organophosphate; direct active inhibitor without activation step",
+      "Carbamate pesticides (carbaryl) — reversible AChE inhibition",
+      "Organophosphate poisoning (condition) — clinical syndrome; malathion is one causative agent",
+      "Sarin/soman — nerve agents; same AChE mechanism, warfare context",
+      "Physostigmine — reversible carbamate AChE inhibitor used therapeutically",
+    ],
+    pediatrics:
+      "Pediatric organophosphate poisoning from stored pesticides is a rural emergency — atropine titrated to dry secretions. FDA-approved malathion lotion for head lice in children ≥6 years at prescribed concentration; ingestion of agricultural concentrate is life-threatening.",
+  },
+  {
+    id: "parathion",
+    name: "Parathion",
+    etymology:
+      "Para- (from parathionic acid) + -thion (organophosphate suffix) — highly toxic organophosphate insecticide and classic boards example of irreversible AChE inhibition",
+    aliases: [
+      "parathion",
+      "parathion pesticide",
+      "ethyl parathion",
+      "parathion poisoning",
+    ],
+    source: "Organophosphate agricultural insecticide — among the most toxic OP pesticides; banned or restricted in many countries",
+    type: "Organophosphate (direct active AChE inhibitor after bioactivation to paraoxon)",
+    mechanism:
+      "Metabolically converted to paraoxon → phosphorylates acetylcholinesterase active site serine → irreversible inactivation → accumulation of ACh → muscarinic (SLUDGE), nicotinic (fasciculations, paralysis), and CNS effects. Aged phosphorylated AChE resistant to pralidoxime.",
+    target: "Acetylcholinesterase — irreversible phosphorylation of serine hydroxyl group",
+    diseases: [
+      "Severe organophosphate poisoning — cholinergic crisis",
+      "Agricultural worker exposure — inhalation, dermal, or ingestion",
+      "Accidental pediatric ingestion — high mortality without treatment",
+      "Intermediate syndrome and OPIDN with severe exposure",
+    ],
+    boardsPearls: [
+      "Parathion = classic organophosphate pesticide on boards",
+      "Irreversible AChE inhibitor → SLUDGE + miosis + fasciculations + weakness",
+      "Treatment: atropine (muscarinic blockade until secretions dry) + pralidoxime (early, before aging)",
+      "Miosis distinguishes from anticholinergic overdose (mydriasis)",
+      "vs malathion — parathion more acutely toxic; malathion more readily detoxified",
+      "vs carbamates — parathion irreversible; carbamates reversible",
+      "Nerve agents (sarin) — same mechanism; chemical warfare context",
+    ],
+    distinguishFrom: [
+      "Malathion — related organophosphate; less acutely toxic due to faster detoxification",
+      "Carbaryl (Sevin) — carbamate; reversible AChE inhibition",
+      "Organophosphate poisoning — clinical syndrome encompassing parathion and other OPs",
+      "Botulism — flaccid paralysis without cholinergic SLUDGE or miosis",
+      "Myasthenia gravis — fatigable weakness; no pesticide exposure; no SLUDGE",
+    ],
+    pediatrics:
+      "Pediatric OP poisoning carries high mortality from respiratory failure — aggressive atropinization and ventilation. Store pesticides locked away from children in agricultural communities.",
   },
 ];
 

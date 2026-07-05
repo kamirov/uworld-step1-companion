@@ -987,6 +987,49 @@ export const PROTEINS: ProteinEntry[] = [
     ],
   },
   {
+    id: "aspartate-protease",
+    name: "Aspartate Protease",
+    etymology:
+      "aspartate = aspartic acid residue + protease = protein-cleaving enzyme — protease family using two conserved aspartate residues in the active site for acid-base catalysis of peptide bond hydrolysis",
+    aliases: [
+      "aspartate protease",
+      "aspartic protease",
+      "aspartyl protease",
+      "aspartic proteinase",
+      "aspartyl proteinase",
+      "acid protease",
+      "acid proteinase",
+    ],
+    gene: "Multiple genes — pepsinogen (PGA family), renin (REN), HIV-1 protease (pol), plasmepsin (malaria), Candida SAP genes",
+    location:
+      "Varies by enzyme — gastric lumen (pepsin), juxtaglomerular cells (renin), HIV virion/cytoplasm (viral protease), lysosomes/pathogen vacuoles (plasmepsin), fungal secreted enzymes",
+    function:
+      "Catalyze peptide bond hydrolysis using a pair of active-site aspartate residues that activate a water molecule for nucleophilic attack — includes digestive (pepsin), hormonal (renin), viral maturation (HIV protease), and pathogen virulence (plasmepsin, Candida aspartyl proteases) roles.",
+    mutationCauses: [
+      "HIV protease mutations — resistance to protease inhibitors (atazanavir, darunavir, ritonavir)",
+      "Pernicious anemia/achlorhydria — impaired pepsinogen activation (upstream of pepsin activity)",
+      "Pharmacologic inhibition — HIV PIs block viral aspartyl protease; pepstatin inhibits aspartyl proteases experimentally",
+    ],
+    boardsPearls: [
+      "Aspartyl protease = two active-site aspartates + activated water mechanism",
+      "HIV protease — aspartyl protease cleaving Gag-Pol polyprotein; target of PIs (ritonavir, atazanavir, darunavir)",
+      "Pepsin and renin — classic human aspartyl proteases",
+      "PI mechanism: block HIV protease → immature noninfectious virions",
+      "vs serine protease — trypsin, thrombin use Ser-His-Asp catalytic triad, not dual aspartates",
+      "vs cysteine protease — caspases use cysteine nucleophile",
+      "vs metalloprotease — zinc-dependent (ACE, MMPs)",
+      "Candida secreted aspartyl proteases — fungal virulence factor",
+    ],
+    distinguishFrom: [
+      "Serine protease — trypsin, chymotrypsin, thrombin; Ser-His-Asp catalytic triad",
+      "Cysteine protease — caspases, cathepsins; cysteine nucleophile",
+      "Metalloprotease — ACE, MMPs, zinc in active site",
+      "HIV protease inhibitor drugs — pharmacologic blockers, not the enzyme",
+      "Protease (general) — broader enzyme class including serine, cysteine, metalloproteases",
+      "Pepsin — specific gastric aspartyl protease; subset of this family",
+    ],
+  },
+  {
     id: "trypsin",
     name: "Trypsin",
     etymology:
@@ -1025,6 +1068,51 @@ export const PROTEINS: ProteinEntry[] = [
       "Pepsin — gastric protease active in acid",
       "Elastase — pancreatic protease activated downstream of trypsin",
       "Immunoreactive trypsinogen (IRT) — newborn screening analyte, not active enzyme",
+    ],
+  },
+  {
+    id: "alpha-glucosidase",
+    name: "α-Glucosidase",
+    etymology:
+      "alpha = first anomeric configuration + glucos = sweet + -idase = enzyme suffix — glycoside hydrolase cleaving α-linked glucose residues from oligosaccharides and disaccharides",
+    aliases: [
+      "α-glucosidase",
+      "alpha-glucosidase",
+      "alpha glucosidase",
+      "α glucosidase",
+      "intestinal alpha-glucosidase",
+      "brush border alpha-glucosidase",
+      "acid alpha-glucosidase",
+      "acid α-glucosidase",
+      "gaa",
+      "glucosidase alpha",
+    ],
+    gene: "GAA (acid α-glucosidase / lysosomal); brush-border enzymes include sucrase-isomaltase (SI), maltase-glucoamylase (MGAM)",
+    location:
+      "Two clinically distinct contexts: (1) intestinal brush-border α-glucosidases (maltase, sucrase, isomaltase) on small-intestine enterocyte apical membrane; (2) lysosomal acid α-glucosidase (GAA) in lysosomes degrading glycogen",
+    function:
+      "Hydrolyzes α-1,4 and α-1,6 glycosidic linkages in starch oligosaccharides and disaccharides (intestinal isoforms) → releases glucose for absorption; lysosomal GAA degrades glycogen to glucose within lysosomes — deficiency causes Pompe disease.",
+    mutationCauses: [
+      "Pompe disease (glycogen storage disease type II) — GAA (acid α-glucosidase) deficiency → lysosomal glycogen accumulation → hypotonia, cardiomyopathy, respiratory failure",
+      "Pharmacologic inhibition — acarbose and miglitol reversibly inhibit intestinal brush-border α-glucosidases → delayed carb absorption in type 2 diabetes",
+      "Congenital sucrase-isomaltase deficiency — brush-border disaccharidase defect → osmotic diarrhea after sucrose/starch ingestion",
+    ],
+    boardsPearls: [
+      "Intestinal α-glucosidases — final step of carb digestion on brush border; maltase, sucrase, isomaltase",
+      "Acarbose/miglitol — inhibit intestinal α-glucosidases → ↓ postprandial glucose; GI gas/diarrhea",
+      "Hypoglycemia on acarbose/miglitol combo — treat with glucose, not sucrose (sucrase blocked)",
+      "Acid α-glucosidase (GAA) — lysosomal enzyme; Pompe disease when deficient",
+      "vs amylase — amylase cleaves starch in lumen; α-glucosidases finish digestion at brush border",
+      "vs β-glucosidase — different anomeric linkage specificity; celiac/lysosomal contexts differ",
+      "Pompe disease — cardiomegaly, hypotonia, ↑ CK; enzyme replacement therapy available",
+    ],
+    distinguishFrom: [
+      "Amylase — salivary/pancreatic enzyme hydrolyzing α-1,4 starch bonds in lumen, not brush-border final hydrolysis",
+      "Sucrase-isomaltase — specific brush-border α-glucosidase complex; part of intestinal α-glucosidase family",
+      "β-glucosidase — cleaves β-linkages; different substrates (cellobiose, some plant glycosides)",
+      "Acarbose/miglitol — drugs inhibiting intestinal α-glucosidases, not the enzymes themselves",
+      "Acid maltase — synonym for lysosomal acid α-glucosidase (GAA) in Pompe disease",
+      "Lactase — hydrolyzes lactose (β-galactosidase activity); not α-glucosidase",
     ],
   },
   {
@@ -4321,6 +4409,45 @@ export const PROTEINS: ProteinEntry[] = [
     ],
   },
   {
+    id: "cd40l",
+    name: "CD40L",
+    etymology:
+      "Cluster of Differentiation 40 Ligand — TNF superfamily member (CD154/TNFSF5) expressed on activated CD4+ T cells; binds CD40 on B cells and antigen-presenting cells",
+    aliases: [
+      "cd40l",
+      "cd40-l",
+      "cd40 ligand",
+      "cd154",
+      "tnfsf5",
+      "cd40lg",
+    ],
+    gene: "CD40LG (TNFSF5) — X chromosome",
+    location:
+      "Cell surface of activated CD4+ T helper cells, T follicular helper cells, and some platelets; trimeric type II transmembrane protein",
+    function:
+      "Binds CD40 on B cells → essential co-stimulatory signal for germinal center reactions, class switch recombination, and somatic hypermutation. Also activates macrophages and dendritic cells via CD40 — required for clearance of intracellular pathogens (Pneumocystis, Cryptosporidium).",
+    mutationCauses: [
+      "X-linked hyper-IgM syndrome — CD40L deficiency → ↑ IgM, ↓ IgG/IgA/IgE; recurrent pyogenic and opportunistic infections",
+      "Impaired germinal center formation and absent class switching",
+      "Susceptibility to Pneumocystis pneumonia and Cryptosporidium (macrophage CD40 signaling defect)",
+    ],
+    boardsPearls: [
+      "CD40L (CD154) on T cells binds CD40 on B cells → class switch recombination",
+      "X-linked hyper-IgM = CD40L deficiency → normal B cells but cannot isotype switch → ↑ IgM, ↓ IgG/IgA/IgE",
+      "vs AID deficiency — autosomal recessive; B-cell intrinsic defect in activation-induced cytidine deaminase",
+      "vs Bruton (BTK) — no mature B cells; all immunoglobulins low including IgM",
+      "CD40L also signals macrophages — explains Pneumocystis/Cryptosporidium in hyper-IgM",
+      "Flow cytometry: absent CD40L on activated T cells confirms X-linked hyper-IgM",
+    ],
+    distinguishFrom: [
+      "CD40 — receptor on B cells/APCs; CD40L is the ligand on T cells",
+      "CD28/B7 — separate co-stimulatory axis for T-cell activation (Signal 2)",
+      "AID (AICDA) — enzyme executing class switch; downstream of CD40–CD40L signal",
+      "BTK — Bruton tyrosine kinase; B-cell maturation defect, not T-cell ligand defect",
+      "TNF — related TNF superfamily member; CD40L is TNFSF5 specifically",
+    ],
+  },
+  {
     id: "immunoglobulin-light-chain",
     name: "Immunoglobulin Light Chain",
     etymology:
@@ -4936,6 +5063,45 @@ export const PROTEINS: ProteinEntry[] = [
       "X-linked SCID — IL2RG defect; similar phenotype but different gene",
       "Chronic granulomatous disease — abnormal DHR oxidative burst, neutrophil defect",
     ],
+  },
+  {
+    id: "cytosine-deaminase",
+    name: "Cytosine Deaminase",
+    etymology:
+      "cytosine = pyrimidine base + deaminase = enzyme removing an amino group — converts cytosine to uracil and 5-fluorocytosine (flucytosine) to 5-fluorouracil (5-FU)",
+    aliases: [
+      "cytosine deaminase",
+      "cda",
+      "cda enzyme",
+      "cytosine aminohydrolase",
+    ],
+    gene: "CDA (human cytidine/cytosine deaminase — distinct from bacterial/fungal cytosine deaminase used in flucytosine activation)",
+    location:
+      "Human CDA in liver and hematopoietic tissues; fungal cytosine deaminase in susceptible yeasts (e.g., Cryptococcus) converts flucytosine prodrug intracellularly",
+    function:
+      "Deaminates cytosine → uracil (pyrimidine metabolism) and 5-fluorocytosine (flucytosine) → 5-fluorouracil (5-FU) in fungi — 5-FU inhibits thymidylate synthase → ↓ dTMP → antifungal effect; flucytosine is a prodrug requiring fungal cytosine deaminase for activation.",
+    mutationCauses: [
+      "Human CDA deficiency or toxicity — ↑ flucytosine/5-FU levels → bone marrow suppression (leukopenia, thrombocytopenia)",
+      "Not a classic germline disease on Step 1 — enzyme is pharmacologic mechanism for flucytosine",
+    ],
+    boardsPearls: [
+      "Flucytosine (5-FC) → cytosine deaminase (in fungi) → 5-FU → inhibits thymidylate synthase",
+      "Flucytosine used with amphotericin B for cryptococcal meningitis induction",
+      "Bone marrow suppression from flucytosine — monitor levels; human CDA also converts 5-FC → 5-FU",
+      "Cytosine deaminase converts cytosine to uracil — pyrimidine salvage/catabolism",
+      "vs Thymidylate synthase — direct target of 5-FU after deamination; not the activating enzyme",
+      "vs Dihydropyrimidine dehydrogenase (DPD) — degrades 5-FU; DPD deficiency causes 5-FU toxicity",
+      "Azoles inhibit ergosterol synthesis; flucytosine is antimetabolite prodrug — different antifungal class",
+    ],
+    distinguishFrom: [
+      "Adenosine deaminase — purine metabolism; ADA deficiency causes SCID",
+      "Thymidylate synthase — target of 5-FU after flucytosine activation; not deaminase",
+      "Dihydropyrimidine dehydrogenase (DPD) — catabolizes 5-FU; deficiency → severe 5-FU toxicity",
+      "Uracil phosphoribosyltransferase — pyrimidine salvage; different step",
+      "Ribonucleotide reductase — converts NDP → dNDP; inhibited by dATP in ADA deficiency",
+    ],
+    pediatrics:
+      "Flucytosine used in pediatric cryptococcal meningitis with amphotericin B in immunocompromised hosts; cytosine deaminase–mediated conversion to 5-FU drives antifungal effect and dose-limiting myelosuppression — monitor CBC and drug levels.",
   },
   {
     id: "cd56",
@@ -6313,6 +6479,89 @@ export const PROTEINS: ProteinEntry[] = [
       "Juvenile Paget disease from TNFRSF11B (OPG) mutations causes rapid bone turnover with deformity; denosumab is used cautiously in adolescents with osteoporosis when bisphosphonates fail. OPG/RANKL balance is critical during growth plate remodeling.",
   },
   {
+    id: "calcium-sensing-receptor",
+    name: "Calcium-Sensing Receptor",
+    etymology:
+      "Latin calx = lime (calcium) + Latin sensus = perception + receptor = binding structure — G-protein–coupled receptor (GPCR) that detects extracellular calcium concentration and adjusts parathyroid and renal calcium handling",
+    aliases: [
+      "calcium sensing receptor",
+      "calcium-sensing receptor",
+      "casr",
+      "ca sr",
+      "ca2+ sensing receptor",
+      "extracellular calcium receptor",
+      "calcium receptor",
+    ],
+    gene: "CASR",
+    location:
+      "Parathyroid chief cells (primary site regulating PTH secretion), renal thick ascending limb and distal tubule, thyroid C cells, bone osteoblasts, gastric parietal cells",
+    function:
+      "GPCR that senses extracellular Ca²⁺ concentration → high Ca²⁺ activates CaSR → ↓ PTH secretion from parathyroid chief cells and ↑ renal calcium excretion; low Ca²⁺ → disinhibited CaSR → ↑ PTH. Sets the set-point for calcium homeostasis and is the pharmacologic target of calcimimetics (cinacalcet).",
+    mutationCauses: [
+      "Familial hypocalciuric hypercalcemia (FHH) — inactivating CASR mutations → raised calcium set-point → mild hypercalcemia with inappropriately normal/↑ PTH and low urinary Ca/Cr ratio",
+      "Autosomal dominant hypocalcemia (ADH) — activating CASR mutations → lowered set-point → hypocalcemia with hypercalciuria and ↑ PTH (paradoxically low or inappropriately normal)",
+      "Neonatal severe hyperparathyroidism — homozygous inactivating CASR → severe hypercalcemia in infancy",
+    ],
+    boardsPearls: [
+      "CaSR = GPCR on parathyroid cells sensing extracellular Ca²⁺ → regulates PTH secretion",
+      "High Ca²⁺ → CaSR activation → ↓ PTH; low Ca²⁺ → ↓ CaSR activity → ↑ PTH",
+      "FHH — inactivating CASR mutation → mild hypercalcemia + low urine Ca/Cr → do NOT parathyroidectomy (mimics primary HPT)",
+      "Cinacalcet = calcimimetic → allosterically activates CaSR → ↓ PTH (used in secondary HPT on dialysis)",
+      "vs PTH receptor — CaSR senses calcium to control PTH release; PTH1R mediates PTH effects on bone/kidney",
+      "vs vitamin D receptor — CaSR is membrane GPCR; VDR is intracellular steroid receptor",
+    ],
+    distinguishFrom: [
+      "PTH1 receptor — mediates PTH actions on bone and kidney, not calcium sensing on parathyroid",
+      "Cinacalcet — drug that allosterically activates CaSR, not the receptor itself",
+      "Calcitonin receptor — on thyroid C cells; separate calcium-lowering pathway",
+      "Vitamin D receptor (VDR) — intracellular receptor for calcitriol",
+      "Parathyroid adenoma — structural cause of primary hyperparathyroidism, not CaSR defect",
+    ],
+    pediatrics:
+      "Neonatal severe hyperparathyroidism from homozygous CASR mutations causes life-threatening hypercalcemia. FHH presents in families with mild hypercalcemia — avoid unnecessary parathyroidectomy. ADH from activating mutations causes hypocalcemia and nephrocalcinosis in children.",
+  },
+  {
+    id: "25-hydroxylase",
+    name: "25-Hydroxylase",
+    etymology:
+      "25 = carbon position on vitamin D side chain + hydroxylase = enzyme adding –OH group — hepatic cytochrome P450 enzyme converting cholecalciferol to 25-hydroxyvitamin D (calcidiol)",
+    aliases: [
+      "25-hydroxylase",
+      "25 hydroxylase",
+      "vitamin d 25-hydroxylase",
+      "vitamin d 25 hydroxylase",
+      "hepatic 25-hydroxylase",
+      "cyp2r1",
+      "cytochrome p450 2r1",
+      "25-hydroxylation",
+    ],
+    gene: "CYP2R1 (primary hepatic 25-hydroxylase); CYP27A1 (alternative pathway)",
+    location: "Liver (primary site of 25-hydroxylation); also other tissues at lower levels",
+    function:
+      "Cytochrome P450 enzyme that hydroxylates vitamin D₃ (cholecalciferol) or D₂ (ergocalciferol) at carbon 25 → produces 25-hydroxyvitamin D (calcidiol, 25-OH vitamin D) — the main circulating storage form measured clinically to assess vitamin D status; substrate for renal 1α-hydroxylase.",
+    mutationCauses: [
+      "CYP2R1 loss-of-function — vitamin D–dependent rickets with low 25-OH vitamin D despite adequate intake/supplementation",
+      "Severe liver disease — impaired hepatic 25-hydroxylation → low 25-OH vitamin D",
+    ],
+    boardsPearls: [
+      "Vitamin D activation: D3 (skin/diet) → 25-OH D (liver, 25-hydroxylase/CYP2R1) → 1,25-(OH)₂D (kidney, 1α-hydroxylase/CYP27B1)",
+      "25-hydroxylase = first hydroxylation step in liver → produces storage form calcidiol",
+      "Measure 25-OH vitamin D to assess deficiency — reflects 25-hydroxylase substrate/product pool",
+      "vs 1α-hydroxylase — 25-hydroxylase is hepatic; 1α-hydroxylase is renal and produces active calcitriol",
+      "Anticonvulsants (phenytoin, phenobarbital) induce CYP enzymes → ↑ vitamin D catabolism and functional deficiency",
+      "CKD impairs downstream 1α-hydroxylase, not 25-hydroxylase — 25-OH D may be normal/low-normal in CKD",
+    ],
+    distinguishFrom: [
+      "1α-Hydroxylase (CYP27B1) — renal enzyme producing active calcitriol; downstream step",
+      "24-Hydroxylase (CYP24A1) — inactivates calcitriol; catabolic pathway",
+      "25-OH vitamin D (calcidiol) — product of 25-hydroxylase, not the enzyme",
+      "Calcitriol (1,25-dihydroxyvitamin D) — active hormone product of 1α-hydroxylase",
+      "Cholesterol 7α-hydroxylase — bile acid synthesis enzyme, not vitamin D pathway",
+    ],
+    pediatrics:
+      "Breastfed infants depend on supplementation because 25-hydroxylation of cutaneous/dietary vitamin D must meet demand for growth plate mineralization. CYP2R1 mutations cause rickets with low 25-OH D. Anticonvulsant therapy in pediatric epilepsy increases vitamin D requirements.",
+  },
+  {
     id: "1-alpha-hydroxylase",
     name: "1α-Hydroxylase",
     etymology: "1 = position on steroid side chain + alpha = stereochemical designation + hydroxylase = enzyme adding OH group",
@@ -7578,6 +7827,55 @@ export const PROTEINS: ProteinEntry[] = [
     ],
   },
   {
+    id: "sglt-cotransporter",
+    name: "Na⁺/Glucose (SGLT) Cotransporter",
+    etymology:
+      "Na⁺ = sodium + glucose + SGLT = sodium-glucose linked transporter + cotransporter = coupled symport carrier — secondary active transport protein family coupling glucose (or galactose) uptake to the Na⁺ electrochemical gradient",
+    aliases: [
+      "sglt cotransporter",
+      "sglt cotransporters",
+      "sglt",
+      "sglt1",
+      "sglt2",
+      "sodium glucose cotransporter",
+      "sodium-glucose cotransporter",
+      "na+/glucose cotransporter",
+      "na glucose cotransporter",
+      "sodium glucose linked transporter",
+      "slc5a1",
+      "slc5a2",
+    ],
+    gene: "SLC5A1 (SGLT1); SLC5A2 (SGLT2)",
+    location:
+      "SGLT1 — intestinal brush border (jejunum/ileum) and renal S3 segment of proximal tubule; SGLT2 — early proximal convoluted tubule (S1/S2) apical membrane of renal tubular cells",
+    function:
+      "Secondary active symporters that cotransport Na⁺ and glucose (SGLT1 also galactose) into epithelial cells — driven by low intracellular Na⁺ maintained by basolateral Na⁺/K⁺-ATPase; SGLT1 completes intestinal monosaccharide absorption; SGLT2 reabsorbs ~90% of filtered glucose in the kidney.",
+    mutationCauses: [
+      "SGLT1 deficiency — congenital glucose-galactose malabsorption → neonatal osmotic diarrhea; cannot tolerate breast milk or standard formula",
+      "Familial renal glucosuria — SGLT2 mutations → benign isolated glucosuria with normal blood glucose",
+      "Pharmacologic SGLT2 inhibition — gliflozin drugs (empagliflozin, dapagliflozin, canagliflozin) → glucosuria and osmotic diuresis for diabetes and HF/CKD",
+    ],
+    boardsPearls: [
+      "SGLT = Na⁺/glucose symporter — secondary active transport using Na⁺ gradient from Na⁺/K⁺-ATPase",
+      "SGLT1 — intestine (glucose + galactose absorption); also late proximal tubule",
+      "SGLT2 — early proximal tubule; reabsorbs most filtered glucose — target of gliflozin drugs",
+      "SGLT2 inhibitors → glucosuria, ↓ blood glucose, osmotic diuresis; cardiorenal benefit in HFrEF/CKD",
+      "Congenital glucose-galactose malabsorption — SGLT1 defect → neonatal diarrhea; need fructose-based formula",
+      "vs GLUT transporters — facilitative uniporters (GLUT2 basolateral exit, GLUT5 for fructose); SGLT is active Na⁺-coupled symport",
+      "Fructose absorbed via GLUT5 — not SGLT; does not require Na⁺",
+    ],
+    distinguishFrom: [
+      "GLUT2 — basolateral facilitative glucose exit from enterocyte/tubule cell, not apical uptake",
+      "GLUT5 — fructose uniporter in intestine; fructose does not use SGLT",
+      "Na⁺/K⁺-ATPase — primary active pump establishing Na⁺ gradient that drives SGLT",
+      "SGLT2 inhibitors — drug class blocking transporter, not the protein itself",
+      "NKCC2 — Na⁺/K⁺/2Cl⁻ cotransporter in loop of Henle; loop diuretic target",
+      "NCC — Na⁺/Cl⁻ cotransporter in DCT; thiazide target",
+    ],
+    pediatrics:
+      "SGLT1 deficiency causes congenital glucose-galactose malabsorption — life-threatening neonatal osmotic diarrhea until switched to fructose-based formula. SGLT2 inhibitors are not routine in pediatric diabetes but euglycemic DKA principles apply in adolescents with T2DM on gliflozins.",
+  },
+  {
     id: "na-k-2cl-cotransporter",
     name: "Na⁺/K⁺/2Cl⁻ Cotransporter",
     etymology:
@@ -8413,6 +8711,7 @@ export const PROTEINS: ProteinEntry[] = [
       "penicillin-binding protein",
       "penicillin binding protein",
       "pbp",
+      "pbp transpeptidase",
       "transpeptidase",
       "dd-transpeptidase",
       "pbp2a",
@@ -8539,6 +8838,89 @@ export const PROTEINS: ProteinEntry[] = [
     ],
   },
   {
+    id: "squalene-epoxidase",
+    name: "Squalene Epoxidase",
+    etymology:
+      "squalene = 30-carbon triterpene intermediate + epoxidase = enzyme forming epoxide — catalyzes conversion of squalene to 2,3-oxidosqualene (squalene epoxide) in ergosterol and cholesterol biosynthesis",
+    aliases: [
+      "squalene epoxidase",
+      "squalene monooxygenase",
+      "squalene oxidase",
+      "2,3-oxidosqualene synthase",
+      "fungal squalene epoxidase",
+    ],
+    gene: "ERG1 (Saccharomyces/fungal ortholog); human SQLE encodes squalene epoxidase in cholesterol synthesis",
+    location:
+      "Endoplasmic reticulum membrane — fungal ERG1 product in ergosterol pathway; human SQLE in mevalonate/cholesterol synthesis",
+    function:
+      "Catalyzes NADPH-dependent epoxidation of squalene → 2,3-oxidosqualene — committed step toward lanosterol and ergosterol/cholesterol; terbinafine and allylamines selectively inhibit fungal squalene epoxidase → squalene accumulation + ↓ ergosterol → fungicidal membrane disruption in dermatophytes.",
+    mutationCauses: [
+      "ERG1 mutations — allylamine (terbinafine) resistance in dermatophytes (clinical resistance uncommon on boards)",
+      "Not a human disease gene on Step 1 — pharmacologic target of terbinafine",
+    ],
+    boardsPearls: [
+      "Terbinafine (allylamine) inhibits fungal squalene epoxidase",
+      "Blocked enzyme → toxic squalene accumulation + ↓ ergosterol → fungicidal against dermatophytes",
+      "Upstream of azole target (14α-demethylase) in ergosterol pathway",
+      "Pathway: squalene → (squalene epoxidase) → lanosterol → ergosterol",
+      "vs Lanosterol 14α-demethylase — azole target; later step in same pathway",
+      "vs Squalene synthase — earlier step condensing FPP to squalene; not terbinafine target",
+      "Human SQLE exists in cholesterol synthesis — terbinafine selectivity for fungal enzyme",
+    ],
+    distinguishFrom: [
+      "Lanosterol 14α-demethylase (CYP51) — azole target; converts lanosterol in ergosterol synthesis",
+      "Squalene synthase — condenses two FPP → squalene; earlier pathway step",
+      "HMG-CoA reductase — rate-limiting cholesterol synthesis; statin target",
+      "Squalene — substrate lipid intermediate; not the enzyme",
+      "Cytochrome P450 enzymes — 14α-demethylase is CYP51; squalene epoxidase is distinct non-CYP enzyme",
+    ],
+  },
+  {
+    id: "lanosterol-14-alpha-demethylase",
+    name: "Lanosterol 14α-Demethylase",
+    etymology:
+      "lanosterol = first sterol intermediate in ergosterol/cholesterol synthesis + 14α = alpha hydroxylation/demethylation at carbon 14 + demethylase = enzyme removing methyl group — fungal cytochrome P450 enzyme (CYP51/ERG11) essential for ergosterol synthesis",
+    aliases: [
+      "lanosterol 14α-demethylase",
+      "lanosterol 14 alpha demethylase",
+      "14α-demethylase",
+      "14 alpha demethylase",
+      "14-alpha-demethylase",
+      "cyp51",
+      "cyp 51",
+      "erg11",
+      "erg 11",
+      "fungal cyp51",
+      "lanosterol demethylase",
+      "sterol 14-alpha demethylase",
+    ],
+    gene: "ERG11 (CYP51 in fungi) — encodes lanosterol 14α-demethylase",
+    location:
+      "Fungal endoplasmic reticulum — cytochrome P450 enzyme embedded in ER membrane catalyzing ergosterol biosynthesis",
+    function:
+      "Removes 14α-methyl groups from lanosterol during conversion to ergosterol — essential step in fungal membrane sterol synthesis; azole antifungals (fluconazole, itraconazole, voriconazole, ketoconazole) inhibit CYP51 → ↓ ergosterol → accumulation of toxic 14α-methyl sterols → disrupted fungal membrane — typically fungistatic at standard doses.",
+    mutationCauses: [
+      "ERG11/CYP51 overexpression or point mutations — azole antifungal resistance (fluconazole-resistant Candida, voriconazole-resistant Aspergillus)",
+      "Not a human disease gene on Step 1 — fungal enzyme; azoles preferentially inhibit fungal CYP51 over human CYP450 at therapeutic doses",
+    ],
+    boardsPearls: [
+      "Azoles inhibit fungal lanosterol 14α-demethylase (CYP51/ERG11)",
+      "↓ Ergosterol synthesis → disrupted fungal cell membrane — classic azole mechanism",
+      "Fluconazole, voriconazole, ketoconazole — all target CYP51",
+      "vs Squalene epoxidase — allylamine/terbinafine target; earlier ergosterol pathway step",
+      "vs Human CYP450 — azoles have some cross-reactivity (drug interactions, ketoconazole ↓ cortisol)",
+      "ERG11 mutations — azole resistance mechanism",
+      "Ergosterol pathway: squalene → lanosterol → (14α-demethylase) → ergosterol",
+    ],
+    distinguishFrom: [
+      "Squalene epoxidase — terbinafine/allylamine target; converts squalene to oxidosqualene",
+      "Human CYP17/CYP21 — adrenal steroid synthesis; inhibited by ketoconazole (not primary antifungal target)",
+      "Lanosterol — substrate sterol; not the enzyme",
+      "Ergosterol — final fungal membrane sterol product of this pathway",
+      "β-(1,3)-glucan synthase — echinocandin target; cell wall not ergosterol pathway",
+    ],
+  },
+  {
     id: "d-alanine-d-alanine",
     name: "D-Alanine-D-Alanine",
     etymology:
@@ -8583,6 +8965,263 @@ export const PROTEINS: ProteinEntry[] = [
       "L-alanine — first residue of pentapeptide; different stereochemistry from terminal D-alanines",
       "β-lactam PBP binding — inhibits transpeptidase active site, not direct D-Ala-D-Ala binding like vancomycin",
       "Teichoic acid — separate Gram-positive wall polymer without D-Ala-D-Ala terminus",
+    ],
+  },
+  {
+    id: "gag-gene",
+    name: "gag Gene",
+    etymology:
+      "group-specific antigen = early retroviral term for core structural proteins + gene = hereditary unit — HIV structural gene encoding matrix, capsid, and nucleocapsid polyproteins",
+    aliases: [
+      "gag gene",
+      "hiv gag gene",
+      "gag",
+      "hiv gag",
+      "gag polyprotein",
+      "hiv gag polyprotein",
+      "group specific antigen gene",
+    ],
+    gene: "gag (HIV-1 structural gene; part of gag-pol-env-LTR genome; overlaps pol in gag-pol reading frame)",
+    location:
+      "Translated as 55 kDa Gag polyprotein in infected host cell → viral protease cleaves into mature p17 (matrix), p24 (capsid), p7 (nucleocapsid), and p6 (late domain) virion structural proteins",
+    function:
+      "gag gene encodes the core structural proteins of HIV — p17 matrix lines the inner surface of the virion envelope, p24 forms the cone-shaped capsid enclosing the RNA genome, p7 binds viral RNA, and p6 participates in budding — essential for virion assembly and infectivity.",
+    mutationCauses: [
+      "Not human germline gene — viral structural gene",
+      "p24 antigen detected in HIV diagnostic assays (4th-generation Ag/Ab combo tests)",
+      "Gag-specific CD8⁺ T-cell responses important in immune control of HIV",
+    ],
+    boardsPearls: [
+      "HIV genome: gag (p17 matrix, p24 capsid), pol (RT, integrase, protease), env (gp120/gp41)",
+      "gag → Gag polyprotein → protease cleaves → p17, p24, p7, p6",
+      "p24 capsid — cone-shaped; detected in HIV Ag/Ab screening tests",
+      "p17 matrix — lines interior of envelope beneath lipid bilayer",
+      "vs pol — gag is structural; pol encodes enzymatic RT/integrase/protease",
+      "vs env — gag is core proteins; env is envelope glycoproteins",
+    ],
+    distinguishFrom: [
+      "pol gene — encodes reverse transcriptase, integrase, and protease enzymes",
+      "env gene — encodes gp160 envelope glycoprotein precursor",
+      "p24 — specific capsid protein product of gag; not the whole gene",
+      "p17 — specific matrix protein product of gag",
+      "Capsid — protein shell structure; p24 is the major capsid protein component",
+      "Gag-Pol polyprotein — frameshift fusion product encoding both gag and pol proteins",
+    ],
+  },
+  {
+    id: "p24",
+    name: "p24",
+    etymology:
+      "protein + 24 = 24 kilodalton — HIV capsid (CA) structural protein encoded by the gag gene",
+    aliases: [
+      "p24",
+      "p24 capsid",
+      "p24 protein",
+      "hiv p24",
+      "hiv p24 antigen",
+      "p24 antigen",
+      "capsid protein p24",
+      "hiv capsid protein",
+      "hiv capsid",
+      "hiv capsid antigen",
+      "ca protein",
+      "capsid antigen",
+      "capsid antigen",
+    ],
+    gene: "gag (HIV-1; cleaved from Gag polyprotein by viral protease)",
+    location:
+      "Major structural protein of HIV cone-shaped capsid — encloses diploid viral RNA genome and associated enzymes inside the virion",
+    function:
+      "Forms the viral capsid shell protecting genomic RNA during extracellular transit and uncoating — essential for virion structural integrity; p24 antigen is released and detectable in blood during acute and chronic HIV infection, forming the basis of 4th-generation HIV screening assays.",
+    mutationCauses: [
+      "Not human protein — viral capsid antigen",
+      "p24 antigenemia — marker in HIV Ag/Ab combo diagnostic tests (detects infection before antibody seroconversion in acute HIV)",
+      "Gag/p24 CD8⁺ T-cell epitopes — target of host cellular immunity",
+    ],
+    boardsPearls: [
+      "p24 = HIV capsid protein from gag gene — cone-shaped capsid",
+      "HIV 4th-gen test detects p24 antigen + anti-HIV antibodies",
+      "p24 positive before antibody in acute HIV (window period narrowing)",
+      "vs gp120/gp41 — p24 is core capsid; env proteins are envelope glycoproteins",
+      "vs p17 — p24 is capsid; p17 is matrix protein beneath envelope",
+      "HIV genome mnemonic: gag (p24), pol (RT, integrase, protease), env (gp120/41)",
+    ],
+    distinguishFrom: [
+      "p17 — HIV matrix protein from gag; lines inner leaflet of envelope",
+      "gp120/gp41 — envelope glycoproteins from env gene; mediate entry",
+      "gag gene — encodes entire Gag polyprotein including p24, p17, p7, p6",
+      "Capsid — structural shell; p24 is the major capsid protein subunit",
+      "Reverse transcriptase — pol gene enzyme inside virion, not capsid structural protein",
+      "HBsAg — hepatitis B surface antigen; unrelated viral protein",
+    ],
+  },
+  {
+    id: "p17",
+    name: "p17",
+    etymology:
+      "protein + 17 = 17 kilodalton — HIV matrix (MA) structural protein encoded by the gag gene",
+    aliases: [
+      "p17",
+      "p17 matrix",
+      "p17 protein",
+      "hiv p17",
+      "hiv matrix protein",
+      "hiv matrix",
+      "matrix protein p17",
+      "matrix antigen",
+      "ma protein",
+      "hiv ma",
+    ],
+    gene: "gag (HIV-1; N-terminal cleavage product of Gag polyprotein by viral protease)",
+    location:
+      "HIV matrix protein lining the inner surface of the virion lipid envelope — between envelope and capsid (p24) — anchors envelope glycoproteins and participates in Gag trafficking to plasma membrane for budding",
+    function:
+      "Matrix protein that organizes virion architecture — binds the inner leaflet of the lipid bilayer, interacts with p24 capsid, and contains signals for Gag myristoylation and membrane targeting during assembly at the host cell plasma membrane.",
+    mutationCauses: [
+      "Not human protein — viral matrix structural protein",
+      "Myristoylation of p17 N-terminus — required for Gag membrane association and virion assembly",
+    ],
+    boardsPearls: [
+      "p17 = HIV matrix protein from gag gene — beneath envelope, outside capsid",
+      "Gag cleavage order: p17 (matrix) → p24 (capsid) → p7 (nucleocapsid) → p6",
+      "vs p24 — p17 is matrix lining envelope; p24 is cone-shaped capsid enclosing RNA",
+      "vs gp41 — p17 is internal matrix; gp41 is transmembrane envelope subunit",
+      "HIV structural layers: envelope (gp120/41) → matrix (p17) → capsid (p24) → RNA",
+    ],
+    distinguishFrom: [
+      "p24 — capsid protein enclosing viral genome; interior to matrix",
+      "gp120/gp41 — envelope glycoproteins from env gene on virion surface",
+      "gag gene — parent gene encoding Gag polyprotein cleaved into p17, p24, p7, p6",
+      "Capsid — p24 protein shell; p17 is separate matrix layer",
+      "Tegument — herpesvirus protein layer between capsid and envelope; not HIV structure",
+    ],
+  },
+  {
+    id: "pol-gene",
+    name: "pol Gene",
+    etymology:
+      "polymerase = enzyme synthesizing nucleic acids + gene = hereditary unit — HIV structural gene encoding enzymatic polyprotein processed into reverse transcriptase, integrase, and protease",
+    aliases: [
+      "pol gene",
+      "hiv pol gene",
+      "pol",
+      "hiv pol",
+      "gag-pol",
+      "gag-pol polyprotein",
+      "hiv polymerase gene",
+    ],
+    gene: "pol (HIV-1; overlaps gag in gag-pol open reading frame; part of gag-pol-env-LTR genome)",
+    location:
+      "Translated as Gag-Pol polyprotein in infected host cell cytoplasm → viral protease cleaves into mature p51/p66 reverse transcriptase heterodimer, integrase (p32), and protease (p10/p11)",
+    function:
+      "pol gene products execute the retroviral replication cycle after entry: reverse transcriptase converts viral (+)ssRNA genome to double-stranded DNA; integrase inserts proviral DNA into host chromosome; protease cleaves Gag and Gag-Pol polyproteins into mature structural and enzymatic virion components — all essential for productive HIV infection.",
+    mutationCauses: [
+      "High mutation rate from error-prone reverse transcriptase → drug resistance mutations (M184V, K103N, etc.)",
+      "Protease inhibitor resistance — mutations in protease active site",
+      "Integrase inhibitor resistance — mutations at integrase active site (Y143, Q148, N155)",
+      "Not human germline gene — viral gene",
+    ],
+    boardsPearls: [
+      "HIV genome: gag (p24 capsid), pol (RT + integrase + protease), env (gp120/gp41)",
+      "pol gene → Gag-Pol polyprotein → protease cleaves into RT, integrase, protease",
+      "ART targets pol products: NRTIs/NNRTIs (RT), INSTIs (integrase), PIs (protease)",
+      "vs gag — structural capsid/matrix proteins; pol is enzymatic",
+      "vs env — envelope glycoproteins; pol is replication enzymes",
+      "vs host DNA polymerase — pol gene products are viral, not human Pol α/δ/ε",
+    ],
+    distinguishFrom: [
+      "gag gene — encodes structural matrix, capsid (p24), nucleocapsid proteins",
+      "env gene — encodes gp160 → gp120/gp41 envelope glycoproteins",
+      "Reverse transcriptase — one pol gene product; pol encodes multiple enzymes",
+      "Integrase — one pol gene product; inserts proviral DNA",
+      "Protease — one pol gene product; cleaves viral polyproteins (target of PIs)",
+      "Host DNA polymerase I/II/III — bacterial/eukaryotic replication enzymes, not HIV pol",
+    ],
+  },
+  {
+    id: "reverse-transcriptase",
+    name: "Reverse Transcriptase",
+    etymology:
+      "reverse = opposite direction + transcript = RNA copy + -ase = enzyme — RNA-dependent DNA polymerase synthesizing DNA from an RNA template",
+    aliases: [
+      "reverse transcriptase",
+      "reverse transcriptase enzyme",
+      "rt",
+      "hiv reverse transcriptase",
+      "rna-dependent dna polymerase",
+      "rna directed dna polymerase",
+      "retroviral reverse transcriptase",
+    ],
+    gene: "pol (HIV-1); also encoded by other retroviruses and telomerase (TERT catalytic subunit has RT domain)",
+    location:
+      "HIV: packaged in virion as p66/p51 heterodimer; active in host cytoplasm after uncoating. Telomerase RT activity in nucleus at telomeres.",
+    function:
+      "RNA-dependent DNA polymerase that reverse-transcribes retroviral (+)ssRNA into linear double-stranded DNA (proviral DNA) using host tRNA as primer — also possesses RNase H activity degrading RNA template; essential step before integrase-mediated chromosomal integration.",
+    mutationCauses: [
+      "Error-prone HIV RT (no 3′→5′ proofreading) → high mutation rate → drug resistance and immune escape",
+      "NRTI resistance — thymidine analog mutations, M184V (lamivudine/emtricitabine)",
+      "NNRTI resistance — K103N, Y181C binding site mutations",
+      "NRTI toxicity — also inhibits mitochondrial DNA polymerase γ → neuropathy, lactic acidosis (stavudine, zidovudine)",
+    ],
+    boardsPearls: [
+      "Reverse transcriptase = RNA → DNA (retroviruses); opposite of central dogma transcription",
+      "HIV RT has RNA-dependent DNA polymerase + RNase H activities",
+      "NRTIs — nucleoside/nucleotide chain terminators at RT (tenofovir, emtricitabine, zidovudine)",
+      "NNRTIs — allosteric RT inhibitors (efavirenz, rilpivirine); do not need phosphorylation",
+      "Error-prone RT → HIV drug resistance and vaccine difficulty",
+      "RT-PCR — lab technique using reverse transcriptase to make cDNA from RNA",
+      "Telomerase TERT has reverse transcriptase domain — extends telomeres",
+      "vs integrase — RT makes DNA; integrase inserts DNA into host genome",
+      "vs DNA polymerase III — host/prokaryotic replication enzyme; different template and function",
+    ],
+    distinguishFrom: [
+      "Integrase — inserts proviral DNA into host chromosome; acts after reverse transcription",
+      "DNA polymerase — DNA template-dependent synthesis; RT uses RNA template",
+      "RNA polymerase — DNA → RNA transcription; opposite direction from RT",
+      "Telomerase — specialized RT extending telomeric DNA; not retroviral replication",
+      "RNase H — degrades RNA in RNA-DNA hybrid; activity domain of HIV RT enzyme",
+      "Protease (HIV) — cleaves viral polyproteins; not nucleic acid polymerase",
+    ],
+  },
+  {
+    id: "integrase",
+    name: "Integrase",
+    etymology:
+      "integr- = make whole/unite + -ase = enzyme — viral enzyme catalyzing insertion of reverse-transcribed DNA into host chromosomal DNA",
+    aliases: [
+      "integrase",
+      "integrase enzyme",
+      "hiv integrase",
+      "hiv-1 integrase",
+      "integrase strand transfer",
+      "strand transfer integrase",
+    ],
+    gene: "pol (HIV-1; cleaved from Gag-Pol polyprotein by viral protease)",
+    location:
+      "HIV integrase active in host cell nucleus — binds reverse-transcribed linear viral DNA and host chromosomal DNA",
+    function:
+      "Catalyzes two-step proviral integration: (1) 3′ processing of viral DNA ends; (2) strand transfer — covalent insertion of viral DNA into host genome → establishes latent provirus and permanent infection reservoir.",
+    mutationCauses: [
+      "Integrase inhibitor resistance — Y143, Q148, N155, G140 mutations in integrase gene",
+      "Pharmacologic inhibition — INSTIs (raltegravir, dolutegravir, bictegravir) block strand transfer",
+      "Not human germline gene — viral enzyme",
+    ],
+    boardsPearls: [
+      "Integrase inserts HIV proviral DNA into host chromosome — required for permanent infection",
+      "INSTIs — integrase strand transfer inhibitors (dolutegravir, bictegravir, raltegravir)",
+      "Modern ART often 2 NRTIs + INSTI backbone",
+      "vs reverse transcriptase — RT makes DNA from RNA; integrase inserts DNA into genome",
+      "vs HIV protease — protease cleaves polyproteins; integrase integrates DNA",
+      "Latent provirus in resting CD4⁺ cells — integrase step creates permanent reservoir",
+      "INSTIs — weight gain side effect noted on boards",
+    ],
+    distinguishFrom: [
+      "Reverse transcriptase — synthesizes DNA from RNA template before integration",
+      "HIV protease — cleaves Gag/Gag-Pol polyproteins into mature virion proteins",
+      "Host DNA ligase — joins DNA strand breaks; not site-specific viral integration",
+      "Transposase — mobile genetic element integrase homolog in host/transposons",
+      "Topoisomerase — DNA strand cleavage-religation; not retroviral integration",
+      "V(D)J recombinase — physiologic lymphocyte gene rearrangement; different mechanism",
     ],
   },
   {
@@ -9175,6 +9814,53 @@ export const PROTEINS: ProteinEntry[] = [
       "mTOR — growth/anabolic kinase inhibited by AMPK",
       "LKB1 — upstream tumor suppressor kinase activating AMPK; not the effector kinase",
       "Adenylate kinase — 2 ADP ⇌ ATP + AMP; generates AMP signal for AMPK",
+    ],
+  },
+  {
+    id: "ppar-gamma",
+    name: "PPAR-γ",
+    etymology:
+      "peroxisome proliferator-activated receptor + gamma = third letter — nuclear transcription factor isoform (PPARG) regulating adipogenesis and insulin sensitivity",
+    aliases: [
+      "ppar-γ",
+      "ppar γ",
+      "ppar-gamma",
+      "ppar gamma",
+      "pparγ",
+      "pparg",
+      "peroxisome proliferator activated receptor gamma",
+      "peroxisome proliferator-activated receptor gamma",
+      "peroxisome proliferator activated receptor γ",
+      "peroxisome proliferator-activated receptor γ",
+      "gamma ppar",
+      "ppar gamma receptor",
+    ],
+    gene: "PPARG (3p25)",
+    location:
+      "Nuclear receptor/transcription factor expressed predominantly in adipose tissue, liver, macrophages, and colon — ligand-activated heterodimer with RXR binding PPAR response elements (PPREs) in target gene promoters",
+    function:
+      "Ligand-activated nuclear receptor that drives adipocyte differentiation from preadipocytes, promotes peripheral fat storage, alters adipokine secretion (↑ adiponectin), and enhances insulin sensitivity — master regulator of adipogenesis; also modulates macrophage polarization and inflammatory gene expression.",
+    mutationCauses: [
+      "Familial partial lipodystrophy type 3 (FPLD3) — dominant-negative PPARG mutations → loss of subcutaneous fat, insulin resistance, dyslipidemia",
+      "Pharmacologic activation — thiazolidinediones (pioglitazone, rosiglitazone) are selective PPAR-γ agonists used in type 2 diabetes",
+      "PPAR-γ overactivity phenotype — TZD therapy causes weight gain, edema, and adipogenesis",
+    ],
+    boardsPearls: [
+      "PPAR-γ = nuclear receptor master regulator of adipogenesis",
+      "Thiazolidinediones (glitazones) = PPAR-γ agonists → ↑ insulin sensitivity",
+      "Mechanism: PPAR-γ/RXR → preadipocyte → mature adipocyte differentiation",
+      "Pioglitazone/rosiglitazone — memorize PPAR-γ for TZD class",
+      "vs PPAR-α — fibrates (gemfibrozil, fenofibrate) activate PPAR-α → ↑ LPL, ↓ triglycerides",
+      "vs AMPK — metformin activates AMPK; TZDs act via PPAR-γ, different pathway",
+      "TZD side effects (edema, HF, weight gain) reflect PPAR-γ-driven adipogenesis and fluid retention",
+    ],
+    distinguishFrom: [
+      "PPAR-α — fibrate target; regulates fatty acid oxidation and lipoprotein lipase, not primary adipogenesis",
+      "AMPK — energy-sensing kinase activated by metformin and exercise; not a nuclear receptor",
+      "Insulin receptor — tyrosine kinase receptor for insulin signaling; PPAR-γ is nuclear transcription factor",
+      "C/EBPα — adipogenic transcription factor cooperating with PPAR-γ; not the drug target",
+      "Thiazolidinedione drugs — pharmacologic PPAR-γ agonists; not the receptor protein itself",
+      "RXR — retinoid X receptor heterodimer partner of PPAR-γ; distinct protein",
     ],
   },
   {
@@ -9838,6 +10524,90 @@ export const PROTEINS: ProteinEntry[] = [
     ],
   },
   {
+    id: "fusion-protein",
+    name: "Fusion (F) Protein",
+    etymology:
+      "Latin fusio = pouring/melting + protein — viral envelope glycoprotein that mediates fusion of viral envelope with host cell membrane (or cell-cell fusion forming syncytia)",
+    aliases: [
+      "fusion protein",
+      "f protein",
+      "f fusion protein",
+      "f (fusion) protein",
+      "paramyxovirus f protein",
+      "paramyxovirus fusion protein",
+      "viral fusion protein",
+      "fusion glycoprotein",
+    ],
+    gene: "F gene (paramyxoviruses); distinct from coronavirus S (spike) gene",
+    location:
+      "Paramyxovirus envelope — trimeric type I fusion glycoprotein alongside attachment protein (H, HN, or G depending on virus); also expressed on infected cell surface",
+    function:
+      "Mediates pH-independent fusion of viral envelope with host plasma membrane after attachment protein binds receptor → conformational change exposes fusion peptide → merger of viral and host lipid bilayers → viral nucleocapsid entry; also drives cell-cell fusion → multinucleated syncytia (RSV namesake; measles Warthin-Finkeldey giant cells).",
+    mutationCauses: [
+      "Antigenic variation in G/attachment protein more than F — F relatively conserved across RSV strains",
+      "F protein conformation stabilized in prefusion form for vaccine design (RSV prefusion F vaccines)",
+      "Palivizumab epitope on RSV F protein — monoclonal prophylaxis target",
+    ],
+    boardsPearls: [
+      "F (fusion) protein = paramyxovirus envelope glycoprotein — mediates membrane fusion and syncytia",
+      "RSV named for F-protein syncytia — palivizumab is anti-F monoclonal prophylaxis",
+      "Measles F protein → Warthin-Finkeldey giant cells in lymph nodes",
+      "vs coronavirus spike (S) protein — S binds ACE2/DPP4; NOT paramyxovirus F",
+      "vs influenza HA — HA binds sialic acid and mediates fusion after M2 acidification",
+      "vs HIV gp41 — retroviral fusion protein; different virus family",
+      "Paramyxovirus: RNA · ss · enveloped · (−) sense — F + H/HN/G on envelope",
+    ],
+    distinguishFrom: [
+      "Spike (S) protein — coronavirus entry glycoprotein (SARS-CoV-2 ACE2 binding); not F protein",
+      "Hemagglutinin (HA) — influenza attachment/fusion protein; sialic acid receptor",
+      "HIV gp41 — retroviral transmembrane fusion subunit paired with gp120",
+      "HN protein — paramyxovirus combined hemagglutinin-neuraminidase (mumps, parainfluenza)",
+      "G protein — RSV attachment glycoprotein; F mediates fusion after G attachment",
+      "Etanercept — therapeutic TNF receptor fusion protein; not viral",
+    ],
+    pediatrics:
+      "RSV F protein syncytia drive infant bronchiolitis pathology — palivizumab (anti-F monoclonal) prevents severe RSV in high-risk infants during winter season. Measles F protein syncytia cause Warthin-Finkeldey giant cells — MMR prevents.",
+  },
+  {
+    id: "m2-channel-protein",
+    name: "M2 Channel Protein",
+    etymology:
+      "M = matrix protein (second smallest influenza A protein) + 2 = gene segment designation + channel = ion-conducting pore — tetrameric viral proton channel embedded in the influenza A envelope",
+    aliases: [
+      "m2 channel protein",
+      "m2 channel proteins",
+      "m2 protein",
+      "m2 ion channel",
+      "influenza m2",
+      "influenza m2 protein",
+      "m2 proton channel",
+    ],
+    gene: "M2 gene (segment 7 of influenza A segmented genome; cotranscribed with M1 matrix protein from RNA segment 7)",
+    location:
+      "Influenza A virion envelope — tetrameric transmembrane ion channel; sparse compared with HA/NA spikes",
+    function:
+      "Proton channel that acidifies the virion interior after endosomal uptake — H⁺ influx through M2 lowers pH inside the virion → triggers conformational change in hemagglutinin (HA) → exposes fusion peptide → viral envelope fuses with endosomal membrane → uncoating and release of viral ribonucleoproteins (vRNPs) into host cytoplasm. Essential for influenza A replication; absent in influenza B (uses BM2 instead).",
+    mutationCauses: [
+      "Amantadine/rimantadine resistance — mutations in M2 transmembrane domain (especially S31N, V27A, L26F) → altered channel conformation → drug cannot block proton conductance → widespread resistance limits clinical use",
+      "M2 is not a major antigenic target — unlike HA and NA, M2 does not drive seasonal antigenic drift",
+    ],
+    boardsPearls: [
+      "M2 = influenza A proton channel → acidifies virion in endosome → HA-mediated fusion and uncoating",
+      "Amantadine/rimantadine block M2 proton channel → prevent acid-triggered uncoating — only influenza A (no M2 in influenza B)",
+      "Widespread M2 resistance (S31N mutation) → amantadine/rimantadine largely obsolete; neuraminidase inhibitors (oseltamivir) are current standard",
+      "Mnemonic: Adam blocks the M2 door (amantadine/rimantadine); Osel stops release (neuraminidase inhibitors)",
+      "Influenza A only — influenza B uses BM2 (different protein); neuraminidase inhibitors work for both A and B",
+      "vs hemagglutinin — HA binds sialic acid and mediates fusion after M2 acidification; separate protein",
+      "vs neuraminidase — NA cleaves sialic acid for virion release; M2 mediates entry/uncoating",
+    ],
+    distinguishFrom: [
+      "BM2 — influenza B proton channel; different protein; not targeted by amantadine",
+      "Hemagglutinin (HA) — attachment and fusion glycoprotein; conformation change triggered by M2-mediated acidification",
+      "Neuraminidase (NA) — cleaves sialic acid for virion release; target of oseltamivir",
+      "M2 muscarinic receptor — acetylcholine receptor on heart (SA/AV node); unrelated to influenza M2",
+    ],
+  },
+  {
     id: "filamentous-hemagglutinin",
     name: "Filamentous Hemagglutinin",
     etymology:
@@ -9877,6 +10647,48 @@ export const PROTEINS: ProteinEntry[] = [
     ],
   },
   {
+    id: "pertactin",
+    name: "Pertactin",
+    etymology:
+      "Latin per = through + Latin tactus = touch + -in = protein suffix — autotransporter adhesin (also called PRN, 69-kDa outer membrane protein) mediating Bordetella pertussis attachment to respiratory epithelium",
+    aliases: [
+      "pertactin",
+      "prn",
+      "prn protein",
+      "69 kda outer membrane protein",
+      "69-kda outer membrane protein",
+      "bordetella pertactin",
+      "outer membrane protein pertactin",
+    ],
+    gene: "prn — encodes pertactin autotransporter precursor processed to mature surface adhesin",
+    location:
+      "Bordetella pertussis outer membrane — autotransporter protein extending from bacterial surface with RGD motif binding host receptors",
+    function:
+      "Non-fimbrial adhesin that binds host epithelial and immune cell receptors (integrins via RGD motif) → promotes B. pertussis attachment and colonization of ciliated respiratory epithelium — component of acellular pertussis vaccines (DTaP/Tdap); anti-pertactin antibodies contribute to protective immunity.",
+    mutationCauses: [
+      "pertactin-deficient B. pertussis strains emerging in vaccinated populations — potential contributor to waning acellular vaccine effectiveness",
+      "Loss of pertactin expression — immune evasion from vaccine-induced anti-pertactin antibodies",
+      "Not applicable to human genetics — bacterial adhesin",
+    ],
+    boardsPearls: [
+      "Pertactin = B. pertussis adhesin — component of acellular pertussis vaccine (DTaP/Tdap)",
+      "vs pertussis toxin — toxin ADP-ribosylates Giα → lymphocytosis; pertactin is adhesin not toxin",
+      "vs filamentous hemagglutinin (FHA) — separate adhesin; both in acellular vaccine",
+      "Pertactin-deficient strains — emerging; may contribute to pertussis resurgence",
+      "B. pertussis virulence factors: pertussis toxin, FHA, pertactin, ACT, tracheal cytotoxin",
+      "Whooping cough — paroxysmal cough with inspiratory whoop; lymphocytosis from pertussis toxin",
+    ],
+    distinguishFrom: [
+      "Pertussis toxin — AB₅ exotoxin; ADP-ribosylates Giα; causes lymphocytosis",
+      "Filamentous hemagglutinin — large filamentous adhesin binding CR3; distinct protein",
+      "Fimbriae/pili — appendage adhesins; pertactin is autotransporter outer membrane protein",
+      "Tracheal cytotoxin — peptidoglycan fragment damaging cilia; not adhesin",
+      "Adenylate cyclase toxin — impairs phagocytes via cAMP; not surface adhesin",
+    ],
+    pediatrics:
+      "Acellular DTaP vaccine includes pertactin antigen — primary series at 2, 4, 6, 15–18 months and booster 4–6 years. Pertactin-deficient strain emergence is epidemiologic concern in partially vaccinated populations; infants remain vulnerable before series completion.",
+  },
+  {
     id: "aggregative-adherence-fimbriae",
     name: "Aggregative Adherence Fimbriae",
     etymology:
@@ -9913,6 +10725,130 @@ export const PROTEINS: ProteinEntry[] = [
       "Bundle-forming pili (BFP) — EPEC adhesin; different from AAF; localized adherence pattern (not aggregative)",
       "Intimin/Tir — EPEC/EHEC attaching and effacing proteins; not fimbriae",
       "Filamentous hemagglutinin (FHA) — B. pertussis adhesin; large surface protein, not a fimbria; respiratory, not enteric",
+    ],
+  },
+  {
+    id: "nsp4",
+    name: "NSP4",
+    etymology:
+      "Nonstructural Protein 4 — rotavirus-encoded viroporin/enterotoxin (gene segment 10 product) that disrupts enterocyte ion transport independent of direct villous destruction",
+    aliases: [
+      "nsp4",
+      "nsp-4",
+      "nonstructural protein 4",
+      "rotavirus nsp4",
+      "rotavirus enterotoxin",
+      "rv nsp4",
+    ],
+    gene: "NSP4 (rotavirus genome segment 10 — nonstructural protein gene)",
+    location:
+      "Synthesized in rotavirus-infected enterocytes during replication — localizes to endoplasmic reticulum and plasma membrane as viroporin",
+    function:
+      "Rotavirus nonstructural enterotoxin and viroporin — increases intracellular calcium signaling and disrupts enterocyte ion transport → activates enteric nervous system and secretory chloride/water flux → secretory diarrhea component independent of villous blunting and malabsorption.",
+    mutationCauses: [
+      "Not a human disease gene — viral virulence factor; NSP4 variants contribute to rotavirus strain differences in enterotoxic potency",
+      "Pharmacologic/vaccine context — rotavirus vaccine targets outer capsid (VP7/VP4), not NSP4 directly",
+    ],
+    boardsPearls: [
+      "NSP4 = rotavirus nonstructural protein 4 — enterotoxin/viroporin causing secretory diarrhea",
+      "Secretory diarrhea mechanism — NSP4 activates ENS and Cl⁻/water secretion beyond malabsorption alone",
+      "Rotavirus causes both villous injury (malabsorption) AND NSP4-mediated secretory diarrhea",
+      "vs cholera toxin — bacterial ADP-ribosylating enterotoxin; NSP4 is viral viroporin",
+      "vs norovirus — different mechanism (norovirus causes secretory diarrhea via different pathways)",
+      "Classic infant winter gastroenteritis — rotavirus NSP4 contributes to profuse watery stools",
+    ],
+    distinguishFrom: [
+      "VP4 and VP7 — rotavirus outer capsid structural proteins; vaccine targets, not enterotoxin",
+      "Cholera toxin — bacterial enterotoxin activating adenylyl cyclase via Gs",
+      "E. coli heat-labile toxin (LT) — bacterial enterotoxin similar to cholera toxin",
+      "NSP1/NSP2/NSP3 — other rotavirus nonstructural proteins with replication/interference roles, not primary enterotoxin",
+      "Malabsorption — villous blunting from rotavirus cytopathic effect; NSP4 adds secretory component",
+    ],
+    pediatrics:
+      "NSP4-mediated secretory diarrhea drives severe dehydration in infants with rotavirus gastroenteritis. Live oral rotavirus vaccine (RotaTeq, Rotarix) prevents disease but does not target NSP4 directly — reduces overall infection burden.",
+  },
+  {
+    id: "katg",
+    name: "KatG (Catalase-Peroxidase)",
+    etymology:
+      "Kat = catalase gene designation + G = peroxidase activity — bifunctional mycobacterial heme enzyme with catalase and peroxidase activities; activates isoniazid prodrug",
+    aliases: [
+      "katg",
+      "kat g",
+      "kat-g",
+      "catalase-peroxidase",
+      "catalase peroxidase",
+      "mycobacterial catalase-peroxidase",
+      "mycobacterial catalase peroxidase",
+      "isoniazid activator",
+    ],
+    gene: "katG — encoded by M. tuberculosis and other mycobacteria; not present in human genome",
+    location:
+      "Mycobacterial cytoplasm — heme-containing enzyme with dual catalase and peroxidase activity",
+    function:
+      "Catalase-peroxidase enzyme that detoxifies hydrogen peroxide and, critically for pharmacology, peroxidatively activates isoniazid (INH) to a reactive acyl radical that inhibits InhA (enoyl-ACP reductase) in mycolic acid synthesis — essential for INH bactericidal activity against M. tuberculosis.",
+    mutationCauses: [
+      "katG mutations — most common mechanism of isoniazid resistance; reduced INH activation",
+      "Complete katG loss — INH resistance; organism may be more susceptible to oxidative stress",
+      "Not applicable to human genetics — bacterial enzyme",
+    ],
+    boardsPearls: [
+      "KatG = catalase-peroxidase — activates isoniazid prodrug before InhA inhibition",
+      "INH requires KatG → active metabolite → inhibits InhA → blocks mycolic acid synthesis",
+      "katG mutations — classic isoniazid resistance mechanism on boards",
+      "vs InhA mutations — target modification resistance; KatG is activation step",
+      "vs arabinosyltransferase — ethambutol target; unrelated to INH activation",
+      "Bifunctional catalase + peroxidase — peroxidase activity activates INH",
+      "RIPE mnemonic: Isoniazid needs katG activation",
+    ],
+    distinguishFrom: [
+      "InhA (enoyl-ACP reductase) — direct target of activated INH in mycolic acid pathway",
+      "Arabinosyltransferase (EmbA/B/C) — ethambutol target in arabinogalactan synthesis",
+      "Human catalase — detoxifies H₂O₂ in peroxisomes; does not activate INH",
+      "Myeloperoxidase — neutrophil enzyme; different substrate specificity",
+      "Pyrazinamidase — activates pyrazinamide to pyrazinoic acid; distinct from KatG",
+      "RNA polymerase — rifampin target; not involved in INH activation",
+    ],
+  },
+  {
+    id: "arabinosyltransferase",
+    name: "Arabinosyltransferase",
+    etymology:
+      "Arabino- = arabinose sugar + -syl = linking + transfer + -ase = enzyme — mycobacterial membrane enzyme family that polymerizes arabinose into arabinogalactan in cell wall biosynthesis",
+    aliases: [
+      "arabinosyltransferase",
+      "arabinosyl transferase",
+      "arabinosyl-transferase",
+      "emb arabinosyltransferase",
+      "mycobacterial arabinosyltransferase",
+      "arabinogalactan arabinosyltransferase",
+    ],
+    gene: "embA, embB, embC — mycobacterial genes encoding arabinosyltransferase isoforms; not human genes",
+    location:
+      "Mycobacterial inner membrane — catalyzes transfer of arabinose from decaprenyl-phospho-arabinose to growing arabinogalactan polymer in cell wall assembly",
+    function:
+      "EmbA, EmbB, and EmbC arabinosyltransferases polymerize arabinose into the arabinogalactan layer linking peptidoglycan to mycolic acids — essential for mycobacterial cell wall integrity; inhibited by ethambutol → impaired wall assembly and bacteriostatic anti-TB effect.",
+    mutationCauses: [
+      "embB mutations — most common ethambutol resistance mechanism",
+      "embA or embC alterations — additional ethambutol resistance routes",
+      "Not applicable to human genetics — bacterial enzyme family",
+    ],
+    boardsPearls: [
+      "Arabinosyltransferase = ethambutol target — blocks arabinogalactan cell wall assembly",
+      "EmbA, EmbB, EmbC — isoforms; embB mutations → ethambutol resistance",
+      "vs InhA/KatG — isoniazid targets mycolic acid synthesis, not arabinogalactan",
+      "vs rifampin — RNA polymerase inhibitor; different RIPE drug target",
+      "Ethambutol adverse effect — optic neuritis (not related to enzyme location but classic pairing)",
+      "Arabinogalactan links peptidoglycan to mycolic acid layer — arabinosyltransferase builds this bridge",
+      "RIPE mnemonic: Ethambutol → arabinosyl transferase → optic neuritis",
+    ],
+    distinguishFrom: [
+      "KatG (catalase-peroxidase) — activates isoniazid; mycolic acid pathway",
+      "InhA — enoyl-ACP reductase in mycolic acid FAS-II; INH target after KatG activation",
+      "Transpeptidase (PBP) — peptidoglycan cross-linking in ordinary bacteria; not mycobacterial arabinosyl step",
+      "Galactosyltransferase — different sugar transfer; not ethambutol target",
+      "RNA polymerase — rifampin target",
+      "Peptidoglycan synthase — generic cell wall term; arabinosyltransferase is mycobacteria-specific arabinogalactan step",
     ],
   },
 ];

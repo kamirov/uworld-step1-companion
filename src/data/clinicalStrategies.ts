@@ -2634,6 +2634,43 @@ export const CLINICAL_STRATEGIES: ClinicalStrategyEntry[] = [
       "Neonatal eye prophylaxis, GBS intrapartum antibiotics, and vitamin K at birth are classic pediatric chemoprophylaxis examples. HIV-exposed infants receive antiretroviral prophylaxis; children with sickle cell disease may receive penicillin to prevent pneumococcal sepsis.",
   },
   {
+    id: "post-exposure-prophylaxis",
+    name: "Post-Exposure Prophylaxis",
+    etymology:
+      "Latin post = after + Latin expositio = placing out (exposure) + Greek prophylaxis = guard in advance — preventive treatment given after a known exposure to block development of infection or disease",
+    aliases: [
+      "post-exposure prophylaxis",
+      "post exposure prophylaxis",
+      "pep",
+      "postexposure prophylaxis",
+      "post-exposure prevention",
+    ],
+    definition:
+      "Time-sensitive preventive intervention administered after documented or high-risk exposure to an infectious agent — before symptoms develop — to prevent establishment of infection or progression to clinical disease; distinct from pre-exposure prophylaxis (PrEP) and from treatment of active infection.",
+    details: [
+      "Rabies PEP — wound washing + rabies immune globulin (RIG) at bite site + rabies vaccine series; effective only before symptom onset; bat bedroom exposure warrants PEP without visible bite",
+      "HIV PEP — multi-drug antiretroviral regimen within 72 hours of high-risk exposure (needlestick, sexual assault, condomless sex with HIV+ partner)",
+      "Hepatitis B PEP — HBIG + HBV vaccine for unvaccinated exposed persons (needlestick, sexual, perinatal)",
+      "Measles PEP — MMR within 72 hours or immune globulin within 6 days for susceptible contacts",
+      "Pertussis PEP — azithromycin for close contacts of confirmed case (especially infants and pregnant women)",
+      "Meningococcal PEP — rifampin, ciprofloxacin, or ceftriaxone for close contacts",
+      "Influenza PEP — oseltamivir within 48 hours for high-risk contacts during outbreak",
+      "Anthrax PEP — ciprofloxacin or doxycycline after bioterrorism or high-risk inhalational exposure",
+      "HAV PEP — vaccine or immune globulin after exposure in unvaccinated contacts",
+    ],
+    boardsPearls: [
+      "PEP = after exposure, before symptoms — time-sensitive; not treatment of active disease",
+      "vs PrEP — pre-exposure prophylaxis (HIV Truvada/apretude before exposure)",
+      "Rabies PEP: wash wound + RIG + vaccine — nearly 100% fatal once symptomatic",
+      "HIV PEP within 72 h of exposure — 28-day multi-drug ART course",
+      "Measles PEP: MMR ≤72 h or IG ≤6 days in susceptible contacts",
+      "Pertussis PEP: azithromycin for contacts — protects infants",
+      "Bat in bedroom → rabies PEP even without bite (US boards classic)",
+    ],
+    pediatrics:
+      "Weight-based rabies RIG and vaccine in children after animal bites. HIV-exposed infants receive antiretroviral prophylaxis at birth. Measles PEP in unvaccinated children after exposure. Pertussis PEP critical for household contacts of infant with pertussis.",
+  },
+  {
     id: "sensitivity",
     name: "Sensitivity",
     etymology:

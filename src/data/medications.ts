@@ -1365,7 +1365,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
     boardsPearls: [
       "Toxidrome mnemonic: hot as a hare, dry as a bone, mad as a hatter, blind as a bat",
-      "Examples: atropine, scopolamine, diphenhydramine, TCAs, oxybutynin, benztropine",
+      "Examples: atropine, scopolamine, diphenhydramine, TCAs, oxybutynin, benztropine, trihexyphenidyl",
       "Physostigmine antidote for pure anticholinergic CNS toxicity — contraindicated in TCA overdose",
       "Avoid in elderly, BPH, glaucoma, ileus — worsens urinary retention and constipation",
       "TCA overdose: anticholinergic effects plus QRS widening — use sodium bicarbonate, not physostigmine",
@@ -1377,6 +1377,124 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Sympathomimetics — tachycardia but may cause diaphoresis, not dry skin",
       "Neuroleptic malignant syndrome — rigidity and hyperthermia with dopamine blockade, not pure anticholinergic dry toxidrome",
     ],
+  },
+  {
+    id: "oxybutynin",
+    name: "Oxybutynin",
+    etymology:
+      "oxy- = hydroxy group + but- = four-carbon chain + -yn = triple bond (chemical scaffold) + -in = drug suffix — tertiary amine antimuscarinic with direct smooth muscle relaxant properties",
+    aliases: [
+      "oxybutynin",
+      "ditropan",
+      "oxybutynin chloride",
+    ],
+    drugClass: "Antimuscarinic (M3-preferring)",
+    mechanism:
+      "Competitive antagonist at muscarinic receptors (especially M3 on detrusor smooth muscle) → ↓ parasympathetic-mediated bladder contractions → ↑ functional bladder capacity; also has direct smooth muscle relaxant activity independent of muscarinic blockade.",
+    indications: [
+      "Overactive bladder — urgency, frequency, urge incontinence",
+      "Neurogenic bladder (spina bifida, spinal cord injury — adjunct under specialist care)",
+      "Pediatric enuresis/nocturnal enuresis in selected cases",
+    ],
+    adverseEffects: [
+      "Dry mouth (most common)",
+      "Constipation, urinary retention",
+      "Blurred vision, dry eyes, tachycardia",
+      "Confusion, delirium, cognitive impairment — especially elderly (Beers criteria)",
+      "Acute angle-closure glaucoma risk",
+      "Avoid in significant BPH with retention risk",
+    ],
+    boardsPearls: [
+      "Oxybutynin — antimuscarinic for overactive bladder (urge incontinence, frequency, urgency)",
+      "Anticholinergic burden: dry mouth, constipation, urinary retention, confusion in elderly",
+      "vs Tolterodine — both antimuscarinics; tolterodine somewhat more bladder-selective",
+      "vs Mirabegron — β3-agonist relaxes detrusor without anticholinergic side effects",
+      "vs Inhaled ipratropium — systemic anticholinergic effects much greater with oral oxybutynin",
+      "Contraindicated in angle-closure glaucoma and caution in BPH",
+      "Peds: commonly used for neurogenic bladder in children; monitor retention and constipation",
+    ],
+  },
+  {
+    id: "tolterodine",
+    name: "Tolterodine",
+    etymology:
+      "tol- (proprietary stem) + terodine = antimuscarinic suffix pattern — competitive M3-predominant muscarinic antagonist for overactive bladder",
+    aliases: [
+      "tolterodine",
+      "detrol",
+      "detrol la",
+      "tolterodine tartrate",
+    ],
+    drugClass: "Antimuscarinic (overactive bladder agent)",
+    mechanism:
+      "Competitive antagonist at muscarinic acetylcholine receptors (M3 predominant on detrusor smooth muscle) → inhibits parasympathetic-mediated detrusor contraction → ↑ bladder capacity and ↓ urge frequency — reduces overactive bladder symptoms.",
+    indications: [
+      "Overactive bladder — urge incontinence, urinary frequency, urgency",
+      "Neurogenic bladder symptoms (adjunct; not first-line for all etiologies)",
+    ],
+    adverseEffects: [
+      "Dry mouth (most common)",
+      "Constipation, urinary retention",
+      "Blurred vision, dry eyes",
+      "Drowsiness, confusion — especially in elderly (anticholinergic burden)",
+      "Tachycardia",
+      "Avoid in narrow-angle glaucoma, BPH with retention risk, gastric ileus",
+    ],
+    boardsPearls: [
+      "Tolterodine — antimuscarinic for overactive bladder (urge incontinence, frequency)",
+      "Same class as oxybutynin — M3-mediated detrusor relaxation",
+      "Anticholinergic side effects: dry mouth, constipation, urinary retention, confusion in elderly",
+      "Contraindicated in angle-closure glaucoma and significant BPH/retention",
+      "vs Oxybutynin — both antimuscarinics; tolterodine somewhat more bladder-selective",
+      "vs Mirabegron — β3-agonist relaxes detrusor without anticholinergic effects",
+      "Beers criteria — avoid anticholinergics in elderly when possible (falls, delirium)",
+    ],
+    pediatrics:
+      "Overactive bladder antimuscarinics are used in select pediatric neurogenic bladder conditions under specialist care; oxybutynin more commonly studied in children than tolterodine. Monitor for urinary retention and constipation.",
+  },
+  {
+    id: "mirabegron",
+    name: "Mirabegron",
+    etymology:
+      "mira- (proprietary stem) + -begron (β3-adrenergic agonist naming suffix) — selective β3-adrenergic receptor agonist that relaxes detrusor smooth muscle for overactive bladder",
+    aliases: [
+      "mirabegron",
+      "myrbetriq",
+      "mirabegron hydrochloride",
+      "beta-3 agonist mirabegron",
+      "β3 agonist mirabegron",
+    ],
+    drugClass: "β3-adrenergic agonist (overactive bladder agent)",
+    mechanism:
+      "Selective agonist at β3-adrenergic receptors on detrusor smooth muscle → activates adenylyl cyclase → ↑ cAMP → detrusor relaxation during bladder storage phase → ↑ functional capacity and ↓ urgency/frequency without muscarinic blockade.",
+    indications: [
+      "Overactive bladder — urinary urgency, frequency, and urge incontinence",
+      "Alternative to antimuscarinics when anticholinergic effects are undesirable (elderly, cognitive impairment)",
+    ],
+    adverseEffects: [
+      "Hypertension (most distinctive vs antimuscarinics)",
+      "Urinary retention (less common than antimuscarinics but possible)",
+      "Nasopharyngitis, UTI",
+      "Headache, constipation (milder anticholinergic burden than oxybutynin)",
+      "Avoid uncontrolled severe hypertension",
+    ],
+    boardsPearls: [
+      "Mirabegron = β3-agonist for overactive bladder — relaxes detrusor without anticholinergic effects",
+      "vs oxybutynin/tolterodine — antimuscarinics cause dry mouth, confusion, retention; mirabegron avoids anticholinergic toxidrome",
+      "Preferred in elderly with cognitive impairment — Beers criteria warn against antimuscarinics",
+      "Hypertension is key adverse effect — monitor BP",
+      "Mechanism: β3 receptor → ↑ cAMP → detrusor relaxation (storage phase)",
+      "Does not block M3 muscarinic receptors — different pathway than tolterodine",
+    ],
+    distinguishFrom: [
+      "Oxybutynin — antimuscarinic M3 antagonist; anticholinergic side effects",
+      "Tolterodine — antimuscarinic; same class as oxybutynin",
+      "Anticholinergic drug class — muscarinic blockade; mirabegron is β3-agonist",
+      "Inhaled tiotropium — antimuscarinic for COPD; not bladder indication",
+      "α1-blockers (tamsulosin) — prostate/urethral smooth muscle; BPH, not detrusor overactivity",
+    ],
+    pediatrics:
+      "Mirabegron primarily studied in adults; pediatric overactive bladder more often treated with oxybutynin under specialist care. β3-agonist mechanism is boards-relevant for elderly patients who cannot tolerate anticholinergics.",
   },
   {
     id: "cholinesterase-inhibitors",
@@ -2884,6 +3002,42 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "biguanides",
+    name: "Biguanide",
+    etymology:
+      "bi- = two + guanidine = iminourea nitrogenous base — class of compounds with two linked guanidine groups; metformin is the major antidiabetic biguanide",
+    aliases: [
+      "biguanide",
+      "biguanides",
+      "biguanide drug",
+      "biguanide drugs",
+      "biguanide class",
+    ],
+    drugClass: "Biguanide (oral antidiabetic class)",
+    mechanism:
+      "Metformin (primary agent) ↓ hepatic gluconeogenesis, improves peripheral insulin sensitivity, and activates AMPK — does not stimulate insulin secretion; proguanil (antimalarial biguanide) is a dihydrofolate reductase inhibitor prodrug with distinct antimicrobial mechanism.",
+    indications: [
+      "Type 2 diabetes mellitus — metformin first-line oral agent",
+      "PCOS — metformin for insulin resistance and ovulatory dysfunction",
+      "Prediabetes — metformin for prevention in selected high-risk adults",
+      "Malaria prophylaxis — proguanil component of atovaquone-proguanil (Malarone)",
+    ],
+    adverseEffects: [
+      "GI upset — nausea, diarrhea (metformin; dose-related)",
+      "Lactic acidosis — metformin (rare; renal impairment, contrast, hypoxia); phenformin withdrawn for this",
+      "Vitamin B12 deficiency — chronic metformin use",
+      "Metformin does not cause hypoglycemia as monotherapy",
+    ],
+    boardsPearls: [
+      "Biguanides — metformin is boards-favorite; first-line T2DM after lifestyle",
+      "Metformin ↓ hepatic gluconeogenesis + ↑ insulin sensitivity; no insulin secretion",
+      "Contraindicated eGFR <30 — lactic acidosis risk",
+      "vs sulfonylureas — biguanides do not close K_ATP channels; no hypoglycemia alone",
+      "vs proguanil — same chemical class name but proguanil is antimalarial (DHFR), not antidiabetic",
+      "Phenformin — withdrawn biguanide; lactic acidosis risk higher than metformin",
+    ],
+  },
+  {
     id: "metformin",
     name: "Metformin",
     etymology: "met- = methyl + form = from biguanide/formamidine chemistry + -in = drug suffix",
@@ -3637,6 +3791,42 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Combined with mifepristone for medical abortion",
       "Uterotonic for postpartum hemorrhage when oxytocin insufficient",
       "vs omeprazole — misoprostol is prostaglandin mucosal protection; PPI blocks acid secretion",
+    ],
+  },
+  {
+    id: "sucralfate",
+    name: "Sucralfate",
+    etymology:
+      "sucrose + aluminum hydroxide + sulfate — basic aluminum salt of sucrose octasulfate that polymerizes in acid to form a protective mucosal paste",
+    aliases: [
+      "sucralfate",
+      "carafate",
+      "sucralfate tablet",
+      "basic aluminum sucrose octasulfate",
+    ],
+    drugClass: "Mucosal protective agent (cytoprotective)",
+    mechanism:
+      "In acidic gastric environment (pH <4) polymerizes into a viscous gel that binds to positively charged proteins in ulcer base and inflamed mucosa → forms physical barrier protecting against acid, pepsin, and bile; also stimulates local prostaglandin and bicarbonate production and binds bile acids.",
+    indications: [
+      "Active duodenal ulcer healing",
+      "Stress ulcer prophylaxis (largely supplanted by PPIs in critical care)",
+      "Adjunct in GERD or gastritis (limited role vs PPIs)",
+    ],
+    adverseEffects: [
+      "Constipation (common)",
+      "Aluminum accumulation and toxicity in renal failure — avoid in CKD/ESRD",
+      "Bezoar formation (especially with altered gastric motility or tube feeds)",
+      "Dry mouth, nausea",
+      "Drug binding — must separate from other oral medications by 2 hours",
+    ],
+    boardsPearls: [
+      "Sucralfate — local mucosal barrier; requires acidic stomach to polymerize (avoid concurrent PPI/H2 if possible)",
+      "Does not significantly reduce acid secretion — unlike PPI/H2RA",
+      "Aluminum content — avoid in renal failure; chelates/binds other drugs",
+      "Take on empty stomach; separate from fluoroquinolones, tetracyclines, thyroxine, phenytoin",
+      "vs misoprostol — both mucosal protection; misoprostol is PGE₁ analog with uterotonic effects",
+      "vs PPI — sucralfate coats ulcer; PPI blocks H⁺/K⁺-ATPase",
+      "Constipation classic side effect",
     ],
   },
   {
@@ -5540,6 +5730,48 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "dapsone",
+    name: "Dapsone",
+    etymology:
+      "di-aminodiphenyl + sulfone = SO₂ linking two aromatic rings — sulfone antibacterial with PABA-antagonist folate synthesis inhibition, distinct from classic sulfonamide (-SO₂NH₂) structure but same enzymatic target",
+    aliases: [
+      "dapsone",
+      "dds",
+      "diaminodiphenyl sulfone",
+      "diaphenylsulfone",
+      "avlosulfon",
+    ],
+    drugClass: "Sulfone antibacterial / anti-inflammatory (dihydropteroate synthase inhibitor)",
+    mechanism:
+      "Structural analog of PABA → inhibits bacterial dihydropteroate synthase → blocks folate synthesis in Mycobacterium leprae and other susceptible organisms; also has anti-inflammatory effects useful in dermatitis herpetiformis.",
+    indications: [
+      "Leprosy — component of WHO multidrug therapy with rifampin (± clofazimine for multibacillary disease)",
+      "Dermatitis herpetiformis — IgA-mediated cutaneous celiac manifestation; dapsone for symptomatic skin control (plus gluten-free diet)",
+      "Pneumocystis jirovecii prophylaxis — alternative when TMP-SMX not tolerated (often with pyrimethamine or trimethoprim)",
+      "Malaria prophylaxis — combination regimens (less common boards focus)",
+    ],
+    adverseEffects: [
+      "Hemolytic anemia — especially in G6PD deficiency (oxidant stress on RBCs)",
+      "Methemoglobinemia — dapsone hydroxylamine metabolite oxidizes hemoglobin",
+      "Agranulocytosis — monitor CBC",
+      "Peripheral neuropathy (prolonged use)",
+      "Hypersensitivity reactions (DRESS)",
+      "Hepatitis (rare)",
+    ],
+    boardsPearls: [
+      "Dapsone inhibits dihydropteroate synthase — same folate step as sulfonamides (PABA analog)",
+      "Leprosy MDT: rifampin + dapsone + clofazimine (multibacillary)",
+      "G6PD deficiency → dapsone hemolytic anemia — avoid or monitor closely",
+      "Methemoglobinemia — classic dapsone toxicity",
+      "Dermatitis herpetiformis — celiac-associated pruritic vesicles; dapsone + gluten-free diet",
+      "vs Sulfonamides — both DHPS inhibitors; dapsone is sulfone not sulfonamide",
+      "vs Clofazimine — clofazimine causes skin pigmentation; dapsone causes hemolysis/methemoglobin",
+      "PCP prophylaxis alternative when sulfa allergic",
+    ],
+    pediatrics:
+      "Leprosy MDT includes dapsone in children per WHO weight-based regimens. Screen G6PD before dapsone when feasible. Dermatitis herpetiformis occurs in children with celiac disease; gluten-free diet is essential with dapsone for symptom control.",
+  },
+  {
     id: "trimethoprim",
     name: "Trimethoprim",
     etymology:
@@ -6113,6 +6345,47 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Can relieve pruritus from retained bile acids in cholestasis",
       "Avoid in severe hypertriglyceridemia because VLDL/TG can rise",
       "Peds: sometimes used for familial hypercholesterolemia or cholestatic pruritus; watch constipation and fat-soluble vitamin status.",
+    ],
+  },
+  {
+    id: "ursodeoxycholic-acid",
+    name: "Ursodeoxycholic Acid",
+    etymology:
+      "Latin ursus = bear + deoxy = lacking oxygen (7β-hydroxy vs 7α) + chol = bile + -ic acid — hydrophilic secondary bile acid (UDCA) originally isolated from bear bile; ursodiol is the pharmaceutical name",
+    aliases: [
+      "ursodeoxycholic acid",
+      "ursodiol",
+      "udca",
+      "ursodeoxycholate",
+      "actigall",
+      "urso",
+      "urso forte",
+      "ursodiol acid",
+    ],
+    drugClass: "Hydrophilic bile acid / hepatoprotective agent",
+    mechanism:
+      "Orally administered hydrophilic bile acid that replaces toxic hydrophobic bile acids (e.g., lithocholic acid) in the enterohepatic pool → protects hepatocytes and cholangiocytes from bile acid–mediated injury → stimulates hepatobiliary secretion (choleresis) and immunomodulatory effects in cholestatic liver disease.",
+    indications: [
+      "Primary biliary cholangitis (PBC) — first-line to slow progression and improve liver tests",
+      "Dissolution of cholesterol gallstones (radiolucent stones in functioning gallbladder)",
+      "Intrahepatic cholestasis of pregnancy (selected cases — improves pruritus and bile acids)",
+      "Cystic fibrosis–associated liver disease and other cholestatic conditions",
+      "Cholestatic pruritus (alternative to bile acid sequestrants in some settings)",
+    ],
+    adverseEffects: [
+      "Diarrhea (most common — bile acid cathartic effect)",
+      "Nausea, abdominal discomfort",
+      "Headache",
+      "Generally well tolerated; does not cause significant fat-soluble vitamin malabsorption (unlike cholestyramine)",
+    ],
+    boardsPearls: [
+      "Ursodeoxycholic acid = ursodiol = UDCA — hydrophilic bile acid for cholestatic liver disease",
+      "Primary biliary cholangitis (PBC) — anti-mitochondrial antibody (AMA); UDCA first-line therapy",
+      "Protects liver by replacing toxic hydrophobic bile acids in the pool",
+      "vs cholestyramine — sequestrant binds bile acids in gut; UDCA is a bile acid given orally",
+      "vs chenodeoxycholic acid — CDCA also dissolves gallstones but more hepatotoxic; UDCA preferred",
+      "Cholesterol gallstones — UDCA dissolves radiolucent stones when gallbladder functional",
+      "Intrahepatic cholestasis of pregnancy — pruritus + ↑ bile acids; UDCA may improve symptoms",
     ],
   },
   {
@@ -7807,6 +8080,95 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "benztropine",
+    name: "Benztropine",
+    etymology:
+      "benz- = benzyl + trop- = tropine (tropane alkaloid scaffold) + -ine = chemical suffix — synthetic antimuscarinic derived from tropine used for Parkinson disease and drug-induced dystonia",
+    aliases: [
+      "benztropine",
+      "benztropine mesylate",
+      "benztropine methanesulfonate",
+      "cogentin",
+      "benz tropine",
+    ],
+    drugClass: "Antimuscarinic antiparkinsonian / anticholinergic",
+    mechanism:
+      "Central muscarinic acetylcholine receptor antagonist → restores relative dopamine/acetylcholine balance in striatum after dopamine loss (Parkinson disease) or dopamine blockade (antipsychotic EPS) → ↓ cholinergic overactivity → improves tremor/rigidity and relieves acute dystonia.",
+    indications: [
+      "Parkinson disease — adjunct to levodopa (especially tremor-predominant; less first-line than levodopa/DA agonists)",
+      "Drug-induced extrapyramidal symptoms — acute dystonic reactions from antipsychotics, metoclopramide, prochlorperazine",
+      "Parkinsonism",
+    ],
+    adverseEffects: [
+      "Anticholinergic effects — dry mouth, constipation, urinary retention, blurred vision, tachycardia",
+      "Confusion, hallucinations, delirium (especially elderly)",
+      "Acute angle-closure glaucoma risk",
+      "Hyperthermia in overdose (anticholinergic toxidrome)",
+    ],
+    boardsPearls: [
+      "Benztropine = antimuscarinic for Parkinson tremor and acute dystonic reactions",
+      "Acute dystonia hours after starting high-potency antipsychotic → IM/IV benztropine or diphenhydramine",
+      "Restores D/ACh balance in striatum — dopamine ↓ → relative ACh ↑ → anticholinergic helps",
+      "vs diphenhydramine — both treat dystonia; benztropine more specific antiparkinsonian agent",
+      "vs trihexyphenidyl — similar antimuscarinic antiparkinsonian; both anticholinergic class",
+      "Avoid in elderly, BPH, glaucoma — anticholinergic burden (Beers criteria)",
+      "Does not treat akathisia well — propranolol or switch antipsychotic preferred",
+    ],
+    distinguishFrom: [
+      "Trihexyphenidyl — similar antimuscarinic antiparkinsonian (Artane)",
+      "Diphenhydramine — H1 blocker with antimuscarinic activity; also treats acute dystonia",
+      "Levodopa — dopamine precursor; more effective for Parkinson bradykinesia/rigidity",
+      "Amantadine — NMDA antagonist; also used for EPS and dyskinesia",
+      "Propranolol — β-blocker for akathisia, not dystonia",
+    ],
+    pediatrics:
+      "Acute dystonic reactions in children given antiemetics or antipsychotics — benztropine or diphenhydramine provides rapid relief. Anticholinergics less favored for chronic pediatric Parkinson (rare).",
+  },
+  {
+    id: "trihexyphenidyl",
+    name: "Trihexyphenidyl",
+    etymology:
+      "tri- = three + hex- = six (carbon chain) + phen- = benzene ring + -idyl = chemical suffix — synthetic tertiary amine antimuscarinic (Artane) for Parkinson disease and drug-induced parkinsonism",
+    aliases: [
+      "trihexyphenidyl",
+      "trihexyphenidyl hydrochloride",
+      "trihexyphenidyl hcl",
+      "artane",
+      "benzhexol",
+    ],
+    drugClass: "Antimuscarinic antiparkinsonian / anticholinergic",
+    mechanism:
+      "Competitive muscarinic acetylcholine receptor antagonist in CNS → reduces striatal cholinergic activity relative to depleted dopamine in Parkinson disease → improves tremor and rigidity; also used for antipsychotic-induced parkinsonism.",
+    indications: [
+      "Parkinson disease — adjunct therapy (especially tremor; largely superseded by levodopa and dopamine agonists)",
+      "Drug-induced parkinsonism from dopamine antagonists (antipsychotics)",
+      "Extrapyramidal symptoms (less first-line for acute dystonia than benztropine/diphenhydramine)",
+    ],
+    adverseEffects: [
+      "Anticholinergic effects — dry mouth, blurred vision, urinary retention, constipation",
+      "Confusion, memory impairment, hallucinations (elderly)",
+      "Tachycardia",
+      "Narrow-angle glaucoma exacerbation",
+    ],
+    boardsPearls: [
+      "Trihexyphenidyl (Artane) = antimuscarinic antiparkinsonian — same class as benztropine",
+      "Used when relative cholinergic excess worsens Parkinson tremor/rigidity",
+      "vs benztropine — both antimuscarinics; benztropine more classic for acute dystonia on boards",
+      "vs levodopa — levodopa replaces dopamine; anticholinergics block ACh",
+      "Avoid in elderly — cognitive impairment and falls",
+      "Antipsychotic-induced parkinsonism — may reduce rigidity/bradykinesia; does not fix tardive dyskinesia",
+    ],
+    distinguishFrom: [
+      "Benztropine — similar antimuscarinic; preferred for acute dystonic reactions",
+      "Levodopa — dopamine precursor; mainstay for Parkinson motor symptoms",
+      "Amantadine — NMDA antagonist for Parkinson and dyskinesia",
+      "Diphenhydramine — antihistamine with antimuscarinic activity for dystonia",
+      "Anticholinergic drug class — umbrella including trihexyphenidyl, benztropine, atropine",
+    ],
+    pediatrics:
+      "Rarely used in children except for drug-induced EPS under specialist guidance; anticholinergic cognitive effects limit use in pediatric Parkinson syndromes.",
+  },
+  {
     id: "donepezil",
     name: "Donepezil",
     etymology:
@@ -8706,6 +9068,169 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "beta-lactamase-inhibitor",
+    name: "β-Lactamase Inhibitor",
+    etymology:
+      "Greek beta (β) = second letter + lactam = cyclic amide + -ase = enzyme + inhibitor = blocking agent — β-lactam-derived suicide substrates that irreversibly bind and inactivate bacterial β-lactamases, protecting co-administered β-lactam antibiotics",
+    aliases: [
+      "beta-lactamase inhibitor",
+      "β-lactamase inhibitor",
+      "β lactamase inhibitor",
+      "beta lactamase inhibitor",
+      "b-lactamase inhibitor",
+      "b lactamase inhibitor",
+      "blactamase inhibitor",
+    ],
+    drugClass: "Antibiotic adjuvant / resistance-modifying agent",
+    mechanism:
+      "Structurally resemble β-lactam antibiotics and act as suicide substrates — competitively bind β-lactamase active site, become acylated, and irreversibly inactivate the enzyme — allowing co-administered penicillin or cephalosporin to reach PBPs intact; avibactam reversibly binds including some AmpC and carbapenemases.",
+    indications: [
+      "Combined with β-lactam antibiotics when β-lactamase–producing organisms suspected or documented",
+      "Amoxicillin-clavulanate — otitis media, sinusitis, bite wounds, community infections with H. influenzae or M. catarrhalis",
+      "Ampicillin-sulbactam — intra-abdominal, aspiration pneumonia, polymicrobial infections with Bacteroides",
+      "Piperacillin-tazobactam — broad empiric hospital coverage including Pseudomonas and anaerobes",
+      "Ceftazidime-avibactam — ESBL and some carbapenemase-producing Gram-negatives",
+    ],
+    adverseEffects: [
+      "Inherit adverse effects of partner β-lactam (rash, diarrhea, C. difficile)",
+      "Clavulanate — hepatotoxicity (cholestatic jaundice) with prolonged amoxicillin-clavulanate",
+      "Diarrhea common with clavulanate-containing regimens",
+      "Hypersensitivity if patient allergic to β-lactam partner drug",
+    ],
+    boardsPearls: [
+      "β-lactamase inhibitors protect partner antibiotic — clavulanate, sulbactam, tazobactam, avibactam",
+      "Suicidal mechanism — inhibitor acylates β-lactamase → enzyme permanently inactivated",
+      "Classic combos: amoxicillin-clavulanate, ampicillin-sulbactam, piperacillin-tazobactam",
+      "Do NOT cover MRSA (PBP2a) — only protects against β-lactamase hydrolysis, not altered PBP",
+      "AmpC β-lactamases — clavulanate may induce rather than inhibit; carbapenems or avibactam combinations preferred",
+      "vs β-lactamase — enzyme destroys drug; inhibitor blocks that enzyme",
+      "Otitis media — amoxicillin-clavulanate when β-lactamase producers (M. catarrhalis, nontypeable H. influenzae) likely",
+    ],
+  },
+  {
+    id: "sulbactam",
+    name: "Sulbactam",
+    etymology:
+      "sulfonyl + β-lactam — penicillanic acid sulfone derivative; β-lactamase inhibitor structurally related to penicillins with a sulfone group that enhances irreversible β-lactamase acylation",
+    aliases: [
+      "sulbactam",
+      "sulbactam sodium",
+      "unasyn",
+      "ampicillin-sulbactam",
+      "ampicillin sulbactam",
+      "sulbactam ampicillin",
+    ],
+    drugClass: "β-lactamase inhibitor (β-lactam-derived)",
+    mechanism:
+      "Irreversibly inhibits many plasmid-mediated β-lactamases (penicillinases and some cephalosporinases) as a suicide substrate — protects co-administered ampicillin from hydrolysis; weak intrinsic PBP binding adds minor direct antibacterial activity.",
+    indications: [
+      "Ampicillin-sulbactam (Unasyn) — polymicrobial skin/soft tissue, aspiration pneumonia, intra-abdominal infections",
+      "Bacteroides fragilis and other β-lactamase–producing anaerobes in mixed infections",
+      "Haemophilus influenzae and Moraxella catarrhalis when ampicillin alone would fail",
+      "Bone and joint infections with susceptible β-lactamase–producing organisms",
+    ],
+    adverseEffects: [
+      "Same as ampicillin partner — rash, diarrhea, C. difficile colitis, hypersensitivity/anaphylaxis",
+      "Maculopapular rash with EBV (infectious mononucleosis) when combined with ampicillin",
+      "Injection-site pain with IV ampicillin-sulbactam",
+    ],
+    boardsPearls: [
+      "Sulbactam + ampicillin = ampicillin-sulbactam (Unasyn) — covers β-lactamase producers ampicillin misses",
+      "vs clavulanate — both β-lactamase inhibitors; sulbactam paired with ampicillin, clavulanate with amoxicillin",
+      "vs tazobactam — tazobactam paired with piperacillin for broader Gram-negative/Pseudomonas coverage",
+      "Bacteroides β-lactamase — ampicillin alone fails; ampicillin-sulbactam or metronidazole",
+      "Does not overcome MRSA (PBP2a) or ESBL/carbapenemases — know spectrum limits",
+      "Weak PBP binding — sulbactam alone has limited direct antibacterial activity",
+      "Peds: ampicillin-sulbactam used for polymicrobial infections when β-lactamase coverage needed; weight-based dosing",
+    ],
+  },
+  {
+    id: "penicillin-g",
+    name: "Penicillin G",
+    etymology:
+      "Latin penicillium = brush mold + G = generic/original formulation — benzylpenicillin, the prototype natural β-lactam antibiotic",
+    aliases: [
+      "penicillin g",
+      "penicillin G",
+      "benzylpenicillin",
+      "benzyl penicillin",
+      "crystalline penicillin",
+      "aqueous penicillin",
+      "penicillin g potassium",
+      "penicillin g sodium",
+      "natural penicillin",
+    ],
+    drugClass: "Natural penicillin (β-lactam)",
+    mechanism:
+      "Binds penicillin-binding proteins (PBPs/transpeptidases) → inhibits D-Ala-D-Ala peptidoglycan cross-linking → bactericidal cell wall lysis in actively dividing bacteria; narrow spectrum vs extended-spectrum penicillins.",
+    indications: [
+      "Treponema pallidum (syphilis) — drug of choice at all stages",
+      "Group B Streptococcus intrapartum prophylaxis — prevents early-onset neonatal sepsis",
+      "Severe streptococcal infections — endocarditis, meningitis, necrotizing fasciitis (with clindamycin)",
+      "Meningococcal prophylaxis for close contacts",
+      "Actinomyces, Clostridium perfringens (gas gangrene with clindamycin and debridement)",
+      "Neurosyphilis and congenital syphilis — high-dose IV penicillin G",
+    ],
+    adverseEffects: [
+      "Hypersensitivity reactions — rash, urticaria, anaphylaxis",
+      "Jarisch-Herxheimer reaction in syphilis treatment — transient fever, chills, headache",
+      "Seizures at very high CSF levels (intrathecal overdose)",
+      "Diarrhea and C. difficile colitis",
+      "Acute interstitial nephritis (rare)",
+    ],
+    boardsPearls: [
+      "Penicillin G = benzylpenicillin = IV/IM natural penicillin; acid-labile → not reliable orally",
+      "Syphilis treatment of choice at every stage — penicillin G (dose/duration by stage)",
+      "GBS intrapartum prophylaxis — penicillin G first line; ampicillin acceptable alternative",
+      "vs penicillin V — oral phenoxymethylpenicillin for mild strep pharyngitis; G is parenteral for serious infection",
+      "vs ampicillin — G lacks enhanced Gram-negative/Listeria coverage of aminopenicillins",
+      "β-lactam MOA: PBP transpeptidase inhibition → cell wall cross-linking failure",
+      "MSSA and streptococci covered; MRSA (PBP2a), atypicals, and most Gram-negatives not covered",
+      "Peds: congenital syphilis and neonatal GBS prevention are classic Step 1 pairings with penicillin G",
+    ],
+  },
+  {
+    id: "penicillin-v",
+    name: "Penicillin V",
+    etymology:
+      "Latin penicillium = brush mold + V = oral (historical naming) — phenoxymethylpenicillin, acid-stable oral natural penicillin",
+    aliases: [
+      "penicillin v",
+      "penicillin V",
+      "penicillin vk",
+      "penicillin v potassium",
+      "phenoxymethylpenicillin",
+      "phenoxymethyl penicillin",
+      "oral penicillin",
+      "oral natural penicillin",
+    ],
+    drugClass: "Natural penicillin (β-lactam)",
+    mechanism:
+      "Binds penicillin-binding proteins (PBPs/transpeptidases) → inhibits peptidoglycan cross-linking → bactericidal cell wall disruption; phenoxymethyl side chain improves acid stability for oral absorption vs penicillin G.",
+    indications: [
+      "Streptococcal pharyngitis (group A Streptococcus) — prevent rheumatic fever",
+      "Dental/endocarditis prophylaxis in selected high-risk cardiac conditions",
+      "Rheumatic fever secondary prophylaxis — long-term oral regimen",
+      "Mild streptococcal skin/soft tissue infections (when oral therapy appropriate)",
+      "Actinomyces (mild disease or step-down after IV therapy)",
+    ],
+    adverseEffects: [
+      "Hypersensitivity reactions (rash, urticaria, anaphylaxis)",
+      "Diarrhea and C. difficile colitis",
+      "Maculopapular rash — especially with EBV (infectious mononucleosis); not always true allergy",
+      "Acute interstitial nephritis (rare)",
+    ],
+    boardsPearls: [
+      "Penicillin V = phenoxymethylpenicillin = oral penicillin for strep pharyngitis",
+      "Strep pharyngitis → penicillin V or amoxicillin to prevent rheumatic fever — not azithromycin first line",
+      "vs penicillin G — V is oral and acid-stable; G is parenteral for syphilis, meningitis, GBS intrapartum prophylaxis",
+      "Narrow spectrum — streptococci and some oral anaerobes; not for serious systemic infection requiring IV therapy",
+      "β-lactam MOA: PBP transpeptidase inhibition",
+      "Complete full course for pharyngitis — incomplete treatment ↑ rheumatic fever risk",
+      "Peds: strep pharyngitis in children treated with penicillin V or amoxicillin; weight-based dosing",
+    ],
+  },
+  {
     id: "ampicillin",
     name: "Ampicillin",
     etymology: "amino = NH₂ side chain + penicillin = β-lactam antibiotic scaffold",
@@ -8832,6 +9357,43 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Oral formulation treats C. difficile (not IV — IV does not reach colonic lumen)",
       "Peds: used for giardiasis and anaerobic infections; same alcohol interaction",
     ],
+  },
+  {
+    id: "paromomycin",
+    name: "Paromomycin",
+    etymology:
+      "para- + mycin = aminoglycoside antibiotic suffix — aminoglycoside derived from Streptomyces riomosus; oral non-absorbed luminal antiprotozoal agent",
+    aliases: [
+      "paromomycin",
+      "paromomycin sulfate",
+      "humatin",
+      "aminosidine",
+    ],
+    drugClass: "Aminoglycoside antiprotozoal (oral luminal agent)",
+    mechanism:
+      "Aminoglycoside that binds bacterial/protozoal 30S ribosomal subunit → inhibits protein synthesis — when given orally, minimal systemic absorption → acts locally in intestinal lumen to eradicate luminal cyst forms of Entamoeba histolytica; IM formulation used for visceral leishmaniasis.",
+    indications: [
+      "Amebiasis — luminal agent after metronidazole/tinidazole for tissue invasion ( eradicates cyst carriage in gut)",
+      "Visceral leishmaniasis — parenteral paromomycin (regional protocols; alternative/combination therapy)",
+      "Cryptosporidiosis — off-label/adjunct in immunocompromised hosts (limited efficacy)",
+      "Intestinal tapeworm (Diphyllobothrium) — luminal treatment",
+    ],
+    adverseEffects: [
+      "Oral — GI upset, nausea, diarrhea (minimal systemic toxicity due to poor absorption)",
+      "Parenteral — nephrotoxicity and ototoxicity (aminoglycoside class effects)",
+      "Malabsorption with prolonged oral use (rare)",
+    ],
+    boardsPearls: [
+      "Amebiasis treatment: metronidazole (tissue) + paromomycin or iodoquinol (luminal cysts)",
+      "Oral paromomycin — non-absorbed luminal agent; does not treat liver abscess alone",
+      "Aminoglycoside class — 30S ribosomal inhibitor",
+      "Metronidazole alone does not eradicate intestinal cyst carriage — add luminal agent",
+      "vs Metronidazole — metronidazole for invasive/tissue amebiasis; paromomycin for luminal cysts",
+      "vs Iodoquinol — alternative luminal amebicide",
+      "Parenteral paromomycin — visceral leishmaniasis (less US boards focus than amebiasis)",
+    ],
+    pediatrics:
+      "Pediatric amebiasis after metronidazole requires luminal agent (paromomycin or iodoquinol) to prevent relapse and transmission. Weight-based oral dosing; poor absorption limits systemic aminoglycoside toxicity with oral use.",
   },
   {
     id: "azithromycin",
@@ -9022,7 +9584,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     aliases: ["isoniazid", "inh"],
     drugClass: "Antitubercular agent",
     mechanism:
-      "Inhibits mycolic acid synthesis (enoyl-ACP reductase/InhA pathway) → disrupts mycobacterial cell wall → bactericidal against actively dividing M. tuberculosis.",
+      "Prodrug activated by mycobacterial catalase-peroxidase (KatG) to an acyl radical → inhibits enoyl-ACP reductase (InhA) in FAS-II mycolic acid synthesis → disrupts mycobacterial cell wall → bactericidal against actively dividing M. tuberculosis.",
     indications: [
       "Active tuberculosis (RIPE regimen)",
       "Latent tuberculosis infection (LTBI)",
@@ -9038,6 +9600,73 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Always give pyridoxine (vitamin B6) with INH to prevent neuropathy",
       "Hepatotoxicity — monitor transaminases; stop if symptomatic hepatitis",
       "Peds: same RIPE regimen; pyridoxine supplementation essential in children",
+    ],
+  },
+  {
+    id: "pyrazinamide",
+    name: "Pyrazinamide",
+    etymology:
+      "pyrazine = six-membered nitrogen heterocycle + amide = -CONH₂ group — nicotinamide analog prodrug converted to pyrazinoic acid, active against M. tuberculosis in acidic intracellular environments",
+    aliases: [
+      "pyrazinamide",
+      "pza",
+      "pyrazinamid",
+    ],
+    drugClass: "Antitubercular agent",
+    mechanism:
+      "Prodrug converted to pyrazinoic acid — accumulates in acidic phagosomes where M. tuberculosis replicates → disrupts membrane potential and fatty acid synthesis in low-pH environment → bactericidal against semidormant intracellular bacilli; exact target incompletely defined on Step 1 (focus on acidic pH requirement).",
+    indications: [
+      "Active tuberculosis — RIPE regimen (first 2 months of standard therapy)",
+      "Shortens duration of TB treatment when combined with rifampin, isoniazid, ethambutol",
+    ],
+    adverseEffects: [
+      "Hyperuricemia and gout flares (↓ uric acid excretion)",
+      "Hepatotoxicity — monitor LFTs with other RIPE drugs",
+      "Arthralgia from hyperuricemia",
+      "Nausea, vomiting, malaise",
+    ],
+    boardsPearls: [
+      "RIPE: Pyrazinamide = P — first 2 months of active TB therapy",
+      "Works best in acidic environment — intracellular phagosome where TB survives",
+      "Hyperuricemia is classic adverse effect — may cause arthralgia/gout",
+      "vs isoniazid — INH needs KatG activation, targets mycolic acid; PZA needs acidic pH",
+      "vs ethambutol — ethambutol inhibits arabinosyltransferase; optic neuritis not hyperuricemia",
+      "Hepatotoxicity additive with INH and rifampin — monitor transaminases",
+      "Peds: included in pediatric RIPE; hyperuricemia and hepatotoxicity monitoring same principles",
+    ],
+  },
+  {
+    id: "ethambutol",
+    name: "Ethambutol",
+    etymology:
+      "ethyl + butane + -ol = alcohol suffix — synthetic ethylenediamine-derived antimycobacterial that inhibits arabinogalactan assembly in the mycobacterial cell wall",
+    aliases: [
+      "ethambutol",
+      "emb",
+      "myambutol",
+    ],
+    drugClass: "Antitubercular agent",
+    mechanism:
+      "Inhibits mycobacterial arabinosyltransferases (EmbA, EmbB, EmbC) → blocks polymerization of arabinose into arabinogalactan component of cell wall → prevents attachment of mycolic acids to peptidoglycan → bacteriostatic against M. tuberculosis.",
+    indications: [
+      "Active tuberculosis (RIPE regimen)",
+      "Mycobacterium avium complex (MAC) treatment — combined with macrolide",
+      "Prevents emergence of resistance when combined with other TB drugs",
+    ],
+    adverseEffects: [
+      "Optic neuritis — decreased visual acuity, red-green color blindness (reversible if caught early)",
+      "Peripheral neuropathy (less common than INH)",
+      "Hyperuricemia (less prominent than pyrazinamide)",
+      "Hepatotoxicity (usually mild)",
+    ],
+    boardsPearls: [
+      "RIPE: Ethambutol = E — check color vision and visual acuity before and during therapy",
+      "Optic neuritis — red-green color discrimination loss is classic boards adverse effect",
+      "Inhibits arabinosyltransferase → arabinogalactan wall assembly blocked",
+      "vs isoniazid — INH targets mycolic acid (InhA/KatG); ethambutol targets arabinogalactan",
+      "vs pyrazinamide — PZA hyperuricemia/hepatotoxicity; ethambutol optic toxicity",
+      "Resistance — embB mutations common",
+      "Peds: use in pediatric RIPE when visual monitoring feasible; optic toxicity still requires screening",
     ],
   },
   {
@@ -9065,6 +9694,41 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Orange body fluids are harmless but classic boards detail",
       "Part of RIPE for active TB; also used for latent TB (with INH or alone)",
       "Peds: same RIPE regimen; orange secretions; CYP induction affects pediatric drug levels too",
+    ],
+  },
+  {
+    id: "clofazimine",
+    name: "Clofazimine",
+    etymology:
+      "clo- (proprietary stem) + fazi- (phenazine dye) + -mine = chemical suffix — riminophenazine dye with antimycobacterial and anti-inflammatory activity",
+    aliases: [
+      "clofazimine",
+      "lamprene",
+      "clofazimine leprosy",
+    ],
+    drugClass: "Antimycobacterial agent (riminophenazine)",
+    mechanism:
+      "Lipophilic riminophenazine dye that accumulates in macrophages and mycobacterial membranes → binds mycobacterial DNA and disrupts membrane integrity; also has anti-inflammatory and anti-TNF properties — bacteriostatic against Mycobacterium leprae and activity against some nontuberculous mycobacteria.",
+    indications: [
+      "Multibacillary leprosy — component of WHO multidrug therapy with rifampin and dapsone",
+      "Erythema nodosum leprosum (ENL) — anti-inflammatory effect",
+      "Nontuberculous mycobacterial infections (e.g., M. avium complex) in some regimens",
+      "Multidrug-resistant tuberculosis (MDR-TB) — salvage regimens",
+    ],
+    adverseEffects: [
+      "Skin discoloration — pink-brown to blackish pigmentation (classic, reversible slowly)",
+      "Ichthyosis and dry skin",
+      "GI upset, abdominal pain",
+      "QT interval prolongation (rare)",
+      "Crystal deposition in tissues with prolonged use",
+    ],
+    boardsPearls: [
+      "Leprosy MDT: rifampin + dapsone + clofazimine (multibacillary); clofazimine optional in paucibacillary regimens",
+      "Clofazimine = skin discoloration (pink-brown-black) — boards classic side effect",
+      "M. leprae cannot be cultured in vitro — treat clinically with multidrug therapy",
+      "vs dapsone — dapsone causes hemolytic anemia/G6PD risk; clofazimine causes pigmentation",
+      "vs rifampin — rifampin orange fluids + CYP inducer; clofazimine skin dye deposition",
+      "ENL (type 2 leprosy reaction) — clofazimine has anti-inflammatory benefit",
     ],
   },
   {
@@ -9534,6 +10198,127 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "allylamines",
+    name: "Allylamines",
+    etymology:
+      "allyl = organic chemistry substituent (CH₂=CH–CH₂–) + amine = nitrogen-containing group — antifungal drug class whose prototype terbinafine contains an allylamine moiety and inhibits squalene epoxidase in the ergosterol pathway",
+    aliases: [
+      "allylamine",
+      "allylamines",
+      "allylamine antifungal",
+      "allylamine antifungals",
+      "allylamine antifungal agent",
+      "allylamine class",
+      "terbinafine class",
+    ],
+    drugClass: "Allylamine antifungal class",
+    mechanism:
+      "Inhibit fungal squalene epoxidase → block conversion of squalene to squalene epoxide → toxic accumulation of squalene and depletion of ergosterol → disruption of fungal cell membrane — fungicidal against dermatophytes at standard doses.",
+    indications: [
+      "Dermatophyte tinea corporis, pedis, cruris",
+      "Tinea capitis — especially Trichophyton species (oral terbinafine first line)",
+      "Onychomycosis (tinea unguium) — terbinafine often preferred over azoles for Trichophyton",
+      "Tinea barbae",
+    ],
+    adverseEffects: [
+      "Hepatotoxicity — monitor LFTs (terbinafine)",
+      "GI upset, headache, taste disturbance (terbinafine)",
+      "Rash and drug interactions (generally fewer CYP interactions than azoles)",
+      "Topical naftifine/butenaafine — local irritation",
+    ],
+    boardsPearls: [
+      "Allylamines inhibit squalene epoxidase — upstream of azole target (14α-demethylase)",
+      "Terbinafine — prototype oral allylamine; fungicidal for dermatophytes",
+      "vs Azoles — azoles inhibit lanosterol 14α-demethylase (later step in ergosterol pathway)",
+      "Onychomycosis — terbinafine often preferred for Trichophyton; longer course for nails",
+      "Tinea capitis in children — terbinafine or griseofulvin; systemic therapy required",
+      "Does not treat Candida or systemic molds — dermatophyte-focused class",
+      "Squalene accumulates when epoxidase blocked — toxic to fungus",
+    ],
+    pediatrics:
+      "Oral terbinafine is first-line for Trichophyton tinea capitis in children; weight-based dosing. Griseofulvin alternative for Microsporum. Topical allylamines (naftifine) used for limited tinea corporis/pedis in children.",
+  },
+  {
+    id: "terbinafine",
+    name: "Terbinafine",
+    etymology:
+      "ter- (proprietary stem) + -binafine = allylamine antifungal suffix — oral and topical allylamine that inhibits fungal squalene epoxidase",
+    aliases: [
+      "terbinafine",
+      "terbinafine hydrochloride",
+      "lamisil",
+      "lamisil at",
+    ],
+    drugClass: "Allylamine antifungal",
+    mechanism:
+      "Inhibits fungal squalene epoxidase → blocks conversion of squalene to lanosterol → toxic squalene accumulation and depletion of ergosterol → disruption of fungal cell membrane — fungicidal against dermatophytes at standard doses.",
+    indications: [
+      "Onychomycosis (tinea unguium) — first-line oral therapy for Trichophyton (12 weeks toenails, 6 weeks fingernails)",
+      "Tinea capitis — first-line for Trichophyton species (oral; systemic therapy required for scalp)",
+      "Tinea corporis, pedis, cruris — topical or oral depending on extent",
+      "Tinea barbae",
+    ],
+    adverseEffects: [
+      "Hepatotoxicity — monitor LFTs",
+      "Dysgeusia (taste disturbance) — classic terbinafine side effect",
+      "Headache, GI upset",
+      "Rash; rare Stevens-Johnson syndrome",
+      "Drug interactions generally fewer than azoles (minimal CYP inhibition)",
+    ],
+    boardsPearls: [
+      "Terbinafine — allylamine; inhibits squalene epoxidase (upstream of azoles)",
+      "Fungicidal for dermatophytes — preferred for onychomycosis (Trichophyton)",
+      "Tinea capitis in children — oral terbinafine or griseofulvin; topicals insufficient for scalp",
+      "vs Azoles — azoles inhibit lanosterol 14α-demethylase; terbinafine earlier in ergosterol pathway",
+      "vs Griseofulvin — griseofulvin fungistatic (microtubules); terbinafine fungicidal (squalene epoxidase)",
+      "Does not treat Candida or invasive molds — dermatophyte-focused",
+      "Taste disturbance — boards classic adverse effect",
+    ],
+    pediatrics:
+      "Oral terbinafine first-line for Trichophyton tinea capitis; weight-based dosing for 6–8 weeks. Griseofulvin alternative especially for Microsporum. Onychomycosis uncommon in young children; confirm diagnosis before prolonged oral therapy.",
+  },
+  {
+    id: "flucytosine",
+    name: "Flucytosine",
+    etymology:
+      "fluorine-substituted + cytosine = pyrimidine base + -ine suffix — 5-fluorocytosine antifungal prodrug converted by fungal cytosine deaminase to 5-fluorouracil",
+    aliases: [
+      "flucytosine",
+      "5-fc",
+      "5-fc antifungal",
+      "5-fluorocytosine",
+      "5 fluorocytosine",
+      "fluorocytosine",
+      "ancobon",
+    ],
+    drugClass: "Antifungal antimetabolite (pyrimidine analog prodrug)",
+    mechanism:
+      "Prodrug taken up by fungal cells via cytosine permease → converted by fungal cytosine deaminase to 5-fluorouracil (5-FU) → 5-FU metabolites inhibit thymidylate synthase → ↓ dTMP → impaired fungal DNA synthesis — fungistatic alone; synergistic fungicidal effect with amphotericin B (increased uptake).",
+    indications: [
+      "Cryptococcal meningitis — induction therapy with amphotericin B (± fluconazole per regimen)",
+      "Severe Candida infections — combination therapy in select resistant or deep infections",
+      "Candida UTI — oral flucytosine when fluconazole not suitable (uncommon boards focus)",
+    ],
+    adverseEffects: [
+      "Bone marrow suppression — leukopenia, thrombocytopenia (monitor CBC and drug levels)",
+      "Hepatotoxicity — elevated transaminases",
+      "GI upset, diarrhea",
+      "Human cytosine deaminase also converts 5-FC → 5-FU → dose-limiting myelosuppression",
+      "Resistance develops with monotherapy — always combine (classically with amphotericin B)",
+    ],
+    boardsPearls: [
+      "Flucytosine (5-FC) → fungal cytosine deaminase → 5-FU → inhibits thymidylate synthase",
+      "Cryptococcal meningitis induction — amphotericin B + flucytosine × ~2 weeks → fluconazole maintenance",
+      "Fungistatic alone; fungicidal synergy with amphotericin B",
+      "Bone marrow suppression — monitor levels and CBC",
+      "Do not use monotherapy — rapid resistance",
+      "vs Fluconazole — azole maintenance after induction; flucytosine for induction combo only",
+      "vs 5-FU chemotherapy — same active metabolite; flucytosine is antifungal prodrug",
+    ],
+    pediatrics:
+      "Used with amphotericin B for cryptococcal meningitis induction in immunocompromised children (e.g., HIV). Weight-based dosing with therapeutic drug monitoring; bone marrow suppression requires close CBC monitoring.",
+  },
+  {
     id: "fluconazole",
     name: "Fluconazole",
     etymology:
@@ -9569,6 +10354,48 @@ export const MEDICATIONS: MedicationEntry[] = [
       "vs nystatin — nystatin topical/oral superficial Candida only; fluconazole systemic",
       "Mucormycosis — azoles ineffective; use amphotericin B",
     ],
+  },
+  {
+    id: "itraconazole",
+    name: "Itraconazole",
+    etymology:
+      "itra- (proprietary stem) + -conazole = triazole antifungal suffix — lipophilic triazole with broad yeast and mold coverage including dimorphic fungi",
+    aliases: [
+      "itraconazole",
+      "sporanox",
+      "itraconazole oral solution",
+      "triazole itraconazole",
+    ],
+    drugClass: "Triazole antifungal (azole)",
+    mechanism:
+      "Inhibits fungal cytochrome P450 lanosterol 14α-demethylase (CYP51) → blocks ergosterol synthesis → disrupts fungal cell membrane — fungistatic at standard doses; broader mold and dimorphic fungus coverage than fluconazole.",
+    indications: [
+      "Histoplasmosis, blastomycosis, sporotrichosis — mild-moderate disease (first-line oral azole for many endemic mycoses)",
+      "Aspergillosis — chronic cavitary or allergic bronchopulmonary aspergillosis (ABPA); not first-line invasive disease (voriconazole preferred)",
+      "Onychomycosis — pulse dosing alternative to terbinafine",
+      "Dermatophyte tinea when oral azole chosen",
+      "Prophylaxis in CGD (with TMP-SMX) for fungal infections",
+    ],
+    adverseEffects: [
+      "Hepatotoxicity — monitor LFTs; black box warning with heart failure",
+      "Negative inotropic effect — contraindicated in heart failure",
+      "QT prolongation — avoid with cisapride, quinidine, pimozide",
+      "Potent CYP3A4 inhibitor — ↑ levels of statins, digoxin, warfarin, cyclosporine, many others",
+      "GI upset; capsule absorption requires acidic stomach (take with food/acidic drink)",
+      "Hypokalemia, edema, hypertension (CHF risk)",
+    ],
+    boardsPearls: [
+      "Itraconazole — triazole; inhibits CYP51 ergosterol synthesis",
+      "Broader coverage than fluconazole — Histoplasma, Blastomyces, Sporothrix, Aspergillus (ABPA/chronic)",
+      "Endemic dimorphic fungi — itraconazole first-line for mild-moderate histoplasmosis, blastomycosis, sporotrichosis",
+      "Contraindicated in heart failure — negative inotropy",
+      "CYP3A4 inhibitor — major drug interactions (↑ digoxin, statins)",
+      "vs Fluconazole — fluconazole mainly yeasts/Crypto; itraconazole adds mold/dimorphic coverage",
+      "vs Voriconazole — voriconazole first-line invasive aspergillosis; itraconazole for dimorphic/endemic fungi",
+      "Capsule needs acid for absorption — oral solution with cyclodextrin improves bioavailability",
+    ],
+    pediatrics:
+      "Itraconazole used for endemic dimorphic mycoses and sporotrichosis in children with weight-based dosing. Oral solution preferred when absorption concerns exist. Monitor LFTs; heart failure contraindication applies to pediatrics.",
   },
   {
     id: "ketoconazole",
@@ -9612,6 +10439,116 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
     pediatrics:
       "Topical ketoconazole used for pediatric tinea and seborrheic dermatitis. Oral ketoconazole rarely used in children due to hepatotoxicity; endocrine suppression is a concern. Prefer safer systemic azoles (fluconazole) when oral antifungal needed.",
+  },
+  {
+    id: "clotrimazole",
+    name: "Clotrimazole",
+    etymology:
+      "clo- (proprietary stem) + tri- = three + -azole = imidazole antifungal ring — topical imidazole inhibiting fungal ergosterol synthesis",
+    aliases: [
+      "clotrimazole",
+      "lotrimin",
+      "lotrimin af",
+      "mycelex",
+      "canesten",
+    ],
+    drugClass: "Imidazole antifungal (topical/vaginal)",
+    mechanism:
+      "Inhibits fungal lanosterol 14α-demethylase (CYP51) → blocks ergosterol synthesis → disrupts fungal cell membrane — fungistatic; minimal systemic absorption with topical/vaginal use.",
+    indications: [
+      "Vulvovaginal candidiasis — topical cream or suppository",
+      "Tinea corporis, pedis, cruris — topical cream/lotion/solution",
+      "Oropharyngeal candidiasis — troche/lozenge (limited systemic absorption)",
+      "Diaper candidiasis — topical adjunct with nystatin",
+      "Cutaneous Candida intertrigo",
+    ],
+    adverseEffects: [
+      "Topical — local irritation, burning, rash at application site",
+      "Vaginal — mild burning, itching",
+      "Minimal systemic toxicity with topical/vaginal formulations",
+    ],
+    boardsPearls: [
+      "Clotrimazole — topical/vaginal imidazole; inhibits ergosterol synthesis (CYP51)",
+      "Vulvovaginal candidiasis — clotrimazole or miconazole topical × 1–7 days; or single-dose oral fluconazole",
+      "Tinea corporis/pedis — topical azoles (clotrimazole) or allylamines",
+      "vs Fluconazole — clotrimazole topical for superficial Candida/tinea; fluconazole for systemic/esophageal disease",
+      "vs Nystatin — both for mucocutaneous Candida; clotrimazole also covers dermatophytes",
+      "vs Terbinafine — terbinafine oral for nails/scalp; clotrimazole topical for limited tinea",
+      "OTC topical antifungal — minimal drug interactions due to poor absorption",
+    ],
+    pediatrics:
+      "Topical clotrimazole safe for candidal diaper dermatitis and tinea corporis in infants/children. Oral troches for thrush in older children. Tinea capitis requires systemic therapy — topical clotrimazole insufficient for scalp invasion.",
+  },
+  {
+    id: "miconazole",
+    name: "Miconazole",
+    etymology:
+      "mi- (proprietary stem) + -conazole = imidazole antifungal suffix — topical imidazole with activity against Candida and dermatophytes",
+    aliases: [
+      "miconazole",
+      "miconazole nitrate",
+      "monistat",
+      "micatin",
+      "daktarin",
+    ],
+    drugClass: "Imidazole antifungal (topical/vaginal)",
+    mechanism:
+      "Inhibits fungal lanosterol 14α-demethylase (CYP51) → blocks ergosterol synthesis → disrupts fungal cell membrane — fungistatic; topical and vaginal formulations have minimal systemic absorption.",
+    indications: [
+      "Vulvovaginal candidiasis — cream or suppository",
+      "Tinea corporis, pedis, cruris — topical cream/powder/spray",
+      "Cutaneous and intertriginous candidiasis",
+      "Oral gel (some formulations) for oropharyngeal candidiasis",
+      "Tinea versicolor — topical azole alternative to selenium sulfide",
+    ],
+    adverseEffects: [
+      "Topical/vaginal — local irritation, burning, pruritus",
+      "Oral gel — nausea, vomiting, diarrhea (if swallowed)",
+      "Minimal systemic toxicity with standard topical use",
+    ],
+    boardsPearls: [
+      "Miconazole — topical/vaginal imidazole; same CYP51 mechanism as clotrimazole",
+      "Monistat = miconazole — classic OTC vaginal candidiasis treatment",
+      "Vulvovaginal candidiasis — miconazole or clotrimazole topical; or single-dose fluconazole",
+      "vs Clotrimazole — interchangeable topical imidazoles for Candida and tinea",
+      "vs Fluconazole — miconazole topical for uncomplicated vulvovaginal candidiasis; fluconazole oral single dose alternative",
+      "vs Ketoconazole — ketoconazole also topical for seborrheic dermatitis; miconazole mainly Candida/tinea",
+      "Poor systemic absorption — safe topical option in pregnancy for vaginal candidiasis (local therapy preferred)",
+    ],
+    pediatrics:
+      "Topical miconazole used for candidal diaper dermatitis and tinea in infants. Vaginal formulations not applicable to prepubertal children. Systemic azoles required for esophageal or invasive candidiasis.",
+  },
+  {
+    id: "selenium-sulfide",
+    name: "Selenium Sulfide",
+    etymology:
+      "Latin selenium (named for Selene, moon goddess) + sulfur + -ide = salt suffix — inorganic selenium compound with keratolytic and antifungal activity",
+    aliases: [
+      "selenium sulfide",
+      "selenium sulphide",
+      "selsun",
+      "selenium sulfide shampoo",
+    ],
+    drugClass: "Topical antifungal / keratolytic",
+    mechanism:
+      "Reduces Malassezia yeast on skin; keratolytic effect slows corneocyte turnover. Exact antifungal MOA not fully defined — may involve inactivation of sulfhydryl groups in fungal enzymes.",
+    indications: [
+      "Pityriasis (tinea) versicolor — topical shampoo or lotion",
+      "Seborrheic dermatitis / dandruff",
+      "Adjunct for tinea corporis (less common than azoles)",
+    ],
+    adverseEffects: [
+      "Local irritation, dryness, burning, hair discoloration (especially dyed hair)",
+      "Oily or dry scalp with repeated use",
+      "Systemic toxicity rare with topical use; oral selenium toxic at high doses (different exposure)",
+    ],
+    boardsPearls: [
+      "Selenium sulfide shampoo — first-line topical for pityriasis versicolor alongside ketoconazole shampoo",
+      "Applied to affected skin, left briefly, then rinsed — repeat for several weeks",
+      "vs ketoconazole shampoo — both treat Malassezia; selenium sulfide also keratolytic",
+      "vs oral fluconazole — topical for limited versicolor; oral for extensive/recurrent disease",
+      "Part of Malassezia treatment ladder with ketoconazole, zinc pyrithione, selenium sulfide",
+    ],
   },
   {
     id: "polyene",
@@ -10215,6 +11152,92 @@ export const MEDICATIONS: MedicationEntry[] = [
       "vs methimazole — PTU adds peripheral deiodinase inhibition; methimazole has higher teratogenicity in 1st trimester",
       "Agranulocytosis risk shared with methimazole — report fever/sore throat immediately",
       "β-blocker (propranolol) treats adrenergic symptoms while antithyroid drug takes effect",
+    ],
+  },
+  {
+    id: "radioactive-iodine",
+    name: "Radioactive Iodine",
+    etymology:
+      "Latin radius = ray + activus = active + Greek iodes = violet-colored — radioisotopes of iodine (primarily I-131 for therapy, I-123 for diagnostic imaging) concentrated by thyroid follicular cells via sodium/iodide symporter (NIS)",
+    aliases: [
+      "radioactive iodine",
+      "radioiodine",
+      "radio iodine",
+      "rai",
+      "i-131",
+      "iodine-131",
+      "iodine 131",
+      "i131",
+      "sodium iodide i-131",
+      "radioactive iodine ablation",
+      "radioiodine ablation",
+      "radioiodine therapy",
+    ],
+    drugClass: "Radiopharmaceutical (thyroid-directed beta emitter)",
+    mechanism:
+      "Oral sodium iodide (I-131) is trapped by thyroid follicular cells via NIS (same mechanism as dietary iodide) → β-particle emission delivers localized radiation → destroys functioning thyroid tissue over weeks to months → permanent hypothyroidism in ablative doses; I-123 (diagnostic) emits γ-rays for uptake scans without therapeutic tissue destruction.",
+    indications: [
+      "Definitive therapy for Graves disease hyperthyroidism",
+      "Ablative therapy for differentiated thyroid carcinoma after total thyroidectomy",
+      "Toxic multinodular goiter (selected cases)",
+      "Diagnostic thyroid uptake scan (I-123 tracer — distinguishes Graves vs thyroiditis)",
+    ],
+    adverseEffects: [
+      "Hypothyroidism — expected after ablative dose; lifelong levothyroxine replacement",
+      "Transient worsening of hyperthyroidism early after dose (released thyroid hormone)",
+      "Radiation thyroiditis and sialadenitis (salivary gland inflammation)",
+      "Teratogenic — absolutely contraindicated in pregnancy",
+      "Contraindicated during breastfeeding",
+      "Secondary malignancy risk (debated; long-term surveillance)",
+    ],
+    boardsPearls: [
+      "I-131 = therapeutic radioactive iodine; I-123 = diagnostic uptake scan isotope",
+      "Thyroid traps iodine via NIS — RAI selectively destroys thyroid tissue",
+      "Graves definitive options: methimazole, RAI, or thyroidectomy — RAI causes permanent hypothyroidism",
+      "Thyroiditis: ↑ T4/T3 but ↓ RAI uptake (leaked hormone, gland not trapping) — vs Graves ↑ uptake",
+      "Pretreat hyperthyroid patients with methimazole before RAI to avoid thyroid storm from hormone release",
+      "Contraindicated in pregnancy and breastfeeding — use methimazole/PTU in 1st trimester if needed",
+      "vs methimazole — medical therapy reversible; RAI permanently ablates thyroid",
+      "vs thyroidectomy — surgical alternative; both require levothyroxine after total ablation",
+      "Differentiated thyroid cancer — total thyroidectomy then I-131 ablation of remnant/metastases",
+    ],
+  },
+  {
+    id: "cinacalcet",
+    name: "Cinacalcet",
+    etymology:
+      "cina- (proprietary prefix) + calc- = calcium + -et = drug suffix — calcimimetic agent that allosterically sensitizes the calcium-sensing receptor (CaSR) to extracellular calcium",
+    aliases: [
+      "cinacalcet",
+      "cinacalcet hydrochloride",
+      "sensipar",
+      "mimpara",
+      "calcimimetic",
+      "calcimimetic agent",
+    ],
+    drugClass: "Calcimimetic (CaSR allosteric activator)",
+    mechanism:
+      "Allosterically activates parathyroid calcium-sensing receptor (CaSR) → ↑ receptor sensitivity to extracellular Ca²⁺ → ↓ PTH secretion → ↓ bone resorption, ↓ renal 1α-hydroxylase activity, and ↓ serum calcium and phosphate (in secondary hyperparathyroidism).",
+    indications: [
+      "Secondary hyperparathyroidism in chronic kidney disease patients on dialysis",
+      "Primary hyperparathyroidism when parathyroidectomy is contraindicated or declined",
+      "Hypercalcemia in parathyroid carcinoma",
+    ],
+    adverseEffects: [
+      "Hypocalcemia — most important; monitor serum calcium frequently",
+      "Nausea, vomiting (common)",
+      "Headache, paresthesias (with hypocalcemia)",
+      "QT prolongation risk with severe hypocalcemia",
+      "Adynamic bone disease if PTH over-suppressed in CKD",
+    ],
+    boardsPearls: [
+      "Cinacalcet = calcimimetic → activates CaSR → ↓ PTH → ↓ calcium",
+      "Secondary hyperparathyroidism on dialysis — cinacalcet or parathyroidectomy",
+      "vs parathyroidectomy — cinacalcet is medical alternative when surgery not feasible",
+      "vs bisphosphonates — bisphosphonates ↓ bone resorption without CaSR; cinacalcet ↓ PTH directly",
+      "vs calcitriol — calcitriol suppresses PTH indirectly via ↑ Ca²⁺ absorption; cinacalcet acts at CaSR",
+      "Monitor calcium — hypocalcemia is main toxicity",
+      "FHH (familial hypocalciuric hypercalcemia) — do NOT use cinacalcet or parathyroidectomy; benign CASR mutation",
     ],
   },
   {
@@ -12220,9 +13243,15 @@ export const MEDICATIONS: MedicationEntry[] = [
       "glucagon-like peptide 1 + agonist = drug that activates the GLP-1 receptor",
     aliases: [
       "glp-1 agonist",
+      "glp-1 agonists",
       "glp1 agonist",
       "glp-1 receptor agonist",
+      "glp-1 analog",
+      "glp-1 analogs",
+      "glp-1 analogue",
+      "glp-1 analogues",
       "glucagon-like peptide-1 agonist",
+      "glucagon-like peptide-1 analog",
       "incretin mimetic",
       "semaglutide",
       "liraglutide",
@@ -12245,12 +13274,58 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Medullary thyroid carcinoma risk in rodents — avoid in MEN2 / personal/family medullary thyroid cancer",
     ],
     boardsPearls: [
-      "Examples: exenatide, liraglutide, semaglutide, dulaglutide",
+      "GLP-1 analogs/agonists — exenatide, liraglutide, semaglutide, dulaglutide",
       "Mimic intestinal GLP-1 incretin → weight loss and ↓ A1c",
       "vs DPP-4 inhibitors — GLP-1 agonists are injectable peptides; gliptins prolong endogenous GLP-1",
       "vs native GLP-1 hormone — agonists are resistant to DPP-4 degradation with longer half-life",
       "Contraindicated in personal/family history of medullary thyroid carcinoma or MEN2",
       "Peds: selected use in adolescent T2DM; type 1 diabetes still requires insulin",
+    ],
+  },
+  {
+    id: "bisphosphonates",
+    name: "Bisphosphonate",
+    etymology:
+      "Greek bis = twice + phosphonate = phosphorus–oxygen–carbon group — pyrophosphate analogs with two phosphonate groups linked by a P–C–P carbon backbone (resists enzymatic hydrolysis); drug class suffix -dronate (alendronate, risedronate, zoledronate)",
+    aliases: [
+      "bisphosphonate",
+      "bisphosphonates",
+      "biphosphonate",
+      "biphosphonates",
+      "dronate",
+      "dronates",
+      "alendronate",
+      "zoledronate",
+      "ibandronate",
+      "pamidronate",
+    ],
+    drugClass: "Bisphosphonate drug class (antiresorptive bone agents)",
+    mechanism:
+      "Pyrophosphate analogs with P–C–P backbone → resist hydrolysis → preferentially taken up by osteoclasts during bone resorption → inhibit farnesyl pyrophosphate (FPP) synthase in the osteoclast mevalonate pathway → disrupt prenylation of small GTPases → impair osteoclast cytoskeleton and ruffled border → induce osteoclast apoptosis → ↓ bone resorption and ↑ bone mineral density.",
+    indications: [
+      "Postmenopausal osteoporosis — prevention and treatment",
+      "Glucocorticoid-induced osteoporosis",
+      "Paget disease of bone (high bone turnover)",
+      "Hypercalcemia of malignancy (IV zoledronate, pamidronate)",
+      "Male osteoporosis",
+    ],
+    adverseEffects: [
+      "Esophagitis, esophageal ulcer, dysphagia — oral agents must be taken upright with full glass of water, remain upright ≥30 minutes",
+      "Osteonecrosis of the jaw (ONJ) — especially with dental procedures or prolonged use",
+      "Atypical subtrochanteric femoral fractures with long-term therapy",
+      "Hypocalcemia — ensure adequate calcium and vitamin D supplementation",
+      "Acute phase reaction (flu-like symptoms) after IV or first oral dose",
+    ],
+    boardsPearls: [
+      "Bisphosphonates = pyrophosphate analogs → inhibit osteoclast FPP synthase → ↓ bone resorption",
+      "Examples: alendronate, risedronate, zoledronate (IV), ibandronate, pamidronate (IV)",
+      "Take oral bisphosphonate upright with water — esophageal irritation risk (pill esophagitis)",
+      "vs denosumab — bisphosphonates poison mature osteoclasts; denosumab blocks RANKL → ↓ osteoclast formation",
+      "vs teriparatide/PTH analog — anabolic bone builders, not antiresorptives",
+      "vs calcium/vitamin D alone — antiresorptive therapy for established osteoporosis",
+      "ONJ and atypical femur fracture — long-term bisphosphonate complications",
+      "Paget disease — bisphosphonates ↓ high bone turnover and pain",
+      "Glucocorticoid-induced osteoporosis — bisphosphonate prophylaxis with prolonged prednisone",
     ],
   },
   {
@@ -12318,6 +13393,47 @@ export const MEDICATIONS: MedicationEntry[] = [
       "vs osteoprotegerin — denosumab mimics OPG by sequestering RANKL",
       "Rebound vertebral fractures if stopped abruptly — may need follow-on antiresorptive",
       "Monitor calcium; hypocalcemia especially with renal impairment",
+    ],
+  },
+  {
+    id: "teriparatide",
+    name: "Teriparatide",
+    etymology:
+      "teri- (proprietary prefix) + paratide = parathyroid-related peptide — recombinant human parathyroid hormone 1-34 (PTH 1-34) fragment identical to the active N-terminal portion of endogenous PTH",
+    aliases: [
+      "teriparatide",
+      "forteo",
+      "forteo pen",
+      "pth 1-34",
+      "pth(1-34)",
+      "parathyroid hormone 1-34",
+      "recombinant pth",
+      "anabolic bone agent",
+    ],
+    drugClass: "Anabolic bone agent (recombinant PTH 1-34 analog)",
+    mechanism:
+      "Intermittent daily subcutaneous PTH 1-34 pulses → preferentially stimulates osteoblast activity and osteoblastogenesis over osteoclast resorption → net ↑ bone formation and trabecular bone mass — opposite of continuous PTH/hyperparathyroidism which favors catabolic bone resorption.",
+    indications: [
+      "Severe postmenopausal osteoporosis in patients at high fracture risk",
+      "Glucocorticoid-induced osteoporosis",
+      "Male osteoporosis (selected high-risk cases)",
+      "Patients intolerant of or failing antiresorptive therapy",
+    ],
+    adverseEffects: [
+      "Hypercalcemia (usually mild/transient)",
+      "Nausea, dizziness, leg cramps",
+      "Injection-site reactions",
+      "Black box warning: osteosarcoma risk — contraindicated in Paget disease, unexplained ↑ ALP, prior skeletal radiation, open epiphyses",
+      "Orthostatic hypotension (initial doses)",
+    ],
+    boardsPearls: [
+      "Teriparatide = PTH 1-34 analog — ANABOLIC bone builder (stimulates osteoblasts)",
+      "Intermittent PTH → ↑ bone formation; continuous PTH/hyperparathyroidism → ↑ resorption (catabolic)",
+      "vs bisphosphonates/denosumab — antiresorptives ↓ osteoclast activity; teriparatide builds bone",
+      "Daily SC injection for up to 2 years — then follow with antiresorptive to maintain gains",
+      "Contraindicated in Paget disease and prior radiation (osteosarcoma risk)",
+      "Glucocorticoid-induced osteoporosis — teriparatide preferred anabolic option when antiresorptives insufficient",
+      "Mnemonic: TERI-PARA-tide = PTH fragment; intermittent PARA-thyroid pulses build bone",
     ],
   },
   {
@@ -12778,6 +13894,72 @@ export const MEDICATIONS: MedicationEntry[] = [
       "vs rocuronium — rocuronium hepatic metabolism; atracurium Hofmann elimination advantage in organ failure",
       "vs pancuronium — atracurium shorter duration, histamine release; pancuronium vagolytic tachycardia",
       "Pair with hypnotic/analgesic — NMBA provides paralysis only, not unconsciousness or pain control",
+    ],
+  },
+  {
+    id: "cisatracurium",
+    name: "Cisatracurium",
+    etymology:
+      "cis- = same-side stereochemistry + atracurium — purified 1R-cis,1R-cis isomer of atracurium with same Hofmann elimination but less histamine release",
+    aliases: [
+      "cisatracurium",
+      "cisatracurium besylate",
+      "nimbex",
+      "cis atracurium",
+    ],
+    drugClass: "Neuromuscular blocking agent (nondepolarizing)",
+    mechanism:
+      "Competitive nicotinic acetylcholine receptor antagonist at motor end plate → flaccid paralysis without fasciculations. Undergoes organ-independent Hofmann elimination (spontaneous degradation at body temperature and pH) → preferred in renal and hepatic failure; one of the 1R-cis,1R-cis isomers of atracurium with less histamine release than racemic atracurium.",
+    indications: [
+      "Intraoperative muscle relaxation and mechanical ventilation",
+      "Preferred nondepolarizing NMBA when hepatic or renal clearance impaired",
+      "Alternative to succinylcholine when prolonged block needed without organ-dependent metabolism",
+    ],
+    adverseEffects: [
+      "Prolonged paralysis if inadequate reversal",
+      "Minimal histamine release compared with atracurium (less hypotension/bronchospasm)",
+      "Laudanosine metabolite from Hofmann elimination — CNS excitation with prolonged infusion (rare)",
+      "Residual weakness — reversed with neostigmine + glycopyrrolate/atropine",
+    ],
+    boardsPearls: [
+      "Cisatracurium = purified cis-cis atracurium isomer — Hofmann elimination, organ-independent clearance",
+      "Less histamine release than racemic atracurium",
+      "Nondepolarizing NMBA — reversed by anticholinesterases (neostigmine)",
+      "vs pancuronium — cisatracurium no vagolytic tachycardia; Hofmann elimination vs renal excretion",
+      "vs rocuronium — rocuronium hepatic metabolism; cisatracurium for organ failure",
+      "vs succinylcholine — no hyperkalemia, no malignant hyperthermia trigger alone",
+    ],
+  },
+  {
+    id: "pancuronium",
+    name: "Pancuronium",
+    etymology:
+      "pan- = all + cur- from curare + -uronium = quaternary ammonium neuromuscular blocker — aminosteroid nondepolarizing paralytic",
+    aliases: [
+      "pancuronium",
+      "pancuronium bromide",
+      "pavulon",
+    ],
+    drugClass: "Neuromuscular blocking agent (nondepolarizing; aminosteroid)",
+    mechanism:
+      "Competitive antagonist at nicotinic acetylcholine receptors on motor end plate → flaccid paralysis. Also blocks muscarinic M2 receptors at sinoatrial node → vagolytic effect → tachycardia. Primarily renally excreted unchanged → prolonged duration in renal failure.",
+    indications: [
+      "Intraoperative muscle relaxation during general anesthesia",
+      "Facilitation of mechanical ventilation when longer-duration block acceptable",
+    ],
+    adverseEffects: [
+      "Tachycardia — vagolytic (antimuscarinic at heart)",
+      "Hypertension from ↑ heart rate and catecholamine response",
+      "Prolonged paralysis in renal failure (renally cleared)",
+      "Prolonged block if inadequate reversal; reversed with neostigmine + antimuscarinic",
+    ],
+    boardsPearls: [
+      "Pancuronium — nondepolarizing NMBA with VAGOLYTIC tachycardia (blocks cardiac M2)",
+      "Aminosteroid structure — like vecuronium/rocuronium class",
+      "Renal excretion — avoid or reduce in kidney failure",
+      "vs atracurium/cisatracurium — pancuronium tachycardia; atracurium histamine release, Hofmann elimination",
+      "vs succinylcholine — no fasciculations, no hyperkalemia",
+      "vs rocuronium — rocuronium faster onset for RSI; pancuronium longer duration, more tachycardia",
     ],
   },
   {
@@ -13827,6 +15009,43 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "alpha-glucosidase-inhibitors",
+    name: "α-Glucosidase Inhibitor",
+    etymology:
+      "alpha = anomeric configuration + glucos = sweet + -idase = enzyme + inhibitor = blocking agent — oral antidiabetic drugs that reversibly inhibit intestinal brush-border carbohydrate-digesting enzymes",
+    aliases: [
+      "α-glucosidase inhibitor",
+      "alpha-glucosidase inhibitor",
+      "alpha-glucosidase inhibitors",
+      "α-glucosidase inhibitors",
+      "alpha glucosidase inhibitor",
+      "alpha glucosidase inhibitors",
+    ],
+    drugClass: "α-Glucosidase inhibitor (oral antidiabetic class)",
+    mechanism:
+      "Reversible competitive inhibition of brush-border α-glucosidases (maltase, sucrase, isomaltase) in the small intestine → delays hydrolysis and absorption of complex carbohydrates and disaccharides → blunts postprandial glucose excursion without increasing insulin secretion.",
+    indications: [
+      "Type 2 diabetes mellitus — adjunct to diet for postprandial hyperglycemia",
+      "Often combined with metformin or sulfonylureas when additional postprandial control needed",
+    ],
+    adverseEffects: [
+      "Flatulence, bloating, abdominal cramping, diarrhea (osmotic from undigested carbs reaching colon)",
+      "Elevated transaminases (rare, mainly acarbose)",
+      "Does not cause hypoglycemia as monotherapy",
+      "If hypoglycemia on combination therapy — treat with glucose (not sucrose; sucrase inhibited)",
+    ],
+    boardsPearls: [
+      "α-Glucosidase inhibitors — acarbose, miglitol; delay carb absorption in gut",
+      "Take with first bite of meals — targets postprandial glucose",
+      "No hypoglycemia alone — does not ↑ insulin",
+      "GI side effects (gas, diarrhea) are classic",
+      "Hypoglycemia rescue = glucose tablets, not table sugar (sucrose)",
+      "vs metformin — α-glucosidase inhibitors act in intestine; metformin ↓ hepatic gluconeogenesis",
+      "vs sulfonylureas — no insulin secretion; no hypoglycemia risk as monotherapy",
+      "Acarbose less absorbed; miglitol more completely absorbed systemically but acts locally in gut",
+    ],
+  },
+  {
     id: "acarbose",
     name: "Acarbose",
     etymology:
@@ -13852,6 +15071,77 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Hypoglycemia rescue = glucose tablets, not table sugar (sucrose)",
       "vs metformin — acarbose acts in intestine; metformin ↓ hepatic gluconeogenesis",
       "vs sulfonylureas — no insulin secretion; no hypoglycemia risk as monotherapy",
+    ],
+  },
+  {
+    id: "miglitol",
+    name: "Miglitol",
+    etymology:
+      "mig- (proprietary stem) + -litol = sugar alcohol/pyranose analog suffix — synthetic pseudosaccharide α-glucosidase inhibitor structurally related to glucose",
+    aliases: [
+      "miglitol",
+      "glyset",
+      "diastabol",
+    ],
+    drugClass: "α-Glucosidase inhibitor",
+    mechanism:
+      "Reversible competitive inhibition of intestinal brush-border α-glucosidases (maltase, sucrase, isomaltase) → delays carbohydrate hydrolysis and glucose absorption → blunts postprandial hyperglycemia without stimulating insulin secretion; more completely absorbed than acarbose but exerts local inhibitory effect in gut lumen.",
+    indications: [
+      "Type 2 diabetes mellitus — adjunct to diet for postprandial hyperglycemia control",
+      "Alternative to acarbose when α-glucosidase inhibition desired",
+    ],
+    adverseEffects: [
+      "Flatulence, bloating, abdominal cramping, diarrhea (most common)",
+      "Does not cause hypoglycemia as monotherapy",
+      "If hypoglycemia on combination therapy — treat with glucose (not sucrose; sucrase inhibited)",
+      "Rash (rare)",
+    ],
+    boardsPearls: [
+      "Miglitol = α-glucosidase inhibitor like acarbose — delays carb absorption",
+      "Take with meals — postprandial glucose control",
+      "GI gas/diarrhea classic — undigested carbs fermented in colon",
+      "Hypoglycemia rescue = glucose, not sucrose",
+      "vs acarbose — both α-glucosidase inhibitors; miglitol more systemically absorbed",
+      "vs metformin — miglitol acts in intestine; no hepatic gluconeogenesis effect",
+      "No hypoglycemia alone — does not ↑ insulin",
+    ],
+  },
+  {
+    id: "sulfonylureas",
+    name: "Sulfonylurea",
+    etymology:
+      "sulfonyl = SO₂-containing organic group + urea = carbonyl diamide — class of oral insulin secretagogues with a sulfonyl-urea pharmacophore",
+    aliases: [
+      "sulfonylurea",
+      "sulfonylureas",
+      "sulfonyl urea",
+      "sulfonyl ureas",
+      "su drug",
+      "su drugs",
+    ],
+    drugClass: "Sulfonylurea (oral insulin secretagogue class)",
+    mechanism:
+      "Bind sulfonylurea receptor (SUR1) subunit of pancreatic β-cell ATP-sensitive K⁺ (K_ATP) channels → channel closure → membrane depolarization → Ca²⁺ influx → insulin granule exocytosis — increases insulin release largely independent of meals (especially long-acting agents).",
+    indications: [
+      "Type 2 diabetes mellitus when diet and metformin insufficient",
+      "Historically first-line oral hypoglycemics; still high-yield on boards",
+    ],
+    adverseEffects: [
+      "Hypoglycemia — prolonged and severe (especially glyburide, elderly, renal impairment, skipped meals, alcohol)",
+      "Weight gain",
+      "Cholestatic jaundice (rare)",
+      "First-generation agents — disulfiram-like reaction with alcohol (chlorpropamide)",
+      "SIADH/hyponatremia (rare, especially chlorpropamide)",
+    ],
+    boardsPearls: [
+      "Sulfonylureas — close β-cell K_ATP channel → ↑ insulin release",
+      "Agents: glyburide (glibenclamide), glipizide, glimepiride; first-gen: chlorpropamide, tolbutamide",
+      "Hypoglycemia risk: glyburide > glipizide (long action, active metabolites)",
+      "Hypoglycemia workup: high insulin + high C-peptide + positive sulfonylurea screen = overdose",
+      "vs metformin — sulfonylureas secrete insulin; hypoglycemia and weight gain risk",
+      "vs meglitinides — sulfonylureas longer acting; meglitinides rapid pre-meal burst",
+      "Type 1 DM — ineffective without endogenous insulin reserve",
+      "Mnemonic hypoglycemia culprits — Sulfonylureas, Insulin, Skipped meals (SIS)",
     ],
   },
   {
@@ -13890,6 +15180,50 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "thiazolidinediones",
+    name: "Thiazolidinedione",
+    etymology:
+      "thiazole = five-membered ring with N and S + -idine = saturated heterocycle + dione = two ketone groups — class of PPARγ agonist oral antidiabetic agents (glitazones)",
+    aliases: [
+      "thiazolidinedione",
+      "thiazolidinediones",
+      "thiazolidinedione drug",
+      "thiazolidinedione drugs",
+      "tzd",
+      "tzds",
+      "glitazone",
+      "glitazones",
+      "ppar-gamma agonist",
+      "pparγ agonist",
+    ],
+    drugClass: "Thiazolidinedione (TZD / glitazone class)",
+    mechanism:
+      "Selective agonists of peroxisome proliferator-activated receptor γ (PPARγ) in adipose tissue and liver → transcriptional upregulation of adipocyte differentiation genes → ↑ peripheral fat storage, altered adipokine profile, and ↑ insulin sensitivity — do not directly stimulate insulin secretion.",
+    indications: [
+      "Type 2 diabetes mellitus — adjunct when metformin alone insufficient",
+      "Often combined with metformin or sulfonylureas (historical combinations)",
+      "Pioglitazone may have cardiovascular benefit in selected T2DM patients with established ASCVD (context-specific)",
+    ],
+    adverseEffects: [
+      "Fluid retention, peripheral edema, and heart failure exacerbation",
+      "Weight gain from adipocyte differentiation (adipogenesis)",
+      "Increased fracture risk in women",
+      "Hepatotoxicity — troglitazone withdrawn; monitor LFTs with pioglitazone/rosiglitazone",
+      "Possible bladder cancer risk debated",
+      "Does not cause hypoglycemia as monotherapy",
+    ],
+    boardsPearls: [
+      "Thiazolidinediones = glitazones = TZDs — PPARγ agonists → ↑ insulin sensitivity",
+      "Agents: pioglitazone (boards favorite), rosiglitazone; troglitazone withdrawn (hepatotoxicity)",
+      "Mechanism: PPARγ → preadipocyte → adipocyte differentiation in subcutaneous fat",
+      "Edema and heart failure exacerbation — avoid in NYHA class III–IV HF",
+      "Weight gain from ↑ adipogenesis — opposite of metformin weight profile",
+      "vs metformin — TZDs ↑ insulin sensitivity via PPARγ; metformin via AMPK/hepatic gluconeogenesis",
+      "vs sulfonylureas — TZDs do not stimulate insulin secretion; no hypoglycemia alone",
+      "Rosiglitazone had more cardiovascular concern historically; pioglitazone more commonly tested",
+    ],
+  },
+  {
     id: "pioglitazone",
     name: "Pioglitazone",
     etymology:
@@ -13922,6 +15256,40 @@ export const MEDICATIONS: MedicationEntry[] = [
       "vs metformin — TZDs cause weight gain/edema; metformin weight-neutral/loss",
       "vs rosiglitazone — same class; rosiglitazone had more CV concern historically",
       "Rosiglitazone/pioglitazone — memorize PPARγ mechanism for TZD class",
+    ],
+  },
+  {
+    id: "meglitinides",
+    name: "Meglitinide",
+    etymology:
+      "meg- (large) + Latin litus = shore/coast + -inide = drug suffix — class of rapid-acting non-sulfonylurea insulin secretagogues (glinides) with short duration",
+    aliases: [
+      "meglitinide",
+      "meglitinides",
+      "glinide",
+      "glinides",
+      "meglitinide class",
+    ],
+    drugClass: "Meglitinide (glinide insulin secretagogue class)",
+    mechanism:
+      "Bind SUR1 on pancreatic β-cell K_ATP channels (same target as sulfonylureas) → insulin release — but rapid onset and short duration → predominantly reduces postprandial glucose with less basal hyperinsulinemia than long-acting sulfonylureas.",
+    indications: [
+      "Type 2 diabetes mellitus — especially postprandial hyperglycemia control",
+      "Taken before meals when meal timing is predictable",
+    ],
+    adverseEffects: [
+      "Hypoglycemia — especially if meal skipped or delayed after dose",
+      "Weight gain (less than some sulfonylureas but still possible)",
+      "Headache, upper respiratory symptoms",
+    ],
+    boardsPearls: [
+      "Meglitinides = repaglinide, nateglinide — rapid, short-acting K_ATP channel closers",
+      "Take before meals — postprandial glucose control",
+      "Hypoglycemia if meal skipped after dose",
+      "vs sulfonylureas — meglitinides shorter acting; less prolonged hypoglycemia",
+      "vs metformin — meglitinides ↑ insulin; hypoglycemia and weight gain risk",
+      "Sulfonylureas + meglitinides both secretagogues — memorize K_ATP mechanism",
+      "vs GLP-1 agonists/DPP-4 inhibitors — meglitinides are not incretin-based; not glucose-dependent",
     ],
   },
   {

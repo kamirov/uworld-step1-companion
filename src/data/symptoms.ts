@@ -4987,10 +4987,11 @@ export const SYMPTOMS: SymptomEntry[] = [
   },
   {
     id: "pruritus",
-    name: "Pruritu",
+    name: "Pruritus",
     etymology: "Latin prurire = to itch — unpleasant cutaneous sensation provoking scratch; clinical term synonymous with itching",
     aliases: [
       "pruritus",
+      "pruritic",
       "itchiness",
       "itchy",
       "itching",
@@ -9943,7 +9944,7 @@ export const SYMPTOMS: SymptomEntry[] = [
     id: "vesicle",
     name: "Vesicle",
     etymology: "Latin vesicula = small bladder",
-    aliases: ["vesicle", "vesicular lesion", "vesicular rash"],
+    aliases: ["vesicle", "vesicular", "vesicular lesion", "vesicular rash", "vesicular (rash)"],
     definition:
       "Superficial elevated fluid-filled skin lesion ≤1 cm in diameter; fluid may be serous, serosanguineous, or cloudy.",
     mechanism:
@@ -11311,6 +11312,52 @@ export const SYMPTOMS: SymptomEntry[] = [
     ],
     pediatrics:
       "Neonatal meningitis and congenital glaucoma can present with photophobia; infantile glaucoma adds tearing and buphthalmos.",
+  },
+  {
+    id: "photosensitivity",
+    name: "Photosensitivity",
+    etymology:
+      "Greek phos = light + Latin sensitivus = capable of sensation — abnormal skin reaction to ultraviolet light ranging from painful burning to blistering rash",
+    aliases: [
+      "photosensitivity",
+      "photosensitive",
+      "sun sensitivity",
+      "uv sensitivity",
+      "light-sensitive skin",
+      "cutaneous photosensitivity",
+    ],
+    definition:
+      "Abnormal cutaneous response to ultraviolet (UV) light — may manifest as painful burning without blisters (erythropoietic protoporphyria), blistering on sun-exposed skin (porphyria cutanea tarda), or inflammatory rash (drug reaction, lupus).",
+    mechanism:
+      "Accumulated photosensitizing porphyrins or drugs absorb UV energy → reactive oxygen species and tissue damage; autoimmune photosensitivity (SLE) involves UV-triggered keratinocyte apoptosis and immune complex deposition; nutritional deficiency (niacin) impairs skin barrier repair.",
+    thinkOf: [
+      "Porphyria cutanea tarda — blistering on dorsal hands/face; ↑ urine uroporphyrin",
+      "Erythropoietic protoporphyria — childhood painful burning photosensitivity without blisters",
+      "Acute intermittent porphyria — NO photosensitivity (boards trap)",
+      "Subacute cutaneous lupus — annular photosensitive plaques; anti-Ro/SSA",
+      "Drug-induced — tetracyclines, thiazides, fluoroquinolones, sulfonamides, amiodarone",
+      "Pellagra — casal necklace photosensitive dermatitis",
+      "Hartnup disease — pellagra-like photosensitive rash + ataxia",
+      "Variegate porphyria — both acute attacks and photosensitivity",
+    ],
+    pairWith: [
+      "Blistering hands + beer/alcohol use + HCV → porphyria cutanea tarda",
+      "Child with immediate burning pain in sun, no blisters → erythropoietic protoporphyria",
+      "Abdominal pain + neuro symptoms + dark urine WITHOUT rash → AIP (not photosensitive)",
+      "Annular plaques on sun-exposed skin + anti-Ro → subacute cutaneous lupus",
+      "New rash after doxycycline or hydrochlorothiazide → drug photosensitivity",
+      "Casal necklace + diarrhea + dementia → pellagra",
+    ],
+    distinguishFrom: [
+      "Photophobia — eye discomfort from light; migraine/meningitis; not primary skin UV reaction",
+      "Sunburn — normal UV erythema in anyone with excessive exposure; not underlying metabolic disease",
+      "Polymorphous light eruption — common idiopathic sun rash; less specific porphyria/drug pattern",
+      "Chemical photosensitization — drug + UV phototoxic rash; see chemical photosensitization entry",
+      "Phytophotodermatitis — plant + sun (lime, celery) → bizarre hyperpigmented streaks",
+      "Acute intermittent porphyria — neurovisceral attacks without cutaneous photosensitivity",
+    ],
+    pediatrics:
+      "Erythropoietic protoporphyria often presents in childhood with immediate painful photosensitivity after sun exposure. Congenital erythropoietic porphyria causes severe blistering in infants. Tetracyclines generally avoided in children <8 due to teeth staining and photosensitivity risk.",
   },
   {
     id: "phonophobia",
