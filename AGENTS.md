@@ -33,6 +33,7 @@ When new entries are specified for data, if it makes sense to establish a new da
   - Enveloped or not enveloped
   - Positive or negative sense
 - Where it may be relevant, add a mnemonic to remember some key element(s)
+- For any drugs, do NOT add a mnemonic unless I explicitly provide you with one. Leave the field, and have a (mnemonic not yet written) message as its value
 
 ## Pediatric
 
