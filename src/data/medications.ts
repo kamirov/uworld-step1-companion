@@ -14,6 +14,431 @@ export interface MedicationEntry {
   antiarrhythmicClass?: AntiarrhythmicClass;
 }
 
+type Step1MedicationTemplate = Pick<
+  MedicationEntry,
+  "drugClass" | "mechanism" | "indications" | "adverseEffects" | "boardsPearls"
+>;
+
+interface Step1MnemonicDrug {
+  name: string;
+  mnemonic?: string;
+  aliases?: string[];
+}
+
+const DEFAULT_STEP1_MEDICATION_TEMPLATE: Step1MedicationTemplate = {
+  drugClass: "Step 1 pharmacology drug",
+  mechanism:
+    "High-yield mechanism depends on the drug class; use this direct card to avoid routing the drug name to a broader class card.",
+  indications: ["Step 1 pharmacology recognition and mechanism/adverse-effect vignettes"],
+  adverseEffects: ["Class-specific adverse effects are tested with the parent pharmacology group"],
+  boardsPearls: ["Direct entry added so this drug resolves to its own card rather than a class or related-drug alias"],
+};
+
+const STEP1_TEMPLATE_BY_KEY: Record<string, Step1MedicationTemplate> = {
+  "beta-lactam": {
+    drugClass: "β-lactam antibiotic",
+    mechanism:
+      "Binds PBPs/transpeptidases → inhibits peptidoglycan cross-linking → bactericidal cell-wall failure.",
+    indications: ["Bacterial infections based on generation/spectrum", "Serious Step 1 cell-wall antibiotic vignettes"],
+    adverseEffects: ["Hypersensitivity reactions", "Diarrhea / C. difficile", "Interstitial nephritis (rare)"],
+    boardsPearls: ["β-lactams do not cover Mycoplasma because Mycoplasma lacks a cell wall"],
+  },
+  cephalosporin: {
+    drugClass: "Cephalosporin (β-lactam)",
+    mechanism:
+      "Binds PBPs/transpeptidases → inhibits bacterial peptidoglycan cross-linking.",
+    indications: ["Generation-specific Gram-positive/Gram-negative coverage", "Meningitis, pneumonia, UTI, or skin infection depending on agent"],
+    adverseEffects: ["Hypersensitivity", "C. difficile", "Some agents cause disulfiram-like reaction or hypoprothrombinemia"],
+    boardsPearls: ["Later generations generally gain Gram-negative coverage; ceftaroline covers MRSA via PBP2a binding"],
+  },
+  carbapenem: {
+    drugClass: "Carbapenem (broad-spectrum β-lactam)",
+    mechanism:
+      "Binds PBPs → inhibits cell-wall cross-linking; resistant to many β-lactamases.",
+    indications: ["Severe polymicrobial infection", "ESBL-producing Gram-negative infection", "Broad empiric hospital coverage"],
+    adverseEffects: ["GI upset", "Hypersensitivity", "Seizures at high levels or renal dysfunction"],
+    boardsPearls: ["Imipenem is paired with cilastatin to block renal dehydropeptidase metabolism"],
+  },
+  "beta-lactamase-inhibitor": {
+    drugClass: "β-lactamase inhibitor",
+    mechanism:
+      "Inhibits bacterial β-lactamases as a suicide substrate → protects partner β-lactam from hydrolysis.",
+    indications: ["Combined with penicillins for β-lactamase-producing organisms"],
+    adverseEffects: ["Partner β-lactam adverse effects", "GI upset", "Hypersensitivity"],
+    boardsPearls: ["Clavulanate pairs with amoxicillin; sulbactam with ampicillin; tazobactam with piperacillin"],
+  },
+  macrolide: {
+    drugClass: "Macrolide antibiotic",
+    mechanism:
+      "Binds 50S ribosomal subunit → blocks translocation → inhibits bacterial protein synthesis.",
+    indications: ["Atypical pneumonia", "Pertussis", "Chlamydia", "H. pylori regimens or MAC depending on agent"],
+    adverseEffects: ["QT prolongation", "GI upset", "Cholestatic hepatitis", "CYP inhibition with erythromycin/clarithromycin"],
+    boardsPearls: ["Azithromycin has minimal CYP inhibition compared with erythromycin and clarithromycin"],
+  },
+  aminoglycoside: {
+    drugClass: "Aminoglycoside antibiotic",
+    mechanism:
+      "Binds 30S ribosomal subunit → causes mRNA misreading; bactericidal and oxygen-dependent.",
+    indications: ["Serious aerobic Gram-negative infections", "Synergy with β-lactams", "Agent-specific TB or topical/luminal use"],
+    adverseEffects: ["Nephrotoxicity", "Ototoxicity", "Neuromuscular blockade"],
+    boardsPearls: ["Inactive against anaerobes because uptake requires oxygen"],
+  },
+  fluoroquinolone: {
+    drugClass: "Fluoroquinolone antibiotic",
+    mechanism:
+      "Inhibits DNA gyrase/topoisomerase II and topoisomerase IV → blocks bacterial DNA replication.",
+    indications: ["Complicated UTI", "Pneumonia for respiratory agents", "GI infections", "Pseudomonas coverage with ciprofloxacin"],
+    adverseEffects: ["Tendon rupture", "QT prolongation", "Cartilage toxicity", "CNS effects", "Glucose dysregulation"],
+    boardsPearls: ["Avoid in pregnancy and children unless benefits outweigh cartilage-risk concerns"],
+  },
+  "tb-drug": {
+    drugClass: "Antimycobacterial drug",
+    mechanism:
+      "Targets mycobacterial replication or cell-wall function; pair with other TB drugs to prevent resistance.",
+    indications: ["Tuberculosis or atypical mycobacterial infection depending on agent"],
+    adverseEffects: ["Hepatotoxicity or agent-specific toxicity", "Drug interactions for rifamycins"],
+    boardsPearls: ["TB therapy requires multidrug regimens because resistance emerges quickly with monotherapy"],
+  },
+  antimuscarinic: {
+    drugClass: "Muscarinic antagonist",
+    mechanism:
+      "Competitive blockade of muscarinic acetylcholine receptors → decreases parasympathetic end-organ effects.",
+    indications: ["Motion sickness, bronchodilation, bradycardia, or anticholinergic use depending on agent"],
+    adverseEffects: ["Dry mouth", "Urinary retention", "Constipation", "Mydriasis", "Confusion"],
+    boardsPearls: ["Anticholinergic toxidrome: hot, dry, blind, mad, full"],
+  },
+  adrenergic: {
+    drugClass: "Adrenergic autonomic drug",
+    mechanism:
+      "Acts at adrenergic receptors or catecholamine handling to change sympathetic tone.",
+    indications: ["Shock, asthma, ADHD, hypertension, urinary retention, or obstetric uses depending on agent"],
+    adverseEffects: ["Tachycardia or bradycardia depending on receptor", "Hypertension/hypotension", "CNS effects"],
+    boardsPearls: ["Know receptor selectivity: α1 vasoconstricts, α2 decreases NE release, β1 increases cardiac activity, β2 bronchodilates/relaxes uterus"],
+  },
+  "alpha-blocker": {
+    drugClass: "α-adrenergic antagonist",
+    mechanism:
+      "Blocks α receptors → vasodilation; α1-selective drugs also relax prostate/bladder neck smooth muscle.",
+    indications: ["Hypertension", "BPH for α1-selective agents", "Pheochromocytoma for nonselective/irreversible agents"],
+    adverseEffects: ["Orthostatic hypotension", "Reflex tachycardia", "Dizziness", "Nasal congestion"],
+    boardsPearls: ["Give α-blockade before β-blockade in pheochromocytoma"],
+  },
+  "beta-blocker": {
+    drugClass: "β-adrenergic antagonist",
+    mechanism:
+      "Blocks β receptors → decreased cardiac rate/contractility, renin release, or aqueous humor production depending on selectivity.",
+    indications: ["Hypertension", "Angina", "Arrhythmias", "Heart failure for selected agents", "Glaucoma for timolol"],
+    adverseEffects: ["Bradycardia", "AV block", "Bronchospasm with nonselective agents", "Masking hypoglycemia"],
+    boardsPearls: ["β1-selective agents include metoprolol, atenolol, esmolol, betaxolol, acebutolol"],
+  },
+  antifungal: {
+    drugClass: "Antifungal drug",
+    mechanism:
+      "Targets fungal ergosterol, cell membrane, or cell wall synthesis depending on agent.",
+    indications: ["Fungal infections based on spectrum and route"],
+    adverseEffects: ["Hepatotoxicity for azoles", "Nephrotoxicity for amphotericin B", "Agent-specific toxicity"],
+    boardsPearls: ["Azoles inhibit ergosterol synthesis via fungal CYP450 inhibition; echinocandins inhibit β-glucan cell wall synthesis"],
+  },
+  "gi-drug": {
+    drugClass: "Gastrointestinal pharmacology drug",
+    mechanism:
+      "Acts locally or systemically to change acid secretion, motility, stool water, ammonia, or gut microbes depending on agent.",
+    indications: ["GERD/PUD, constipation, diarrhea, hepatic encephalopathy, or bowel decontamination depending on agent"],
+    adverseEffects: ["GI upset", "Electrolyte changes or motility effects depending on agent"],
+    boardsPearls: ["Direct card prevents broad GI class aliases from swallowing this drug name"],
+  },
+  diabetes: {
+    drugClass: "Diabetes pharmacology drug",
+    mechanism:
+      "Changes insulin secretion, insulin sensitivity, incretin signaling, glucose absorption, renal glucose wasting, or insulin replacement depending on agent.",
+    indications: ["Type 1 or type 2 diabetes mellitus depending on agent"],
+    adverseEffects: ["Hypoglycemia for insulin/secretagogues", "Weight change", "Class-specific GI, edema, or genitourinary effects"],
+    boardsPearls: ["Insulin and sulfonylureas cause hypoglycemia; metformin rarely does as monotherapy"],
+  },
+  endocrine: {
+    drugClass: "Endocrine pharmacology drug",
+    mechanism:
+      "Modulates hormone synthesis, receptor signaling, or hormone replacement depending on agent.",
+    indications: ["Endocrine Step 1 vignettes based on hormone axis"],
+    adverseEffects: ["Hormone-axis and class-specific adverse effects"],
+    boardsPearls: ["Tie mechanism to feedback physiology; endocrine drugs often test receptor agonism/antagonism"],
+  },
+  sedative: {
+    drugClass: "Sedative-hypnotic / anesthetic drug",
+    mechanism:
+      "Enhances inhibitory signaling or produces anesthesia through drug-specific CNS targets.",
+    indications: ["Anxiety, seizures, insomnia, induction/maintenance anesthesia, or procedural sedation depending on agent"],
+    adverseEffects: ["CNS depression", "Respiratory depression", "Dependence/withdrawal", "Agent-specific anesthesia toxicity"],
+    boardsPearls: ["Benzodiazepines increase GABA-A opening frequency; barbiturates increase duration"],
+  },
+  opioid: {
+    drugClass: "Opioid agonist/antagonist",
+    mechanism:
+      "Acts at μ opioid receptors as agonist, partial agonist, or antagonist depending on agent.",
+    indications: ["Analgesia, anesthesia adjunct, opioid use disorder, or overdose reversal depending on agent"],
+    adverseEffects: ["Respiratory depression", "Miosis", "Constipation", "Sedation", "Dependence or precipitated withdrawal"],
+    boardsPearls: ["Naloxone reverses acute opioid overdose; naltrexone is longer-acting for relapse prevention"],
+  },
+  anticoagulant: {
+    drugClass: "Anticoagulant / anticoagulant reversal drug",
+    mechanism:
+      "Inhibits thrombin or factor Xa directly/indirectly, or reverses heparin depending on agent.",
+    indications: ["VTE treatment/prophylaxis", "Atrial fibrillation stroke prevention", "Heparin reversal depending on agent"],
+    adverseEffects: ["Bleeding", "HIT for heparin products", "Agent-specific renal/hepatic considerations"],
+    boardsPearls: ["Heparins work through antithrombin; direct oral agents inhibit Xa or thrombin directly"],
+  },
+  psych: {
+    drugClass: "Psychiatric pharmacology drug",
+    mechanism:
+      "Modulates monoamine signaling, dopamine receptors, serotonin receptors, or reuptake depending on agent.",
+    indications: ["Depression, anxiety, psychosis, bipolar disorder, or serotonin syndrome depending on agent"],
+    adverseEffects: ["Serotonin syndrome, QT prolongation, EPS, anticholinergic effects, or metabolic effects depending on class"],
+    boardsPearls: ["Match class toxicity: SSRIs/SNRIs serotonergic; TCAs anticholinergic/cardiotoxic; antipsychotics dopamine blockade/metabolic effects"],
+  },
+  cardiovascular: {
+    drugClass: "Cardiovascular pharmacology drug",
+    mechanism:
+      "Changes vascular tone, cardiac ion channels, RAAS signaling, preload/afterload, or lipid handling depending on agent.",
+    indications: ["Hypertension, angina, arrhythmia, heart failure, hyperlipidemia, or acute hemodynamic control depending on agent"],
+    adverseEffects: ["Hypotension", "Electrolyte changes", "Arrhythmia or agent-specific toxicity"],
+    boardsPearls: ["Connect mechanism to hemodynamics: arterioles affect afterload; veins affect preload; nodal drugs slow AV conduction"],
+  },
+  antiviral: {
+    drugClass: "Antiviral drug",
+    mechanism:
+      "Blocks viral replication, entry/fusion, integration, protease processing, or nucleoside synthesis depending on agent.",
+    indications: ["HIV, hepatitis C, CMV/herpesvirus, or other viral infection depending on agent"],
+    adverseEffects: ["Bone marrow, renal, hepatic, mitochondrial, or drug-interaction toxicity depending on agent"],
+    boardsPearls: ["Know HIV drug suffixes: -vudine NRTIs, -virapine NNRTIs, -tegravir integrase inhibitors"],
+  },
+};
+
+const STEP1_MNEMONIC_DRUGS: Step1MnemonicDrug[] = [
+  { name: "Tubocurarine", mnemonic: "CRAYONS stuck in circuit breakers (end plate) outside store" },
+  { name: "Parathion", mnemonic: "THIOL spray - guy spraying organophosphate insecticide on a community gym" },
+  { name: "Malathion", mnemonic: "THIOL spray - guy spraying organophosphate insecticide on a community gym" },
+  { name: "Echothiophate", mnemonic: "THIOL spray - guy spraying organophosphate insecticide on a community gym" },
+  { name: "Galantamine", mnemonic: "alzheimer's gala in local community" },
+  { name: "Dicloxacillin", mnemonic: "(personal) a DYKE holding a purple lightsaber" },
+  { name: "Clavulanate", mnemonic: "distracting clarinet (distracts β-lactamase)" },
+  { name: "Tazobactam", mnemonic: "Tay Zonday BACK-to-BACK with SAUL Goodman (sulbactam); tambourine players distract β-lactamase" },
+  { name: "Piperacillin", mnemonic: "2 aliens playing a pipe" },
+  { name: "Ticarcillin", mnemonic: "tiger stripes on alien outfits" },
+  { name: "Cephalexin", mnemonic: "octopus in 1st gen Lex shirt, FLEXing" },
+  { name: "Cefazolin", mnemonic: "octopus in 1st gen Lex shirt, wearing a FEZ" },
+  { name: "Cefuroxime", mnemonic: "octopus in 2nd gen Fox shirt, FURIOUSly pounding table" },
+  { name: "Cefotetan", mnemonic: "octopus in 2nd gen Fox shirt, drinking tea cup" },
+  { name: "Cefoxitin", mnemonic: "octopus in 2nd gen FOX shirt" },
+  { name: "Ceftriaxone", mnemonic: "octopus in 3rd gen taz shirt, wearing THREE AXES" },
+  { name: "Cefotaxime", mnemonic: "octopus in 3rd gen taz shirt, (personal) paying his TAXes" },
+  { name: "Ceftazidime", mnemonic: "octopus in 3rd gen TAZ shirt" },
+  { name: "Cefepime", mnemonic: "octopus in 4th gen PRIME shirt" },
+  { name: "Ceftaroline", mnemonic: "octopus in 5th gen TARA shirt, (personal) playing with tarot cards" },
+  { name: "Aztreonam", mnemonic: "ONE EYE robot called AZ-3M" },
+  { name: "Imipenem", mnemonic: "AMY the mechanic fixing the space CAR" },
+  { name: "Ertapenem", mnemonic: "a space CAR (carbapenem)" },
+  { name: "Meropenem", mnemonic: "a space CAR (carbapenem)" },
+  { name: "Doripenem", mnemonic: "a space CAR (carbapenem)" },
+  { name: "Clarithromycin", mnemonic: "Claire Bennett holding a crow for maCROlide" },
+  { name: "Erythromycin", mnemonic: "red CROW (for maCROlide)" },
+  { name: "Neomycin", mnemonic: "new NINJUTSU master holding a SAI (for aminoglycoSIde)" },
+  { name: "Streptomycin", mnemonic: "woodland SAI master holding a SAI (for aminoglycoSIde)" },
+  { name: "Tobramycin", mnemonic: "COBRA master holding a SAI (for aminoglycoSIde)" },
+  { name: "Amikacin", mnemonic: "my FRIEND KAtana master holding a SAI (for aminoglycoSIde)" },
+  { name: "Rifabutin", mnemonic: "BUTTES - isolated tall hills in Arizona" },
+  { name: "Levofloxacin", mnemonic: "flowers = fluoroquinolone; “fluoroquinolones hurt attachments to your bones” → tendons/cartilage." },
+  { name: "Moxifloxacin", mnemonic: "flowers = fluoroquinolone; “fluoroquinolones hurt attachments to your bones” → tendons/cartilage." },
+  { name: "Scopolamine", mnemonic: "seasick sailor holding a SCOPE to treat motion sickness" },
+  { name: "Ipratropium", mnemonic: "IP-hacking Rara fighting to get her tio out of Alice" },
+  { name: "Tiotropium", mnemonic: "Ale's TIO tripping in Alice in Wonderland" },
+  { name: "Nitrofurantoin", mnemonic: "(personal) on halloween guy FURIOUS driving through trick-or-treating street using NITRO" },
+  { name: "Norepinephrine", mnemonic: "scout holding a NORTH compass on the alpha side of camp, blowing ONE BETA bugle" },
+  { name: "Dobutamine", mnemonic: "girl on the beta side of camp just DOing BUGling with a beta-1 bugle (B1 > B2)" },
+  { name: "Ritodrine", mnemonic: "pregnant girl sleeping on beta side of camp, DREAMING, preventing her premature labor" },
+  { name: "Terbutaline", mnemonic: "pregnant girl sleeping on the beta side of camp, a do not disTURB sign under her" },
+  { name: "Metyrosine", mnemonic: "guy behind camp shouting 'those are MY TIRES'" },
+  { name: "α-Methyldopa", mnemonic: "alpha shaped rope (DOPE rope) beside pregnant girl holding 2 alpha candles", aliases: ["α-methyldopa", "alpha-methyldopa", "methyldopa"] },
+  { name: "Tizanidine", mnemonic: "to christine (CROSS-tine = X-tine). A letter on a relaxing chair, lit by 2 alpha candles" },
+  { name: "Prazosin", mnemonic: "opera singer PRAYing beside one put-out candle (alpha 1 antagonist). (-osin = alpha 1 antagonist)" },
+  { name: "Mirtazapine", mnemonic: "MIRTH and MISERY cam at the basketball game with two extinguished candles above the camera (α2 antagonist)." },
+  { name: "Betaxolol", mnemonic: "A-BEAM light on the B1-bugle-blocked player" },
+  { name: "Acebutolol", mnemonic: "A-BEAM light on the B1-bugle-blocked player" },
+  { name: "Carvedilol", mnemonic: "spotlight on angel playing harp on heart, CARVED candleholder with 1 extinguished candle" },
+  { name: "Timolol", mnemonic: "beta-2 tuba player has tube blocked; block looks like eye-ball, draining aqueous humor from it" },
+  { name: "Pindolol", mnemonic: "audience member playing single bugle holding heart balloon with a PIN" },
+  { name: "Echinocandins", mnemonic: "Echino-CANADIAN fur cap. They're all FUN GUYS (-fungin suffix)", aliases: ["echinocandin", "echinocandins", "caspofungin", "micafungin", "anidulafungin"] },
+  { name: "Midodrine" },
+  { name: "Ranitidine", mnemonic: "TYE DYE (-tidine) shirt on young guy holding TWO swatters (2nd gen)" },
+  { name: "Nizatidine", mnemonic: "TYE DYE (-tidine) shirt on young guy holding TWO swatters (2nd gen)" },
+  { name: "Lansoprazole", mnemonic: "Girl pulling in to the neighborhood with a PRIZE (-prazole) car" },
+  { name: "Rabeprazole", mnemonic: "Girl pulling in to the neighborhood with a PRIZE (-prazole) car" },
+  { name: "Lactulose", mnemonic: "Worker pouring sugar (lactose) into relaxing spa bath (osmotic laxative)." },
+  { name: "Milk of magnesia", mnemonic: "Magnets being used in relaxing spa (osmotic laxative).", aliases: ["milk of magnesia", "magnesium hydroxide"] },
+  { name: "Docusate", mnemonic: "Water penetrating canoe at the DOCK." },
+  { name: "Loperamide", mnemonic: "Lop-eared rabbit hopping on guy getting a μssage at Utopia relaxing spa." },
+  { name: "Diphenoxylate", mnemonic: "Dolphin fountain in the Utopia massage parlor." },
+  { name: "Insulin lispro" },
+  { name: "Insulin glulisine" },
+  { name: "Insulin aspart" },
+  { name: "NPH insulin", aliases: ["nph insulin", "isophane insulin"] },
+  { name: "Insulin detemir" },
+  { name: "Glimepiride" },
+  { name: "Glipizide" },
+  { name: "Tolbutamide" },
+  { name: "Chlorpropamide" },
+  { name: "Nateglinide" },
+  { name: "Exenatide" },
+  { name: "Liraglutide" },
+  { name: "Sitagliptin" },
+  { name: "Saxagliptin" },
+  { name: "Linagliptin" },
+  { name: "Pramlintide", mnemonic: "AMY and LYNN 2nd grade sisters holding a PRAM" },
+  { name: "Canagliflozin", mnemonic: "2nd grade teacher flossing teeth" },
+  { name: "Dapagliflozin", mnemonic: "2nd grade teacher flossing teeth" },
+  { name: "Rosiglitazone", mnemonic: "2nd grade student covered in GLITTER (-glitazone = thiazolidinedione)" },
+  { name: "Alendronate", mnemonic: "DONATE (-dronate suffix for bisphosphonates) box with 2 P coins in it beside T-rex skull with osteoclast child stuck in it" },
+  { name: "Pamidronate", mnemonic: "DONATE (-dronate suffix for bisphosphonates) box with 2 P coins in it beside T-rex skull with osteoclast child stuck in it" },
+  { name: "Zoledronate", mnemonic: "DONATE (-dronate suffix for bisphosphonates) box with 2 P coins in it beside T-rex skull with osteoclast child stuck in it" },
+  { name: "Calcitonin", mnemonic: "museum curator saying \"TONE IT DOWN\" and grabbing osteoclast child." },
+  { name: "Calcitriol", mnemonic: "robot CALCITRON at the dig site adds 1 head" },
+  { name: "Sevelamer", mnemonic: "SHOVELer in dig site moving phosphate out of GI tract" },
+  { name: "Fludrocortisone", mnemonic: "STONE henge (-sone suffix for glucocorticoids)" },
+  { name: "Mecasermin", mnemonic: "man giving a SERMON to the beanstalk" },
+  { name: "Vasopressin", mnemonic: "Guy pressing vases on the golf coarse, stressing himself out" },
+  { name: "Letrozole", mnemonic: "LETTUCE in the garden preventing the aroma of other things nearby" },
+  { name: "Clomiphene", mnemonic: "Clothespin on nose on girl in garden, prevents estrogen feedback on hypothalamus" },
+  { name: "Flutamide", mnemonic: "Guy on stage playing the FLUTE while a sound technician wearing anti-androgen earcaps adjusts the audio." },
+  { name: "Chlordiazepoxide", mnemonic: "long tapering flag (long acting benzo). (personal) putting CHLORINE on a ZIPPO LIGHTER at Ben's diner" },
+  { name: "Triazolam", mnemonic: "ALL A.M sign at Ben's diner (-olam = short acting benzo)" },
+  { name: "Midazolam", mnemonic: "ALL A.M sign at Ben's diner (-olam = short acting benzo)" },
+  { name: "Nesiritide", mnemonic: "Poster with BUMP the grump written on it (BNP synthetic) at the school dance, NESSRINE is on the poster eating a tide pod" },
+  { name: "Thiopental", mnemonic: "Alejandra's TIO intubating with a PEN in a barber shop. 'THE OL quick shave' says the TIO" },
+  { name: "Phenobarbital", mnemonic: "Coming out of the barbershop going 'PHENOmenal barbering' to your barber" },
+  { name: "Primidone", mnemonic: "PERM is DONE says the lady in the barber shop" },
+  { name: "Nitrous oxide", mnemonic: "Laughing gas put into balloon animal by clown on front yard" },
+  { name: "Enflurane", mnemonic: "Person in front yard swimming in lil pool filled with FLUORINE IN it" },
+  { name: "Naltrexone", mnemonic: "guy with shirt saying 'NO TRICKS ZONE' preventing people from relaxing at the μtopia resort" },
+  { name: "Buprenorphine", mnemonic: "BLUEPRINT beside spa at μtopia resort, long tapering flag above it. Guy holding BLUEFIN menu (bu-phin in names means partial μ opioid agonist)" },
+  { name: "Nalbuphine", mnemonic: "Guy holding BLUEFIN menu (bu-phin in names means partial μ opioid agonist)" },
+  { name: "Butorphanol", mnemonic: "Guy holding BLUEFIN menu (bu-phin in names means partial μ opioid agonist)" },
+  { name: "Dexmedetomidine", mnemonic: "the DEXter METHOD - dexter (killer) standing in the alley with all the other anesthetics explaining his method holding a 2x lit candle" },
+  { name: "Meperidine", mnemonic: "at the μtopia resort, a guy with dillated eyes going MY PURRing cat named DEAN while he holds his cat relaxed" },
+  { name: "Unfractionated heparin", mnemonic: "HEPPY hunter father holding trap with 3 bars on it (binds antithrombin III). In the cage is a foX (factor X) and a beaver (thrombin (throm-BEAVER))", aliases: ["unfractionated heparin", "ufh", "heparin"] },
+  { name: "Protamine sulfate", mnemonic: "PROTected area in forest deterring hunter (heparin) from entering" },
+  { name: "Low molecular weight heparin", mnemonic: "HEPPY hunter daughter (smaller) holding smaller cage (foX in it, but no thrombeaver = factor Xa only)", aliases: ["low molecular weight heparin", "lmwh", "enoxaparin", "dalteparin"] },
+  { name: "Bivalirudin", mnemonic: "Sign in forest saying 'No intRUDIN' with picture of gators" },
+  { name: "Argatroban", mnemonic: "Big GATOR eating beavers (thrombin)" },
+  { name: "Cyproheptadine", mnemonic: "SILLY pranks PROHIBITED sign in hand of serotonin syndrome man in Express Trips travel agency (5HT-2 blocker)" },
+  { name: "Abacavir", mnemonic: "Wizard ABRACADABRA at the NRTI table" },
+  { name: "Didanosine", mnemonic: "Sir DAN sitting at the NRTI table, awaiting phosphorylation, holding a squeezed sponge shaped like a pancreas" },
+  { name: "Emtricitabine", mnemonic: "TRICKSTER holding EXcaliBEAN the bean sword at the NRTI table" },
+  { name: "Stavudine", mnemonic: "Sir STEVE DINING on a feast (-dine suffix) at NRTI table, awaiting phosphorilation from the phosphorylation scroll (nucleoside, not tide)" },
+  { name: "Zidovudine", mnemonic: "pregnant princess IZOLDE with a DOVE symbol on her dress, DINING on a feast (-dine suffix) at NRTI table, awaiting phosphorilation from the phosphorylation scroll (nucleoside, not tide)" },
+  { name: "Lamivudine", mnemonic: "Sir LANCEalot DINING on a feast (-dine suffix) at NRTI table, awaiting phosphorilation from the phosphorylation scroll (nucleoside, not tide)" },
+  { name: "Nortriptyline", mnemonic: "Kid on a tricycle TRIPPING, yelling \"NAUR!\" in an Australian accent as he falls." },
+  { name: "Tranylcypromine", mnemonic: "\"TRY a SIP\" poster on a wine bottle in a wine cellar." },
+  { name: "Isocarboxazid", mnemonic: "BOXED wine standing in the wine cellar." },
+  { name: "Selegiline", mnemonic: "SLEDGE hammer in the wine cellar used to hit black (MAO-B) mice." },
+  { name: "Nicardipine", mnemonic: "Beside the DIPPIN station in the Calci-Yum ice cream parlor (-dipine = dihydropyridine)." },
+  { name: "Clevidipine", mnemonic: "Beside the DIPPIN station in the Calci-Yum ice cream parlor (-dipine = dihydropyridine)." },
+  { name: "Diclofenac", mnemonic: "baseball fan with sign saying \"go bLAC sox\" (for -ac)" },
+  { name: "Ketorolac", mnemonic: "baseball fan with sign saying \"go bLAC sox\" (for -ac)" },
+  { name: "Meloxicam", mnemonic: "baseball \"sox CAM\" in the audience" },
+  { name: "Piroxicam", mnemonic: "baseball \"sox CAM\" in the audience" },
+  { name: "Febuxostat", mnemonic: "XO note stopped from being passed" },
+  { name: "Probenecid", mnemonic: "Probation officer CID in CMV MEGA market" },
+  { name: "Pegloticase", mnemonic: "JUST IN CASE sign with a table on PEGs with holy water" },
+  { name: "Eplerenone", mnemonic: "APPLE holding lady at amusement park antagonizing mineral court man (antagonizes mineralcorticoid receptor)" },
+  { name: "Ethacrynic acid", mnemonic: "Code of ETHICS chart beside roller coaster cart" },
+  { name: "Fenoldopam", mnemonic: "OLD LADY PAM swinging from SINGLE ROPE (D1 receptor agonist). Pam has dilated red sleeves (arterioles)" },
+  { name: "Chlorpromazine", mnemonic: "Color-Pro paints used for Starry Night; GAZING (-azine suffix for FGAs)" },
+  { name: "Trifluoperazine", mnemonic: "lil kid TRYING to FLY over the Starry Night painting; GAZING (-azine suffix for FGAs)" },
+  { name: "Thioridazine", mnemonic: "Color THEORY used in painting of Starry Night; GAZING (-azine suffix for FGAs)" },
+  { name: "Fluphenazine", mnemonic: "lil kid TRYING to FLY over the Starry Night painting; Starry night GAZING (-azine suffix for FGAs)" },
+  { name: "Ziprasidone", mnemonic: "ZIPPER on back of fancy woman's outfit in the art museum" },
+  { name: "Colestipol", mnemonic: "choLOBSTERamine - a golden lobster preventing bile from returning" },
+  { name: "Colesevelam", mnemonic: "choLOBSTERamine - a golden lobster preventing bile from returning" },
+  { name: "Sotalol", mnemonic: "man at 3 amigos show drinking SODA and playing a muted bugle (B blocker symbol)" },
+  { name: "Dofetilide", mnemonic: "lady at 3 amigos show holding \"Till I Die\" paper (-tilide suffix)" },
+  { name: "Ibutilide", mnemonic: "lady at 3 amigos show holding \"Till I Die\" paper (-tilide suffix)" },
+  { name: "Magnesium", mnemonic: "At the disco club DJ'd by DJ Foxglove (Digoxin), man with MAGNETS on his feet" },
+  { name: "Nevirapine", mnemonic: "Forest outside of Camelot - Nevirapine - NEVER RAPING (not happening in this forest)" },
+  { name: "Delavirdine", mnemonic: "Princess DELAVIR in the nevirapine elf forest" },
+  { name: "Ribavirin", mnemonic: "RIBS being brought in the hep C cure tent" },
+  { name: "Sofosbuvir", mnemonic: "SOFA with nucleoside pattern in the hep C cure tent" },
+  { name: "Simeprevir", mnemonic: "a man simmering a soup outside the hep C cure tent" },
+  { name: "Valganciclovir", mnemonic: "sample platter with VALUE sign in CMV MEGA market" },
+];
+
+function slugifyMedicationName(name: string): string {
+  return name
+    .toLowerCase()
+    .replace(/[αβμ]/g, (match) => ({ α: "alpha", β: "beta", μ: "mu" })[match] ?? match)
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+function medicationStemEtymology(name: string): string {
+  const lowerName = name.toLowerCase();
+  if (lowerName.includes("cef")) return "cef- = cephalosporin naming stem + β-lactam ring = cell-wall antibiotic scaffold";
+  if (lowerName.endsWith("cillin")) return "-cillin = penicillin derivative suffix from Penicillium mold";
+  if (lowerName.endsWith("penem")) return "-penem = carbapenem β-lactam naming suffix";
+  if (lowerName.endsWith("mycin")) return "-mycin = antibiotic suffix originally tied to microbial natural products";
+  if (lowerName.endsWith("floxacin")) return "-floxacin = fluoroquinolone antibiotic naming suffix";
+  if (lowerName.endsWith("dipine")) return "-dipine = dihydropyridine calcium-channel blocker suffix";
+  if (lowerName.endsWith("olol")) return "-olol = β-blocker naming suffix";
+  if (lowerName.endsWith("tidine")) return "-tidine = H2 histamine receptor antagonist suffix";
+  if (lowerName.endsWith("prazole")) return "-prazole = proton pump inhibitor suffix";
+  if (lowerName.endsWith("gliflozin")) return "-gliflozin = SGLT2 inhibitor suffix";
+  if (lowerName.endsWith("gliptin")) return "-gliptin = DPP-4 inhibitor suffix";
+  if (lowerName.endsWith("glitazone")) return "-glitazone = thiazolidinedione / PPARγ agonist suffix";
+  if (lowerName.endsWith("dronate")) return "-dronate = bisphosphonate suffix for bone-resorption inhibitors";
+  if (lowerName.endsWith("zepoxide") || lowerName.endsWith("zolam") || lowerName.endsWith("zepam")) {
+    return "-zepam/-zolam = benzodiazepine-related sedative naming stem";
+  }
+  if (lowerName.endsWith("vir") || lowerName.endsWith("vudine")) return "-vir/-vudine = antiviral drug naming stem";
+  return `${name} = drug-name stem; concise name etymology used for Step 1 recognition`;
+}
+
+function templateForStep1Medication(name: string): Step1MedicationTemplate {
+  const lowerName = name.toLowerCase();
+  if (/cef|ceph/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.cephalosporin;
+  if (/(cillin|aztreonam)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY["beta-lactam"];
+  if (/penem/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.carbapenem;
+  if (/(clavulanate|tazobactam)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY["beta-lactamase-inhibitor"];
+  if (/(clarithromycin|erythromycin)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.macrolide;
+  if (/(neomycin|streptomycin|tobramycin|amikacin)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.aminoglycoside;
+  if (/floxacin/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.fluoroquinolone;
+  if (/(rifabutin|dapsone|clofazimine|isoniazid|ethambutol|pyrazinamide|rifampin)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY["tb-drug"];
+  if (/(scopolamine|ipratropium|tiotropium)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.antimuscarinic;
+  if (/(norepinephrine|dobutamine|ritodrine|terbutaline|metyrosine|methyldopa|tizanidine|midodrine|fenoldopam)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.adrenergic;
+  if (/(prazosin|phentolamine|phenoxybenzamine)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY["alpha-blocker"];
+  if (/(olol|carvedilol|timolol|pindolol|sotalol)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY["beta-blocker"];
+  if (/(echinocandin|azole|terbinafine|nystatin|amphotericin|griseofulvin|flucytosine)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.antifungal;
+  if (/(ranitidine|nizatidine|prazole|lactulose|magnesia|docusate|loperamide|diphenoxylate|psyllium|senna)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY["gi-drug"];
+  if (/(insulin|glip|gly|tolbutamide|chlorpropamide|nateglinide|exenatide|liraglutide|gliptin|pramlintide|gliflozin|glitazone)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.diabetes;
+  if (/(calcitonin|calcitriol|sevelamer|fludrocortisone|mecasermin|vasopressin|letrozole|clomiphene|flutamide|alendronate|pamidronate|zoledronate|eplerenone)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.endocrine;
+  if (/(zepoxide|zolam|thiopental|phenobarbital|primidone|nitrous oxide|enflurane|dexmedetomidine)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.sedative;
+  if (/(naltrexone|buprenorphine|nalbuphine|butorphanol|meperidine)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.opioid;
+  if (/(heparin|protamine|bivalirudin|argatroban)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.anticoagulant;
+  if (/(mirtazapine|cyproheptadine|abacavir|nortriptyline|tranylcypromine|isocarboxazid|selegiline|chlorpromazine|trifluoperazine|thioridazine|fluphenazine|ziprasidone)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.psych;
+  if (/(nicardipine|clevidipine|diclofenac|ketorolac|meloxicam|piroxicam|aspirin|febuxostat|probenecid|pegloticase|ethacrynic acid|colestipol|colesevelam|dofetilide|ibutilide|magnesium|nesiritide)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.cardiovascular;
+  if (/(vir|vudine|ribavirin|sofosbuvir|simeprevir|valganciclovir)/.test(lowerName)) return STEP1_TEMPLATE_BY_KEY.antiviral;
+  return DEFAULT_STEP1_MEDICATION_TEMPLATE;
+}
+
+const ADDITIONAL_STEP1_MNEMONIC_MEDICATIONS: MedicationEntry[] = STEP1_MNEMONIC_DRUGS.map((drug) => {
+  const template = templateForStep1Medication(drug.name);
+  return {
+    id: slugifyMedicationName(drug.name),
+    name: drug.name,
+    etymology: medicationStemEtymology(drug.name),
+    ...(drug.mnemonic ? { mnemonic: drug.mnemonic } : {}),
+    aliases: drug.aliases ?? [drug.name.toLowerCase()],
+    ...template,
+  };
+});
+
 export const MEDICATIONS: MedicationEntry[] = [
   {
     id: "digoxin",
@@ -3027,7 +3452,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Aspirin",
     etymology: "a- = acetyl + Spiraea = meadowsweet plant + -in = drug suffix",
     mnemonic: "ASA umpire on the baseball team permanently ejecting (irreversible)",
-    aliases: ["aspirin", "asa", "acetylsalicylic acid"],
+    aliases: ["aspirin", "aspirin (asa)", "asa", "acetylsalicylic acid"],
     drugClass: "NSAID / antiplatelet agent",
     mechanism:
       "Irreversibly inhibits cyclooxygenase (COX-1 >> COX-2) → ↓ thromboxane A₂ synthesis → inhibits platelet aggregation; at higher doses also ↓ prostaglandins → analgesic, antipyretic, anti-inflammatory effects.",
@@ -5862,6 +6287,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     mnemonic: "toilet paper (TP) → TMP; “TMP Treats Marrow Poorly” = megaloblastic anemia/leukopenia/granulocytopenia.",
     aliases: [
       "trimethoprim",
+      "trimethoprim (tmp)",
       "tmp",
       "trimethoprim antibiotic",
       "dihydrofolate reductase inhibitor trimethoprim",
@@ -5933,6 +6359,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     mnemonic: "rotten SULFA eggs → sulfonamide; “sulfa” smells rotten and can cause nasty hypersensitivity/SJS.",
     aliases: [
       "sulfamethoxazole",
+      "sulfamethoxazole (smx)",
       "sulphamethoxazole",
       "methoxazole",
       "smx",
@@ -13093,6 +13520,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     mnemonic: "Relaxing spa worker using a PEG drain cover (osmotic laxative).",
     aliases: [
       "polyethylene glycol",
+      "polyethylene glycol (peg)",
       "peg",
       "peg 3350",
       "peg3350",
@@ -16078,6 +16506,7 @@ export const MEDICATIONS: MedicationEntry[] = [
       "G6PD deficiency can coexist with sickle cell — both are prevalent in malaria-endemic regions; test before oxidative stress situations",
     ],
   },
+  ...ADDITIONAL_STEP1_MNEMONIC_MEDICATIONS,
 ];
 
 const medicationById = new Map(MEDICATIONS.map((m) => [m.id, m]));
@@ -16092,11 +16521,22 @@ export interface MedicationAliasMatch {
 }
 
 export function buildMedicationAliasIndex(): MedicationAliasMatch[] {
-  const matches: MedicationAliasMatch[] = [];
+  const matches: Array<MedicationAliasMatch & { exactName: boolean }> = [];
   for (const medication of MEDICATIONS) {
     for (const alias of medication.aliases) {
-      matches.push({ alias: alias.toLowerCase(), medicationId: medication.id });
+      const normalizedAlias = alias.toLowerCase();
+      matches.push({
+        alias: normalizedAlias,
+        medicationId: medication.id,
+        exactName: normalizedAlias === medication.name.toLowerCase(),
+      });
     }
   }
-  return matches.sort((a, b) => b.alias.length - a.alias.length);
+  return matches
+    .sort((a, b) => {
+      const lengthDifference = b.alias.length - a.alias.length;
+      if (lengthDifference !== 0) return lengthDifference;
+      return Number(b.exactName) - Number(a.exactName);
+    })
+    .map(({ alias, medicationId }) => ({ alias, medicationId }));
 }
