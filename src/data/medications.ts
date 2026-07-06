@@ -556,11 +556,6 @@ const STEP1_MNEMONIC_DRUGS: Step1MnemonicDrug[] = [
       "opera singer PRAYing beside one put-out candle (alpha 1 antagonist). (-osin = alpha 1 antagonist)",
   },
   {
-    name: "Mirtazapine",
-    mnemonic:
-      "MIRTH and MISERY cam at the basketball game with two extinguished candles above the camera (α2 antagonist).",
-  },
-  {
     name: "Betaxolol",
     mnemonic: "A-BEAM light on the B1-bugle-blocked player",
   },
@@ -821,23 +816,9 @@ const STEP1_MNEMONIC_DRUGS: Step1MnemonicDrug[] = [
       "Sir DAN sitting at the NRTI table, awaiting phosphorylation, holding a squeezed sponge shaped like a pancreas",
   },
   {
-    name: "Emtricitabine",
-    mnemonic: "TRICKSTER holding EXcaliBEAN the bean sword at the NRTI table",
-  },
-  {
     name: "Stavudine",
     mnemonic:
       "Sir STEVE DINING on a feast (-dine suffix) at NRTI table, awaiting phosphorilation from the phosphorylation scroll (nucleoside, not tide)",
-  },
-  {
-    name: "Zidovudine",
-    mnemonic:
-      "pregnant princess IZOLDE with a DOVE symbol on her dress, DINING on a feast (-dine suffix) at NRTI table, awaiting phosphorilation from the phosphorylation scroll (nucleoside, not tide)",
-  },
-  {
-    name: "Lamivudine",
-    mnemonic:
-      "Sir LANCEalot DINING on a feast (-dine suffix) at NRTI table, awaiting phosphorilation from the phosphorylation scroll (nucleoside, not tide)",
   },
   {
     name: "Nortriptyline",
@@ -1425,6 +1406,52 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "neprilysin-inhibitor",
+    name: "Neprilysin Inhibitor",
+    etymology:
+      "Greek nephros = kidney + lysis = loosening + -in = enzyme + inhibitor = blocker — drug class inhibiting neutral endopeptidase (neprilysin) that degrades natriuretic peptides and vasoactive mediators",
+    aliases: [
+      "neprilysin inhibitor",
+      "neprilysin inhibitors",
+      "neutral endopeptidase inhibitor",
+      "neutral endopeptidase inhibitors",
+      "neprilysin inhibitor class",
+      "arni component neprilysin",
+      "sacubitril class",
+    ],
+    drugClass: "Heart failure drug class (often combined with ARB as ARNI)",
+    mechanism:
+      "Inhibits neprilysin (neutral endopeptidase) → ↓ degradation of BNP, ANP, and bradykinin → enhanced natriuresis, vasodilation, and antifibrotic signaling; sacubitril (prodrug to active sacubitrilat) is combined with valsartan in ARNI (angiotensin receptor–neprilysin inhibitor) to simultaneously block RAAS (AT₁) and augment beneficial natriuretic peptide pathways in HFrEF.",
+    indications: [
+      "Heart failure with reduced ejection fraction (HFrEF) — sacubitril/valsartan (Entresto) ↓ mortality and hospitalization vs enalapril",
+      "Substitute for ACE inhibitor or ARB in chronic symptomatic HFrEF when tolerated",
+    ],
+    adverseEffects: [
+      "Hypotension and dizziness",
+      "Hyperkalemia",
+      "Angioedema — especially if combined with ACE inhibitor (contraindicated)",
+      "Renal dysfunction (↑ creatinine)",
+      "Cough less common than ACE inhibitors but can occur",
+    ],
+    boardsPearls: [
+      "Sacubitril/valsartan (Entresto) = ARNI — neprilysin inhibitor + ARB for HFrEF",
+      "Neprilysin degrades BNP — inhibition ↑ natriuretic peptide signaling → ↓ preload/afterload and remodeling",
+      "Cannot combine with ACE inhibitor — dual RAAS blockade + ↑ bradykinin → angioedema; 36-hour washout required",
+      "vs ACE inhibitor alone — PARADIGM-HF showed mortality benefit of sacubitril/valsartan over enalapril",
+      "vs ARB alone — ARNI adds neprilysin inhibition to AT₁ blockade",
+      "Sacubitril is a prodrug; active metabolite sacubitrilat inhibits neprilysin",
+      "Contraindicated in pregnancy; monitor K⁺ and creatinine like RAAS inhibitors",
+      "Peds: HFrEF pharmacotherapy in children differs; sacubitril/valsartan not routine pediatric boards focus",
+    ],
+    distinguishFrom: [
+      "ACE inhibitors — inhibit kininase II and block Ang II formation; cannot combine with neprilysin inhibitor",
+      "ARBs — block AT₁ only; ARNI pairs neprilysin inhibition with valsartan",
+      "Spironolactone/eplerenone — mineralocorticoid receptor antagonists; complementary in HFrEF but different mechanism",
+      "Beta-blockers — ↓ mortality in HFrEF via sympathetic blockade, not natriuretic peptide pathway",
+      "Loop diuretics — relieve congestion symptomatically; do not ↓ mortality like ARNI/ACE-I/β-blocker/MRA",
+    ],
+  },
+  {
     id: "beta-blockers",
     name: "Beta Blocker",
     etymology:
@@ -1625,6 +1652,57 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
     pediatrics:
       "Clonidine ER approved for ADHD when stimulants contraindicated — sedation and hypotension limit use. Used in neonatal abstinence syndrome (opioid withdrawal) in some protocols. Never stop abruptly in children — rebound hypertension risk. Growth hormone stimulation testing uses clonidine as provocative agent.",
+  },
+  {
+    id: "dexmedetomidine",
+    name: "Dexmedetomidine",
+    etymology:
+      "dex- = dextrorotatory stereoisomer + medetomidine = parent imidazole α₂-adrenergic agonist — selective central α₂ agonist sedative",
+    mnemonic: "(mnemonic not yet written)",
+    aliases: [
+      "dexmedetomidine",
+      "precedex",
+      "dexmedetomidine hcl",
+      "dexmedetomidine hydrochloride",
+      "iv dexmedetomidine",
+      "alpha-2 agonist dexmedetomidine",
+      "central alpha-2 agonist dexmedetomidine",
+    ],
+    drugClass: "Central α₂-adrenergic agonist (IV sedative-analgesic)",
+    mechanism:
+      "Highly selective α₂-adrenergic agonist acting in the locus coeruleus and brainstem → ↓ norepinephrine release and sympathetic outflow → sedation, anxiolysis, and mild analgesia while often preserving spontaneous respiration; does not reliably produce unconsciousness at typical doses.",
+    indications: [
+      "ICU sedation of mechanically ventilated patients (short-term infusion)",
+      "Procedural sedation requiring cooperative patient (e.g., awake fiberoptic intubation adjunct)",
+      "Adjunct anxiolysis for regional anesthesia or minor procedures",
+      "Alcohol/opioid withdrawal adjunct in selected protocols",
+    ],
+    adverseEffects: [
+      "Bradycardia and hypotension — dose-dependent sympathetic suppression",
+      "Dry mouth",
+      "Rebound hypertension/tachycardia if stopped abruptly after prolonged infusion",
+      "Sedation without guaranteed amnesia at light doses",
+      "AV block risk in susceptible patients",
+    ],
+    boardsPearls: [
+      "Dexmedetomidine = selective central α₂ agonist IV sedative (Precedex)",
+      "Cooperative sedation — patient arousable; maintains spontaneous ventilation at typical doses",
+      "Awake fiberoptic intubation — topical lidocaine + dexmedetomidine anxiolysis without paralysis",
+      "vs propofol — dexmedetomidine less respiratory depression; propofol causes hypotension and apnea",
+      "vs clonidine — both central α₂ agonists; dexmedetomidine is IV short-acting ICU/procedural sedative",
+      "vs midazolam — benzodiazepine amnesia; dexmedetomidine less respiratory depression",
+      "Bradycardia/hypotension — avoid or reduce in shock, heart block, or severe bradycardia",
+      "Does not replace analgesia for painful surgery — provides sedation/anxiolysis",
+    ],
+    distinguishFrom: [
+      "Clonidine — oral/transdermal central α₂ agonist; hypertension, ADHD, opioid withdrawal",
+      "Guanfacine — selective central α₂A agonist; ADHD and tics",
+      "Propofol — GABA_A hypnotic; rapid unconsciousness; significant hypotension and apnea",
+      "Midazolam — benzodiazepine; amnesia and anxiolysis; respiratory depression",
+      "Ketamine — NMDA dissociative anesthetic; preserves hemodynamics; different mechanism",
+    ],
+    pediatrics:
+      "Dexmedetomidine used for procedural sedation and ICU sedation in children with weight-based dosing. Bradycardia and hypotension require monitoring. Useful when spontaneous ventilation must be preserved (e.g., selected airway procedures). Not a substitute for adequate analgesia in painful procedures.",
   },
   {
     id: "guanfacine",
@@ -3252,6 +3330,55 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "meperidine",
+    name: "Meperidine",
+    etymology:
+      "me- = methyl + -peridine = phenylpiperidine opioid scaffold suffix — synthetic μ-opioid agonist (pethidine)",
+    mnemonic: "(mnemonic not yet written)",
+    aliases: [
+      "meperidine",
+      "meperidine hcl",
+      "meperidine hydrochloride",
+      "demerol",
+      "pethidine",
+      "pethidine hcl",
+      "synthetic opioid meperidine",
+    ],
+    drugClass: "Synthetic opioid agonist (μ-receptor; phenylpiperidine)",
+    mechanism:
+      "Agonist at μ-opioid receptors → analgesia, sedation, and respiratory depression; hepatic metabolism to normeperidine — a neurotoxic active metabolite that accumulates in renal failure and can cause CNS excitation (tremor, myoclonus, seizures).",
+    indications: [
+      "Moderate to severe acute pain (historical use — largely replaced by safer opioids)",
+      "Shivering in postoperative hypothermia (perioperative adjunct in some settings)",
+    ],
+    adverseEffects: [
+      "Respiratory depression",
+      "Normeperidine accumulation — seizures, myoclonus, CNS excitation (especially renal failure or repeated dosing)",
+      "Serotonin syndrome with MAO inhibitors — contraindicated combination",
+      "Miosis, sedation, constipation, nausea",
+      "Physical dependence and withdrawal",
+      "Hypotension",
+    ],
+    boardsPearls: [
+      "Meperidine (Demerol) = phenylpiperidine μ-agonist; normeperidine metabolite causes seizures",
+      "Avoid in renal failure — normeperidine accumulates → CNS toxicity",
+      "Meperidine + MAOI → serotonin syndrome — classic boards interaction",
+      "Also avoid with SSRIs/SNRIs/triptans/linezolid — serotonergic toxicity risk",
+      "vs morphine — morphine preferred; meperidine shorter duration but toxic metabolite",
+      "vs fentanyl — both synthetic phenylpiperidines; fentanyl far more potent, no normeperidine issue",
+      "Largely replaced by morphine, hydromorphone, or fentanyl in modern practice",
+    ],
+    distinguishFrom: [
+      "Morphine — gold-standard μ-agonist; morphine-6-glucuronide active metabolite (renal caution)",
+      "Fentanyl — ultrapotent phenylpiperidine; no normeperidine metabolite",
+      "Tramadol — weak μ-agonism plus SNRI activity; also serotonin syndrome risk with MAOIs",
+      "Methadone — long-acting maintenance opioid; QT prolongation",
+      "Normeperidine — toxic excitatory metabolite, not a therapeutic drug",
+    ],
+    pediatrics:
+      "Meperidine is not recommended in pediatrics due to normeperidine seizure risk and unpredictable metabolism. Codeine and tramadol also have pediatric restrictions; morphine or fentanyl preferred when opioid analgesia needed under specialist guidance.",
+  },
+  {
     id: "heroin",
     name: "Heroin",
     etymology:
@@ -3338,6 +3465,58 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Full agonist — naloxone reverses overdose but renarcotization risk due to long half-life",
       "vs fentanyl — fentanyl ultrapotent short-acting; methadone long-acting maintenance",
     ],
+  },
+  {
+    id: "buprenorphine",
+    name: "Buprenorphine",
+    etymology:
+      "bu- = butyl substituent + pre- = precursor to + -orphine = morphinan opioid scaffold — semisynthetic partial μ-opioid receptor agonist",
+    mnemonic: "(mnemonic not yet written)",
+    aliases: [
+      "buprenorphine",
+      "buprenorphine hcl",
+      "buprenorphine hydrochloride",
+      "subutex",
+      "suboxone component",
+      "partial opioid agonist buprenorphine",
+      "buprenorphine maintenance",
+    ],
+    drugClass: "Partial μ-opioid receptor agonist (opioid use disorder therapy)",
+    mechanism:
+      "Partial agonist at μ-opioid receptors — produces analgesia and suppresses withdrawal at low-moderate doses with ceiling effect on respiratory depression; high receptor affinity and slow dissociation → long duration and blocks full agonists; κ-receptor antagonist activity may contribute to mood effects.",
+    indications: [
+      "Opioid use disorder maintenance therapy — office-based prescribing (DATA waiver historically required)",
+      "Chronic pain in selected patients (transdermal patch, buccal film)",
+      "Neonatal abstinence syndrome — maternal maintenance still causes NAS but stabilizes maternal OUD",
+    ],
+    adverseEffects: [
+      "Ceiling on respiratory depression — safer than full agonists but not risk-free in polydrug overdose",
+      "Precipitated withdrawal if given to opioid-dependent patient before mild withdrawal onset",
+      "Constipation, nausea, headache, insomnia",
+      "Hepatotoxicity (rare; monitor in liver disease)",
+      "QT prolongation at high doses (less than methadone concern)",
+      "Difficult to fully reverse with naloxone due to high receptor affinity",
+    ],
+    boardsPearls: [
+      "Buprenorphine = partial μ-agonist for opioid maintenance — ceiling on respiratory depression",
+      "Suboxone = buprenorphine + naloxone (sublingual; naloxone deters IV misuse)",
+      "Must be in mild withdrawal before induction — full agonist on receptor → precipitated withdrawal",
+      "vs methadone — buprenorphine partial agonist; lower overdose risk; office-based Rx",
+      "vs naloxone — antagonist precipitates withdrawal; buprenorphine partial agonist treats withdrawal",
+      "Naloxone may not fully reverse buprenorphine overdose — high μ-receptor affinity",
+      "High affinity — displaces heroin/fentanyl from receptors",
+      "Neonatal abstinence syndrome still occurs with maternal buprenorphine — often milder than methadone",
+    ],
+    distinguishFrom: [
+      "Methadone — full μ-agonist; clinic-based maintenance; QT prolongation",
+      "Naloxone — opioid antagonist; precipitates withdrawal in dependent patients",
+      "Naltrexone — opioid antagonist for relapse prevention; requires full detox first",
+      "Pentazocine — mixed agonist-antagonist; different partial agonist profile",
+      "Morphine/heroin — full μ-agonists; no ceiling on respiratory depression",
+      "Suboxone — combination product; not synonymous with buprenorphine alone",
+    ],
+    pediatrics:
+      "Buprenorphine is not standard pediatric analgesic. Maternal buprenorphine maintenance in pregnancy causes neonatal abstinence syndrome — often delayed onset and sometimes milder than methadone-associated NAS. Accidental buccal/film exposure in toddlers causes respiratory depression — secure storage.",
   },
   {
     id: "fentanyl",
@@ -3495,6 +3674,58 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Precipitates acute withdrawal in opioid-dependent patients",
       "Pediatrics: same toxidrome; accidental ingestion or iatrogenic overdose",
     ],
+  },
+  {
+    id: "naltrexone",
+    name: "Naltrexone",
+    etymology:
+      "N-allyl = antagonist side chain + trexone = opioid antagonist naming element — long-acting competitive μ-opioid receptor antagonist",
+    mnemonic: "(mnemonic not yet written)",
+    aliases: [
+      "naltrexone",
+      "naltrexone hcl",
+      "naltrexone hydrochloride",
+      "revia",
+      "vivitrol",
+      "naltrexone injection",
+      "extended-release naltrexone",
+      "opioid antagonist naltrexone",
+    ],
+    drugClass: "Opioid receptor antagonist (long-acting)",
+    mechanism:
+      "Competitive antagonist at μ-opioid receptors (and κ/δ at higher doses) — blocks euphoric and reinforcing effects of opioids and alcohol; long oral half-life and monthly IM depot formulation provide sustained receptor blockade without intrinsic agonist activity.",
+    indications: [
+      "Opioid use disorder — relapse prevention after complete detoxification (opioid-free period required)",
+      "Alcohol use disorder — reduces craving and heavy drinking (mechanism partly via endogenous opioid modulation)",
+      "Extended-release IM (Vivitrol) for OUD maintenance when adherence to daily oral dosing is difficult",
+    ],
+    adverseEffects: [
+      "Precipitated opioid withdrawal if given while opioids still on board — must be opioid-free ~7–10 days (longer for methadone/buprenorphine)",
+      "Hepatotoxicity — monitor LFTs; contraindicated in acute hepatitis or liver failure",
+      "Nausea, headache, anxiety, insomnia",
+      "Injection-site reactions with depot formulation",
+      "Loss of opioid analgesia — patients cannot use opioids for pain while antagonized",
+    ],
+    boardsPearls: [
+      "Naltrexone = long-acting opioid antagonist for relapse prevention (not acute overdose)",
+      "vs naloxone — naloxone short-acting rescue for overdose; naltrexone maintenance therapy",
+      "vs buprenorphine — buprenorphine partial agonist treats withdrawal; naltrexone requires full detox first",
+      "Precipitated withdrawal if opioids still present — opposite of buprenorphine induction timing issue",
+      "Also used for alcohol use disorder — ↓ craving and relapse",
+      "Vivitrol = monthly IM naltrexone for OUD",
+      "Contraindicated on chronic opioids or acute withdrawal — patient must be opioid-free",
+      "Blocks opioid analgesia — warn before surgery or acute pain management",
+    ],
+    distinguishFrom: [
+      "Naloxone — short-acting emergency overdose reversal (Narcan)",
+      "Buprenorphine — partial μ-agonist maintenance; treats withdrawal",
+      "Methadone — full μ-agonist maintenance",
+      "Nalmefene — similar long-acting opioid antagonist",
+      "Disulfiram — alcohol aversion therapy via acetaldehyde accumulation, not opioid blockade",
+      "Acamprosate — glutamate modulator for alcohol use disorder",
+    ],
+    pediatrics:
+      "Naltrexone is not standard in pediatric OUD; adolescent protocols exist in specialized addiction medicine. Must ensure opioid-free status before initiation to avoid precipitated withdrawal.",
   },
   {
     id: "physostigmine",
@@ -6048,6 +6279,54 @@ export const MEDICATIONS: MedicationEntry[] = [
       "vs SSRIs — less sexual dysfunction but more sedation and orthostasis",
       "vs TCAs — less anticholinergic; still avoid MAOIs",
       "Peds: not routinely first-line; priapism risk applies to adolescents",
+    ],
+  },
+  {
+    id: "mirtazapine",
+    name: "Mirtazapine",
+    etymology:
+      "mir- = proprietary stem + taz- = triazolobenzodiazepine-like ring + -epine = antidepressant suffix — tetracyclic noradrenergic and specific serotonergic antidepressant (NaSSA)",
+    mnemonic: "(mnemonic not yet written)",
+    aliases: [
+      "mirtazapine",
+      "mirtazapine hcl",
+      "remeron",
+      "nassa",
+      "noradrenergic and specific serotonergic antidepressant",
+    ],
+    drugClass:
+      "Tetracyclic antidepressant (NaSSA — noradrenergic and specific serotonergic antidepressant)",
+    mechanism:
+      "Central α2-adrenergic autoreceptor and heteroreceptor antagonism → disinhibition of presynaptic NE and 5-HT release → ↑ synaptic norepinephrine and serotonin; also antagonizes 5-HT2A/2C, 5-HT3, and H1 receptors — net antidepressant effect with prominent sedation and appetite stimulation from H1 blockade.",
+    indications: [
+      "Major depressive disorder (especially with insomnia, anorexia, or nausea)",
+      "Adjunct in refractory depression (off-label combinations)",
+      "Appetite stimulation in cachexia or anorexia (off-label)",
+    ],
+    adverseEffects: [
+      "Sedation and increased appetite → weight gain",
+      "Dry mouth, dizziness, constipation",
+      "Orthostatic hypotension (α1 effects at higher doses)",
+      "Agranulocytosis (rare)",
+      "Serotonin syndrome with MAOIs or other serotonergic drugs",
+      "Elevated cholesterol/triglycerides with chronic use",
+    ],
+    boardsPearls: [
+      "Mirtazapine — α2 antagonist → ↑ NE and 5-HT release (not reuptake inhibition)",
+      "Also blocks 5-HT2A/2C and H1 → sedation and weight gain are classic",
+      "Lower doses often more sedating than higher doses (H1 vs α2 balance)",
+      "vs SSRIs — less sexual dysfunction and GI upset; more weight gain and sedation",
+      "vs trazodone — both sedating atypicals; mirtazapine ↑ appetite more prominently",
+      "vs TCAs — less anticholinergic and cardiotoxic in overdose",
+      "Useful depression vignette: elderly patient with insomnia, poor appetite, weight loss",
+      "Peds: not routinely first-line; same serotonergic precautions apply in adolescents",
+    ],
+    distinguishFrom: [
+      "SSRIs — SERT reuptake inhibition without α2 antagonism",
+      "Trazodone — SARI with priapism risk; similar sedation but different receptor profile",
+      "Olanzapine — antipsychotic also causing weight gain; not primary antidepressant mechanism",
+      "Cyproheptadine — H1/5-HT2 antagonist used for appetite stimulation, not antidepressant",
+      "TCAs — reuptake blockade plus anticholinergic and Na⁺ channel toxicity",
     ],
   },
   {
@@ -11102,6 +11381,58 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "nrti",
+    name: "NRTI",
+    etymology:
+      "nucleoside/nucleotide + reverse transcriptase + inhibitor — antiretroviral drug class whose members are phosphorylated to active triphosphate analogs that terminate HIV DNA chain elongation",
+    aliases: [
+      "nrti",
+      "nrtis",
+      "nucleoside reverse transcriptase inhibitor",
+      "nucleoside reverse transcriptase inhibitors",
+      "nucleotide reverse transcriptase inhibitor",
+      "nucleotide reverse transcriptase inhibitors",
+      "nucleoside analog reverse transcriptase inhibitor",
+      "nrti class",
+      "hiv nrti",
+    ],
+    drugClass: "HIV antiretroviral drug class (nucleoside/nucleotide reverse transcriptase inhibitors)",
+    mechanism:
+      "Nucleoside or nucleotide analogs competitively incorporated into proviral DNA by HIV reverse transcriptase → chain termination because analogs lack 3′-hydroxyl group; require intracellular phosphorylation (three steps for nucleosides, two for tenofovir nucleotide) to active triphosphate form.",
+    indications: [
+      "HIV-1 infection — dual-NRTI backbone in all combination ART regimens",
+      "HIV PrEP — tenofovir + emtricitabine in high-risk seronegative individuals",
+      "Perinatal HIV prophylaxis — zidovudine historically central to preventing vertical transmission",
+      "Chronic hepatitis B — lamivudine, emtricitabine, tenofovir (HBV polymerase inhibition)",
+    ],
+    adverseEffects: [
+      "Mitochondrial toxicity — inhibits mitochondrial DNA polymerase γ → lactic acidosis, hepatic steatosis, peripheral neuropathy, myopathy (class effect; worse with older agents)",
+      "Bone marrow suppression — zidovudine (anemia, neutropenia)",
+      "Renal and bone toxicity — tenofovir disoproxil fumarate (TDF)",
+      "Hypersensitivity — abacavir (HLA-B*5701 testing required)",
+      "Pancreatitis — didanosine, stavudine (older agents)",
+      "Lipodystrophy — stavudine, zidovudine (historical)",
+    ],
+    boardsPearls: [
+      "NRTI suffix -vudine (zidovudine, lamivudine, emtricitabine, abacavir) and -fovir for tenofovir (nucleotide)",
+      "Chain terminators at reverse transcriptase — always combine ≥2 drug classes, never NRTI monotherapy",
+      "M184V mutation — lamivudine/emtricitabine resistance; retains partial activity",
+      "Zidovudine (AZT) — thymidine analog; myelosuppression; perinatal prophylaxis",
+      "Lamivudine (3TC) and emtricitabine (FTC) — cytosine analogs; cross-resistance",
+      "Tenofovir — nucleotide analog; PrEP with emtricitabine; renal/bone effects with TDF",
+      "Abacavir — test HLA-B*5701 before use; hypersensitivity if positive",
+      "vs NNRTIs — NRTIs are nucleoside analogs requiring phosphorylation; NNRTIs bind RT allosterically",
+      "vs tenofovir alone — NRTI is the class; tenofovir is a nucleotide member of the class",
+    ],
+    distinguishFrom: [
+      "NNRTIs — non-nucleoside allosteric RT inhibitors (efavirenz, rilpivirine); no phosphorylation required",
+      "Protease inhibitors — block viral maturation cleavage, not reverse transcription",
+      "INSTIs — block integrase strand transfer, not RT",
+      "Nucleotide vs nucleoside — tenofovir is nucleotide (fewer phosphorylation steps); most NRTIs are nucleosides",
+      "Antiretroviral (general) — umbrella class including NRTIs, NNRTIs, PIs, INSTIs, entry inhibitors",
+    ],
+  },
+  {
     id: "atazanavir",
     name: "Atazanavir",
     etymology:
@@ -11311,6 +11642,148 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Also treats HBV — do not stop abruptly in HBV/HIV coinfection (flare risk)",
       "vs zidovudine — tenofovir less myelotoxicity; TDF has renal/bone effects instead",
       "Part of standard dual-NRTI backbone with emtricitabine in most modern regimens",
+    ],
+  },
+  {
+    id: "emtricitabine",
+    name: "Emtricitabine",
+    etymology:
+      "emtri- = emtricitabine proprietary stem + -citabine = cytosine nucleoside analog antiviral suffix (like lamivudine and zalcitabine)",
+    mnemonic: "(mnemonic not yet written)",
+    aliases: [
+      "emtricitabine",
+      "emtricitabine ftc",
+      "ftc",
+      "emtriva",
+      "truvada component",
+      "descovy component",
+      "bictegravir emtricitabine tenofovir",
+    ],
+    drugClass: "HIV nucleoside reverse transcriptase inhibitor (NRTI)",
+    mechanism:
+      "Cytosine nucleoside analog — intracellularly phosphorylated to emtricitabine triphosphate → competes with deoxycytidine triphosphate for incorporation into viral DNA by HIV reverse transcriptase → chain termination after insertion (lacks 3′-OH group).",
+    indications: [
+      "HIV-1 infection — dual-NRTI backbone in combination ART (with tenofovir as Truvada or Descovy)",
+      "HIV pre-exposure prophylaxis (PrEP) with tenofovir in high-risk seronegative individuals",
+      "Chronic hepatitis B infection (also active against HBV polymerase)",
+    ],
+    adverseEffects: [
+      "Headache, insomnia, rash, GI upset (generally well tolerated)",
+      "Skin hyperpigmentation (palms/soles — more common in children)",
+      "Lactic acidosis and hepatic steatosis (class NRTI mitochondrial toxicity — rare)",
+      "Immune reconstitution inflammatory syndrome (IRIS) when combined in ART",
+    ],
+    boardsPearls: [
+      "Emtricitabine (FTC) — cytosine NRTI; paired with tenofovir in Truvada (TDF/FTC) and Descovy (TAF/FTC)",
+      "PrEP = tenofovir + emtricitabine for HIV prevention in high-risk patients",
+      "M184V mutation — lamivudine/emtricitabine resistance; retains some antiviral activity",
+      "vs lamivudine (3TC) — same cytosine analog class and cross-resistance; emtricitabine longer half-life",
+      "vs tenofovir — FTC is nucleoside analog requiring three phosphorylations; tenofovir is nucleotide analog",
+      "Also treats HBV — do not stop abruptly in HBV/HIV coinfection (flare risk)",
+      "Combine with ≥1 other antiretroviral class — never NRTI monotherapy",
+      "Peds: approved for pediatric HIV in combination regimens; monitor for IRIS and adherence",
+    ],
+    distinguishFrom: [
+      "Tenofovir — nucleotide RTI backbone partner; renal/bone toxicity with TDF formulation",
+      "Lamivudine — closely related cytosine NRTI with overlapping resistance (M184V)",
+      "Zidovudine — thymidine NRTI; myelosuppression, not cytosine analog",
+      "Efavirenz — NNRTI, not NRTI; CNS side effects and teratogenicity",
+      "Tenofovir/emtricitabine fixed-dose combination — Truvada/Descovy are combination products, not a separate drug mechanism",
+    ],
+  },
+  {
+    id: "lamivudine",
+    name: "Lamivudine",
+    etymology:
+      "lami- = lamivudine proprietary stem + -vudine = nucleoside reverse transcriptase inhibitor suffix (cytosine analog, like emtricitabine)",
+    mnemonic: "(mnemonic not yet written)",
+    aliases: [
+      "lamivudine",
+      "lamivudine 3tc",
+      "3tc",
+      "epivir",
+      "lamivudine hiv",
+      "lamivudine hbv",
+    ],
+    drugClass: "HIV nucleoside reverse transcriptase inhibitor (NRTI)",
+    mechanism:
+      "Cytosine nucleoside analog — intracellular phosphorylation to lamivudine triphosphate → competes with deoxycytidine triphosphate for incorporation into viral DNA by HIV reverse transcriptase and HBV polymerase → chain termination (lacks 3′-OH).",
+    indications: [
+      "HIV-1 infection — dual-NRTI backbone in combination ART",
+      "Chronic hepatitis B infection",
+      "Historically combined with zidovudine as Combivir backbone",
+    ],
+    adverseEffects: [
+      "Headache, fatigue, nausea (generally well tolerated)",
+      "Lactic acidosis and hepatic steatosis (class NRTI mitochondrial toxicity — rare)",
+      "Pancreatitis (rare, especially with didanosine co-therapy historically)",
+      "Flare of hepatitis B if discontinued in HBV/HIV coinfection",
+    ],
+    boardsPearls: [
+      "Lamivudine (3TC) — cytosine NRTI; also treats HBV",
+      "M184V mutation — lamivudine/emtricitabine resistance; virus may retain partial susceptibility",
+      "Cross-resistance with emtricitabine (FTC) — same cytosine analog class",
+      "vs zidovudine — lamivudine lacks prominent myelosuppression",
+      "vs emtricitabine — similar mechanism; emtricitabine longer half-life, used in modern PrEP regimens",
+      "Do not stop abruptly in HBV coinfection — hepatitis flare risk",
+      "Combine with ≥1 other antiretroviral class — never NRTI monotherapy for HIV",
+      "Peds: used in pediatric HIV regimens; weight-based dosing",
+    ],
+    distinguishFrom: [
+      "Emtricitabine — closely related cytosine NRTI with overlapping M184V resistance",
+      "Zidovudine — thymidine NRTI with myelosuppression; perinatal prophylaxis role",
+      "Tenofovir — nucleotide RTI; renal/bone toxicity with TDF",
+      "Efavirenz — NNRTI, not nucleoside analog",
+      "Entecavir — HBV polymerase inhibitor without HIV activity (when HBV-only therapy needed)",
+    ],
+  },
+  {
+    id: "zidovudine",
+    name: "Zidovudine",
+    etymology:
+      "zido- = azido group in chemical structure + -vudine = nucleoside reverse transcriptase inhibitor suffix — thymidine analog also called azidothymidine (AZT)",
+    mnemonic: "(mnemonic not yet written)",
+    aliases: [
+      "zidovudine",
+      "azt",
+      "azidothymidine",
+      "retrovir",
+      "zdv",
+      "zidovudine hiv",
+      "zidovudine perinatal prophylaxis",
+    ],
+    drugClass: "HIV nucleoside reverse transcriptase inhibitor (NRTI)",
+    mechanism:
+      "Thymidine nucleoside analog — phosphorylated to zidovudine triphosphate → incorporated by HIV reverse transcriptase into proviral DNA → chain termination due to absent 3′-hydroxyl group.",
+    indications: [
+      "HIV-1 infection — component of combination ART (less first-line today but still tested)",
+      "Perinatal and intrapartum prophylaxis to reduce vertical HIV transmission (with maternal ART)",
+      "Neonatal zidovudine prophylaxis for infants born to HIV-positive mothers",
+      "Post-exposure prophylaxis (component of some regimens)",
+    ],
+    adverseEffects: [
+      "Bone marrow suppression — anemia, neutropenia (dose-limiting hallmark)",
+      "Headache, nausea, myalgia",
+      "Lactic acidosis and hepatic steatosis (mitochondrial toxicity — NRTI class)",
+      "Lipodystrophy and myopathy (especially with prolonged use)",
+      "Hyperbilirubinemia (mild, unconjugated)",
+    ],
+    boardsPearls: [
+      "Zidovudine (AZT) — thymidine NRTI; myelosuppression is classic toxicity",
+      "Vertical transmission prevention — maternal ART + intrapartum AZT + infant AZT prophylaxis",
+      "Monitor CBC — anemia/neutropenia may require transfusion or dose adjustment",
+      "vs lamivudine/emtricitabine — cytosine analogs better tolerated, less marrow suppression",
+      "vs tenofovir — modern backbones favor tenofovir/emtricitabine; AZT still boards-relevant for perinatal vignettes",
+      "Mitochondrial toxicity — NRTIs inhibit polymerase γ; lactic acidosis risk",
+      "Combivir = zidovudine + lamivudine fixed-dose combination",
+      "Peds: neonatal zidovudine 6 weeks standard for HIV-exposed infants when mother on effective ART; dosing weight-based",
+    ],
+    distinguishFrom: [
+      "Lamivudine/emtricitabine — cytosine NRTIs without prominent myelosuppression",
+      "Tenofovir — nucleotide RTI; renal/bone toxicity instead of marrow suppression",
+      "Stavudine — older NRTI with severe lipodystrophy/neuropathy; largely replaced",
+      "Vertical transmission — clinical route prevented by zidovudine prophylaxis, not the drug mechanism itself",
+      "Ganciclovir — also causes myelosuppression but targets CMV, not HIV RT",
     ],
   },
   {
@@ -11633,6 +12106,58 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
     pediatrics:
       "Itraconazole used for endemic dimorphic mycoses and sporotrichosis in children with weight-based dosing. Oral solution preferred when absorption concerns exist. Monitor LFTs; heart failure contraindication applies to pediatrics.",
+  },
+  {
+    id: "ketamine",
+    name: "Ketamine",
+    etymology:
+      "ket- = ketone substituent + -amine = amine group — arylcyclohexylamine dissociative anesthetic",
+    mnemonic: "(mnemonic not yet written)",
+    aliases: [
+      "ketamine",
+      "ketalar",
+      "ketamine hydrochloride",
+      "dissociative anesthetic ketamine",
+      "iv ketamine",
+    ],
+    drugClass: "IV dissociative general anesthetic (NMDA receptor antagonist)",
+    mechanism:
+      "Noncompetitive antagonist at NMDA glutamate receptors → dissociative anesthesia (cortical disconnection), analgesia, and amnesia; indirect sympathomimetic effect via catecholamine release → often preserves or ↑ heart rate and blood pressure despite CNS depression.",
+    indications: [
+      "Rapid sequence intubation induction in trauma, shock, or reactive airway disease when hypotension must be avoided",
+      "Procedural sedation and analgesia (especially in emergency and pediatric settings)",
+      "Adjunct analgesia for severe pain (subanesthetic doses)",
+      "Treatment-resistant depression (subanesthetic IV infusions — emerging use)",
+    ],
+    adverseEffects: [
+      "Emergence reactions — vivid dreams, delirium, hallucinations on recovery",
+      "↑ oral and airway secretions — may require antisialagogue",
+      "Hypertension and tachycardia — sympathetic stimulation (usually transient)",
+      "Nystagmus and dissociative state during anesthesia",
+      "↑ ICP debated — traditionally cautioned in head injury; context-dependent",
+      "Nausea and vomiting",
+      "Potential abuse at high doses (related to PCP mechanism)",
+    ],
+    boardsPearls: [
+      "Ketamine = NMDA receptor antagonist; dissociative anesthetic",
+      "Maintains BP/HR via sympathetic stimulation — useful in hypovolemic trauma vs propofol hypotension",
+      "Bronchodilation via catecholamines — useful in asthma/reactive airway disease at induction",
+      "vs propofol — ketamine preserves hemodynamics; propofol causes hypotension",
+      "vs etomidate — both used in shock; ketamine ↑ sympathetic tone, etomidate hemodynamically neutral",
+      "vs PCP — same NMDA antagonism; ketamine is clinical anesthetic, PCP is illicit toxidrome",
+      "vs dextromethorphan — both NMDA antagonists; ketamine is IV anesthetic, DXM is OTC antitussive",
+      "Emergence phenomena — benzodiazepine may blunt recovery agitation",
+    ],
+    distinguishFrom: [
+      "Phencyclidine (PCP) — same NMDA mechanism; violent agitation, nystagmus, illicit intoxication focus",
+      "Propofol — GABA_A potentiation; rapid on/off; significant hypotension",
+      "Etomidate — GABA_A agonist; hemodynamically stable; ↓ cortisol synthesis",
+      "Dextromethorphan — low-affinity NMDA antagonist at antitussive doses; serotonin syndrome risk with SSRIs",
+      "Nitrous oxide — NMDA antagonist inhalational agent; different clinical profile",
+      "Memantine — low-affinity NMDA antagonist for Alzheimer disease, not anesthetic",
+    ],
+    pediatrics:
+      "Ketamine is commonly used for pediatric procedural sedation and induction because it preserves airway reflexes and hemodynamics better than propofol. Emergence reactions occur in children; co-administered benzodiazepine may reduce agitation. Avoid in children with conditions where ↑ ICP or hypertension is dangerous without specialist guidance.",
   },
   {
     id: "ketoconazole",
@@ -15269,6 +15794,48 @@ export const MEDICATIONS: MedicationEntry[] = [
     ],
   },
   {
+    id: "enflurane",
+    name: "Enflurane",
+    etymology:
+      "en- = ethyl group + fluorine substituent + -ane = hydrocarbon anesthetic suffix — halogenated ether volatile anesthetic",
+    mnemonic: "(mnemonic not yet written)",
+    aliases: [
+      "enflurane",
+      "ethrane",
+      "enflurane inhalation",
+      "volatile enflurane",
+    ],
+    drugClass: "Inhalational volatile anesthetic (historical)",
+    mechanism:
+      "Halogenated ether volatile anesthetic — enhances GABA_A receptor activity, inhibits neuronal excitability, ↓ CMRO₂; metabolized to inorganic fluoride → potential renal tubular toxicity with prolonged exposure; causes dose-dependent myocardial depression and vasodilation.",
+    indications: [
+      "Historical maintenance of general anesthesia (largely replaced by sevoflurane/desflurane)",
+    ],
+    adverseEffects: [
+      "Nephrotoxicity — fluoride metabolite with prolonged anesthesia or repeated exposure",
+      "Hypotension — myocardial depression and vasodilation",
+      "Respiratory depression",
+      "Malignant hyperthermia trigger (with succinylcholine in RYR1 susceptibility)",
+      "Seizure activity at high concentrations (cortical irritability)",
+    ],
+    boardsPearls: [
+      "Enflurane = historical volatile anesthetic; largely replaced by sevoflurane",
+      "MAC ~1.7% — intermediate potency among volatiles",
+      "Fluoride metabolite → renal toxicity concern with prolonged use",
+      "Triggers malignant hyperthermia — RYR1 mutation; treat with dantrolene",
+      "vs isoflurane/sevoflurane — modern agents preferred; less nephrotoxicity concern",
+      "vs halothane — enflurane less hepatotoxic; both MH triggers",
+      "High concentrations may provoke seizure-like EEG activity",
+    ],
+    distinguishFrom: [
+      "Isoflurane — structural isomer; MAC ~1.15%; widely used before sevoflurane dominance",
+      "Sevoflurane — modern agent; preferred mask induction; MAC ~2%",
+      "Halothane — alkane volatile; halothane hepatitis risk",
+      "Desflurane — very low blood/gas solubility; rapid emergence",
+      "Nitrous oxide — weak anesthetic (MAC ~104%); not interchangeable with potent volatiles",
+    ],
+  },
+  {
     id: "halothane",
     name: "Halothane",
     etymology:
@@ -15667,6 +16234,61 @@ export const MEDICATIONS: MedicationEntry[] = [
       "Alcohol intoxication — slurred speech, ataxia; not dissociative psychosis with nystagmus",
       "Anticholinergic toxidrome — dry skin, urinary retention, hyperthermia; no NMDA dissociation",
       "Psychotic disorder — primary psychiatric illness; PCP intoxication is acute drug-specific syndrome",
+    ],
+  },
+  {
+    id: "mdma",
+    name: "MDMA (3,4-Methylenedioxymethamphetamine)",
+    etymology:
+      "3,4-methylenedioxy- (methylenedioxy ring substituent) + methamphetamine (α-methylphenethylamine stimulant backbone) — empathogen-entactogen structurally related to amphetamines",
+    mnemonic: "(mnemonic not yet written)",
+    aliases: [
+      "mdma",
+      "3,4-methylenedioxymethamphetamine",
+      "methylenedioxymethamphetamine",
+      "ecstasy",
+      "molly",
+      "mandy",
+      "x",
+      "e",
+      "empathogen",
+      "entactogen",
+    ],
+    drugClass:
+      "Empathogen-entactogen / illicit serotonergic stimulant (substituted amphetamine)",
+    mechanism:
+      "Promotes reverse transport and release of serotonin (primary), dopamine, and norepinephrine via SERT, DAT, and NET → marked ↑ synaptic 5-HT → euphoria, emotional openness, and empathogenic effects; also sympathomimetic stimulation from catecholamine release → tachycardia, hypertension, hyperthermia.",
+    indications: [
+      "Boards focus: acute intoxication, serotonin syndrome risk, and hyperthermia/hyponatremia — no routine clinical indication on Step 1",
+      "Investigational PTSD therapy (controlled settings) — outside classic Step 1 prescribing",
+    ],
+    adverseEffects: [
+      "Serotonin syndrome — especially with SSRIs, SNRIs, MAOIs, or other serotonergics",
+      "Hyperthermia and rhabdomyolysis (dance/rave setting, impaired thermoregulation)",
+      "Hyponatremia from excessive free-water intake (SIADH-like syndrome at parties)",
+      "Tachycardia, hypertension, mydriasis, diaphoresis",
+      "Anxiety, agitation, jaw clenching (bruxism), trismus",
+      "Depression and fatigue in days after use ('Tuesday blues')",
+      "Cardiotoxicity with chronic heavy use",
+      "Neurotoxicity to serotonergic neurons with repeated high-dose exposure (animal models)",
+    ],
+    boardsPearls: [
+      "MDMA = 3,4-methylenedioxymethamphetamine — ecstasy/molly; empathogen with ↑ serotonin release",
+      "Serotonin syndrome vignette: MDMA + SSRI/MAOI → hyperthermia, clonus, agitation, autonomic instability",
+      "vs amphetamines/cocaine — MDMA is more serotonergic (empathogenic); classic stimulants are more catecholaminergic",
+      "vs LSD — 5-HT2A psychedelic hallucinogen; MDMA is entactogen with stimulant features, not classic visual psychedelic",
+      "Hyperthermia + rhabdomyolysis at rave — aggressive cooling and fluids; watch for hyponatremia if excessive water intake",
+      "Hyponatremia from MDMA-associated polydipsia — do not reflexively give hypotonic fluids if Na⁺ already low",
+      "No specific antidote — supportive care; benzodiazepines for agitation; cyproheptadine considered in serotonin syndrome",
+      "Peds: adolescent rave/party intoxication; same serotonin syndrome and hyponatremia risks as adults",
+    ],
+    distinguishFrom: [
+      "Amphetamines/methamphetamine — predominantly catecholamine release; less prominent empathogenic 5-HT surge",
+      "Cocaine — reuptake blockade at DAT/NET/SERT; shorter duration than MDMA intoxication",
+      "LSD/psilocybin — 5-HT2A agonist psychedelics; perceptual distortion predominant",
+      "Serotonin syndrome from SSRI alone — requires excess serotonergic load; MDMA is common precipitant in polydrug vignettes",
+      "Heat stroke — exertional hyperthermia without serotonergic toxidrome or polydipsia",
+      "Anticholinergic toxidrome — dry skin, urinary retention; MDMA causes diaphoresis and sympathomimetic wet skin",
     ],
   },
   {

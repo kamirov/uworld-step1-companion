@@ -21591,6 +21591,59 @@ export const SYMPTOMS: SymptomEntry[] = [
       "DOPA-responsive dystonia often presents in childhood with gait disturbance and diurnal worsening; acute dystonic reactions occur in children given antiemetics or antipsychotics — treat promptly with diphenhydramine.",
   },
   {
+    id: "restlessness",
+    name: "Restlessness",
+    etymology:
+      "Latin restare = to remain + -less = without + -ness = state — subjective inability to relax or remain still, with or without overt motor agitation",
+    aliases: [
+      "restlessness",
+      "restless",
+      "motor restlessness",
+      "psychomotor restlessness",
+      "inner restlessness",
+      "subjective restlessness",
+      "inability to sit still",
+      "pacing",
+    ],
+    definition:
+      "Distressing subjective urge to move or inability to remain calm and still — may present with overt pacing, fidgeting, or shifting position, or as inner tension without prominent motor activity; etiology spans psychiatric, neurologic, metabolic, and drug-induced causes.",
+    mechanism:
+      "Depends on context — dopaminergic excess (stimulants, mania, withdrawal), dopaminergic blockade (akathisia), serotonergic excess (serotonin syndrome), hypoxia/hypercapnia, pain, delirium, or primary anxiety drive motor and subjective unrest through overlapping cortical, limbic, and basal ganglia circuits.",
+    thinkOf: [
+      "Akathisia — antipsychotic or metoclopramide D₂ blockade days after drug start",
+      "Serotonin syndrome — SSRI + MAOI or MDMA; clonus and hyperreflexia accompany restlessness",
+      "Alcohol or benzodiazepine withdrawal — autonomic hyperactivity and agitation",
+      "Hyperthyroidism — heat intolerance, tremor, anxiety, weight loss",
+      "Delirium — fluctuating attention with agitation (infection, drugs, metabolic)",
+      "Mania or severe anxiety — mood disorder with decreased sleep and pressured activity",
+      "Stimulant intoxication — cocaine, amphetamines, caffeine excess",
+      "Hypoxia or hypercapnia — COPD exacerbation, respiratory failure",
+      "Pain or urinary retention — discomfort-driven agitation, especially in elderly",
+      "Akathisia-like restlessness — SSRI/SNRI initiation (less common than antipsychotic akathisia)",
+    ],
+    pairWith: [
+      "Restlessness days after starting antipsychotic → akathisia; do not increase antipsychotic dose",
+      "Restlessness + clonus + hyperthermia + SSRI/MAOI → serotonin syndrome",
+      "Restlessness + tremor + heat intolerance + weight loss → hyperthyroidism",
+      "Elderly patient + new restlessness + fluctuating attention → delirium workup (infection, drugs)",
+      "Restlessness + insomnia + elevated mood + grandiosity → mania",
+      "Restlessness after stopping alcohol/benzodiazepines → withdrawal; risk of seizures",
+      "Restlessness + stimulant use + mydriasis + tachycardia → sympathomimetic toxidrome",
+      "Child on antipsychotic unable to sit in class → consider akathisia before labeling ADHD worsening",
+    ],
+    distinguishFrom: [
+      "Akathisia — specific EPS from D₂ blockade with compulsive pacing; drug-timed onset",
+      "Agitation — broader combative or distressed behavior; may include psychosis or delirium without stereotyped pacing",
+      "Anxiety — worry-driven arousal; may lack prominent motor compulsion to move",
+      "Restless legs syndrome — evening leg-focused urge relieved by movement; sleep disruption predominant",
+      "Mania — elevated mood, decreased sleep, and grandiosity beyond isolated restlessness",
+      "Chorea — involuntary flowing movements, not subjective compulsion to pace",
+      "Delirium tremens — alcohol withdrawal with autonomic instability and hallucinations",
+    ],
+    pediatrics:
+      "Children may express restlessness as irritability, inability to sit in school, or sleep disruption — consider medication side effects (stimulants, antipsychotics, SSRIs), hyperthyroidism, and delirium from infection. Akathisia from antiemetics or antipsychotics is often misattributed to behavioral disorders.",
+  },
+  {
     id: "akathisia",
     name: "Akathisia",
     etymology: "Greek a = without + kathisia = sitting (inability to remain seated)",
@@ -23270,6 +23323,43 @@ export const SYMPTOMS: SymptomEntry[] = [
     ],
     pediatrics:
       "Juvenile dermatomyositis shows Gottron papules and heliotrope rash with proximal weakness; calcinosis cutis more common than in adults. Differentiate from viral exanthems and eczema by distribution over MCPs/knuckles and associated myositis labs.",
+  },
+  {
+    id: "xanthopsia",
+    name: "Xanthopsia",
+    etymology:
+      "Greek xanthos = yellow + ops = eye — perception of a yellow or yellow-green tint to vision",
+    aliases: [
+      "xanthopsia",
+      "yellow vision",
+      "yellow-green vision",
+      "yellow tinted vision",
+      "yellow-tinted vision",
+      "digoxin yellow vision",
+    ],
+    definition:
+      "Subjective yellow or yellow-green discoloration of the visual field — a classic early sign of digoxin and cardiac glycoside toxicity, often preceding serious arrhythmias.",
+    mechanism:
+      "Cardiac glycosides may alter retinal cone function or color-processing pathways (exact mechanism debated); classically associated with inhibition of Na⁺/K⁺-ATPase in retinal tissue and disturbed photoreceptor signaling. Hypokalemia lowers the therapeutic/toxic threshold and worsens toxicity.",
+    thinkOf: [
+      "Digoxin toxicity — GI upset + arrhythmia + visual change",
+      "Cardiac glycoside adverse effect — narrow therapeutic window",
+      "Yellow-green halos or overall yellow tint — boards buzzword for digoxin",
+      "Hypokalemia, renal failure, or interacting drugs (↑ digoxin level) in same patient",
+    ],
+    pairWith: [
+      "Xanthopsia + nausea/vomiting + PVCs or bradycardia → digoxin toxicity",
+      "Visual change on digoxin + hypokalemia → increased toxicity risk",
+      "Xanthopsia + heart failure patient on lanoxin → check level, K⁺, Mg²⁺, renal function",
+      "GI symptoms + any arrhythmia on digoxin → toxicity until proven otherwise",
+    ],
+    distinguishFrom: [
+      "PDE-5 inhibitor blue vision — sildenafil cross-reactivity with retinal PDE-6, not yellow tint",
+      "Visual disturbance — umbrella term; xanthopsia is specific yellow/yellow-green perception",
+      "Jaundice/scleral icterus — tissue bilirubin deposition; patient does not perceive yellow vision",
+      "Cataract or nuclear sclerosis — gradual blur/yellowing of lens, not acute drug toxicity sign",
+      "Photopsia/halos from angle-closure glaucoma — painful red eye, mid-dilated pupil",
+    ],
   },
   {
     id: "xanthoma",

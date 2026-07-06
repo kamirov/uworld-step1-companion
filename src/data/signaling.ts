@@ -5365,6 +5365,56 @@ export const SIGNALING_MOLECULES: SignalingEntry[] = [
       "Atropine overdose in children can cause hyperthermia, delirium, and paradoxical CNS excitation from M1 blockade in an immature CNS.",
   },
   {
+    id: "serotonin-5-ht2-receptor",
+    name: "Serotonin 5-HT₂ Receptor",
+    etymology:
+      "5-hydroxytryptamine (5-HT) + ₂ = second receptor family (subscript) + receptor = receiver — Gq-coupled serotonergic receptor family with subtypes 2A, 2B, and 2C",
+    aliases: [
+      "serotonin 5-ht2 receptor",
+      "5-ht2 receptor",
+      "5ht2 receptor",
+      "5-ht-2 receptor",
+      "ht2 receptor",
+      "serotonergic 5-ht2",
+      "serotonin 2 receptor",
+      "5-ht2 family",
+      "5-ht2 receptors",
+    ],
+    type: "Signaling pathway",
+    source:
+      "CNS (cortex, basal ganglia, raphe projections), platelets, vascular smooth muscle, and peripheral tissues — subtype distribution varies (2A cortical/psychedelic, 2B cardiac valvulopathy risk, 2C appetite/mood)",
+    receptor:
+      "Gq-coupled GPCR family (5-HT2A, 5-HT2B, 5-HT2C) → phospholipase C → IP3/DAG → ↑ intracellular Ca²⁺",
+    function:
+      "Second major serotonin receptor family mediating excitatory postsynaptic signaling, vascular smooth muscle contraction, platelet shape change, and CNS effects on mood, perception, and appetite; 5-HT2A antagonism by atypical antipsychotics modulates D2 blockade profile; 5-HT2A agonism underlies classic psychedelic effects.",
+    clinicalRelevance: [
+      "Atypical antipsychotics — 5-HT2A antagonism reduces EPS when combined with D2 blockade",
+      "LSD and psilocybin — 5-HT2A agonists (key 5-HT2 family subtype on boards)",
+      "Serotonin syndrome — excess 5-HT signaling across multiple receptor families",
+      "Fenfluramine/phentermine (fen-phen) — 5-HT2B agonism linked to valvular heart disease",
+      "Mirtazapine and cyproheptadine — 5-HT2A/2C antagonism (sedation, appetite)",
+      "Trazodone — 5-HT2A antagonist contributing to antidepressant and hypnotic effects",
+    ],
+    boardsPearls: [
+      "5-HT₂ family = Gq GPCRs — subtypes 2A, 2B, 2C (boards focus on 2A)",
+      "5-HT2A — psychedelics (LSD), atypical antipsychotic antagonism, cortical signaling",
+      "5-HT2B — fenfluramine valvulopathy association (serotonergic mitogenic valvular fibrosis)",
+      "5-HT2C — appetite, mood; mirtazapine blocks 2A/2C contributing to weight gain",
+      "5-HT₂ vs 5-HT₃: 5-HT3 is ligand-gated ion channel (ondansetron); 5-HT2 is Gq GPCR",
+      "5-HT₂ vs 5-HT₁: triptans are 5-HT1B/1D agonists for migraine, not 5-HT2 agonists",
+      "Atypical antipsychotics: D2 block + 5-HT2A block → less EPS than haloperidol",
+    ],
+    distinguishFrom: [
+      "Serotonin 5-HT2A receptor — specific subtype; primary psychedelic and antipsychotic target",
+      "Serotonin 5-HT3 receptor — ligand-gated ion channel; ondansetron antagonist",
+      "Serotonin 5-HT1 receptors — Gi/Gq subtypes; triptan and buspirone targets",
+      "Serotonin — neurotransmitter ligand; 5-HT₂ receptors are postsynaptic targets",
+      "Dopamine D2 receptor — primary antipsychotic target; often co-modulated with 5-HT2A",
+    ],
+    pediatrics:
+      "SSRIs and serotonergic drugs increase serotonin syndrome risk at any age; pediatric antidepressant trials monitor for activation and behavioral changes.",
+  },
+  {
     id: "serotonin-5-ht2a-receptor",
     name: "Serotonin 5-HT2A Receptor",
     etymology:

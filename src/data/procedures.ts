@@ -3627,6 +3627,58 @@ export const PROCEDURES: ProcedureEntry[] = [
       "Neonates — use irradiated, CMV-safe, leukoreduced PRBCs; small volumes (10–15 mL/kg) for anemia or exchange transfusion. Hyperkalemia risk with rapid infusion of stored units in infants. Chronic transfusion in thalassemia/sickle cell requires iron chelation. Pediatric hemolytic transfusion reaction presents with fever, hypotension, and hemoglobinuria — stop transfusion immediately.",
   },
   {
+    id: "fresh-frozen-plasma",
+    name: "Fresh Frozen Plasma (FFP)",
+    etymology:
+      "fresh = collected and processed promptly + frozen = stored at ≤−18°C + plasma = acellular liquid portion of blood containing clotting factors and proteins",
+    aliases: [
+      "fresh frozen plasma",
+      "ffp",
+      "frozen plasma",
+      "plasma transfusion",
+      "fresh plasma",
+      "thawed plasma",
+    ],
+    definition:
+      "Plasma separated from whole blood and frozen within 8 hours of collection — thawed before transfusion to replace multiple labile and stable clotting factors, antithrombin, and fibrinogen when synthetic concentrates are unavailable or broad factor replacement is needed.",
+    indications: [
+      "Active bleeding with coagulopathy and prolonged PT/aPTT — liver disease, DIC, massive transfusion",
+      "Massive transfusion protocol — balanced resuscitation with PRBCs and platelets (typically 1:1:1 ratio)",
+      "Urgent warfarin reversal with active bleeding when prothrombin complex concentrate (PCC) unavailable",
+      "Thrombotic thrombocytopenic purpura plasma exchange (source plasma in apheresis)",
+      "Hereditary antithrombin deficiency with thrombosis when concentrate unavailable",
+      "Disseminated intravascular coagulation with bleeding and low fibrinogen despite cryoprecipitate",
+    ],
+    keyMeasurements: [
+      "ABO-compatible plasma required (no Rh restriction for plasma)",
+      "Typical adult dose 10–15 mL/kg (~4 units) to raise factor levels ~20–30%",
+      "Thaw at 37°C in water bath; infuse within 24 h after thawing (4 h if room temperature)",
+      "Monitor PT, aPTT, fibrinogen, and clinical bleeding during resuscitation",
+      "Massive transfusion protocol — empiric early FFP with every 4–6 units PRBCs before labs return",
+    ],
+    complications: [
+      "Transfusion-related acute lung injury (TRALI) — noncardiogenic pulmonary edema",
+      "Transfusion-associated circulatory overload (TACO) — volume overload in vulnerable patients",
+      "Allergic reaction to plasma proteins — urticaria to anaphylaxis",
+      "Febrile nonhemolytic transfusion reaction",
+      "Infection transmission (low with screening) — viral, bacterial",
+      "Citrate toxicity with rapid infusion — hypocalcemia",
+      "Transfusion-associated graft-versus-host disease (rare)",
+    ],
+    boardsPearls: [
+      "FFP = broad clotting factor replacement; does not raise platelet count or Hgb",
+      "Massive transfusion → dilutional coagulopathy + citrate hypocalcemia → give FFP and platelets early",
+      "vs PRBCs — FFP replaces coagulation factors; PRBCs replace oxygen-carrying capacity",
+      "vs cryoprecipitate — cryo concentrates fibrinogen, vWF, factor XIII; FFP is broader factor pool",
+      "vs platelet transfusion — platelets for thrombocytopenic bleeding; FFP does not contain functional platelets",
+      "vs PCC — PCC is concentrated factors II, VII, IX, X for urgent warfarin reversal; FFP requires larger volume",
+      "Liver failure coagulopathy — FFP transiently corrects PT/aPTT but short half-life; treat underlying liver disease",
+      "ABO compatibility required; Rh type irrelevant for plasma transfusion",
+    ],
+    pediatrics:
+      "Neonatal and pediatric FFP dosing by weight (10–15 mL/kg). Used in neonatal liver failure, DIC, and exchange protocols. Volume overload risk is higher in infants — monitor closely for TACO. Irradiated products when GVHD risk.",
+  },
+  {
     id: "blood-transfusion",
     name: "Blood Transfusion",
     etymology:
@@ -4199,6 +4251,63 @@ export const PROCEDURES: ProcedureEntry[] = [
     ],
     pediatrics:
       "Adjustable gastric banding is rarely used in adolescents today; sleeve gastrectomy or multidisciplinary lifestyle programs are more common. If used in older adolescents, growth, nutrition, and psychosocial support require specialist oversight.",
+  },
+  {
+    id: "awake-fiberoptic-intubation",
+    name: "Awake Fiberoptic Intubation",
+    etymology:
+      "awake = conscious + Latin fibra = fiber + Greek optikos = of sight + Latin intubare = to insert a tube — endotracheal intubation under topical anesthesia while the patient remains conscious, guided by flexible fiberoptic visualization",
+    aliases: [
+      "awake fiberoptic intubation",
+      "awake fibreoptic intubation",
+      "awake fiber optic intubation",
+      "fiberoptic intubation",
+      "awake intubation",
+      "awake oral intubation",
+      "awake nasal fiberoptic intubation",
+      "afoi",
+    ],
+    definition:
+      "Airway management technique in which a flexible fiberoptic bronchoscope is advanced through the nose or mouth to visualize the glottis and guide an endotracheal tube into the trachea while the patient remains awake, breathing spontaneously, after topical anesthesia and judicious sedation — preferred when difficult airway is anticipated and mask ventilation may be unreliable.",
+    indications: [
+      "Anticipated difficult airway — limited mouth opening (e.g., cervical spine immobilization, TMJ ankylosis, oral tumor)",
+      "Upper airway obstruction or distortion — supraglottic mass, angioedema, Ludwig angina when time permits",
+      "Cervical spine precautions when neck extension is limited",
+      "Cannot intubate/cannot oxygenate backup after failed conventional laryngoscopy",
+      "Severe OSA or known difficult intubation history when elective control is needed",
+    ],
+    keyMeasurements: [
+      "Direct visualization of vocal cords and tracheal rings via fiberoptic scope",
+      "ETCO₂ waveform confirms tracheal (not esophageal) placement",
+      "SpO₂ monitoring throughout — maintain preoxygenation",
+      "Sedation level — patient cooperative but maintaining spontaneous ventilation",
+    ],
+    complications: [
+      "Hypoxemia during scope passage or topicalization",
+      "Laryngospasm — especially with inadequate topical anesthesia",
+      "Failed navigation — blood, secretions, or edema obscuring view",
+      "Aspiration if sedation oversedates protective reflexes",
+      "Nasal trauma or epistaxis with nasal route",
+      "Patient intolerance — anxiety, coughing, inability to cooperate",
+    ],
+    boardsPearls: [
+      "Awake fiberoptic intubation — patient conscious with topical anesthesia; maintains spontaneous breathing",
+      "vs RSI — RSI uses induction + paralysis; AFOI avoids paralysis until airway secured",
+      "vs direct/video laryngoscopy — AFOI for anticipated difficult airway when standard laryngoscopy likely to fail",
+      "vs bronchoscopy — bronchoscopy is diagnostic/therapeutic pulmonary procedure; AFOI is airway management",
+      "Topicalize with lidocaine (nebulized, gargle, transtracheal) + anxiolysis (e.g., dexmedetomidine, low-dose midazolam)",
+      "Preoxygenate fully; have surgical airway (cricothyrotomy) backup ready",
+      "Cannot intubate/cannot ventilate → wake patient if possible or proceed to emergency front-of-neck access",
+    ],
+    distinguishFrom: [
+      "Rapid sequence intubation — unconscious paralyzed patient; default emergency technique",
+      "Video laryngoscopy — rigid laryngoscope with camera; does not require awake technique",
+      "Bronchoscopy — flexible scope for lung evaluation/biopsy, not primary intubation method",
+      "Cricothyrotomy — surgical front-of-neck airway when all intubation attempts fail",
+      "Bag-mask ventilation — noninvasive oxygenation; not definitive airway",
+    ],
+    pediatrics:
+      "Awake fiberoptic intubation is technically demanding in infants and young children due to smaller anatomy and cooperation limits; used selectively for known difficult airways (e.g., craniofacial syndromes, laryngeal stenosis) at pediatric airway centers. Smaller fiberoptic scopes and weight-based sedation protocols required; spontaneous ventilation must be preserved.",
   },
   {
     id: "rapid-sequence-intubation",
@@ -7213,6 +7322,58 @@ export const PROCEDURES: ProcedureEntry[] = [
     ],
     pediatrics:
       "KOH prep is first-line for diagnosing tinea capitis in children (most common dermatophytosis in peds). Sample broken hairs and scalp scale. Endothrix (inside hair shaft) vs ectothrix (outside) pattern visible on KOH. Tinea capitis requires systemic antifungal (griseofulvin or terbinafine) — topical alone is insufficient because dermatophytes invade the hair follicle.",
+  },
+  {
+    id: "electroconvulsive-therapy",
+    name: "Electroconvulsive Therapy",
+    etymology:
+      "Greek elektron = amber/electricity + Latin convulsio = pulling together + Greek therapeia = healing — therapeutic induction of a generalized seizure with electrical current",
+    aliases: [
+      "electroconvulsive therapy",
+      "ect",
+      "electroconvulsive treatment",
+      "electroshock therapy",
+      "shock therapy",
+      "electrical convulsive therapy",
+    ],
+    definition:
+      "Psychiatric treatment delivering brief electrical current across the brain under general anesthesia and muscle relaxation to induce a controlled generalized tonic-clonic seizure — produces rapid antidepressant and antipsychotic effects when medications fail or urgent response is needed.",
+    indications: [
+      "Treatment-resistant major depressive disorder — especially with psychotic features, catatonia, or suicidality",
+      "Catatonia (malignant catatonia, neuroleptic malignant syndrome overlap)",
+      "Acute mania refractory to mood stabilizers",
+      "Schizophrenia with prominent affective or catatonic features when urgent improvement needed",
+      "Severe depression in pregnancy when medications pose high fetal risk (selected cases)",
+      "Status epilepticus (unilateral ECT in rare refractory cases — specialist use)",
+    ],
+    keyMeasurements: [
+      "Seizure duration ≥20–30 seconds on EEG monitoring (adequate treatment seizure)",
+      "Stimulus dose titrated to individual seizure threshold",
+      "Bilateral vs right unilateral electrode placement — bilateral faster onset, more cognitive side effects",
+      "Typical course: 6–12 treatments over 2–4 weeks for acute episode",
+      "Maintenance ECT or pharmacotherapy for relapse prevention",
+    ],
+    complications: [
+      "Retrograde and anterograde amnesia (usually transient; greatest with bilateral placement)",
+      "Headache, muscle soreness, nausea after procedure",
+      "Cardiovascular stress — transient hypertension and tachycardia",
+      "Cognitive impairment with repeated bilateral treatments",
+      "Rare: prolonged seizures, status epilepticus, fracture (without adequate muscle relaxation)",
+      "Relapse of psychiatric illness without maintenance treatment",
+    ],
+    boardsPearls: [
+      "ECT = fastest antidepressant intervention — effective when SSRIs fail or patient is catatonic/suicidal",
+      "Requires general anesthesia + short-acting muscle relaxant (succinylcholine) to prevent injury",
+      "Bilateral ECT → faster response but more memory impairment than unilateral",
+      "Not contraindicated in pregnancy in selected severe cases — often safer than untreated severe depression",
+      "vs TMS — transcranial magnetic stimulation is nonconvulsive outpatient neuromodulation; ECT induces generalized seizure",
+      "vs pharmacotherapy alone — ECT works when medication-refractory or when rapid response needed (catatonia, psychotic depression)",
+      "Absolute contraindications are limited — ↑ intracranial pressure and recent MI/stroke are major concerns",
+      "Retrograde amnesia around treatment days is classic adverse effect tested on boards",
+      "Can be used in elderly with severe depression when medication side effects limit pharmacotherapy",
+    ],
+    pediatrics:
+      "ECT is rarely used in children and adolescents but may be considered for life-threatening catatonia, malignant catatonia, or severe treatment-resistant depression under specialist care. Same anesthesia and succinylcholine precautions apply; developmental cognitive effects require careful risk-benefit discussion with guardians.",
   },
 ];
 

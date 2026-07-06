@@ -11898,6 +11898,54 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Infants have ↑ minimum alveolar concentration (MAC) requirements relative to adults and faster desaturation during apnea — induction and airway management differ by weight and physiology.",
   },
   {
+    id: "minimum-alveolar-concentration",
+    name: "Minimum Alveolar Concentration",
+    etymology:
+      "Latin minimum = least + Latin alveolus = small cavity + Latin concentrare = to bring together — end-expiratory alveolar concentration of an inhaled anesthetic at which 50% of patients do not move in response to a standard surgical incision (noxious stimulus)",
+    aliases: [
+      "minimum alveolar concentration",
+      "minimal alveolar concentration",
+      "mac anesthesia",
+      "anesthetic mac",
+      "inhalational anesthetic mac",
+      "mac value anesthesia",
+      "alveolar anesthetic concentration",
+    ],
+    definition:
+      "Standardized measure of inhalational anesthetic potency — the alveolar concentration (at steady state) that prevents purposeful movement in response to surgical incision in 50% of patients; lower MAC = more potent agent; additive with other CNS depressants (opioids, benzodiazepines, age extremes).",
+    examples: [
+      "Isoflurane MAC ~1.15% — reference potency for volatile ethers",
+      "Sevoflurane MAC ~2% — less potent per volume percent but faster onset/offset (low blood/gas solubility)",
+      "Nitrous oxide MAC ~104% — weak anesthetic alone; used as adjunct",
+      "MAC-BAR — concentration preventing autonomic response to incision (higher than MAC)",
+      "MAC-awake — concentration allowing consciousness (lower than MAC)",
+      "Opioids, benzodiazepines, and α₂ agonists ↓ MAC requirement (synergy)",
+      "Neonates and infants — ↑ MAC relative to adults; faster desaturation during apnea",
+      "Pregnancy and elderly — ↓ MAC requirement",
+    ],
+    boardsPearls: [
+      "MAC = minimum alveolar concentration — potency measure for inhalational anesthetics",
+      "Lower MAC = more potent volatile agent (less % needed to prevent movement)",
+      "Defined by response to noxious stimulus (surgical incision) — links anesthesia pharmacology to nociception",
+      "Nitrous oxide MAC ~104% — cannot provide full anesthesia alone at atmospheric pressure",
+      "Blood/gas partition coefficient determines speed of onset/offset, not MAC potency",
+      "Oil/gas partition coefficient correlates with potency (MAC) — Meyer-Overton rule",
+      "vs MIC — MIC is antibiotic susceptibility in µg/mL; MAC is inhaled anesthetic alveolar %",
+      "vs complement MAC — membrane attack complex; context distinguishes immunology from anesthesia",
+      "vs Mycobacterium avium complex — microbiology MAC; not anesthetic measurement",
+    ],
+    distinguishFrom: [
+      "Minimum inhibitory concentration (MIC) — antimicrobial susceptibility testing, not anesthesia",
+      "Membrane attack complex (MAC) — complement C5b-9 pore; immunology term",
+      "Mycobacterium avium complex (MAC) — nontuberculous mycobacteria in AIDS",
+      "Blood/gas partition coefficient — solubility affecting induction/emergence speed, not MAC potency",
+      "Noxious stimulus — surgical incision provoking movement; MAC quantifies anesthetic dose preventing response",
+      "Sedation — lighter state; MAC refers to surgical immobility endpoint for volatiles",
+    ],
+    pediatrics:
+      "Neonates and infants require higher MAC (less sensitive to volatiles) than adults and desaturate rapidly during apnea — weight-based monitoring and faster induction/emergence kinetics matter. MAC additive effects with opioids still apply; dose reduction needed when combining agents.",
+  },
+  {
     id: "neuromuscular-blockade",
     name: "Neuromuscular Blockade",
     etymology:
@@ -15638,6 +15686,55 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Chronic congenital volume overload (e.g., large left-to-right shunt) can cause atrial dilation in children; atrial fibrillation is uncommon in pediatrics but the stretch-remodeling physiology is the same.",
   },
   {
+    id: "cardiac-remodeling",
+    name: "Cardiac Remodeling",
+    etymology:
+      "Greek kardia = heart + Latin re- = again + modus = measure/form + -ing = process — adaptive and maladaptive structural, geometric, and molecular changes of the myocardium in response to injury or chronic hemodynamic stress",
+    aliases: [
+      "cardiac remodeling",
+      "cardiac remodelling",
+      "myocardial remodeling",
+      "myocardial remodelling",
+      "ventricular remodeling",
+      "ventricular remodelling",
+      "lv remodeling",
+      "left ventricular remodeling",
+      "cardiac structural remodeling",
+      "adverse cardiac remodeling",
+    ],
+    definition:
+      "Progressive changes in cardiac chamber size, shape, wall thickness, and extracellular matrix composition — and associated neurohormonal and gene-expression programs — that initially compensate for hemodynamic load or injury but often progress to systolic/diastolic dysfunction, arrhythmia, and heart failure.",
+    examples: [
+      "Pressure overload — aortic stenosis or chronic hypertension → concentric LV hypertrophy (sarcomeres added in parallel)",
+      "Volume overload — mitral/aortic regurgitation or LV dilation post-MI → eccentric hypertrophy (sarcomeres in series)",
+      "Post-MI remodeling — infarct expansion, scar formation, LV dilation, mitral regurgitation, arrhythmogenic substrate",
+      "Neurohormonal activation — RAAS and sympathetic signaling (Ang II, aldosterone, NE) promote fibrosis and hypertrophy",
+      "Atrial remodeling — LA dilation and fibrosis promoting atrial fibrillation (see dedicated entry)",
+      "Reverse remodeling — ACE inhibitors, ARBs, β-blockers, MRAs, and ARNI can reduce LV volumes and improve EF",
+      "Adverse remodeling — progressive dilation and ↓ contractility despite initial compensation",
+    ],
+    boardsPearls: [
+      "Cardiac remodeling = structural adaptation to stress/injury — can be compensatory then maladaptive",
+      "Concentric hypertrophy — pressure overload (HTN, AS); wall thickens, cavity normal/small",
+      "Eccentric hypertrophy — volume overload or post-MI dilation; cavity enlarges",
+      "Post-MI LV remodeling predicts HF and mortality — ACE-I/β-blocker/MRA ↓ adverse remodeling",
+      "RAAS drives fibrosis and hypertrophy — ACE inhibitors and ARBs are mortality-benefit drugs in HFrEF",
+      "vs hypertrophic cardiomyopathy — genetic sarcomere disease, not secondary remodeling to overload",
+      "vs cardiac hypertrophy alone — remodeling includes chamber geometry, matrix, and neurohormonal changes",
+      "BNP/NT-proBNP rise with wall stress from remodeling and volume overload",
+    ],
+    distinguishFrom: [
+      "Atrial remodeling — specific atrial dilation/fibrosis substrate for AF",
+      "Cardiac hypertrophy — increased myocardial mass; remodeling is broader structural adaptation",
+      "Heart failure — clinical syndrome of inadequate perfusion/congestion; remodeling is pathophysiologic process",
+      "Myocarditis — acute inflammatory injury, not chronic hemodynamic remodeling",
+      "Dilated cardiomyopathy — end-stage phenotype that may result from adverse remodeling",
+      "Physiologic athlete's heart — benign eccentric hypertrophy with preserved function",
+    ],
+    pediatrics:
+      "Chronic pressure overload from coarctation or aortic stenosis causes LV hypertrophy/remodeling in children. Large left-to-right shunts cause volume-overload remodeling with chamber dilation. Same neurohormonal pathways apply; early correction of congenital lesions can limit maladaptive remodeling.",
+  },
+  {
     id: "bradyarrhythmia",
     name: "Bradyarrhythmia",
     etymology:
@@ -15678,6 +15775,56 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Congenital complete heart block (maternal anti-Ro/La) is a neonatal bradyarrhythmia requiring pacing. Pathologic pauses and syncope in children warrant Holter monitoring; pronounced respiratory sinus arrhythmia alone is usually normal.",
+  },
+  {
+    id: "ventricular-arrhythmia",
+    name: "Ventricular Arrhythmia",
+    etymology:
+      "Latin ventriculus = small belly (ventricle) + Greek a- = without + rhythmos = measured flow + -ia = condition — abnormal rhythms originating in ventricular myocardium below the AV junction",
+    aliases: [
+      "ventricular arrhythmia",
+      "ventricular arrhythmias",
+      "ventricular dysrhythmia",
+      "ventricular dysrhythmias",
+      "ventricular rhythm disorder",
+      "ventricular tachyarrhythmia",
+      "ventricular tachyarrhythmias",
+      "wide-complex arrhythmia",
+      "wide complex arrhythmia",
+    ],
+    definition:
+      "Cardiac rhythm disturbances arising from ventricular myocardium — including premature ventricular contractions (PVCs), monomorphic or polymorphic ventricular tachycardia (VT), ventricular fibrillation (VF), accelerated idioventricular rhythm, and torsades de pointes — often wide-QRS and potentially hemodynamically unstable or fatal.",
+    examples: [
+      "Ventricular fibrillation — chaotic ventricular activity without effective output; pulseless cardiac arrest",
+      "Monomorphic ventricular tachycardia — reentry around post-MI scar; stable vs unstable determines cardioversion vs antiarrhythmics",
+      "Torsades de pointes — polymorphic VT with prolonged QT; hypokalemia, hypomagnesemia, class IA/III drugs",
+      "Premature ventricular contractions — isolated ectopy; ↑ risk after MI and with electrolyte disturbance",
+      "Accelerated idioventricular rhythm (60–100 bpm) — benign reperfusion rhythm post-thrombolysis or PCI",
+      "Ventricular escape rhythm — slow wide-QRS backup when supraventricular pacemakers fail (complete heart block)",
+      "Digoxin toxicity — bidirectional VT, PVCs, any arrhythmia",
+      "Catecholaminergic polymorphic VT — exercise-induced in young patients (ryanodine receptor mutations)",
+    ],
+    boardsPearls: [
+      "Ventricular arrhythmias = wide QRS (usually) rhythms from ventricular tissue — not supraventricular with aberrancy unless proven",
+      "Pulseless VT/VF → immediate defibrillation (ACLS); amiodarone or lidocaine after shock if refractory",
+      "Stable monomorphic VT → synchronized cardioversion or IV amiodarine/procainamide",
+      "Torsades de pointes → IV magnesium; correct K⁺/Mg²⁺; remove QT-prolonging drugs",
+      "Post-MI VT/VF risk highest in first 48 h (ischemia) and with chronic scar (reentry)",
+      "Hypokalemia and hypomagnesemia predispose to PVCs and torsades — replete electrolytes",
+      "vs SVT with aberrancy — uncertain wide-complex tachycardia in unstable patient → treat as VT",
+      "vs atrial fibrillation — irregular narrow or wide rhythm with fibrillatory baseline, not organized VT",
+      "ICD indicated for secondary prevention after hemodynamically significant VT/VF or certain cardiomyopathies",
+    ],
+    distinguishFrom: [
+      "Supraventricular tachycardia — narrow QRS unless aberrant conduction; adenosine may terminate",
+      "Atrial fibrillation — irregularly irregular; no organized monomorphic VT morphology",
+      "Bradyarrhythmia — slow rhythms including ventricular escape, not rapid ventricular tachyarrhythmias",
+      "Artifact — motion or loose leads mimicking VT on monitor",
+      "Bundle branch block — fixed wide QRS at normal sinus rate, not tachycardic arrhythmia",
+      "Torsades de pointes — specific polymorphic VT subtype with QT prolongation",
+    ],
+    pediatrics:
+      "Catecholaminergic polymorphic VT and long QT syndromes present in children with syncope or sudden death during exercise or stress. Supraventricular tachycardia is more common than VT in infants; wide-complex tachycardia in a child should be treated as VT until proven otherwise. Post-repair congenital heart disease increases late VT risk.",
   },
   {
     id: "carotid-sinus-reflex",
@@ -20377,6 +20524,49 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Hib, pneumococcal, and meningococcal conjugate vaccines target capsular polysaccharides and dramatically reduced invasive disease in infants; asplenic children (sickle cell, post-splenectomy) need prophylaxis and vaccination against encapsulated organisms.",
   },
   {
+    id: "zymogen",
+    name: "Zymogen",
+    etymology:
+      "Greek zymē = leaven/ferment + -gen = producer — inactive enzyme precursor (proenzyme) requiring proteolytic cleavage or cofactor activation to become catalytically active",
+    aliases: [
+      "zymogen",
+      "zymogens",
+      "proenzyme",
+      "proenzymes",
+      "inactive enzyme precursor",
+      "enzyme precursor",
+    ],
+    definition:
+      "Inactive precursor form of a protease or other enzyme stored or secreted without immediate activity — activation by specific proteolytic cleavage (often removing an N-terminal propeptide) prevents autodigestion and confines activity to the correct compartment; central to digestion, coagulation, complement, and fibrinolysis.",
+    examples: [
+      "Pancreatic zymogens — trypsinogen, chymotrypsinogen, proelastase, procarboxypeptidase; activated in duodenum (enteropeptidase → trypsin cascade)",
+      "Pepsinogen — gastric chief cell zymogen activated by HCl to pepsin",
+      "Coagulation zymogens — prothrombin (factor II), factors VII, IX, X, XI, XII, protein C, plasminogen",
+      "Proinsulin — prohormone zymogen-like cleavage to insulin + C-peptide in β cells",
+      "Acute pancreatitis — premature intrapancreatic trypsin activation of zymogens → autodigestion",
+      "Complement components — circulate as zymogens sequentially cleaved in cascade",
+    ],
+    boardsPearls: [
+      "Zymogen = inactive proenzyme activated by proteolytic cleavage",
+      "Trypsin is master switch — activates other pancreatic zymogens in duodenum",
+      "Coagulation factors circulate as zymogens — thrombin cleaves fibrinogen",
+      "Acute pancreatitis — aberrant zymogen activation inside pancreas, not lumen",
+      "vs active enzyme — zymogen lacks catalytic activity until cleaved",
+      "vs prohormone — peptide hormone precursors (proinsulin, proopiomelanocortin) use similar cleavage logic",
+      "α1-antitrypsin deficiency — unopposed elastase after zymogen activation in lung",
+    ],
+    distinguishFrom: [
+      "Active protease — catalytically competent enzyme after zymogen cleavage",
+      "Prohormone — inactive hormone precursor; similar activation concept, different function",
+      "Procollagen — structural protein precursor requiring N/C propeptide removal",
+      "Ubiquitin-proteasome degradation — bulk protein turnover, not zymogen activation",
+      "Cofactor — non-protein helper (Ca²⁺, vitamin K), not inactive enzyme precursor",
+      "Proteolytic enzyme cleavage — mechanism of activation; zymogen is the inactive substrate form",
+    ],
+    pediatrics:
+      "Cystic fibrosis impairs pancreatic zymogen delivery → fat malabsorption. Neonatal trypsinogen (immunoreactive trypsinogen) elevated on CF newborn screen. Hereditary pancreatitis (PRSS1) causes dysregulated trypsin and premature zymogen activation.",
+  },
+  {
     id: "proteolytic-enzyme-cleavage",
     name: "Proteolytic Enzyme Cleavage",
     etymology: "Greek protos = first + lysis = loosening + enzyme = in yeast + cleavage = splitting",
@@ -22504,6 +22694,51 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Neonatal vitamin K deficiency bleeding (VKDB) — insufficient hepatic γ-carboxylation of factors II, VII, IX, X; prevented by IM vitamin K at birth. Hemophilia A/B present with bleeding after circumcision or hemarthroses when ambulatory.",
   },
   {
+    id: "protein-c-and-s",
+    name: "Protein C and S",
+    etymology:
+      "Greek proteios = primary + -in = protein + C and S = named anticoagulant zymogen (C) and its cofactor (S, Seattle) — paired vitamin K-dependent natural anticoagulant proteins",
+    aliases: [
+      "protein c and s",
+      "protein c & s",
+      "proteins c and s",
+      "protein c and protein s",
+      "vitamin k dependent protein c and s",
+      "vitamin k-dependent protein c and s",
+      "natural anticoagulant protein c and s",
+    ],
+    definition:
+      "Vitamin K-dependent plasma proteins that limit thrombin generation — protein C is a zymogen activated by thrombin bound to endothelial thrombomodulin; activated protein C (with protein S cofactor) proteolytically inactivates cofactors Va and VIIIa, braking the coagulation cascade on intact endothelium.",
+    examples: [
+      "Protein C deficiency — autosomal dominant VTE; homozygous neonatal purpura fulminans",
+      "Protein S deficiency — similar VTE risk; free protein S is the active cofactor fraction",
+      "Warfarin initiation — protein C and S have short half-lives → fall before factors II and X → transient hypercoagulable state days 1–3",
+      "Warfarin-induced skin necrosis — protein C or S deficiency unmasked when anticoagulant proteins fall first",
+      "Acquired low free protein S — pregnancy, OCPs, acute inflammation (↑ C4b-binding protein)",
+      "Activated protein C pathway — thrombomodulin-thrombin activates protein C; protein S enhances APC cleavage of Va/VIIIa",
+    ],
+    boardsPearls: [
+      "Vitamin K-dependent: factors II, VII, IX, X + anticoagulant proteins C and S",
+      "Warfarin ↓ synthesis of all vitamin K-dependent factors — protein C/S short t½ → early hypercoagulability",
+      "Warfarin skin necrosis days 3–8 → heterozygous protein C or S deficiency (classic boards vignette)",
+      "Protein S is cofactor for activated protein C — deficiencies cause overlapping thrombophilia",
+      "Free protein S is active form — acute phase can falsely normalize total protein S",
+      "vs factor V Leiden — APC resistance of mutant factor V, not low protein C/S levels",
+      "vs antithrombin deficiency — heparin resistance pattern; not warfarin skin necrosis mechanism",
+      "Heparin bridge when starting warfarin in high-risk patients — prevents early hypercoagulable window",
+    ],
+    distinguishFrom: [
+      "Protein C — individual zymogen; see dedicated entry for gene (PROC) and activation",
+      "Protein S — individual cofactor; see dedicated entry for free vs total assay",
+      "Factor V Leiden — mutant procoagulant cofactor resistant to APC, not anticoagulant deficiency",
+      "Antithrombin III — inhibits thrombin and Xa; different anticoagulant pathway",
+      "Warfarin — drug inhibiting vitamin K epoxide reductase; not the protein products themselves",
+      "Prothrombin and factors VII, IX, X — vitamin K-dependent procoagulant zymogens, not anticoagulants",
+    ],
+    pediatrics:
+      "Homozygous protein C or S deficiency presents in neonates with purpura fulminans (DIC-like skin necrosis). Neonatal vitamin K deficiency affects all vitamin K-dependent factors including C and S. Protein C concentrate or FFP used in neonatal crises.",
+  },
+  {
     id: "clotting-cascade",
     name: "Clotting Cascade",
     etymology:
@@ -22637,6 +22872,54 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "CF-related pancreatic insufficiency causes fat malabsorption from inadequate luminal proteases; neonatal α1-antitrypsin deficiency can present with cholestasis before lung disease.",
+  },
+  {
+    id: "serine-protease",
+    name: "Serine Proteases",
+    etymology:
+      "Latin sericum = silk + -ine (serine amino acid at catalytic site) + protease — enzyme class using a conserved Ser-His-Asp catalytic triad to hydrolyze peptide bonds",
+    aliases: [
+      "serine protease",
+      "serine proteases",
+      "serine proteinase",
+      "serine endopeptidase",
+      "serine endopeptidases",
+      "ser-his-asp protease",
+      "catalytic triad protease",
+    ],
+    definition:
+      "Protease subclass whose active site contains a catalytic triad of serine, histidine, and aspartate — the serine hydroxyl attacks the peptide carbonyl, forming an acyl-enzyme intermediate hydrolyzed to release cleaved fragments; central to digestion, coagulation, complement, fibrinolysis, and immune cytotoxicity.",
+    examples: [
+      "Trypsin, chymotrypsin, and elastase — pancreatic digestive zymogens activated in duodenum",
+      "Thrombin and factors VIIa, IXa, Xa, XIa, XIIa — coagulation cascade",
+      "Plasmin — fibrinolytic serine protease degrading clots",
+      "Complement C1r and C1s — classical pathway proteases",
+      "Granzyme B — cytotoxic T-cell serine protease triggering apoptosis",
+      "Neutrophil elastase — matrix degradation; inhibited by α1-antitrypsin",
+      "Hageman factor (factor XII) — contact activation and kinin generation",
+      "Enteropeptidase (enterokinase) — activates trypsinogen on duodenal brush border",
+    ],
+    boardsPearls: [
+      "Catalytic triad = Ser-His-Asp — hallmark of serine proteases on Step 1",
+      "Many circulate as zymogens (proenzymes) requiring proteolytic activation — trypsin activates other pancreatic enzymes",
+      "α1-antitrypsin (serpin) inhibits neutrophil elastase — deficiency → unopposed elastase → panacinar emphysema",
+      "Antithrombin inhibits thrombin and factor Xa — heparin accelerates this inhibition",
+      "vs cysteine proteases — caspases use Cys-His catalytic dyad in apoptosis",
+      "vs metalloproteases — ACE and MMPs use Zn²⁺ at active site, not Ser-His-Asp triad",
+      "vs aspartic proteases — pepsin and HIV protease use two aspartates (retroviral protease is aspartyl, not serine)",
+      "HIV protease inhibitors target viral aspartyl protease — do not confuse with human serine proteases",
+      "CF → impaired pancreatic zymogen delivery → fat malabsorption from inadequate luminal serine proteases",
+    ],
+    distinguishFrom: [
+      "Protease (general) — any peptide-cleaving enzyme; serine proteases are one mechanistic subclass",
+      "Cysteine proteases — caspases execute apoptosis via Cys-His catalytic dyad",
+      "Metalloproteases — zinc-dependent (ACE, MMPs, bacterial collagenases)",
+      "Aspartic proteases — pepsin, renin, HIV protease (dual aspartate mechanism)",
+      "Proteasome — ATP-dependent bulk ubiquitin-tagged degradation, not catalytic-triad serine protease",
+      "Serpins — serine protease inhibitors (α1-antitrypsin, antithrombin), not proteases themselves",
+    ],
+    pediatrics:
+      "Cystic fibrosis causes pancreatic insufficiency with inadequate delivery of trypsin, chymotrypsin, and elastase → steatorrhea and failure to thrive. Neonatal α1-antitrypsin deficiency may present with cholestatic liver disease before emphysema develops.",
   },
   {
     id: "pyogenic-infection",
@@ -29205,6 +29488,50 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Turner girls may present in infancy with lymphedema or in adolescence with absent puberty — streak ovaries cause ↑ FSH and no endogenous estrogen. Estrogen replacement induces secondary sexual characteristics but not fertility. Prophylactic gonadectomy if Y chromosome material present in dysgenetic gonads.",
   },
   {
+    id: "noxious-stimulus",
+    name: "Noxious Stimulus",
+    etymology:
+      "Latin nocere = to harm + -ous = full of + Latin stimulus = goad — tissue-damaging mechanical, thermal, or chemical event capable of activating nociceptors",
+    aliases: [
+      "noxious stimulus",
+      "noxious stimuli",
+      "tissue-damaging stimulus",
+      "harmful stimulus",
+      "painful stimulus",
+      "nociceptive stimulus",
+      "noxious surgical stimulus",
+    ],
+    definition:
+      "Potentially tissue-damaging mechanical, thermal, or chemical event that activates peripheral nociceptors (Aδ and C fibers) — the peripheral trigger for nociception and pain; in anesthesia, surgical incision is the standard noxious stimulus used to define MAC (minimum alveolar concentration).",
+    examples: [
+      "Surgical incision — standard noxious stimulus in MAC testing (movement response endpoint)",
+      "Heat, cold, crushing, or puncture injury — activate thermal and mechanical nociceptors",
+      "Inflammatory mediators (bradykinin, prostaglandins, H⁺) — sensitize nociceptors to mechanical stimuli",
+      "Visceral distension or ischemia — poorly localized deep noxious input with referred pain",
+      "Capsaicin — chemical activation of TRPV1 nociceptors",
+      "General anesthetics and analgesics — raise threshold or block transmission of noxious stimuli centrally/peripherally",
+    ],
+    boardsPearls: [
+      "Noxious stimulus = tissue-damaging event activating nociceptors; not the same as pain perception",
+      "Nociception = neural detection/transmission of noxious stimuli; pain = subjective experience",
+      "MAC defined by lack of movement to surgical incision (noxious stimulus) in 50% of patients",
+      "Analgesics/opioids ↓ nociceptive transmission; anesthetics ↓ consciousness and MAC requirement",
+      "vs allodynia — pain from normally non-noxious stimulus (e.g., light touch in neuropathy)",
+      "vs neuropathic pain — nerve injury firing without ongoing peripheral noxious stimulus",
+      "Neuromuscular blockers prevent movement but do not block nociception — must pair with analgesic/anesthetic",
+    ],
+    distinguishFrom: [
+      "Nociception — physiologic neural process detecting/transmitting noxious stimuli",
+      "Pain — conscious perceptual experience; requires cortical processing",
+      "Nociceptor — peripheral sensory ending; detects noxious stimuli",
+      "Allodynia — pain from non-noxious stimulus",
+      "Hyperalgesia — exaggerated pain to a noxious stimulus",
+      "Analgesia — reduced pain perception; does not eliminate existence of peripheral noxious stimuli",
+    ],
+    pediatrics:
+      "Neonates and infants detect noxious stimuli — procedural pain from heel sticks, circumcision, and surgery requires analgesia. Nociceptive pathways are functional at birth; inadequate analgesia causes physiologic stress responses.",
+  },
+  {
     id: "nociception",
     name: "Nociception",
     etymology:
@@ -29872,6 +30199,56 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Fecal-oral transmission is disproportionately important in pediatrics: Rotavirus (daycare, <5 yo), Shigella (daycare outbreaks — low inoculum), HAV (daycare, often asymptomatic in children), Giardia (daycare/water), Pinworm (perianal scratching → fecal-oral autoinfection). Poor hand hygiene in children drives daycare outbreaks. Rotavirus vaccine (RV1 or RV5, oral, live attenuated) is the key prevention measure. Oral rehydration therapy (ORT) is the cornerstone treatment for fecal-oral diarrheal diseases in children.",
+  },
+  {
+    id: "vertical-transmission",
+    name: "Vertical Transmission",
+    etymology:
+      "Latin verticalis = overhead/upright (generational direction) + Latin transmissio = sending across — pathogen passage from mother to child during pregnancy, delivery, or breastfeeding",
+    aliases: [
+      "vertical transmission",
+      "vertical spread",
+      "mother-to-child transmission",
+      "mother to child transmission",
+      "mtct",
+      "perinatal transmission",
+      "congenital transmission",
+      "transplacental transmission",
+      "intrauterine transmission",
+    ],
+    definition:
+      "Transmission of infection or disease from mother to offspring across the placenta (transplacental), during labor and delivery (intrapartum exposure to blood and secretions), or postnatally through breast milk — distinct from horizontal transmission between unrelated individuals.",
+    examples: [
+      "TORCH infections — toxoplasma, other (syphilis, parvovirus, VZV), rubella, CMV, HSV, HIV",
+      "HIV — transplacental, intrapartum, and breastfeeding routes; prevented by maternal ART and infant prophylaxis",
+      "Hepatitis B — perinatal exposure at delivery; prevented by neonatal HBV vaccine + HBIG",
+      "Group B Streptococcus — ascending colonization and neonatal sepsis/meningitis at delivery",
+      "Syphilis — transplacental Treponema pallidum → congenital syphilis",
+      "Rubella — first-trimester transplacental infection → congenital rubella syndrome",
+      "CMV — most common congenital viral infection in developed countries; hearing loss",
+      "HTLV-1 — prolonged breastfeeding major route in endemic regions",
+    ],
+    boardsPearls: [
+      "Vertical = mother-to-child; horizontal = person-to-person outside pregnancy/lactation",
+      "HIV vertical transmission ↓ with maternal ART, viral load suppression, intrapartum AZT, elective C-section if high VL, infant prophylaxis",
+      "HBV perinatal transmission — give hepatitis B vaccine + HBIG within 12 h of birth to infant of HBsAg+ mother",
+      "GBS — screen pregnant women at 35–37 weeks; intrapartum penicillin if positive",
+      "Rubella first trimester → classic congenital triad (PDA, cataracts, deafness)",
+      "CMV — most common congenital infection; sensorineural hearing loss; 'blueberry muffin' rash",
+      "vs horizontal transmission — sexual, droplet, fecal-oral between non-parent-child contacts",
+      "vs autosomal inheritance — genetic vertical transmission through germline, not infectious",
+      "Breastfeeding contraindicated in HIV when safe alternatives available (context-dependent with suppressed maternal VL)",
+    ],
+    distinguishFrom: [
+      "Horizontal transmission — infection spread between peers (sexual, respiratory, fecal-oral)",
+      "Fecal-oral transmission — ingestion route; not necessarily mother-to-child",
+      "Congenital malformation — structural defect from teratogen or genetic cause without active infection",
+      "Neonatal sepsis — clinical syndrome; vertical transmission is one acquisition route",
+      "TORCH — acronym for congenital infections often acquired vertically, not the transmission mechanism itself",
+      "Autosomal dominant inheritance — genetic vertical transmission, not infectious",
+    ],
+    pediatrics:
+      "Congenital infections present at birth or in neonatal period — TORCH screening, hearing tests (CMV), and ophthalmologic exam (toxoplasma, rubella). HIV-exposed infants need PCR testing and 6 weeks zidovudine (or expanded regimen per guidelines). HBV-exposed neonates require vaccine + HBIG regardless of maternal treatment.",
   },
   {
     id: "self-limited",
