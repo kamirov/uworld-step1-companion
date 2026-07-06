@@ -4,6 +4,7 @@ export interface MedicationEntry {
   id: string;
   name: string;
   etymology: string;
+  mnemonic?: string;
   aliases: string[];
   drugClass: string;
   mechanism: string;
@@ -18,6 +19,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "digoxin",
     name: "Digoxin",
     etymology: "Digitalis = foxglove genus + -in = chemical substance suffix",
+    mnemonic: "DJ Foxglove table at the school dance",
     aliases: ["digoxin", "lanoxin"],
     drugClass: "Cardiac glycoside",
     mechanism:
@@ -126,6 +128,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "furosemide",
     name: "Furosemide",
     etymology: "furfuryl = furan ring side chain + sulfamoyl = sulfonamide group + -ide = compound suffix",
+    mnemonic: "FURIOUS kid sitting on roller coaster cart",
     aliases: ["furosemide", "lasix"],
     drugClass: "Loop diuretic",
     mechanism:
@@ -152,6 +155,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "lisinopril",
     name: "Lisinopril",
     etymology: "lysine = amino-acid side chain + -pril = ACE inhibitor suffix",
+    mnemonic: "Lisa in the casino saying \"Oh no, it's APRIL!\" then develops a dry cough (-pril ACE inhibitor).",
     aliases: ["lisinopril"],
     drugClass: "ACE inhibitor",
     mechanism:
@@ -404,6 +408,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Methyldopa",
     etymology:
       "methyl = single carbon alkyl group + dopa = dihydroxyphenylalanine — α-methylated dopa analog that becomes a false sympathetic neurotransmitter",
+    mnemonic: "alpha shaped rope (DOPE rope) beside pregnant girl holding 2 alpha candles",
     aliases: [
       "methyldopa",
       "alpha methyldopa",
@@ -452,6 +457,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Clonidine",
     etymology:
       "chloro- = chlorine substituent + -idine = imidazoline ring suffix — central α₂-adrenergic agonist that reduces sympathetic outflow from the brainstem vasomotor center",
+    mnemonic: "guy with CLAW weapon and 2 lit alpha candles",
     aliases: [
       "clonidine",
       "catapres",
@@ -641,6 +647,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "metoprolol",
     name: "Metoprolol",
     etymology: "meto- = beta-blocker naming element + -olol = beta-blocker drug suffix",
+    mnemonic: "A-BEAM light on the B1-bugle-blocked player",
     aliases: ["metoprolol", "lopressor"],
     drugClass: "Beta-1 selective blocker",
     mechanism:
@@ -668,6 +675,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "atenolol",
     name: "Atenolol",
     etymology: "aten- = cardioselective beta-blocker naming element + -olol = beta-blocker drug suffix",
+    mnemonic: "A-BEAM light on the B1-bugle-blocked player",
     aliases: ["atenolol", "tenormin"],
     drugClass: "Beta-1 selective blocker",
     mechanism:
@@ -695,6 +703,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "amiodarone",
     name: "Amiodarone",
     etymology: "amio- = antiarrhythmic naming element + iod- = iodine + -arone = benzofuran antiarrhythmic suffix",
+    mnemonic: "3 AMIGOS performing a show",
     aliases: ["amiodarone", "pacerone"],
     drugClass: "Class III antiarrhythmic (multichannel blocker)",
     antiarrhythmicClass: "III",
@@ -725,6 +734,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "adenosine",
     name: "Adenosine",
     etymology: "adenine = purine base + ribose = sugar nucleoside + -ine = substance suffix",
+    mnemonic: "Swing Dancing with nucleoside-shaped block at the disco club",
     aliases: ["adenosine", "adenocard"],
     drugClass: "Purine nucleoside / antiarrhythmic",
     mechanism:
@@ -749,6 +759,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "diltiazem",
     name: "Diltiazem",
     etymology: "dil- = benzothiazepine naming element + thiazepine = sulfur-nitrogen ring",
+    mnemonic: "DELICIOUS DARK chocolate ice cream (non-dairy → non-dihydropyridine); medium-sized nozzle for some vasodilation.",
     aliases: ["diltiazem", "cardizem"],
     drugClass: "Class IV antiarrhythmic / nondihydropyridine calcium channel blocker",
     antiarrhythmicClass: "IV",
@@ -776,6 +787,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "verapamil",
     name: "Verapamil",
     etymology: "vera- = true + -pamil = phenylalkylamine calcium-channel blocker suffix",
+    mnemonic: "VERY vanilla ice cream (non-dairy → non-dihydropyridine).",
     aliases: [
       "verapamil",
       "verapamil hydrochloride",
@@ -816,6 +828,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "amlodipine",
     name: "Amlodipine",
     etymology: "amlo- = dihydropyridine naming element + -dipine = calcium-channel blocker suffix",
+    mnemonic: "Beside the DIPPIN station in the Calci-Yum ice cream parlor (-dipine).",
     aliases: ["amlodipine", "norvasc"],
     drugClass: "Dihydropyridine calcium channel blocker",
     mechanism:
@@ -843,6 +856,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "nifedipine",
     name: "Nifedipine",
     etymology: "nife- = dihydropyridine naming element + -dipine = calcium-channel blocker suffix",
+    mnemonic: "Pregnant lady with a large KNIFE beside the DIPPIN station in the Calci-Yum ice cream parlor (-dipine).",
     aliases: ["nifedipine", "procardia", "adalat", "nifedipine er", "nifedipine xl", "extended release nifedipine", "dihydropyridine ccb", "calcium channel blocker nifedipine"],
     drugClass: "Dihydropyridine calcium channel blocker",
     mechanism:
@@ -872,6 +886,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Nimodipine",
     etymology:
       "nimo- = nimodipine dihydropyridine naming element + -dipine = calcium-channel blocker suffix — lipophilic dihydropyridine CCB with high CNS penetration",
+    mnemonic: "Sign saying \"NEED MO DIPPIN\" for berry brain ice cream beside the DIPPIN station in the Calci-Yum ice cream parlor (-dipine = dihydropyridine).",
     aliases: [
       "nimodipine",
       "nimotop",
@@ -919,6 +934,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "procainamide",
     name: "Procainamide",
     etymology: "procaine = anesthetic parent + amide = carbonyl-nitrogen group",
+    mnemonic: "1st floor PROM KING reading newspaper",
     aliases: ["procainamide", "pronestyl"],
     drugClass: "Class Ia antiarrhythmic",
     antiarrhythmicClass: "Ia",
@@ -946,6 +962,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "quinidine",
     name: "Quinidine",
     etymology: "quinine = cinchona alkaloid + -idine = alkaloid-related suffix",
+    mnemonic: "1st floor, dining prom QUEEN",
     aliases: ["quinidine", "quinidex", "quinora"],
     drugClass: "Class Ia antiarrhythmic",
     antiarrhythmicClass: "Ia",
@@ -974,6 +991,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "disopyramide",
     name: "Disopyramide",
     etymology: "diso- = class Ia antiarrhythmic naming element + pyramide = pyridine-amide structure",
+    mnemonic: "1st floor prom king reading newspaper saying \"DISAPPEARS\" on it",
     aliases: ["disopyramide", "norpace"],
     drugClass: "Class Ia antiarrhythmic",
     antiarrhythmicClass: "Ia",
@@ -1000,6 +1018,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "flecainide",
     name: "Flecainide",
     etymology: "flec- = class Ic antiarrhythmic naming element + -ainide = amide antiarrhythmic suffix",
+    mnemonic: "3rd floor guy eating FLAKES in his bed",
     aliases: ["flecainide", "tambocor"],
     drugClass: "Class Ic antiarrhythmic",
     antiarrhythmicClass: "Ic",
@@ -1026,6 +1045,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "propafenone",
     name: "Propafenone",
     etymology: "propa- = propyl-containing naming element + phenone = phenyl-ketone structure",
+    mnemonic: "3rd floor PURPLE PHONE in window",
     aliases: ["propafenone", "rythmol"],
     drugClass: "Class Ic antiarrhythmic",
     antiarrhythmicClass: "Ic",
@@ -1053,6 +1073,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "lidocaine",
     name: "Lidocaine",
     etymology: "lido- = acetanilide anesthetic naming element + -caine = local anesthetic suffix",
+    mnemonic: "2nd floor girl with you LIED posted on her window",
     aliases: ["lidocaine", "xylocaine"],
     drugClass: "Class Ib antiarrhythmic / local anesthetic",
     antiarrhythmicClass: "Ib",
@@ -1078,6 +1099,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "mexiletine",
     name: "Mexiletine",
     etymology: "mexil- = lidocaine-like antiarrhythmic naming element + -etine = amine drug suffix",
+    mnemonic: "MEXIcan flag on 2nd floor window",
     aliases: ["mexiletine", "mexitil"],
     drugClass: "Class Ib antiarrhythmic",
     antiarrhythmicClass: "Ib",
@@ -1134,6 +1156,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Labetalol",
     etymology:
       "lab- = acetyl group naming element + -etalol = combined α/β-blocker suffix",
+    mnemonic: "pregnant piano player playing all Bs, 1 extinguished candle on her piano",
     aliases: [
       "labetalol",
       "labetalol hydrochloride",
@@ -1171,6 +1194,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Esmolol",
     etymology:
       "es- = ester-containing beta-blocker naming element + -molol = ultra-short-acting β-blocker suffix",
+    mnemonic: "A-BEAM light on the B1-bugle-blocked player",
     aliases: [
       "esmolol",
       "esmolol hydrochloride",
@@ -1457,6 +1481,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Mirabegron",
     etymology:
       "mira- (proprietary stem) + -begron (β3-adrenergic agonist naming suffix) — selective β3-adrenergic receptor agonist that relaxes detrusor smooth muscle for overactive bladder",
+    mnemonic: "(personal) MIRA from Latin Groove BEGging at the camp helping people relax their bladders (B3)",
     aliases: [
       "mirabegron",
       "myrbetriq",
@@ -1552,6 +1577,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Neostigmine",
     etymology:
       "neo- = new + Greek stigma = mark/puncture + -ine = alkaloid suffix — synthetic quaternary carbamate acetylcholinesterase inhibitor",
+    mnemonic: "neon sign store over graffiti word STIGMA beside myasthenia gravis graffiti",
     aliases: [
       "neostigmine",
       "neostigmine methylsulfate",
@@ -1589,6 +1615,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Pyridostigmine",
     etymology:
       "pyrid- = pyridine ring + -ostigmine = neostigmine-related carbamate suffix — synthetic quaternary acetylcholinesterase inhibitor",
+    mnemonic: "community PRIDE (guy covering up myasthenia gravis graffiti)",
     aliases: [
       "pyridostigmine",
       "pyridostigmine bromide",
@@ -1624,6 +1651,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Edrophonium",
     etymology:
       "e- (ethyl) + dro- (from droperidol stem) + -phonium = quaternary ammonium cation + -ium = ion suffix — ultra-short-acting synthetic quaternary acetylcholinesterase inhibitor used diagnostically as the Tensilon test",
+    mnemonic: "PHONE booth beside myasthenia gravis graffiti with tense phone wire (Tensilon test)",
     aliases: [
       "edrophonium",
       "edrophonium chloride",
@@ -1673,6 +1701,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "atropine",
     name: "Atropine",
     etymology: "Atropa belladonna plant + -ine = alkaloid suffix",
+    mnemonic: "Alice in Wonderland drinking Jimson weed tea and covered in Atropa Belladona (nightshade)",
     aliases: ["atropine"],
     drugClass: "Antimuscarinic (anticholinergic)",
     mechanism:
@@ -1736,6 +1765,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Bethanechol",
     etymology:
       "Benzoic acid derivative + choline ester — synthetic muscarinic agonist named from chemical structure",
+    mnemonic: "beth standing drinking cola",
     aliases: [
       "bethanechol",
       "bethanechol chloride",
@@ -1778,6 +1808,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Pilocarpine",
     etymology:
       "Pilocarpus jaborandi plant alkaloid + -ine suffix — imidazole alkaloid muscarinic agonist",
+    mnemonic: "pile of carp",
     aliases: [
       "pilocarpine",
       "pilocarpine hydrochloride",
@@ -1823,6 +1854,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Pralidoxime",
     etymology:
       "Pyridin(e) + ald(oxime) + oxime = pyridine aldoxime compound — oxime nucleophile that reactivates phosphorylated acetylcholinesterase",
+    mnemonic: "dumpster closing the LID on TOXIC sprays",
     aliases: [
       "pralidoxime",
       "pralidoxime chloride",
@@ -2027,6 +2059,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "tramadol",
     name: "Tramadol",
     etymology: "tra- = tramadol proprietary stem + -adol = opioid analgesic suffix",
+    mnemonic: "distant TRAM at the μtopia resort (distant because weak agonist)",
     aliases: [
       "tramadol",
       "tramadol hcl",
@@ -2060,6 +2093,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "morphine",
     name: "Morphine",
     etymology: "Morpheus = Greek god of dreams + -ine = alkaloid suffix",
+    mnemonic: "μtopia μssage parlor, sign says fantasy massage, MORE fun, less pain",
     aliases: ["morphine", "ms contin"],
     drugClass: "Opioid agonist (μ-receptor)",
     mechanism:
@@ -2176,6 +2210,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Fentanyl",
     etymology:
       "fent- = proprietary opioid stem + -anyl = phenylpiperidine derivative suffix — synthetic lipophilic μ-opioid agonist",
+    mnemonic: "μtopia μssage parlor, sign says FANTASY massage, more fun, less pain",
     aliases: [
       "fentanyl",
       "fentanyl citrate",
@@ -2302,6 +2337,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "naloxone",
     name: "Naloxone",
     etymology: "N-allyl = antagonist side chain + oxymorphone parent + -one = ketone suffix",
+    mnemonic: "guy with shirt saying 'NO LAX zone' preventing people from relaxing at the μtopia resort",
     aliases: ["naloxone", "narcan"],
     drugClass: "Opioid antagonist",
     mechanism:
@@ -2325,6 +2361,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "physostigmine",
     name: "Physostigmine",
     etymology: "Physostigma = Calabar bean genus + -mine = amine compound suffix",
+    mnemonic: "PHYS ED center, central to the community",
     aliases: ["physostigmine", "antilirium"],
     drugClass: "Reversible acetylcholinesterase inhibitor",
     mechanism:
@@ -2348,6 +2385,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "heparin",
     name: "Heparin",
     etymology: "Greek hepar = liver + -in = substance suffix",
+    mnemonic: "HEPPY hunter father holding trap with 3 bars on it (binds antithrombin III). In the cage is a foX (factor X) and a beaver (thrombin (throm-BEAVER))",
     aliases: [
       "heparin",
       "unfractionated heparin",
@@ -2379,6 +2417,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Protamine",
     etymology:
       "Greek protos = first + Latin amine = nitrogen compound — strongly basic (cationic) protein isolated from fish sperm that binds acidic heparin",
+    mnemonic: "PROTected area in forest deterring hunter (heparin) from entering",
     aliases: [
       "protamine",
       "protamine sulfate",
@@ -2459,6 +2498,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "apixaban",
     name: "Apixaban",
     etymology: "api- = factor Xa inhibitor naming element + -xaban = factor Xa inhibitor suffix",
+    mnemonic: "sign saying FoXes (factor Xa) are BANNED",
     aliases: ["apixaban", "eliquis"],
     drugClass: "Direct factor Xa inhibitor (DOAC)",
     mechanism:
@@ -2481,6 +2521,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Aripiprazole",
     etymology:
       "Ari- (proprietary prefix) + pip- (piperazine ring) + -prazole (azole heterocycle naming element) — atypical antipsychotic with unique partial dopamine agonism",
+    mnemonic: "Sign in art museum saying 'quiet please, only whispering is APPROPRIATE'",
     aliases: [
       "aripiprazole",
       "abilify",
@@ -2520,6 +2561,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "rivaroxaban",
     name: "Rivaroxaban",
     etymology: "riva- = factor Xa inhibitor naming element + -xaban = factor Xa inhibitor suffix",
+    mnemonic: "sign saying FoXes (factor Xa) are BANNED",
     aliases: ["rivaroxaban", "xarelto"],
     drugClass: "Direct factor Xa inhibitor (DOAC)",
     mechanism:
@@ -2542,6 +2584,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "dabigatran",
     name: "Dabigatran",
     etymology: "dabi- = thrombin-inhibitor naming element + -gatran = direct thrombin inhibitor suffix",
+    mnemonic: "GATOR dabbing eating beavers (thrombin)",
     aliases: ["dabigatran", "pradaxa"],
     drugClass: "Direct thrombin inhibitor (DOAC)",
     mechanism:
@@ -2564,6 +2607,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "lmwh",
     name: "Low-Molecular-Weight Heparin (LMWH)",
     etymology: "low molecular weight = smaller chains + heparin = liver-derived anticoagulant name",
+    mnemonic: "HEPPY hunter daughter (smaller) holding smaller cage (foX in it, but no thrombeaver = factor Xa only)",
     aliases: [
       "lmwh",
       "low molecular weight heparin",
@@ -2618,6 +2662,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "fondaparinux",
     name: "Fondaparinux",
     etymology: "fonda- = synthetic pentasaccharide naming element + -parinux = heparin-like Xa inhibitor suffix",
+    mnemonic: "FIDO with PAIR of foXES in forest carrying 2 cages with antithrombin 3 cage lines + a foX (Xa) in each)",
     aliases: ["fondaparinux", "arixtra"],
     drugClass: "Synthetic factor Xa inhibitor",
     mechanism:
@@ -2757,6 +2802,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Milrinone",
     etymology:
       "mil- = milrinone proprietary stem + -inone = inodilator (inotropic + vasodilator) suffix",
+    mnemonic: "Poster with MILLION people rallying for a CAMPaign (cAMP breakdown prevention) in the school dance",
     aliases: [
       "milrinone",
       "milrinone lactate",
@@ -2826,6 +2872,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "acetaminophen",
     name: "Acetaminophen",
     etymology: "acetyl = CH3CO group + amino = nitrogen group + phenol = benzene-OH",
+    mnemonic: "ICY medicine spray on assistant coach (inhibits COX-2)",
     aliases: [
       "acetaminophen",
       "paracetamol",
@@ -2889,6 +2936,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "naproxen",
     name: "Naproxen",
     etymology: "naphtyl = fused aromatic ring + propionic acid = NSAID acid core",
+    mnemonic: "baseball cam saying \"aPPROXimately 110mph\"",
     aliases: ["naproxen", "aleve", "naprosyn", "naproxen sodium", "anaprox", "naproxens"],
     drugClass: "NSAID",
     mechanism:
@@ -2943,6 +2991,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "indomethacin",
     name: "Indomethacin",
     etymology: "indole = bicyclic aromatic ring core + meth- = methyl + -acin = NSAID/acetic acid suffix",
+    mnemonic: "baseball fan with sign saying \"don't mess with INDIgo sox\"",
     aliases: [
       "indomethacin",
       "indometacin",
@@ -2977,6 +3026,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "aspirin",
     name: "Aspirin",
     etymology: "a- = acetyl + Spiraea = meadowsweet plant + -in = drug suffix",
+    mnemonic: "ASA umpire on the baseball team permanently ejecting (irreversible)",
     aliases: ["aspirin", "asa", "acetylsalicylic acid"],
     drugClass: "NSAID / antiplatelet agent",
     mechanism:
@@ -3041,6 +3091,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "metformin",
     name: "Metformin",
     etymology: "met- = methyl + form = from biguanide/formamidine chemistry + -in = drug suffix",
+    mnemonic: "kid in 2nd grade giving a METaphor (biguanide)",
     aliases: ["metformin"],
     drugClass: "Biguanide",
     mechanism:
@@ -3182,6 +3233,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "prednisone",
     name: "Prednisone",
     etymology: "pred- = corticosteroid naming element + -one = ketone suffix",
+    mnemonic: "STONE henge (-sone suffix for glucocorticoids)",
     aliases: ["prednisone"],
     drugClass: "Glucocorticoid",
     mechanism:
@@ -3390,6 +3442,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Tamoxifen",
     etymology:
       "Tam- from chemical scaffold + -oxifen = triphenylethylene selective estrogen receptor modulator suffix",
+    mnemonic: "TIME to relax says the poster at the all woman garden. TAMMY has small breasts, likes to fuck and workout",
     aliases: [
       "tamoxifen",
       "tamoxifen citrate",
@@ -3425,6 +3478,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Raloxifene",
     etymology:
       "Ral- from benzothiophene scaffold + -oxifene = triphenylethylene selective estrogen receptor modulator suffix",
+    mnemonic: "TIME to RELAX says the poster at the all woman garden. RALLY has small breasts, prefers going to rallies than fucking, but works out to stay in shape for the rallies",
     aliases: [
       "raloxifene",
       "raloxifene hydrochloride",
@@ -3607,6 +3661,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "colchicine",
     name: "Colchicine",
     etymology: "Colchicum autumnale plant + -ine = alkaloid suffix",
+    mnemonic: "CHOIR SINGing in church",
     aliases: ["colchicine"],
     drugClass: "Antigout / anti-inflammatory",
     mechanism:
@@ -3867,6 +3922,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "haloperidol",
     name: "Haloperidol",
     etymology: "halo- = halogenated + peri- = piperidine-related naming element + -dol = butyrophenone antipsychotic suffix",
+    mnemonic: "HALO over the Starry Night moon",
     aliases: ["haloperidol", "haldol"],
     drugClass: "Typical (first-generation) antipsychotic",
     mechanism:
@@ -3894,6 +3950,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Clozapine",
     etymology:
       "clo- = chlorinated dibenzodiazepine naming element + -zapine = atypical antipsychotic suffix",
+    mnemonic: "CLOSED doors over art piece in museum",
     aliases: [
       "clozapine",
       "clozaril",
@@ -3929,6 +3986,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Olanzapine",
     etymology:
       "ola- = thienobenzodiazepine naming element + -zapine = atypical antipsychotic suffix",
+    mnemonic: "Sign in art museum saying 'quiet please, ONLY whispering is appropriate'",
     aliases: [
       "olanzapine",
       "zyprexa",
@@ -3965,6 +4023,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Risperidone",
     etymology:
       "risper- from chemical scaffold + -idone = benzisoxazole atypical antipsychotic suffix",
+    mnemonic: "Sign in art museum saying 'quiet please, only WHISPERING is appropriate'",
     aliases: [
       "risperidone",
       "risperdal",
@@ -4236,6 +4295,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "flumazenil",
     name: "Flumazenil",
     etymology: "flu- = fluorinated benzodiazepine antagonist naming element + -mazenil = benzodiazepine receptor modulator suffix",
+    mnemonic: "FLUFFY MUZZLED dog attacking people in the ZZZ mattress store",
     aliases: ["flumazenil", "romazicon"],
     drugClass: "Benzodiazepine receptor antagonist",
     mechanism:
@@ -4262,6 +4322,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "lorazepam",
     name: "Lorazepam",
     etymology: "lora- = benzodiazepine naming element + -zepam = benzodiazepine suffix",
+    mnemonic: "PAM cakes (-pam suffix) served at BEN's diner (benzodiazepams)",
     aliases: ["lorazepam", "ativan"],
     drugClass: "Benzodiazepine",
     mechanism:
@@ -4288,6 +4349,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "alprazolam",
     name: "Alprazolam",
     etymology: "alpra- = triazole benzodiazepine naming element + -zolam = benzodiazepine suffix",
+    mnemonic: "ALL A.M sign at Ben's diner (-olam = short acting benzo)",
     aliases: [
       "alprazolam",
       "xanax",
@@ -4319,6 +4381,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "diazepam",
     name: "Diazepam",
     etymology: "di- = two + azepine = seven-member ring + -am = benzodiazepine suffix",
+    mnemonic: "PAM cakes (-pam suffix) served at BEN's diner (benzodiazepams)",
     aliases: [
       "diazepam",
       "valium",
@@ -4353,6 +4416,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Oxazepam",
     etymology:
       "oxa- = oxazepine ring oxygen substituent + -zepam = benzodiazepine suffix",
+    mnemonic: "Fast OX running under a sign saying PAM cakes (-pam suffix) served at BEN's diner (benzodiazepams)",
     aliases: ["oxazepam", "serax"],
     drugClass: "Benzodiazepine (intermediate acting)",
     mechanism:
@@ -4513,6 +4577,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "amitriptyline",
     name: "Amitriptyline",
     etymology: "ami- = amine substituent + tri- = three rings + -ptyline = tricyclic antidepressant suffix",
+    mnemonic: "Kid on a tricycle TRIPPING, saying \"AM I TRIPPING right now?\"",
     aliases: [
       "amitriptyline",
       "amitriptyline hcl",
@@ -4583,6 +4648,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "clomipramine",
     name: "Clomipramine",
     etymology: "chloro- = chlorine substituent + imipramine = parent tricyclic structure",
+    mnemonic: "CLONE of a child riding a tricycle getting hit (IMPRINTED) by a dodgeball.",
     aliases: [
       "clomipramine",
       "clomipramine hcl",
@@ -4618,6 +4684,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "quetiapine",
     name: "Quetiapine",
     etymology: "que- = quinazoline/dibenzothiazepine naming element + -tiapine = atypical antipsychotic suffix",
+    mnemonic: "Sign in art museum saying 'QUIET please, only whispering is appropriate'",
     aliases: [
       "quetiapine",
       "quetiapine fumarate",
@@ -4653,6 +4720,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "ramelteon",
     name: "Ramelteon",
     etymology: "ramel- = melatonin receptor agonist naming element + -teon = hypnotic suffix",
+    mnemonic: "MELT away sign above a mattress at the ZZZ store",
     aliases: [
       "ramelteon",
       "rozerem",
@@ -4718,6 +4786,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "zolpidem",
     name: "Zolpidem",
     etymology: "zol- = hypnotic naming element + -pidem = imidazopyridine sedative-hypnotic suffix",
+    mnemonic: "ZZZ mattress store, a PEDO sitting on a mattress",
     aliases: [
       "zolpidem",
       "zolpidem tartrate",
@@ -4751,6 +4820,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "zaleplon",
     name: "Zaleplon",
     etymology: "zale- = pyrazolopyrimidine hypnotic naming element + -plon = nonbenzodiazepine sedative-hypnotic suffix",
+    mnemonic: "ZZZ mattress store, a LEPRECHAUN sitting on a mattress",
     aliases: [
       "zaleplon",
       "sonata",
@@ -4784,6 +4854,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "eszopiclone",
     name: "Eszopiclone",
     etymology: "es- = S-enantiomer prefix + zopiclone = cyclopyrrolone sedative-hypnotic stem + -one = ketone/lactam suffix",
+    mnemonic: "ZZZ mattress store, a man in a PICKLE outfit sitting on a mattress",
     aliases: [
       "eszopiclone",
       "lunesta",
@@ -4819,6 +4890,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "trazodone",
     name: "Trazodone",
     etymology: "tra- = triazolopyridine naming element + -zodone = antidepressant/sedative suffix",
+    mnemonic: "TROMBONIST holding a single extinguished candle (α1 antagonist).",
     aliases: [
       "trazodone",
       "trazodone hcl",
@@ -4897,6 +4969,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "fluoxetine",
     name: "Fluoxetine",
     etymology: "flu- = fluorinated naming element + -oxetine = SSRI antidepressant suffix",
+    mnemonic: "FLY OUT poster on Express Trips travel agency wall (SSRI) Class effects: serotonin syndrome, SIADH, discontinuation syndrome (least with fluoxetine).",
     aliases: [
       "fluoxetine",
       "fluoxetine hcl",
@@ -4934,6 +5007,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "citalopram",
     name: "Citalopram",
     etymology: "cital- = phthalane naming element + -opram = SSRI antidepressant suffix",
+    mnemonic: "CITY poster on Express Trips travel agency wall (SSRI) Class effects: serotonin syndrome, SIADH, discontinuation syndrome (least with fluoxetine).",
     aliases: [
       "citalopram",
       "citalopram hcl",
@@ -5011,6 +5085,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "paroxetine",
     name: "Paroxetine",
     etymology: "par- = phenylpiperidine naming element + -oxetine = SSRI antidepressant suffix",
+    mnemonic: "PARROT AIR poster on Express Trips travel agency wall (SSRI) Class effects: serotonin syndrome, SIADH, discontinuation syndrome (least with fluoxetine).",
     aliases: [
       "paroxetine",
       "paroxetine hcl",
@@ -5085,6 +5160,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "sertraline",
     name: "Sertraline",
     etymology: "ser- = serotonin-related naming element + -traline = SSRI antidepressant suffix",
+    mnemonic: "DESERT AIRLINE poster on Express Trips travel agency wall (SSRI) Class effects: serotonin syndrome, SIADH, discontinuation syndrome (least with fluoxetine).",
     aliases: [
       "sertraline",
       "sertraline hcl",
@@ -5125,6 +5201,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "bupropion",
     name: "Bupropion",
     etymology: "bu- = butanone naming element + propion = propionic acid derivative",
+    mnemonic: "PRO basketball player; graffiti \"NET DAT\" ball pro (inhibits NET and DAT).",
     aliases: [
       "bupropion",
       "bupropion hcl",
@@ -5164,6 +5241,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Varenicline",
     etymology:
       "vareni- = proprietary stem + -cline = pharmaceutical suffix — partial nicotinic receptor agonist for smoking cessation",
+    mnemonic: "1-800-VERY-CLEAN poster beside smoker",
     aliases: [
       "varenicline",
       "varenicline tartrate",
@@ -5242,6 +5320,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "duloxetine",
     name: "Duloxetine",
     etymology: "dul- = thiophene naming element + -oxetine = antidepressant suffix (SNRI class)",
+    mnemonic: "Dual copier/scanner in Express Trips travel agency (SNRI); map with N-S compass visible beside Diasweeties machine",
     aliases: [
       "duloxetine",
       "duloxetine hcl",
@@ -5280,6 +5359,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "venlafaxine",
     name: "Venlafaxine",
     etymology: "ven- = chemical prefix + la- + fax- + -ine = antidepressant naming (SNRI class)",
+    mnemonic: "Fax machine in Express Trips travel agency (SNRI); map with N-S compass visible beside Diasweeties machine",
     aliases: [
       "venlafaxine",
       "venlafaxine hcl",
@@ -5510,6 +5590,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "gentamicin",
     name: "Gentamicin",
     etymology: "Micromonospora gentamicin-producing organism + -micin = antibiotic suffix",
+    mnemonic: "GENTLE judo master holding a SAI (for aminoglycoSIde)",
     aliases: ["gentamicin"],
     drugClass: "Aminoglycoside antibiotic",
     mechanism:
@@ -5688,6 +5769,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Sulfonamide",
     etymology:
       "Latin sulfur = brimstone + amine = nitrogen-containing group + -ide = compound suffix — antibacterial class with sulfonamide (-SO₂NH₂) pharmacophore that inhibits bacterial folate synthesis",
+    mnemonic: "rotten SULFA eggs → sulfonamide; “sulfa” smells rotten and can cause nasty hypersensitivity/SJS.",
     aliases: [
       "sulfonamide",
       "sulfa drug",
@@ -5734,6 +5816,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Dapsone",
     etymology:
       "di-aminodiphenyl + sulfone = SO₂ linking two aromatic rings — sulfone antibacterial with PABA-antagonist folate synthesis inhibition, distinct from classic sulfonamide (-SO₂NH₂) structure but same enzymatic target",
+    mnemonic: "(personal) on halloween, sulfur egg girl DABBING up another guy going 'SON'",
     aliases: [
       "dapsone",
       "dds",
@@ -5776,6 +5859,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Trimethoprim",
     etymology:
       "tri- = three + methoxy = OCH₃ substituents + pyrimidine = six-membered nitrogen heterocycle — trimethoxypyrimidine antifolate",
+    mnemonic: "toilet paper (TP) → TMP; “TMP Treats Marrow Poorly” = megaloblastic anemia/leukopenia/granulocytopenia.",
     aliases: [
       "trimethoprim",
       "tmp",
@@ -5846,6 +5930,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Sulfamethoxazole",
     etymology:
       "sulfa = sulfonamide pharmacophore + methoxy = OCH₃ substituent + oxazole = five-membered heterocycle containing N and O — sulfonamide antibiotic combined with trimethoprim as TMP-SMX",
+    mnemonic: "rotten SULFA eggs → sulfonamide; “sulfa” smells rotten and can cause nasty hypersensitivity/SJS.",
     aliases: [
       "sulfamethoxazole",
       "sulphamethoxazole",
@@ -6288,6 +6373,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "bile-acid-binding-resins",
     name: "Bile Acid Binding Resin",
     etymology: "Latin bilis = bile + acid = sour substance + bind = tie + resin = sticky plant-derived polymer",
+    mnemonic: "choLOBSTERamine - a golden lobster preventing bile from returning",
     aliases: [
       "bile acid binding resin",
       "bile acid-binding resin",
@@ -6323,6 +6409,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "cholestyramine",
     name: "Cholestyramine",
     etymology: "Greek chole = bile + sterol = solid alcohol + amine = nitrogen-containing compound",
+    mnemonic: "choLOBSTERamine - a golden lobster preventing bile from returning",
     aliases: ["cholestyramine", "cholestyramine resin"],
     drugClass: "Bile acid sequestrant",
     mechanism:
@@ -6392,6 +6479,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "ezetimibe",
     name: "Ezetimibe",
     etymology: "eze- = azetidinone drug root + -timibe = lipid-absorption inhibitor suffix",
+    mnemonic: "Z shaped goldan EEL",
     aliases: ["ezetimibe", "zetia"],
     drugClass: "Cholesterol absorption inhibitor",
     mechanism:
@@ -6567,6 +6655,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "nitroglycerin",
     name: "Nitroglycerin",
     etymology: "nitro = nitrate ester + glycerin = glycerol backbone",
+    mnemonic: "DYNAMITE (symbol for nitrates)",
     aliases: [
       "nitroglycerin",
       "nitroglycerine",
@@ -6632,6 +6721,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "phenylephrine",
     name: "Phenylephrine",
     etymology: "phenyl = benzene ring + ephedrine-related naming root",
+    mnemonic: "a FRIEnd in a FLANnel shirt holding a single lit candle on the alpha side of camp",
     aliases: [
       "phenylephrine",
       "neo-synephrine",
@@ -6794,6 +6884,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "spironolactone",
     name: "Spironolactone",
     etymology: "spiro = twisted ring + lactone = cyclic ester",
+    mnemonic: "SPIRAL bound notebook on health inspector at amusement park, questioning mineral court man",
     aliases: ["spironolactone", "aldactone"],
     drugClass: "Potassium-sparing diuretic / mineralocorticoid receptor antagonist (MRA)",
     mechanism:
@@ -6823,6 +6914,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "amiloride",
     name: "Amiloride",
     etymology: "ami- = amine-containing + -loride = diuretic naming suffix (pyrazine derivative)",
+    mnemonic: "ALMOND vendor dumping peanuts (Na) into waterway in amusement park",
     aliases: [
       "amiloride",
       "midamor",
@@ -6858,6 +6950,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Triamterene",
     etymology:
       "tri- = three + amine = nitrogen-containing groups + -terene = pteridine-related diuretic scaffold",
+    mnemonic: "TANGERINE vendor at the amusement park",
     aliases: [
       "triamterene",
       "dyrenium",
@@ -6905,6 +6998,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "hydrochlorothiazide",
     name: "Hydrochlorothiazide",
     etymology: "hydro-chloro = hydrogen/chlorine substitutions + thiazide = sulfur-nitrogen diuretic ring",
+    mnemonic: "CHLORO THIGHS on Thalia - a diver in a swimming pool",
     aliases: [
       "hydrochlorothiazide",
       "hctz",
@@ -6940,6 +7034,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "chlorthalidone",
     name: "Chlorthalidone",
     etymology: "chlor- = chlorine substitution + thalidone = thiazide-like diuretic chemical suffix",
+    mnemonic: "CHLORO thighs on THALIA - a diver in a swimming pool",
     aliases: [
       "chlorthalidone",
       "chlortalidone",
@@ -7046,6 +7141,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "losartan",
     name: "Losartan",
     etymology: "lo- = angiotensin-receptor-blocker naming element + -sartan = ARB suffix",
+    mnemonic: "Guy shouting \"Hey LOSER, SORRY TAKEN!\" in the casino (-sartan ARB).",
     aliases: [
       "losartan",
       "cozaar",
@@ -7077,6 +7173,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "aliskiren",
     name: "Aliskiren",
     etymology: "ali- = proprietary prefix + -skiren = direct renin inhibitor suffix",
+    mnemonic: "HIGH RISK slots played by Asian ALICE in the casino.",
     aliases: [
       "aliskiren",
       "tekturna",
@@ -7177,6 +7274,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Phentolamine",
     etymology:
       "phen- = phenyl ring + -tol- = methyl substituent + -amine = amine — imidazoline-derived adrenergic antagonist",
+    mnemonic: "PHANTOM of the alpha, beside put-out single and double candles",
     aliases: [
       "phentolamine",
       "phentolamine mesylate",
@@ -7213,6 +7311,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Phenoxybenzamine",
     etymology:
       "phenoxy- = phenoxy ring substituent + benz- = benzene + -amine = amine — long-acting irreversible α-adrenergic antagonist",
+    mnemonic: "PHOENIX tattoo (irreversible) on phantom of the alpha; beside put-out single and double candles",
     aliases: [
       "phenoxybenzamine",
       "phenoxybenzamine hydrochloride",
@@ -7568,6 +7667,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "allopurinol",
     name: "Allopurinol",
     etymology: "allo- = other + purine = uric-acid precursor + -ol = alcohol-like suffix",
+    mnemonic: "PURE NUN",
     aliases: ["allopurinol", "zyloprim"],
     drugClass: "Xanthine oxidase inhibitor",
     mechanism:
@@ -7716,6 +7816,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "phenytoin",
     name: "Phenytoin",
     etymology: "phenyl = benzene ring + hydantoin = ureide anticonvulsant ring",
+    mnemonic: "FRIENDLY TOWING company on 2nd floor, guy hanging on crane",
     aliases: ["phenytoin", "dilantin"],
     drugClass: "Antiepileptic (hydantoin)",
     mechanism:
@@ -7904,6 +8005,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "phenelzine",
     name: "Phenelzine",
     etymology: "phen- = phenyl ring + -elzine = hydrazine MAOI antidepressant suffix",
+    mnemonic: "FUNNEL on a wine bottle in a wine cellar.",
     aliases: [
       "phenelzine",
       "phenelzine sulfate",
@@ -7939,6 +8041,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Bromocriptine",
     etymology:
       "bromo- = bromine-containing ergot alkaloid naming element + -criptine = dopamine agonist suffix — semisynthetic ergot-derived dopamine D₂ receptor agonist",
+    mnemonic: "burglar with BROOMstick trying to climb up the DOUBLE ROPE (D2) to agonize the giant at the top of the beanstalk",
     aliases: [
       "bromocriptine",
       "bromocriptine mesylate",
@@ -7977,6 +8080,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Cabergoline",
     etymology:
       "cab- = ergot-derived dopamine agonist naming element + -ergoline = ergot alkaloid suffix — long-acting D₂ receptor agonist",
+    mnemonic: "BURGLAR with broomstick trying to climb up the DOUBLE ROPE (D2) to agonize the giant at the top of the beanstalk",
     aliases: [
       "cabergoline",
       "dostinex",
@@ -8173,6 +8277,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Donepezil",
     etymology:
       "done- (proprietary stem) + -pezil (acetylcholinesterase inhibitor suffix shared with rivastigmine, galantamine) — piperidine-derived reversible acetylcholinesterase inhibitor for Alzheimer disease",
+    mnemonic: "guy is DONE with a brain PUZZLE at the alzheimer's gala",
     aliases: [
       "donepezil",
       "donepezil hydrochloride",
@@ -8222,6 +8327,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Rivastigmine",
     etymology:
       "riva- (proprietary stem) + -stigmine (acetylcholinesterase inhibitor suffix, as in neostigmine/physostigmine) — carbamate inhibitor of acetylcholinesterase and butyrylcholinesterase for Alzheimer and Parkinson dementia",
+    mnemonic: "sign reading 'reverse the stigma' over alzheimer's gala",
     aliases: [
       "rivastigmine",
       "rivastigmine tartrate",
@@ -8421,6 +8527,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Famotidine",
     etymology:
       "fam- (chemical naming prefix) + -tidine = H₂-receptor antagonist suffix (shared with cimetidine, ranitidine) — competitive H₂ histamine receptor blocker",
+    mnemonic: "TYE DYE (-tidine) shirt on young guy holding TWO swatters (2nd gen)",
     aliases: [
       "famotidine",
       "pepcid",
@@ -8456,6 +8563,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Cimetidine",
     etymology:
       "cime- (chemical naming prefix) + -tidine = H₂-receptor antagonist suffix — first widely used H₂ blocker; imidazole-derived",
+    mnemonic: "TYE DYE (-tidine) shirt on young guy holding TWO swatters (2nd gen)",
     aliases: [
       "cimetidine",
       "tagamet",
@@ -8674,6 +8782,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "omeprazole",
     name: "Omeprazole",
     etymology: "ome- = PPI naming element + -prazole = proton pump inhibitor suffix",
+    mnemonic: "Girl pulling in to the neighborhood with a PRIZE (-prazole) car",
     aliases: [
       "omeprazole",
       "prilosec",
@@ -9112,6 +9221,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Sulbactam",
     etymology:
       "sulfonyl + β-lactam — penicillanic acid sulfone derivative; β-lactamase inhibitor structurally related to penicillins with a sulfone group that enhances irreversible β-lactamase acylation",
+    mnemonic: "Tay Zonday BACK-to-BACK with SAUL Goodman; tambourine players distract β-lactamase",
     aliases: [
       "sulbactam",
       "sulbactam sodium",
@@ -9149,6 +9259,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Penicillin G",
     etymology:
       "Latin penicillium = brush mold + G = generic/original formulation — benzylpenicillin, the prototype natural β-lactam antibiotic",
+    mnemonic: "purple pencil; royal G hair rolls on girl + IVY (IV) in hair; ringed planet = beta lactam ring",
     aliases: [
       "penicillin g",
       "penicillin G",
@@ -9194,6 +9305,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Penicillin V",
     etymology:
       "Latin penicillium = brush mold + V = oral (historical naming) — phenoxymethylpenicillin, acid-stable oral natural penicillin",
+    mnemonic: "pv winged ship in acid yellow (stable) nebula",
     aliases: [
       "penicillin v",
       "penicillin V",
@@ -9234,6 +9346,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "ampicillin",
     name: "Ampicillin",
     etymology: "amino = NH₂ side chain + penicillin = β-lactam antibiotic scaffold",
+    mnemonic: "AMP (music)",
     aliases: [
       "ampicillin",
       "ampicillin sodium",
@@ -9270,6 +9383,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "amoxicillin",
     name: "Amoxicillin",
     etymology: "amino = NH2 group + penicillin = beta-lactam antibiotic scaffold",
+    mnemonic: "AMMO box",
     aliases: [
       "amoxicillin",
       "amoxil",
@@ -9302,6 +9416,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "cephalosporins",
     name: "Cephalosporin",
     etymology: "Cephalosporium fungus + -sporin = spore-derived antibiotic suffix",
+    mnemonic: "octopus in 1st gen Lex shirt, wearing a FEZ",
     aliases: [
       "cephalosporin",
       "cefazolin",
@@ -9335,6 +9450,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "metronidazole",
     name: "Metronidazole",
     etymology: "metro- = nitroimidazole naming element + nitro = NO2 group + imidazole = azole ring",
+    mnemonic: "METRO",
     aliases: ["metronidazole", "flagyl"],
     drugClass: "Nitroimidazole antibiotic / antiprotozoal",
     mechanism:
@@ -9363,6 +9479,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Paromomycin",
     etymology:
       "para- + mycin = aminoglycoside antibiotic suffix — aminoglycoside derived from Streptomyces riomosus; oral non-absorbed luminal antiprotozoal agent",
+    mnemonic: "PAIR of MICE holding a SAI (for aminoglycoSIde)",
     aliases: [
       "paromomycin",
       "paromomycin sulfate",
@@ -9399,6 +9516,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "azithromycin",
     name: "Azithromycin",
     etymology: "aza- = nitrogen insertion + erythromycin parent + -mycin = antibiotic suffix",
+    mnemonic: "Azeez Ansari holding a crow for maCROlide; birds A-Z",
     aliases: [
       "azithromycin",
       "zithromax",
@@ -9434,6 +9552,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Clindamycin",
     etymology:
       "clindamycin = chlorine-substituted lincomycin analog + -mycin = antibiotic suffix — semisynthetic derivative of lincomycin",
+    mnemonic: "keep the gym machine CLEAN (in the gym)",
     aliases: [
       "clindamycin",
       "clindamycin phosphate",
@@ -9478,6 +9597,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Chloramphenicol",
     etymology:
       "chlor- = chlorine + amphenicol = nitrophenol-aminoprolanediol antibiotic scaffold — broad-spectrum bacteriostatic antibiotic isolated from Streptomyces venezuelae",
+    mnemonic: "CHLORinated pool",
     aliases: [
       "chloramphenicol",
       "chloromycetin",
@@ -9515,6 +9635,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "ciprofloxacin",
     name: "Ciprofloxacin",
     etymology: "cyclopropyl = three-carbon ring + fluoro = fluorine + -oxacin = fluoroquinolone suffix",
+    mnemonic: "flowers = fluoroquinolone; “fluoroquinolones hurt attachments to your bones” → tendons/cartilage.",
     aliases: [
       "ciprofloxacin",
       "cipro",
@@ -9581,6 +9702,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "isoniazid",
     name: "Isoniazid",
     etymology: "iso-nicotinic acid hydrazide = INH chemical origin",
+    mnemonic: "Isolated ranger in the 4x team RIPE",
     aliases: ["isoniazid", "inh"],
     drugClass: "Antitubercular agent",
     mechanism:
@@ -9607,6 +9729,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Pyrazinamide",
     etymology:
       "pyrazine = six-membered nitrogen heterocycle + amide = -CONH₂ group — nicotinamide analog prodrug converted to pyrazinoic acid, active against M. tuberculosis in acidic intracellular environments",
+    mnemonic: "the PYRO in the 4x team RIPE",
     aliases: [
       "pyrazinamide",
       "pza",
@@ -9640,6 +9763,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Ethambutol",
     etymology:
       "ethyl + butane + -ol = alcohol suffix — synthetic ethylenediamine-derived antimycobacterial that inhibits arabinogalactan assembly in the mycobacterial cell wall",
+    mnemonic: "ETHEL the horse whisperer in the 4x team RIPE",
     aliases: [
       "ethambutol",
       "emb",
@@ -9673,6 +9797,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "rifampin",
     name: "Rifampin",
     etymology: "rifamycin = ansamycin antibiotic parent + -pin = piperazine-related derivative",
+    mnemonic: "Rifle shooter in the 4x team RIPE",
     aliases: ["rifampin", "rifampicin", "rifadin"],
     drugClass: "Antitubercular agent / RNA polymerase inhibitor",
     mechanism:
@@ -9701,6 +9826,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Clofazimine",
     etymology:
       "clo- (proprietary stem) + fazi- (phenazine dye) + -mine = chemical suffix — riminophenazine dye with antimycobacterial and anti-inflammatory activity",
+    mnemonic: "CLOTH wearing bandit in Arizona",
     aliases: [
       "clofazimine",
       "lamprene",
@@ -9735,6 +9861,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "rifaximin",
     name: "Rifaximin",
     etymology: "rifamycin derivative + -ximin proprietary suffix — non-absorbed oral antibiotic",
+    mnemonic: "Fisherman removing fish (poorly absorbed antibiotic working locally in the gut).",
     aliases: [
       "rifaximin",
       "xifaxan",
@@ -9797,6 +9924,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "ganciclovir",
     name: "Ganciclovir",
     etymology: "gan- = guanine-based + ciclo = ring + vir = virus — acyclic guanosine antiviral analog",
+    mnemonic: "reCYCLING CAN in CMV MEGA market",
     aliases: [
       "ganciclovir",
       "ganciclovir sodium",
@@ -9909,6 +10037,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Efavirenz",
     etymology:
       "ef- = benzoxazinone NNRTI naming element + -vir + -enz = HIV reverse transcriptase inhibitor suffix",
+    mnemonic: "Queen ELFavirenz in the nevirapine elf forest",
     aliases: [
       "efavirenz",
       "efv",
@@ -9943,6 +10072,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Enfuvirtide",
     etymology:
       "en- + fu- + virtide = fusion inhibitor peptide derived from gp41 heptad repeat sequence",
+    mnemonic: "guard on wall blocking fusion hooks using a shield made of VIRTUE and TIDE",
     aliases: [
       "enfuvirtide",
       "t-20",
@@ -9976,6 +10106,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Maraviroc",
     etymology:
       "maraviroc — named CCR5 antagonist; -roc = receptor antagonist suffix in HIV drug nomenclature",
+    mnemonic: "MARE with CCR5 banner, entry banned by guard (entry inhibitor)",
     aliases: [
       "maraviroc",
       "selzentry",
@@ -10010,6 +10141,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Raltegravir",
     etymology:
       "ral- = integrase inhibitor naming element + -tegravir = HIV integrase strand transfer inhibitor suffix",
+    mnemonic: "viral integrase inhibitor - inner soldier big boy lots of GRAVITY",
     aliases: [
       "raltegravir",
       "raltegravir potassium",
@@ -10044,6 +10176,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Tenofovir",
     etymology:
       "teno- = acyclic nucleotide analog naming element + -fovir = antiviral phosphonate nucleotide analog suffix",
+    mnemonic: "Sir TRISTAN on a boat outside the NRTI table (starts with T --> nucleotide)",
     aliases: [
       "tenofovir",
       "tenofovir disoproxil fumarate",
@@ -10243,6 +10376,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Terbinafine",
     etymology:
       "ter- (proprietary stem) + -binafine = allylamine antifungal suffix — oral and topical allylamine that inhibits fungal squalene epoxidase",
+    mnemonic: "TURBAN wearing Professor Marvel beside the Tin Man",
     aliases: [
       "terbinafine",
       "terbinafine hydrochloride",
@@ -10282,6 +10416,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Flucytosine",
     etymology:
       "fluorine-substituted + cytosine = pyrimidine base + -ine suffix — 5-fluorocytosine antifungal prodrug converted by fungal cytosine deaminase to 5-fluorouracil",
+    mnemonic: "guy in the lab playing a flute",
     aliases: [
       "flucytosine",
       "5-fc",
@@ -10323,6 +10458,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Fluconazole",
     etymology:
       "flu- (triazole scaffold prefix) + -conazole = azole antifungal suffix — triazole that inhibits fungal ergosterol synthesis",
+    mnemonic: "FLYing monkey from Wizard of Oz",
     aliases: [
       "fluconazole",
       "diflucan",
@@ -10360,6 +10496,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Itraconazole",
     etymology:
       "itra- (proprietary stem) + -conazole = triazole antifungal suffix — lipophilic triazole with broad yeast and mold coverage including dimorphic fungi",
+    mnemonic: "Good wITch dressed as butterfly in Wizard of Oz (for dimorphic fungi, two ITeration)",
     aliases: [
       "itraconazole",
       "sporanox",
@@ -10402,6 +10539,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Ketoconazole",
     etymology:
       "keto- = ketone chemical group + -conazole = azole antifungal suffix — imidazole that inhibits fungal and human cytochrome P450 enzymes",
+    mnemonic: "Tin Man holding KEY",
     aliases: [
       "ketoconazole",
       "nizoral",
@@ -10445,6 +10583,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Clotrimazole",
     etymology:
       "clo- (proprietary stem) + tri- = three + -azole = imidazole antifungal ring — topical imidazole inhibiting fungal ergosterol synthesis",
+    mnemonic: "Lion in Wizard of Oz getting a CLOSE TRIM, treating tinea infections",
     aliases: [
       "clotrimazole",
       "lotrimin",
@@ -10484,6 +10623,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Miconazole",
     etymology:
       "mi- (proprietary stem) + -conazole = imidazole antifungal suffix — topical imidazole with activity against Candida and dermatophytes",
+    mnemonic: "'MY CONE' the lion says beside the Tin Man",
     aliases: [
       "miconazole",
       "miconazole nitrate",
@@ -10587,6 +10727,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "amphotericin-b",
     name: "Amphotericin B",
     etymology: "ampho- = both + -tericin = amphoteric antifungal polyene + B = compound variant",
+    mnemonic: "amphibian in a tank with holes (ergosterol-binding pores)",
     aliases: [
       "amphotericin b",
       "amphotericin",
@@ -10619,6 +10760,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Griseofulvin",
     etymology:
       "Latin griseus = gray + fulvus = tawny/yellowish — grayish antifungal metabolite from Penicillium species",
+    mnemonic: "GREASE in mouth of Tin Man (tinea) in Wizard of Oz",
     aliases: ["griseofulvin", "grifulvin", "gris-peg"],
     drugClass: "Antifungal (fungistatic; dermatophyte tinea)",
     mechanism:
@@ -10650,6 +10792,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Nystatin",
     etymology:
       "New York State + -in = antibiotic suffix — polyene antifungal first isolated from Streptomyces noursei in New York State soil",
+    mnemonic: "frog poster saying 'be nyse' beside the amphibian in a tank",
     aliases: [
       "nystatin",
       "mycostatin",
@@ -10682,6 +10825,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "voriconazole",
     name: "Voriconazole",
     etymology: "vor- = brand/scaffold prefix + -iconazole = triazole antifungal (azole ring inhibits ergosterol synthesis)",
+    mnemonic: "VORTEX in Wizard of Oz",
     aliases: [
       "voriconazole",
       "vfend",
@@ -10791,6 +10935,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Isoproterenol",
     etymology:
       "iso- = structural isomer + Greek pro- = before + Latin ad- = toward + -terenol = catecholamine/β-agonist suffix — synthetic catecholamine isomer of epinephrine",
+    mnemonic: "iso-PRO-TUNNEL between two tents on the beta side (B1 = B2)",
     aliases: [
       "isoproterenol",
       "isoprenaline",
@@ -11207,6 +11352,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Cinacalcet",
     etymology:
       "cina- (proprietary prefix) + calc- = calcium + -et = drug suffix — calcimimetic agent that allosterically sensitizes the calcium-sensing receptor (CaSR) to extracellular calcium",
+    mnemonic: "CALCULATOR in the hands of the PTH professor at the dig site",
     aliases: [
       "cinacalcet",
       "cinacalcet hydrochloride",
@@ -11491,6 +11637,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "hydralazine",
     name: "Hydralazine",
     etymology: "hydra- = hydrazine-related + -azine = nitrogen ring suffix",
+    mnemonic: "HYDRO boat helping the capsizing ship crew by blowing into the tubes (arterioles) nitrous gas to dilate them. Red sleeves on lady on it dilated (arterioles)",
     aliases: ["hydralazine", "apresoline"],
     drugClass: "Direct arteriolar vasodilator",
     mechanism:
@@ -11518,6 +11665,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Nitroprusside",
     etymology:
       "nitro = nitroso/nitric oxide–releasing moiety + pruss- = Prussian blue (ferricyanide) + -ide = chemical suffix — sodium nitroprusside contains Fe²⁺ coordinated to cyanide and nitric oxide ligands",
+    mnemonic: "NITRO PRESSURE speedboat with NO exhaust (vasodilation). Person on it has dilated red sleeves (arteries) and blue pants (veins). Cyanide gas dumped in his face (metabolized from nitroprusside)",
     aliases: [
       "nitroprusside",
       "sodium nitroprusside",
@@ -11586,6 +11734,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "mannitol",
     name: "Mannitol",
     etymology: "manna sugar alcohol + -itol = sugar alcohol suffix",
+    mnemonic: "TALL MAN at the race track.",
     aliases: ["mannitol", "osmitrol"],
     drugClass: "Osmotic diuretic",
     mechanism:
@@ -11653,6 +11802,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "acetazolamide",
     name: "Acetazolamide",
     etymology: "acetyl = CH3CO group + azole = nitrogen ring + amide = carbonyl-nitrogen group",
+    mnemonic: "Grab a SEAT ZOHRAN Mamdani at the race track (-zolamide = CA inhibitor).",
     aliases: ["acetazolamide", "diamox"],
     drugClass: "Carbonic anhydrase inhibitor",
     mechanism:
@@ -11872,6 +12022,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "ondansetron",
     name: "Ondansetron",
     etymology: "ondan- = serotonin-antagonist naming element + -setron = 5-HT3 antagonist suffix",
+    mnemonic: "ribbon dancer on the vomit games antagonizing 5HT-3",
     aliases: [
       "ondansetron",
       "zofran",
@@ -11903,6 +12054,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Aprepitant",
     etymology:
       "a- = antagonist + prep- = substance P–related naming element + -pitant = NK₁ antagonist suffix (fosaprepitant = IV prodrug)",
+    mnemonic: "PREParation area in the games",
     aliases: [
       "aprepitant",
       "emend",
@@ -12040,6 +12192,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "metoclopramide",
     name: "Metoclopramide",
     etymology: "meto- = substituted benzamide naming element + -clopramide = prokinetic/antiemetic suffix",
+    mnemonic: "guy hanging on D2 rings; guy tickling him saying ME TOO",
     aliases: [
       "metoclopramide",
       "reglan",
@@ -12307,6 +12460,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Octreotide",
     etymology:
       "octa- = eight amino acids (cyclic analog) + -ide = peptide suffix — synthetic somatostatin analog with prolonged action",
+    mnemonic: "OCTAGONAL stop sign (somatoSTATin saying STOP to the ECL cells (histamine) and G cells (gastrin)).",
     aliases: [
       "octreotide",
       "octreotide acetate",
@@ -12350,6 +12504,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Pegvisomant",
     etymology:
       "PEG = polyethylene glycol + vis = vision/targeting element + -somant = somatotropin-related — PEGylated growth hormone receptor antagonist analog that blocks GH signaling",
+    mnemonic: "Peg VISOR blocks GH receptor.",
     aliases: [
       "pegvisomant",
       "somavert",
@@ -12496,6 +12651,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "diphenhydramine",
     name: "Diphenhydramine",
     etymology: "di- = two + phenyl = benzene ring + hydr- = hydrogenated ether element + amine = nitrogen group",
+    mnemonic: "TWO old wet friends swinging 1 bee swatter (1st gen)",
     aliases: [
       "diphenhydramine",
       "benadryl",
@@ -12626,6 +12782,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Meclizine",
     etymology:
       "me- = methyl + -clizine = piperazine antihistamine suffix — first-generation H1 antihistamine with antiemetic activity",
+    mnemonic: "Old Lizzie McGuire as a man swinging 1 bee swatter (1st gen)",
     aliases: [
       "meclizine",
       "meclizine hcl",
@@ -12661,6 +12818,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Psyllium",
     etymology:
       "Greek psyllion = flea (tiny seeds) + -um Latinized; Metamucil = brand name from mucilage-forming fiber",
+    mnemonic: "Bulky pile of seaweed.",
     aliases: [
       "psyllium",
       "psyllium husk",
@@ -12932,6 +13090,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Polyethylene Glycol (PEG)",
     etymology:
       "poly- = many + ethylene = two-carbon unit + glycol = alcohol diol — synthetic polymer of repeating ethylene oxide units; PEG = acronym",
+    mnemonic: "Relaxing spa worker using a PEG drain cover (osmotic laxative).",
     aliases: [
       "polyethylene glycol",
       "peg",
@@ -13370,6 +13529,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Denosumab",
     etymology:
       "de- = down + -nosumab = human monoclonal antibody suffix (bone/nos = bone-related naming)",
+    mnemonic: "dinosaur costume man with antibody spikes against RANKL on back, grabbing crank drill.",
     aliases: ["denosumab", "prolia", "xgeva"],
     drugClass: "Monoclonal antibody (RANKL inhibitor)",
     mechanism:
@@ -13400,6 +13560,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Teriparatide",
     etymology:
       "teri- (proprietary prefix) + paratide = parathyroid-related peptide — recombinant human parathyroid hormone 1-34 (PTH 1-34) fragment identical to the active N-terminal portion of endogenous PTH",
+    mnemonic: "TERRY as the PTH teaching assistant at the dig site, synthetic PTH",
     aliases: [
       "teriparatide",
       "forteo",
@@ -13440,6 +13601,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "dexamethasone",
     name: "Dexamethasone",
     etymology: "dexa- = decimal/tenfold potency naming + methasone = corticosteroid suffix",
+    mnemonic: "STONE henge (-sone suffix for glucocorticoids)",
     aliases: ["dexamethasone", "decadron", "dexamethasones"],
     drugClass: "Potent synthetic glucocorticoid",
     mechanism:
@@ -13601,6 +13763,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "linezolid",
     name: "Linezolid",
     etymology: "line- = oxazolidinone class element + -zolid = oxazolidinone suffix",
+    mnemonic: "police LINE",
     aliases: ["linezolid", "zyvox"],
     drugClass: "Oxazolidinone antibiotic",
     mechanism:
@@ -13661,6 +13824,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "nafcillin",
     name: "Nafcillin",
     etymology: "na- = chemical prefix + Latin facio = make + -cillin = penicillin suffix",
+    mnemonic: "purple staff pencil held by jedi",
     aliases: ["nafcillin", "nafcil"],
     drugClass: "Penicillinase-resistant penicillin (anti-staphylococcal penicillin)",
     mechanism:
@@ -13687,6 +13851,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "oxacillin",
     name: "Oxacillin",
     etymology: "oxy- = oxygen-containing + Latin facio = make + -cillin = penicillin suffix",
+    mnemonic: "ox horns on beast ridden by jedi",
     aliases: ["oxacillin", "oxacil"],
     drugClass: "Penicillinase-resistant penicillin (anti-staphylococcal penicillin)",
     mechanism:
@@ -13785,6 +13950,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "succinylcholine",
     name: "Succinylcholine",
     etymology: "succinyl = succinic acid diacyl group + choline = quaternary ammonium ester (depolarizing NMJ blocker)",
+    mnemonic: "SUCKS that guy gets shocked when he touches a circuit breaker outside a store",
     aliases: [
       "succinylcholine",
       "suxamethonium",
@@ -13827,6 +13993,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Dantrolene",
     etymology:
       "dan- = proprietary stem + -trolene = muscle relaxant suffix — hydantoin derivative that inhibits sarcoplasmic reticulum calcium release",
+    mnemonic: "A TRAMPOLINE in the front yard, person with big teeth (DENTS) on it",
     aliases: [
       "dantrolene",
       "dantrolene sodium",
@@ -13901,6 +14068,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Cisatracurium",
     etymology:
       "cis- = same-side stereochemistry + atracurium — purified 1R-cis,1R-cis isomer of atracurium with same Hofmann elimination but less histamine release",
+    mnemonic: "CRAYONS stuck in circuit breakers (end plate) outside store",
     aliases: [
       "cisatracurium",
       "cisatracurium besylate",
@@ -13935,6 +14103,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Pancuronium",
     etymology:
       "pan- = all + cur- from curare + -uronium = quaternary ammonium neuromuscular blocker — aminosteroid nondepolarizing paralytic",
+    mnemonic: "CRAYONS stuck in circuit breakers (end plate) outside store",
     aliases: [
       "pancuronium",
       "pancuronium bromide",
@@ -14038,6 +14207,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Halothane",
     etymology:
       "halo- = halogen substituent + -thane = saturated hydrocarbon anesthetic suffix",
+    mnemonic: "Person playing HALO in the front yard during a party",
     aliases: [
       "halothane",
       "fluothane",
@@ -14068,6 +14238,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "isoflurane",
     name: "Isoflurane",
     etymology: "iso- = structural isomer + fluorine substituent + -ane = hydrocarbon anesthetic suffix",
+    mnemonic: "Person in front yard shouting I SEE the FLUORINE in the pool",
     aliases: [
       "isoflurane",
       "isoflurane inhalation",
@@ -14100,6 +14271,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Senna",
     etymology:
       "Arabic sena / Cassia senna plant name + Senokot = brand name for sennoside laxative",
+    mnemonic: "Man spreading suntan lotion at the relaxing spa.",
     aliases: [
       "senna",
       "sennoside",
@@ -14442,6 +14614,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "cocaine",
     name: "Cocaine",
     etymology: "Quechua kuka = coca plant + -ine = alkaloid suffix",
+    mnemonic: "cocoa beverage in scout's hand while he's ignoring the NET and DAT nets in the river",
     aliases: [
       "cocaine",
       "cocaine hydrochloride",
@@ -14629,6 +14802,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     id: "reserpine",
     name: "Reserpine",
     etymology: "Latin rauwolfia serpentina (snake-root plant source) + -ine = alkaloid suffix",
+    mnemonic: "serpent on the dock blocking the VMAT",
     aliases: [
       "reserpine",
       "rauwolfia alkaloid",
@@ -14662,6 +14836,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Atomoxetine",
     etymology:
       "Atom- (proprietary prefix) + oxetine (oxo- + -etine, shared with fluoxetine-like naming) — selective norepinephrine reuptake inhibitor for ADHD",
+    mnemonic: "guy under the dock watching ATOMs on the distracting TV (ADHD), beside an empty NET",
     aliases: [
       "atomoxetine",
       "atomoxetine hcl",
@@ -15050,6 +15225,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Acarbose",
     etymology:
       "a- = inhibitory prefix + carbo- = carbohydrate + -ose sugar suffix — oligosaccharide that inhibits intestinal carbohydrate-digesting enzymes",
+    mnemonic: "2nd grade, box of A-CARB migglers (chips)",
     aliases: ["acarbose", "precose", "glucobay"],
     drugClass: "α-Glucosidase inhibitor",
     mechanism:
@@ -15078,6 +15254,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Miglitol",
     etymology:
       "mig- (proprietary stem) + -litol = sugar alcohol/pyranose analog suffix — synthetic pseudosaccharide α-glucosidase inhibitor structurally related to glucose",
+    mnemonic: "2nd grade, box of A-CARB MIGLlers (chips)",
     aliases: [
       "miglitol",
       "glyset",
@@ -15228,6 +15405,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Pioglitazone",
     etymology:
       "pio- (proprietary stem) + glitazone = glu(cose) + t(h)ia(zolidinedione) class suffix — thiazolidinedione PPARγ agonist",
+    mnemonic: "2nd grade student covered in GLITTER (-glitazone = thiazolidinedione)",
     aliases: [
       "pioglitazone",
       "actos",
@@ -15578,6 +15756,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Methacholine",
     etymology:
       "Methyl + acetylcholine — synthetic methylated analog of acetylcholine",
+    mnemonic: "marathon event; runner drinking cola; guy beside him having asthma flare",
     aliases: [
       "methacholine",
       "methacholine chloride",
@@ -15612,6 +15791,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Carbachol",
     etymology:
       "Carbamoyl + choline — carbamate ester of choline; resistant to cholinesterase hydrolysis",
+    mnemonic: "guy in hoodie on 2nd floor closing hoodie, carbon fumes from smoker below",
     aliases: [
       "carbachol",
       "carbamylcholine",
@@ -15646,6 +15826,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Celecoxib",
     etymology:
       "Cel- = selective + -ecox- = COX (cyclooxygenase) + -ib = inhibitor suffix — selective COX-2 inhibitor",
+    mnemonic: "baseball player with CELEBRATE sign, since it avoids COX-1 inhibition",
     aliases: [
       "celecoxib",
       "celebrex",
@@ -15720,6 +15901,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Macrolide",
     etymology:
       "Greek makros = large + Latin -olide = lactone ring — antibiotics containing a large macrocyclic lactone ring (14-membered for erythromycin/clarithromycin, 15-membered azalide for azithromycin)",
+    mnemonic: "Azeez Ansari holding a crow for maCROlide; birds A-Z",
     aliases: [
       "macrolide",
       "azithromycin",
@@ -15767,6 +15949,7 @@ export const MEDICATIONS: MedicationEntry[] = [
     name: "Fluoroquinolone",
     etymology:
       "Latin fluor = flow (fluorine atom) + quinolone (from quinine + ketone) — synthetic antibiotics derived from nalidixic acid with a fluorine substituent at position 6 that dramatically broadens spectrum and tissue penetration",
+    mnemonic: "flowers = fluoroquinolone; “fluoroquinolones hurt attachments to your bones” → tendons/cartilage.",
     aliases: [
       "fluoroquinolone",
       "quinolone",

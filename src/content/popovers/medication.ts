@@ -16,6 +16,7 @@ export function renderMedicationPopover(
   popover.innerHTML = renderRichPopoverContent(
     `
     ${renderPopoverTitle(medication.name, "medication", medication.etymology)}
+    ${medication.mnemonic ? `<div class="usmle-organ-popover__section-label">Mnemonic</div><div class="usmle-organ-popover__mechanism">${medication.mnemonic}</div>` : ""}
     <div class="usmle-organ-popover__layer"><strong>Class:</strong> ${medication.drugClass}</div>
     <div class="usmle-organ-popover__section-label">Mechanism</div>
     <div class="usmle-organ-popover__mechanism">${medication.mechanism}</div>
