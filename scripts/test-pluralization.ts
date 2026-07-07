@@ -75,6 +75,14 @@ assert(
   "repair noroviru",
 );
 assert(
+  singularizeName("Actinomyces") === null,
+  "do not singularize actinomyces",
+);
+assert(
+  repairTruncatedSingularName("Actinomyce") === "Actinomyces",
+  "repair actinomyce",
+);
+assert(
   singularizeName("Epstein-Barr Virus") === null,
   "do not singularize virus in multi-word name",
 );

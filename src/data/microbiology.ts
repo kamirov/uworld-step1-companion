@@ -8697,7 +8697,7 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
   },
   {
     id: "actinomyces",
-    name: "Actinomyce",
+    name: "Actinomyces",
     etymology:
       "Greek aktis = ray + Greek mykes = fungus — ray-like branching filaments; historically mistaken for fungi",
     aliases: [

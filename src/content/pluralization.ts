@@ -170,7 +170,7 @@ const SHORT_SIS_SINGULARS = new Set([
 ]);
 
 /** Truncated forms produced by incorrectly stripping one "s". */
-const TRUNCATED_SUFFIX_RE = /(?:si|osi|esi|asi|iasi|ysi|ili|viru|iti|ali|ari)$/i;
+const TRUNCATED_SUFFIX_RE = /(?:si|osi|esi|asi|iasi|ysi|ili|viru|iti|ali|ari|myce)$/i;
 
 /** Truncated -ies plurals where "bodies" became "bodie" instead of "body". */
 const IE_TRUNCATED_SUFFIX_RE = /ie$/i;
@@ -215,6 +215,7 @@ export function isInherentlySingularEndingInS(text: string): boolean {
   if (lastWord.endsWith("alis")) return true;
   if (lastWord.endsWith("aris")) return true;
   if (lastWord.endsWith("ilis")) return true;
+  if (lastWord.endsWith("myces")) return true;
   if (lastWord.endsWith("virus")) return true;
   if (lastWord.endsWith("facies")) return true;
   if (lastWord.endsWith("us") && !lastWord.endsWith("ss")) return true;
