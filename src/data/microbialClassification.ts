@@ -820,6 +820,51 @@ export const MICROBIAL_CLASSIFICATION: MicrobialClassificationEntry[] = [
     pediatrics:
       "Systemic mycoses in children mirror adult patterns but are often milder. Histoplasmosis in infants can present as disseminated disease (hepatosplenomegaly, pancytopenia) especially if immunocompromised. Coccidioidomycosis in children endemic to the Southwest may present as community-acquired pneumonia with eosinophilia. Blastomycosis is less common in children. All suspected disseminated fungal infections in pediatric HIV warrant urgent antigen testing and empiric amphotericin B.",
   },
+  {
+    id: "gram-variable",
+    name: "Gram-Variable",
+    etymology:
+      "eponym: Hans Christian Gram (Danish bacteriologist, developed the stain in 1884) + Latin variabilis = changeable — organisms that stain inconsistently gram-positive and gram-negative",
+    aliases: [
+      "gram-variable",
+      "gram variable",
+      "gram-indeterminate",
+      "gram variable rod",
+    ],
+    definition:
+      "Description of bacteria that do not reliably retain the crystal violet–iodine complex, so they appear a mix of gram-positive (purple) and gram-negative (pink) cells on the same smear — usually because of a thin or aging/damaged gram-positive–type cell wall.",
+    examples: [
+      "Gardnerella vaginalis — gram-variable rod of bacterial vaginosis (clue cells)",
+      "Clostridium species — can lose the purple stain in older cultures",
+      "Bacillus species — may stain variably with age",
+      "Actinomyces / Mycobacterium — stain poorly or variably by routine Gram method",
+    ],
+    clinicalSignificance: [
+      "Prevents definitive gram classification — pushes toward morphology, special stains, or molecular ID",
+      "Classic exam trigger: 'gram-variable rod + clue cells + fishy vaginal discharge' → Gardnerella/BV",
+      "Older cultures of true gram-positives can appear gram-variable — interpret with growth phase",
+    ],
+    identification: [
+      "Mixed purple and pink organisms on a single Gram smear",
+      "Correlate with morphology (rod vs coccobacillus) and clinical context",
+      "Use special stains (e.g., Giemsa) or molecular methods when Gram is inconclusive",
+    ],
+    mnemonic:
+      "Gram-VARIABLE = can't make up its mind — Gardnerella is the board favorite (clue cells, fishy whiff).",
+    boardsPearls: [
+      "Gardnerella vaginalis is THE classic gram-variable rod on Step 1",
+      "Gram-variable usually = thin or damaged gram-positive–type wall staining inconsistently",
+      "Aging cultures of Clostridium/Bacillus may appear gram-variable",
+      "When Gram is unhelpful, rely on clinical clues, morphology, and special stains",
+    ],
+    distinguishFrom: [
+      "Gram-positive — retains crystal violet, appears purple (thick peptidoglycan)",
+      "Gram-negative — loses crystal violet, counterstains pink (thin wall + outer membrane)",
+      "Gram-indeterminate/poorly staining — Mycobacteria (acid-fast), Treponema (too thin), Mycoplasma (no wall) need alternative methods",
+    ],
+    pediatrics:
+      "The concept is the same in children; the highest-yield pediatric-adjacent association is Gardnerella/bacterial vaginosis in adolescents, where a gram-variable rod and clue cells support the diagnosis.",
+  },
 ];
 
 const microbialClassificationById = new Map(

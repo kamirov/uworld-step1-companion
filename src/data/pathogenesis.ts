@@ -1997,6 +1997,88 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
       "Lysosomal enzyme deficiencies present in infancy or early childhood — Tay-Sachs (cherry-red spot), Gaucher (hepatosplenomegaly), Hurler (coarse facies, corneal clouding). Newborn screening includes Pompe disease (acid α-glucosidase). Enzyme replacement and substrate reduction therapies are used in selected pediatric storage disorders.",
   },
   {
+    id: "lysosomal-storage-disease",
+    name: "Lysosomal Storage Disease",
+    etymology:
+      "Greek lysis = loosening + soma = body (lysosome) + storage — inherited deficiency of a lysosomal enzyme causes undegraded substrate to be stored inside lysosomes",
+    aliases: [
+      "lysosomal storage disease",
+      "lysosomal storage disorder",
+      "lsd",
+      "lysosomal disease",
+      "sphingolipidosis",
+      "mucopolysaccharidosis",
+    ],
+    definition:
+      "Group of mostly autosomal recessive inherited disorders in which deficiency of a specific lysosomal acid hydrolase (or a cofactor/transporter) prevents breakdown of a macromolecule, causing progressive substrate accumulation within lysosomes and cellular dysfunction.",
+    examples: [
+      "Tay-Sachs (hexosaminidase A) — GM2 ganglioside; cherry-red macula, no hepatosplenomegaly (AR)",
+      "Gaucher (glucocerebrosidase) — glucocerebroside; hepatosplenomegaly, Gaucher cells, bone crises (AR)",
+      "Niemann-Pick A/B (sphingomyelinase) — sphingomyelin; cherry-red macula + hepatosplenomegaly (AR)",
+      "Fabry (α-galactosidase A) — ceramide trihexoside; angiokeratomas, neuropathic pain, renal/cardiac (X-linked recessive)",
+      "Hurler / Hunter (MPS) — heparan/dermatan sulfate; coarse facies (Hunter is X-linked, no corneal clouding)",
+      "Krabbe (galactocerebrosidase), Metachromatic leukodystrophy (arylsulfatase A)",
+      "Pompe disease (acid α-glucosidase) — the glycogen storage disease that is also a lysosomal storage disease",
+    ],
+    boardsPearls: [
+      "One deficient lysosomal enzyme → one substrate accumulates → one storage disease",
+      "Almost all autosomal recessive EXCEPT Fabry and Hunter (X-linked recessive)",
+      "Cherry-red macula — Tay-Sachs (no HSM) and Niemann-Pick A (with HSM)",
+      "Hepatosplenomegaly — Gaucher and Niemann-Pick; NOT Tay-Sachs",
+      "Gaucher = most common; glucocerebrosidase; 'crumpled tissue paper' macrophages",
+      "vs I-cell disease — enzymes misrouted out of the cell (M6P tagging defect), not a single-enzyme deficiency",
+      "Enzyme replacement therapy available for Gaucher, Fabry, Hurler/Hunter, Pompe",
+    ],
+    distinguishFrom: [
+      "Glycogen storage disease — defect in cytosolic glycogen metabolism (except Pompe, which is lysosomal)",
+      "Lysosomal enzyme — the catalytic protein whose deficiency causes the disease",
+      "I-cell disease (mucolipidosis II) — trafficking defect (failed M6P tagging), enzymes elevated in plasma",
+      "Peroxisomal disorders — VLCFA/plasmalogen defects (Zellweger, adrenoleukodystrophy), not lysosomal",
+      "Mucopolysaccharidoses vs sphingolipidoses — subcategories by accumulated substrate",
+    ],
+    pediatrics:
+      "Most lysosomal storage diseases present in infancy or early childhood with developmental regression, organomegaly, or coarsening features. Tay-Sachs (cherry-red spot, no HSM) and Krabbe present with neurodegeneration; Hurler with coarse facies and corneal clouding. Newborn screening includes Pompe (and some programs Gaucher/Fabry/MPS I). Enzyme replacement and substrate reduction therapy are used in selected pediatric cases.",
+  },
+  {
+    id: "glycogen-storage-disease",
+    name: "Glycogen Storage Disease",
+    etymology:
+      "glykys = sweet + -gen = producing (glycogen) + storage — inherited enzyme defects in glycogen synthesis or breakdown cause abnormal glycogen accumulation in liver, muscle, or both",
+    aliases: [
+      "glycogen storage disease",
+      "glycogen storage diseases",
+      "glycogenosis",
+      "gsd",
+      "glycogen storage disorder",
+    ],
+    definition:
+      "Group of mostly autosomal recessive inborn errors of metabolism caused by defects in enzymes of glycogen synthesis or degradation — leading to abnormal quantity or structure of glycogen and either fasting hypoglycemia (hepatic forms) or exercise intolerance/weakness (muscle forms).",
+    examples: [
+      "Type I — Von Gierke (glucose-6-phosphatase): severe fasting hypoglycemia, lactic acidosis, hepatomegaly + renomegaly",
+      "Type II — Pompe (lysosomal acid α-glucosidase): cardiomegaly, hypotonia; normal blood glucose",
+      "Type III — Cori/Forbes (debranching enzyme): milder von Gierke-like, normal lactate/uric acid",
+      "Type IV — Andersen (branching enzyme): abnormal glycogen structure, cirrhosis",
+      "Type V — McArdle (muscle glycogen phosphorylase): exercise intolerance, cramps, myoglobinuria, second-wind phenomenon",
+      "Type VI — Hers (liver phosphorylase): mild hepatomegaly, mild hypoglycemia",
+    ],
+    boardsPearls: [
+      "Hepatic forms (I, III, VI) → fasting hypoglycemia + hepatomegaly; muscle forms (V) → exercise intolerance",
+      "Von Gierke (I) — G6Pase; hypoglycemia + lactic acidosis + hyperuricemia + hyperlipidemia + renomegaly",
+      "Pompe (II) — acid α-glucosidase; the ONLY GSD that is a lysosomal storage disease; cardiomegaly, normal glucose",
+      "Cori (III) — debranching enzyme; like von Gierke but milder with normal lactate/uric acid",
+      "McArdle (V) — muscle phosphorylase; flat venous lactate with exercise, 'second wind' after rest",
+      "Most GSDs are autosomal recessive",
+    ],
+    distinguishFrom: [
+      "Lysosomal storage disease — accumulates lipids/GAGs in lysosomes; Pompe overlaps both categories",
+      "Galactosemia / hereditary fructose intolerance — sugar-specific enzyme defects, not glycogen metabolism",
+      "Gluconeogenesis defects (FBPase, PEPCK) — fasting hypoglycemia with lactic acidosis but normal glycogen handling",
+      "Mitochondrial myopathy — muscle weakness/exercise intolerance without glycogen accumulation",
+    ],
+    pediatrics:
+      "Hepatic GSDs (von Gierke, Cori, Hers) present in infancy with fasting hypoglycemia, hepatomegaly, and growth failure — managed with frequent feeds and cornstarch. Infantile Pompe presents with a floppy infant and cardiomegaly. McArdle typically presents later, in older children/adolescents, with exercise-induced cramps and myoglobinuria.",
+  },
+  {
     id: "proteasomes",
     name: "Proteasome",
     etymology:
@@ -9243,6 +9325,47 @@ export const PATHOGENESIS: PathogenesisEntry[] = [
     ],
     pediatrics:
       "Congenital myotonic dystrophy from maternal CTG expansion presents with neonatal hypotonia and respiratory failure. Juvenile Huntington from large paternal CAG repeat. Fragile X full mutation in boys after maternal premutation expansion.",
+  },
+  {
+    id: "autosomal-recessive",
+    name: "Autosomal Recessive",
+    etymology:
+      "Greek autos = self + soma = body (non-sex chromosome) + Latin recedere = to recede/fall back — trait expressed only when both copies of an autosomal gene are mutated, so it 'recedes' behind a dominant normal allele",
+    aliases: [
+      "autosomal recessive",
+      "autosomal recessive inheritance",
+      "ar inheritance",
+      "recessive inheritance",
+      "biallelic inheritance",
+    ],
+    definition:
+      "Mendelian inheritance pattern in which a phenotype manifests only in homozygotes (or compound heterozygotes) for a mutated autosomal gene — heterozygous carriers are typically unaffected. Two carrier parents have a 25% chance of an affected child each pregnancy.",
+    examples: [
+      "Metabolic/enzyme disorders — most inborn errors of metabolism (PKU, galactosemia, glycogen storage diseases, lysosomal storage diseases)",
+      "Cystic fibrosis (CFTR), sickle cell disease (HBB), thalassemias",
+      "Hemochromatosis (HFE), Wilson disease (ATP7B), α₁-antitrypsin deficiency",
+      "Phenylketonuria, homocystinuria, alkaptonuria, Friedreich ataxia (GAA repeat)",
+      "Consanguinity increases risk — related parents more likely to share the same rare recessive allele",
+    ],
+    boardsPearls: [
+      "Two unaffected carrier parents → 25% affected, 50% carriers, 25% unaffected each pregnancy",
+      "Often 'skips generations' and appears horizontally (affected siblings, unaffected parents)",
+      "Most enzyme deficiencies / inborn errors of metabolism are autosomal recessive (loss of function tolerated in heterozygotes)",
+      "Consanguinity ↑ probability of two identical recessive alleles meeting",
+      "Usually more uniform severity and earlier onset than autosomal dominant",
+      "vs autosomal dominant — vertical transmission, affected in every generation, often structural proteins",
+      "vs X-linked recessive — no male-to-male transmission; affects mostly males",
+    ],
+    distinguishFrom: [
+      "Autosomal dominant — one mutated allele suffices; vertical pedigree, every generation affected",
+      "X-linked recessive — gene on X chromosome; no father-to-son transmission, males predominantly affected",
+      "X-linked dominant — affected fathers pass to all daughters, no sons",
+      "Mitochondrial inheritance — maternal transmission to all offspring; heteroplasmy",
+      "Codominance — both alleles fully expressed (ABO blood group, HLA)",
+      "Incomplete penetrance — carrier of dominant allele without phenotype; a different concept from recessive carrier state",
+    ],
+    pediatrics:
+      "Most autosomal recessive disorders present in infancy or early childhood (inborn errors of metabolism, cystic fibrosis, sickle cell disease) and many are detected on newborn screening. Recurrence risk counseling for carrier parents is 25% each pregnancy; carrier screening and consanguinity history are important in pediatric genetics.",
   },
   {
     id: "pleiotropy",

@@ -25776,6 +25776,234 @@ export const SYMPTOMS: SymptomEntry[] = [
     pediatrics:
       "Violaceous nodules in children are rare and raise concern for infantile hemangioma (deep type appears bluish), Langerhans cell histiocytosis, leukemia cutis, or juvenile xanthogranuloma (though usually yellow-orange). Kaposi sarcoma is uncommon in pediatric HIV in developed countries but occurs in endemic African pediatric KS. Any unexplained violaceous nodule in a child warrants biopsy.",
   },
+  {
+    id: "renomegaly",
+    name: "Renomegaly",
+    etymology: "Latin ren = kidney + Greek megas = large — enlargement of the kidney",
+    aliases: [
+      "renomegaly",
+      "nephromegaly",
+      "enlarged kidney",
+      "kidney enlargement",
+      "renal enlargement",
+    ],
+    definition:
+      "Enlargement of one or both kidneys, detected on exam as a palpable flank mass or on imaging as increased renal size.",
+    mechanism:
+      "Kidney enlarges from cystic expansion, infiltration (cells or storage material), obstruction with urine backup, compensatory hypertrophy, or acute swelling from inflammation/deposition.",
+    thinkOf: [
+      "Polycystic kidney disease (ADPKD bilateral; ARPKD in infants)",
+      "Hydronephrosis (obstructive uropathy)",
+      "Renal cell carcinoma (unilateral mass in adults)",
+      "Wilms tumor / nephroblastoma (unilateral mass in children)",
+      "Von Gierke disease (GSD I) — glycogen-laden kidneys",
+      "Diabetic nephropathy (early hyperfiltration hypertrophy)",
+      "Renal amyloidosis / infiltrative disease",
+      "Compensatory hypertrophy (solitary or post-nephrectomy kidney)",
+    ],
+    pairWith: [
+      "Bilateral flank masses + hypertension + hematuria → ADPKD",
+      "Fasting hypoglycemia + hepatomegaly + lactic acidosis → von Gierke (GSD I)",
+      "Unilateral abdominal mass in toddler + hematuria → Wilms tumor",
+      "Flank pain + obstruction on imaging → hydronephrosis",
+      "Painless hematuria + weight loss + smoker → renal cell carcinoma",
+    ],
+    distinguishFrom: [
+      "Hydronephrosis — dilated collecting system from obstruction, a specific cause of renomegaly",
+      "Renal mass/tumor — focal lesion vs diffuse global enlargement",
+      "Splenomegaly/hepatomegaly — other palpable abdominal organs; kidney is retroperitoneal and ballotable",
+      "Horseshoe/ectopic kidney — abnormal position or fusion, not true enlargement",
+    ],
+    pediatrics:
+      "In neonates and infants, bilateral renomegaly suggests ARPKD (autosomal recessive) with oligohydramnios/Potter sequence, or bilateral Wilms tumor. A unilateral flank mass in a toddler is Wilms tumor (nephroblastoma) until proven otherwise, sometimes with WAGR or Beckwith-Wiedemann features. Von Gierke disease (GSD I) enlarges both kidneys along with the liver in infancy.",
+  },
+  {
+    id: "fasting-hypoglycemia",
+    name: "Fasting Hypoglycemia",
+    etymology:
+      "Old English fæstan = to abstain from food + Greek hypo = below + glykys = sweet + haima = blood — low blood glucose that appears during fasting rather than after eating",
+    aliases: [
+      "fasting hypoglycemia",
+      "fasting hypoglycaemia",
+      "fasting low blood sugar",
+      "postabsorptive hypoglycemia",
+    ],
+    definition:
+      "Low blood glucose (typically <55 mg/dL with neuroglycopenic symptoms) occurring in the postabsorptive/fasting state, when the body cannot sustain glucose via glycogenolysis and gluconeogenesis.",
+    mechanism:
+      "During fasting, blood glucose is maintained first by glycogenolysis (hours) then gluconeogenesis (longer). Defects in glucose production (enzyme deficiencies, hepatic failure), excess insulin action, or impaired counter-regulation cause glucose to fall when dietary intake stops.",
+    thinkOf: [
+      "Insulinoma (endogenous hyperinsulinism — high insulin + high C-peptide)",
+      "Exogenous insulin or sulfonylurea use (surreptitious/iatrogenic)",
+      "Glycogen storage disease type I (von Gierke, G6Pase) — severe fasting hypoglycemia + hepatomegaly + lactic acidosis",
+      "Fatty acid oxidation defects (MCAD) — hypoketotic hypoglycemia after fasting/illness",
+      "Gluconeogenesis defects (fructose-1,6-bisphosphatase, PEPCK, pyruvate carboxylase)",
+      "Alcohol (↑ NADH/NAD⁺ blocks gluconeogenesis)",
+      "Adrenal insufficiency / cortisol or GH deficiency (impaired counter-regulation)",
+      "Hepatic failure / severe illness",
+    ],
+    pairWith: [
+      "Fasting hypoglycemia + high insulin + high C-peptide → insulinoma (Whipple triad)",
+      "High insulin + LOW C-peptide → exogenous insulin",
+      "High insulin + high C-peptide + positive sulfonylurea screen → sulfonylurea abuse",
+      "Hepatomegaly + lactic acidosis + hyperuricemia → von Gierke (GSD I)",
+      "Hypoketotic hypoglycemia + illness trigger → MCAD deficiency",
+      "Binge drinking without food → alcoholic hypoglycemia",
+    ],
+    distinguishFrom: [
+      "Postprandial (reactive) hypoglycemia — occurs after meals, not during fasting (e.g., post-gastric bypass, early diabetes)",
+      "Ketotic hypoglycemia of childhood — common benign fasting hypoglycemia in toddlers with ketones present",
+      "Factitious hypoglycemia — insulin/sulfonylurea misuse; distinguished by C-peptide and drug screen",
+      "Whipple triad — the diagnostic framework (symptoms + low glucose + relief with glucose), not a cause",
+    ],
+    pediatrics:
+      "Fasting hypoglycemia in infants and children signals inborn errors — glycogen storage diseases (von Gierke), gluconeogenesis defects, and fatty acid oxidation disorders (MCAD, detected on newborn screening acylcarnitine profile). Ketotic hypoglycemia of childhood is the most common cause in otherwise healthy toddlers during intercurrent illness. Congenital hyperinsulinism causes hypoketotic hypoglycemia in neonates. Infants have limited glycogen stores and become hypoglycemic sooner during fasting than adults.",
+  },
+  {
+    id: "tree-barking",
+    name: "Tree-Barking",
+    etymology:
+      "tree bark = wrinkled, cracked outer surface of a tree — describing the rough, wrinkled intimal appearance of the affected aorta",
+    aliases: [
+      "tree-barking",
+      "tree barking",
+      "tree-bark aorta",
+      "tree-bark aortitis",
+      "tree-bark appearance",
+      "tree bark intima",
+    ],
+    definition:
+      "Gross pathologic appearance of the ascending aorta in tertiary (cardiovascular) syphilis — the intima becomes wrinkled and cracked, resembling the bark of a tree.",
+    mechanism:
+      "Treponema pallidum invades the aortic adventitia → obliterative endarteritis of the vasa vasorum → ischemia and destruction of the elastic media → wrinkling/scarring of the overlying intima ('tree-bark') and weakening of the wall.",
+    thinkOf: [
+      "Tertiary syphilis — syphilitic (luetic) aortitis",
+      "Thoracic aortic aneurysm of the ascending aorta/arch",
+      "Aortic regurgitation from aortic root dilation",
+      "Coronary ostial stenosis",
+    ],
+    pairWith: [
+      "Ascending thoracic aortic aneurysm + aortic regurgitation → syphilitic aortitis",
+      "Positive treponemal serology (FTA-ABS) + aortic root dilation → tertiary syphilis",
+      "History of untreated primary/secondary syphilis decades earlier",
+      "Other tertiary findings — gummas, tabes dorsalis, Argyll Robertson pupil",
+    ],
+    distinguishFrom: [
+      "Atherosclerotic aortic disease — typically abdominal aorta, lipid plaques; syphilis favors ascending/arch (vasa vasorum distribution)",
+      "Marfan/bicuspid aortic valve aneurysm — cystic medial degeneration without endarteritis of vasa vasorum",
+      "Takayasu/giant cell aortitis — large-vessel vasculitis with granulomatous, not spirochetal, mechanism",
+    ],
+    pediatrics:
+      "Cardiovascular tertiary syphilis is a disease of adults decades after infection and is not seen in children. Congenital syphilis instead causes findings such as snuffles, saber shins, Hutchinson teeth, and interstitial keratitis.",
+  },
+  {
+    id: "erythema-migrans",
+    name: "Erythema Chronicum Migrans",
+    etymology:
+      "Greek erythema = redness + Latin chronicum = long-lasting + Latin migrans = wandering/spreading — a slowly expanding red skin lesion",
+    aliases: [
+      "erythema chronicum migrans",
+      "erythema migrans",
+      "ecm",
+      "em rash",
+      "bull's-eye rash",
+      "bulls-eye rash",
+      "target rash lyme",
+    ],
+    definition:
+      "The characteristic expanding annular (often bull's-eye) erythematous skin lesion of early localized Lyme disease, appearing at the site of an Ixodes tick bite.",
+    mechanism:
+      "Borrelia burgdorferi inoculated by an Ixodes tick replicates and migrates outward through the skin → expanding rim of erythema with central clearing; the advancing edge reflects spirochete spread and local immune response.",
+    thinkOf: [
+      "Lyme disease (Borrelia burgdorferi) — early localized stage",
+      "Ixodes (deer tick) bite in an endemic area (Northeast/Upper Midwest US)",
+      "Southern tick-associated rash illness (STARI) — EM-like lesion in southeastern US (Amblyomma)",
+    ],
+    pairWith: [
+      "Expanding bull's-eye rash days–weeks after tick bite → erythema migrans (Lyme)",
+      "EM + facial (Bell) palsy or AV block → early disseminated Lyme",
+      "EM + migratory large-joint arthritis (knee) → later Lyme",
+      "Summer hiking/camping in endemic region + target lesion",
+    ],
+    distinguishFrom: [
+      "Erythema multiforme — fixed target lesions on palms/soles/extremities (HSV, drugs), not a single expanding annular lesion",
+      "Tinea corporis (ringworm) — scaly annular plaque with active border; KOH positive, expands slowly",
+      "Cellulitis — tender, warm, non-annular spreading erythema without central clearing",
+      "Fixed drug eruption / granuloma annulare — different morphology and no tick exposure",
+    ],
+    pediatrics:
+      "Erythema migrans is the most common presenting sign of pediatric Lyme disease after outdoor exposure in endemic regions; treat empirically without waiting for serology (often negative early). Doxycycline is now recommended for Lyme in children of any age for short courses; amoxicillin is an alternative. Multiple EM lesions indicate early dissemination.",
+  },
+  {
+    id: "conjunctival-suffusion",
+    name: "Conjunctival Suffusion",
+    etymology:
+      "Latin conjunctiva = joined-together (mucous membrane) + Latin suffusio = a pouring/spreading beneath — redness spread over the conjunctiva without pus",
+    aliases: [
+      "conjunctival suffusion",
+      "conjunctival suffision",
+      "conjunctival injection leptospirosis",
+    ],
+    definition:
+      "Diffuse redness of the bulbar conjunctiva from dilated vessels WITHOUT purulent discharge or exudate — classically a clue to leptospirosis.",
+    mechanism:
+      "Vasodilation and hyperemia of conjunctival vessels (from vasculitis/vascular leak in systemic infection) produce a red eye without the mucopurulent exudate of infectious conjunctivitis.",
+    thinkOf: [
+      "Leptospirosis (most classic Step 1 association)",
+      "Other systemic febrile/vasculitic illnesses (viral hemorrhagic fevers, Kawasaki disease — nonexudative conjunctivitis)",
+      "Rocky Mountain spotted fever and other rickettsioses",
+    ],
+    pairWith: [
+      "Conjunctival suffusion + severe calf myalgias + fever + water exposure → leptospirosis",
+      "+ Jaundice + acute kidney injury + hemorrhage → Weil disease (severe leptospirosis)",
+      "Bilateral nonexudative conjunctival injection + prolonged fever in a child → Kawasaki disease",
+    ],
+    distinguishFrom: [
+      "Bacterial conjunctivitis — purulent discharge with matted eyelids (suffusion has NO exudate)",
+      "Viral conjunctivitis — watery discharge, follicular reaction, often preauricular node",
+      "Subconjunctival hemorrhage — a discrete blot of blood, not diffuse vascular redness",
+      "Scleral icterus — yellow (bilirubin), not red vascular injection (though both can coexist in Weil disease)",
+    ],
+    pediatrics:
+      "In children, nonexudative (nonpurulent) bilateral conjunctival injection is a classic criterion of Kawasaki disease. Conjunctival suffusion also occurs in pediatric leptospirosis after freshwater exposure in endemic areas — pair it with fever and myalgias.",
+  },
+  {
+    id: "acroparesthesia",
+    name: "Acroparesthesias",
+    etymology:
+      "Greek akron = extremity + para = abnormal + aisthesis = sensation — abnormal sensations (tingling, burning) in the extremities",
+    aliases: [
+      "acroparesthesia",
+      "acroparesthesias",
+      "acroparaesthesia",
+      "burning pain in hands and feet",
+      "burning extremity pain",
+    ],
+    definition:
+      "Episodic burning pain, tingling, or numbness in the hands and feet (distal extremities) — a classic early feature of Fabry disease.",
+    mechanism:
+      "Small-fiber peripheral neuropathy — in Fabry disease, globotriaosylceramide (Gb3) deposits in dorsal root ganglia and small unmyelinated/thinly myelinated nociceptive fibers → episodic neuropathic pain, often triggered by heat, exercise, fever, or stress.",
+    thinkOf: [
+      "Fabry disease (X-linked α-galactosidase A deficiency) — classic cause in a young male",
+      "Small-fiber peripheral neuropathy (diabetes, amyloidosis)",
+      "Vitamin deficiency neuropathies (B12, B1) and toxic neuropathies",
+      "Erythromelalgia (burning extremities with erythema/warmth)",
+    ],
+    pairWith: [
+      "Acroparesthesias + angiokeratomas + corneal verticillata + hypohidrosis in a boy → Fabry disease",
+      "Acroparesthesias + proteinuria/renal failure + LVH → Fabry organ involvement",
+      "Heat/exercise/fever triggers the burning pain → Fabry crises",
+      "Elevated plasma lyso-Gb3 → confirms Fabry",
+    ],
+    distinguishFrom: [
+      "Raynaud phenomenon — color changes (white-blue-red) with cold, not burning Gb3 neuropathy",
+      "Erythromelalgia — red, warm, painful extremities (often JAK2 myeloproliferative disease)",
+      "Carpal tunnel syndrome — median-nerve distribution paresthesias, not diffuse acral burning",
+      "Diabetic distal symmetric polyneuropathy — stocking-glove; look for the broader Fabry stigmata to distinguish",
+    ],
+    pediatrics:
+      "Acroparesthesias are frequently the FIRST symptom of Fabry disease, often beginning in childhood or adolescence — episodic burning hand/foot pain provoked by heat, exercise, fever, or stress, sometimes misdiagnosed as growth pains or rheumatologic disease. Recognizing it early (with angiokeratomas and corneal verticillata) allows enzyme replacement before renal/cardiac damage.",
+  },
 ];
 
 const symptomById = new Map(SYMPTOMS.map((s) => [s.id, s]));

@@ -585,6 +585,49 @@ export const TOXINS: ToxinEntry[] = [
     pediatrics:
       "Pediatric OP poisoning carries high mortality from respiratory failure — aggressive atropinization and ventilation. Store pesticides locked away from children in agricultural communities.",
   },
+  {
+    id: "aniline-dyes",
+    name: "Aniline Dyes",
+    etymology:
+      "Arabic an-nil = indigo (the plant from which aniline was first derived) + -ine — aromatic amine (aminobenzene) parent compound of many synthetic dyes",
+    aliases: [
+      "aniline dye",
+      "aniline dyes",
+      "aniline",
+      "aromatic amine",
+      "arylamine",
+      "benzidine",
+    ],
+    source:
+      "Synthetic aromatic amines used in textile/leather/rubber dye, printing, and chemical industries; historical occupational exposure (dye and rubber workers)",
+    type: "Aromatic amine (industrial chemical carcinogen / oxidant)",
+    mechanism:
+      "Two distinct injuries: (1) hepatic CYP450 N-hydroxylation produces reactive metabolites that are conjugated, excreted in urine, and hydrolyzed in the bladder → DNA adducts in urothelium → transitional cell (urothelial) carcinoma; (2) aniline and its metabolites oxidize hemoglobin iron (Fe²⁺ → Fe³⁺) → methemoglobinemia, which cannot carry oxygen.",
+    target:
+      "Bladder urothelium (carcinogenesis) and hemoglobin iron (methemoglobin formation)",
+    diseases: [
+      "Bladder (urothelial/transitional cell) carcinoma — classic occupational exposure; presents with painless hematuria",
+      "Methemoglobinemia — cyanosis unresponsive to oxygen, chocolate-brown blood, saturation gap",
+      "Contact dermatitis and hemolysis (especially in G6PD deficiency)",
+    ],
+    mnemonic:
+      "Aniline → 'A-line to the bladder': aromatic Amines cause bladder cancer; also make blood brown (methemoglobin).",
+    boardsPearls: [
+      "Aromatic amines (aniline, benzidine, 2-naphthylamine) → bladder (urothelial) carcinoma; painless hematuria",
+      "Occupational: dye, rubber, textile, leather, printing workers",
+      "Also cause methemoglobinemia — cyanosis + chocolate-brown blood + normal PaO₂ with low SaO₂ (saturation gap); treat with methylene blue",
+      "Methylene blue ineffective/contraindicated in G6PD deficiency (needs NADPH) — use ascorbic acid/exchange transfusion",
+      "Other bladder carcinogens: cyclophosphamide, smoking, schistosomiasis (squamous), phenacetin",
+    ],
+    distinguishFrom: [
+      "Cyclophosphamide — hemorrhagic cystitis (acrolein) and bladder cancer; drug, not industrial dye",
+      "Schistosoma haematobium — squamous cell bladder cancer via chronic egg inflammation",
+      "Dapsone/nitrites/benzocaine — other causes of methemoglobinemia (oxidant drugs)",
+      "Beta-naphthylamine — specific arylamine bladder carcinogen within the aniline dye family",
+    ],
+    pediatrics:
+      "Congenital methemoglobinemia (cytochrome b5 reductase deficiency or Hb M) causes chronic cyanosis in infants; acquired methemoglobinemia in neonates is precipitated by oxidant exposures (topical anesthetics, dyes, well-water nitrates → 'blue baby'). Aniline dye–related bladder cancer is an adult occupational disease, not pediatric.",
+  },
 ];
 
 const toxinById = new Map(TOXINS.map((entry) => [entry.id, entry]));

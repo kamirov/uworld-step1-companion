@@ -67437,6 +67437,246 @@ export const CONDITIONS: ConditionEntry[] = [
     pediatrics:
       "Melanosis coli is uncommon in children but can occur with chronic stimulant laxative use for constipation. Prefer osmotic agents (PEG) and fiber over chronic senna in pediatric functional constipation.",
   },
+  {
+    id: "von-gierke-disease",
+    name: "Von Gierke Disease",
+    etymology:
+      "eponym: Edgar von Gierke (German pathologist, 1877–1945) who described hepatorenal glycogen storage — glycogen storage disease type I",
+    aliases: [
+      "von gierke disease",
+      "von gierke",
+      "gsd i",
+      "gsd type i",
+      "glycogen storage disease type i",
+      "glycogen storage disease type 1",
+      "glucose-6-phosphatase deficiency",
+    ],
+    definition:
+      "Autosomal recessive glycogen storage disease type I caused by glucose-6-phosphatase deficiency — the final shared step of both glycogenolysis and gluconeogenesis — so the liver cannot release free glucose into the blood.",
+    pathophysiology:
+      "Deficient glucose-6-phosphatase (or the G6P transporter in type Ib) blocks conversion of glucose-6-phosphate to free glucose. Hepatic glucose output fails → severe fasting hypoglycemia. Accumulated G6P is shunted into glycolysis (→ lactate), the pentose phosphate pathway, and de novo lipogenesis, and drives hyperuricemia; glycogen and fat accumulate in liver and kidney.",
+    classicPresentation: [
+      "Infant at 3–6 months with severe fasting hypoglycemia and seizures",
+      "Massive hepatomegaly and renomegaly, protuberant abdomen",
+      "Doll-like face (fat cheeks), thin extremities, growth failure",
+      "Lactic acidosis after short fasts",
+    ],
+    keyFindings: [
+      "Hepatomegaly and renomegaly (glycogen + fat accumulation)",
+      "Eruptive xanthomas from severe hypertriglyceridemia",
+      "No hepatosplenomegaly-related muscle weakness (contrast Pompe)",
+    ],
+    keyLabs: [
+      "Fasting hypoglycemia",
+      "↑ Lactate (lactic acidosis)",
+      "↑ Uric acid (hyperuricemia → gout)",
+      "↑ Triglycerides and cholesterol (hyperlipidemia)",
+    ],
+    associations: [
+      "Type Ib — G6P transporter defect adds neutropenia and recurrent infections/IBD-like disease",
+      "Long-term: hepatic adenomas (risk of malignant transformation), renal disease",
+    ],
+    complications: [
+      "Hepatic adenomas → hepatocellular carcinoma risk",
+      "Progressive renal failure (focal segmental glomerulosclerosis)",
+      "Gout from chronic hyperuricemia",
+    ],
+    distinguishFrom: [
+      "Pompe disease (GSD II) — lysosomal acid α-glucosidase; cardiomegaly + hypotonia, glucose normal",
+      "Cori disease (GSD III) — debranching enzyme; milder, ↑ but limited glycogenolysis, normal lactate/uric acid, no renomegaly",
+      "McArdle disease (GSD V) — muscle phosphorylase; exercise intolerance, no hypoglycemia",
+      "Fructose-1,6-bisphosphatase deficiency — gluconeogenesis defect with fasting hypoglycemia + lactic acidosis but normal glycogen release",
+    ],
+    treatment: [
+      "Frequent glucose feeds; continuous nighttime nasogastric glucose in infants",
+      "Uncooked cornstarch to provide slow-release glucose in older children/adults",
+      "Avoid fructose and galactose (cannot be converted to free glucose)",
+      "Allopurinol for hyperuricemia; lipid-lowering therapy; treat neutropenia with G-CSF in type Ib",
+    ],
+    boardsPearls: [
+      "Von Gierke = GSD I = glucose-6-phosphatase deficiency (final step of glycogenolysis AND gluconeogenesis)",
+      "Triad: severe fasting hypoglycemia + lactic acidosis + hepatomegaly",
+      "Also hyperuricemia (gout) and hyperlipidemia — G6P shunted to HMP shunt/lipogenesis and blocks urate excretion",
+      "Hepatomegaly + renomegaly with a doll-like facies",
+      "Treat with cornstarch and frequent feeds; avoid fructose/galactose",
+      "vs Pompe (GSD II) — cardiomegaly, hypotonia, normal glucose; vs McArdle (GSD V) — muscle only",
+    ],
+    pediatrics:
+      "Presents in infancy (3–6 months) as glucose sources between feeds run out — severe hypoglycemia, seizures, lactic acidosis, and a protuberant abdomen from hepatomegaly and renomegaly. Continuous nocturnal enteral glucose or frequent daytime feeds prevent hypoglycemia; uncooked cornstarch is introduced as the child matures. Growth failure improves with metabolic control.",
+  },
+  {
+    id: "pompe-disease",
+    name: "Pompe Disease",
+    etymology:
+      "eponym: Johann C. Pompe (Dutch pathologist, 1901–1945) who described cardiac glycogen storage — glycogen storage disease type II",
+    aliases: [
+      "pompe disease",
+      "pompe",
+      "gsd ii",
+      "gsd type ii",
+      "glycogen storage disease type ii",
+      "glycogen storage disease type 2",
+      "acid maltase deficiency",
+      "acid alpha-glucosidase deficiency",
+    ],
+    definition:
+      "Autosomal recessive lysosomal glycogen storage disease type II caused by deficiency of lysosomal acid α-glucosidase (acid maltase, GAA) — glycogen accumulates within lysosomes of cardiac, skeletal, and smooth muscle.",
+    pathophysiology:
+      "Deficient lysosomal acid α-glucosidase (GAA) cannot degrade glycogen taken into lysosomes → lysosomal glycogen accumulation distends and ruptures lysosomes, disrupting muscle architecture. Because the defect is lysosomal (not cytosolic glycogenolysis), blood glucose regulation is intact — no fasting hypoglycemia.",
+    classicPresentation: [
+      "Infantile form: hypotonia (floppy baby), feeding difficulty, macroglossia within first months",
+      "Hypertrophic cardiomyopathy → cardiomegaly, heart failure, early death if untreated",
+      "Late-onset form: progressive proximal muscle weakness and respiratory (diaphragm) failure, less cardiac involvement",
+    ],
+    keyFindings: [
+      "Cardiomegaly / hypertrophic cardiomyopathy (short PR interval, huge QRS on ECG)",
+      "Profound hypotonia and muscle weakness",
+      "Macroglossia, hepatomegaly (infantile form)",
+    ],
+    keyLabs: [
+      "Normal blood glucose (defect is lysosomal, not glycogenolytic)",
+      "↑ CK (creatine kinase)",
+      "Low/absent acid α-glucosidase enzyme activity (diagnostic)",
+    ],
+    complications: [
+      "Cardiorespiratory failure (leading cause of death in infantile form)",
+      "Progressive respiratory insufficiency from diaphragm weakness (late-onset)",
+    ],
+    distinguishFrom: [
+      "Von Gierke (GSD I) — glucose-6-phosphatase; fasting hypoglycemia + hepatomegaly, no cardiomegaly",
+      "Cori (GSD III) — debranching enzyme; hepatomegaly + hypoglycemia, milder",
+      "McArdle (GSD V) — muscle phosphorylase; exercise intolerance, normal heart",
+      "Werdnig-Hoffmann (SMA type 1) — floppy baby without cardiomegaly; anterior horn cell degeneration",
+    ],
+    treatment: [
+      "Enzyme replacement therapy with recombinant human acid α-glucosidase (alglucosidase alfa/avalglucosidase alfa)",
+      "Supportive cardiac and respiratory care",
+      "Early diagnosis via newborn screening improves outcomes",
+    ],
+    boardsPearls: [
+      "Pompe = GSD II = lysosomal acid α-glucosidase (acid maltase) deficiency — 'Pompe trashes the Pump' (heart)",
+      "Cardiomegaly + hypotonia + macroglossia in an infant; normal blood glucose",
+      "Only glycogen storage disease that is a lysosomal storage disease",
+      "↑ CK; ECG shows short PR + massive QRS",
+      "Enzyme replacement therapy available; on newborn screening",
+      "vs von Gierke — Pompe has cardiomegaly and NO hypoglycemia",
+    ],
+    pediatrics:
+      "Classic infantile-onset Pompe presents in the first months with a floppy, weak infant, feeding problems, macroglossia, and rapidly progressive hypertrophic cardiomyopathy — fatal within the first year or two without treatment. Newborn screening detects low acid α-glucosidase activity; early enzyme replacement therapy improves cardiac and motor outcomes. A late-onset (juvenile/adult) form causes progressive limb-girdle weakness and respiratory failure with less cardiac disease.",
+  },
+  {
+    id: "typhus",
+    name: "Typhus",
+    etymology:
+      "Greek typhos = smoke/stupor — describing the clouded, stuporous mental state of severely febrile patients",
+    aliases: [
+      "typhus",
+      "typhus fever",
+      "scrub typhus",
+    ],
+    definition:
+      "A group of arthropod-borne febrile illnesses caused by Rickettsia and related organisms, characterized by fever, severe headache, and rash — comprising epidemic (louse-borne), endemic/murine (flea-borne), and scrub (mite-borne) typhus. Distinct from typhoid fever (Salmonella typhi).",
+    pathophysiology:
+      "The obligate intracellular organism invades vascular endothelial cells → widespread small-vessel vasculitis → increased vascular permeability, rash, edema, and end-organ injury. Vector (louse, flea, or mite) inoculates the organism through bite-site contamination.",
+    classicPresentation: [
+      "Abrupt high fever, severe headache, myalgias, and prostration",
+      "Maculopapular rash — in epidemic/endemic typhus starts on the trunk and spreads outward, sparing palms and soles",
+      "Scrub typhus — eschar at the mite bite site plus regional lymphadenopathy",
+    ],
+    keyFindings: [
+      "Centrifugal rash (trunk → periphery) that spares palms/soles (contrast RMSF)",
+      "Eschar (scrub typhus)",
+      "Thrombocytopenia, hyponatremia, elevated transaminases",
+    ],
+    associations: [
+      "Epidemic typhus (Rickettsia prowazekii) — body louse; war, famine, crowding; Brill-Zinsser recrudescence",
+      "Endemic/murine typhus (Rickettsia typhi) — rat/cat flea; sporadic, milder; southern US, worldwide",
+      "Scrub typhus (Orientia tsutsugamushi) — chigger mite; Asia-Pacific 'tsutsugamushi triangle'; eschar",
+    ],
+    distinguishFrom: [
+      "Typhoid fever (Salmonella typhi) — enteric fever with rose spots, relative bradycardia, GI symptoms; unrelated organism despite the name",
+      "Rocky Mountain spotted fever (R. rickettsii) — tick-borne, centripetal rash INVOLVING palms/soles",
+      "Meningococcemia — petechial/purpuric rash with rapid DIC",
+      "Measles — rash starts on face and spreads down; Koplik spots",
+    ],
+    treatment: [
+      "Doxycycline — first-line for all forms, regardless of age; do not delay for serology",
+      "Chloramphenicol as alternative; vector control (delousing) for epidemic typhus",
+    ],
+    boardsPearls: [
+      "Typhus rash is CENTRIFUGAL (trunk → out) and SPARES palms/soles — opposite of RMSF",
+      "Epidemic = prowazekii = Louse; Endemic/murine = typhi = Flea; Scrub = Orientia = mite (eschar)",
+      "Brill-Zinsser = recrudescent epidemic typhus years later",
+      "Doxycycline first-line for all rickettsial disease, including children",
+      "Typhus ≠ typhoid — typhoid is Salmonella typhi (enteric fever), a common exam trap",
+    ],
+    pediatrics:
+      "Typhus is treated with doxycycline in children regardless of age (short courses do not stain teeth). Epidemic typhus appears in outbreak/refugee settings with body lice; endemic typhus is usually milder; scrub typhus in endemic Asia-Pacific regions should be considered in a febrile child with an eschar. Do not confuse with pediatric typhoid fever.",
+  },
+  {
+    id: "salpingo-oophoritis",
+    name: "Salpingo-oophoritis",
+    etymology:
+      "Greek salpinx = tube (fallopian tube) + oophoron = ovary + -itis = inflammation — inflammation of the fallopian tube and ovary",
+    aliases: [
+      "salpingo-oophoritis",
+      "salpingooophoritis",
+      "salpingo oophoritis",
+      "salpingitis",
+      "oophoritis",
+      "adnexitis",
+      "pelvic inflammatory disease",
+      "pid",
+      "tubo-ovarian inflammation",
+    ],
+    definition:
+      "Inflammation of the fallopian tube(s) and ovary — the core lesion of pelvic inflammatory disease (PID), usually from ascending infection of the upper female genital tract by sexually transmitted or endogenous vaginal organisms.",
+    pathophysiology:
+      "Cervicovaginal pathogens ascend through the endocervix to the endometrium, fallopian tubes, and ovaries → mucosal inflammation, purulent exudate, and tubal scarring. Neisseria gonorrhoeae and Chlamydia trachomatis are the classic initiators; polymicrobial anaerobes/enterics often follow. Tubal damage promotes tubo-ovarian abscess, adhesions, and Fitz-Hugh–Curtis perihepatitis.",
+    classicPresentation: [
+      "Sexually active young woman with lower abdominal/pelvic pain, cervical motion tenderness ('chandelier sign'), adnexal tenderness",
+      "Mucopurulent cervical discharge, fever, dyspareunia, intermenstrual/postcoital bleeding",
+      "Right-upper-quadrant pain from perihepatic adhesions → Fitz-Hugh–Curtis syndrome",
+    ],
+    keyFindings: [
+      "Cervical motion, uterine, or adnexal tenderness on bimanual exam (minimum clinical criteria)",
+      "Elevated ESR/CRP, leukocytosis; WBCs on saline microscopy of vaginal fluid",
+      "Adnexal mass/complex fluid collection on ultrasound → tubo-ovarian abscess",
+    ],
+    keyLabs: [
+      "NAAT positive for N. gonorrhoeae and/or C. trachomatis",
+      "Positive pregnancy test must be excluded (ectopic mimics PID)",
+    ],
+    associations: [
+      "Neisseria gonorrhoeae and Chlamydia trachomatis (most common)",
+      "Polymicrobial anaerobes, Gardnerella, enterics, Mycoplasma genitalium",
+      "IUD insertion (transient early risk), prior PID, multiple partners",
+    ],
+    complications: [
+      "Infertility and ectopic pregnancy from tubal scarring",
+      "Chronic pelvic pain and adhesions",
+      "Tubo-ovarian abscess; Fitz-Hugh–Curtis perihepatitis (violin-string adhesions)",
+    ],
+    distinguishFrom: [
+      "Ectopic pregnancy — always exclude with β-hCG; can present with adnexal pain",
+      "Ovarian torsion — sudden severe unilateral pain, adnexal mass, no infectious signs",
+      "Appendicitis — RLQ pain, but PID has cervical motion tenderness and discharge",
+      "Endometriosis — cyclic pain/dysmenorrhea without acute infectious features",
+    ],
+    treatment: [
+      "Empiric broad-spectrum coverage: ceftriaxone + doxycycline (± metronidazole for anaerobes)",
+      "Treat partners and re-screen; drain/antibiotics for tubo-ovarian abscess",
+    ],
+    boardsPearls: [
+      "Cervical motion tenderness ('chandelier sign') → clinical hallmark of PID/salpingo-oophoritis",
+      "N. gonorrhoeae + C. trachomatis are the classic causes; treat empirically before culture returns",
+      "Fitz-Hugh–Curtis = perihepatitis with 'violin-string' adhesions (RUQ pain)",
+      "Tubal scarring → infertility + ectopic pregnancy risk",
+      "Always exclude pregnancy (ectopic) before attributing pelvic pain to PID",
+    ],
+    pediatrics:
+      "PID/salpingo-oophoritis in adolescents carries a high burden of long-term tubal infertility; sexually active teens with pelvic pain warrant a low threshold for empiric treatment. Consider sexual abuse when gonorrhea/chlamydia is found in prepubertal children.",
+  },
 ];
 
 const conditionById = new Map(CONDITIONS.map((c) => [c.id, c]));

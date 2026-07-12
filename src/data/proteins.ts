@@ -1084,6 +1084,12 @@ export const PROTEINS: ProteinEntry[] = [
       "brush border alpha-glucosidase",
       "acid alpha-glucosidase",
       "acid α-glucosidase",
+      "acid maltase",
+      "acid α-1,4-glucosidase",
+      "acid alpha-1,4-glucosidase",
+      "α-1,4-glucosidase",
+      "alpha-1,4-glucosidase",
+      "lysosomal acid alpha-glucosidase",
       "gaa",
       "glucosidase alpha",
     ],
@@ -1113,6 +1119,52 @@ export const PROTEINS: ProteinEntry[] = [
       "Acarbose/miglitol — drugs inhibiting intestinal α-glucosidases, not the enzymes themselves",
       "Acid maltase — synonym for lysosomal acid α-glucosidase (GAA) in Pompe disease",
       "Lactase — hydrolyzes lactose (β-galactosidase activity); not α-glucosidase",
+    ],
+  },
+  {
+    id: "glycogen-debranching-enzyme",
+    name: "Glycogen Debranching Enzyme",
+    etymology:
+      "de- = removal + branch (glycogen α-1,6 branch point) + -ase = enzyme — single bifunctional enzyme that dismantles glycogen branch points during glycogenolysis",
+    aliases: [
+      "glycogen debranching enzyme",
+      "debranching enzyme",
+      "debrancher enzyme",
+      "debrancher",
+      "amylo-1,6-glucosidase",
+      "amylo-alpha-1,6-glucosidase",
+      "α-1,6-glucosidase",
+      "alpha-1,6-glucosidase",
+      "4-α-D-glucanotransferase",
+      "4-alpha-d-glucanotransferase",
+      "4-alpha-glucanotransferase",
+      "oligo-1,4→1,4-glucantransferase",
+      "agl",
+    ],
+    gene: "AGL",
+    location: "Cytosol (acts on cytosolic glycogen granules in liver and muscle)",
+    function:
+      "Single bifunctional enzyme with two activities that resolve glycogen branch points during glycogenolysis: (1) 4-α-D-glucanotransferase moves a block of three glucose residues from a branch to a nearby chain (exposing the α-1,6 linkage), and (2) amylo-α-1,6-glucosidase hydrolyzes the remaining α-1,6-linked branch glucose, releasing free glucose. Works after glycogen phosphorylase stalls four residues from a branch (limit dextrin).",
+    mutationCauses: [
+      "Cori disease / Forbes disease (glycogen storage disease type III) — autosomal recessive AGL deficiency → accumulation of abnormal glycogen with short outer branches (limit dextrin)",
+      "Milder than von Gierke — fasting hypoglycemia and hepatomegaly but NORMAL lactate and uric acid (gluconeogenesis intact)",
+      "Muscle involvement (type IIIa) — myopathy and cardiomyopathy in addition to hepatic disease",
+    ],
+    boardsPearls: [
+      "Debranching enzyme = ONE bifunctional protein with TWO activities: 4-α-D-glucanotransferase + amylo-α-1,6-glucosidase",
+      "Glycogen phosphorylase cleaves α-1,4 bonds until 4 residues from a branch → debranching enzyme finishes the job",
+      "Deficiency → Cori disease (GSD III); limit dextrin–like glycogen accumulates",
+      "vs von Gierke (GSD I, G6Pase) — Cori is milder with NORMAL lactate and uric acid",
+      "vs branching enzyme (GSD IV, Andersen) — branching enzyme builds α-1,6 branches; debranching removes them",
+      "α-1,6-glucosidase activity here (cytosolic, glycogenolysis) is distinct from lysosomal acid α-glucosidase (Pompe)",
+      "Pediatrics — Cori disease typically presents in infancy/childhood with hepatomegaly, fasting ketotic hypoglycemia, and often improves after puberty",
+    ],
+    distinguishFrom: [
+      "Glycogen phosphorylase — cleaves α-1,4 bonds; stops 4 residues short of a branch (creates limit dextrin)",
+      "Branching enzyme (α-1,4→α-1,6 transglucosidase) — creates branch points during synthesis; deficiency = Andersen disease (GSD IV)",
+      "Acid α-glucosidase (GAA) — lysosomal enzyme degrading glycogen; deficiency = Pompe (GSD II), a separate context",
+      "Glucose-6-phosphatase — releases free glucose from G6P; deficiency = von Gierke (GSD I)",
+      "Glycogen synthase — builds α-1,4 glycogen chains; opposite anabolic direction",
     ],
   },
   {
@@ -1566,7 +1618,7 @@ export const PROTEINS: ProteinEntry[] = [
     id: "hexosaminidase-a",
     name: "Hexosaminidase A",
     etymology: "hexosamine = six-carbon amino sugar + -ase = enzyme + A = enzyme subtype",
-    aliases: ["hexosaminidase a", "hex-a"],
+    aliases: ["hexosaminidase a", "hex-a", "hexa", "hexa gene", "beta-hexosaminidase a"],
     gene: "HEXA",
     location: "Lysosome",
     function:
@@ -1612,7 +1664,7 @@ export const PROTEINS: ProteinEntry[] = [
     id: "sphingomyelinase",
     name: "Sphingomyelinase",
     etymology: "sphinx-like lipid name + myelin + -ase enzyme",
-    aliases: ["sphingomyelinase", "acid sphingomyelinase"],
+    aliases: ["sphingomyelinase", "acid sphingomyelinase", "asm", "smpd1", "smpd1 gene"],
     gene: "SMPD1",
     location: "Lysosome",
     function:
@@ -1630,6 +1682,74 @@ export const PROTEINS: ProteinEntry[] = [
     distinguishFrom: [
       "Tay-Sachs — no hepatosplenomegaly, HEXA deficiency",
       "Gaucher — Gaucher cells, glucocerebrosidase deficiency",
+    ],
+  },
+  {
+    id: "frataxin",
+    name: "Frataxin",
+    etymology:
+      "from Friedreich ataxia (the disease it causes) + -in = protein — the FXN gene product",
+    aliases: [
+      "frataxin",
+      "fxn",
+      "fxn gene",
+    ],
+    gene: "FXN (GAA trinucleotide repeat expansion in intron 1)",
+    location: "Mitochondrial matrix",
+    function:
+      "Mitochondrial protein essential for iron–sulfur (Fe-S) cluster assembly and mitochondrial iron handling — supports Fe-S–dependent enzymes of the TCA cycle and electron transport chain; deficiency causes mitochondrial iron accumulation and oxidative damage.",
+    mutationCauses: [
+      "Friedreich ataxia — autosomal recessive GAA trinucleotide repeat expansion in FXN intron 1 → gene silencing → ↓ frataxin",
+      "Spinocerebellar tract, dorsal column, and dorsal root ganglion degeneration → ataxia, areflexia, loss of position/vibration sense, dysarthria",
+      "Hypertrophic cardiomyopathy (leading cause of death) and diabetes mellitus",
+    ],
+    boardsPearls: [
+      "Frataxin (FXN) deficiency = Friedreich ataxia; GAA repeat expansion (intron 1), autosomal recessive",
+      "GAA is the trinucleotide repeat — mnemonic: 'Ataxic GAAit'",
+      "Triad: ataxia + hypertrophic cardiomyopathy + diabetes; also scoliosis and pes cavus",
+      "Areflexia with LOSS of position/vibration sense; often preserved cognition",
+      "Repeat expansion → gene silencing (↓ frataxin) → mitochondrial iron overload + oxidative injury",
+      "vs vitamin E deficiency/abetalipoproteinemia — mimics spinocerebellar picture but not FXN-based",
+    ],
+    distinguishFrom: [
+      "Ataxia-telangiectasia — ATM DNA-repair defect, telangiectasias, immunodeficiency, ↑ AFP",
+      "Vitamin E deficiency — spinocerebellar degeneration mimicking Friedreich; treatable with vitamin E",
+      "Spinocerebellar ataxias (CAG) — autosomal dominant polyglutamine repeat disorders",
+      "Charcot-Marie-Tooth — peripheral neuropathy without the cardiomyopathy/diabetes triad",
+    ],
+  },
+  {
+    id: "dmpk",
+    name: "DMPK (Myotonic Dystrophy Protein Kinase)",
+    etymology:
+      "Dystrophia Myotonica Protein Kinase — the gene whose CTG repeat expansion causes myotonic dystrophy type 1",
+    aliases: [
+      "dmpk",
+      "dmpk gene",
+      "myotonic dystrophy protein kinase",
+      "dystrophia myotonica protein kinase",
+    ],
+    gene: "DMPK (CTG trinucleotide repeat expansion in 3′ UTR)",
+    location: "Cytoplasm (serine/threonine protein kinase); pathogenic repeat is in the 3′ untranslated region",
+    function:
+      "Serine/threonine protein kinase involved in muscle, cardiac, and CNS function — but disease arises not from lost kinase activity but from a toxic RNA gain-of-function: expanded CUG-repeat transcripts sequester the MBNL splicing factor, causing widespread mis-splicing.",
+    mutationCauses: [
+      "Myotonic dystrophy type 1 — autosomal dominant CTG repeat expansion in the DMPK 3′ UTR; shows anticipation (larger repeats, earlier/more severe in successive generations)",
+      "Toxic CUG RNA sequesters MBNL splicing proteins → aberrant splicing (e.g., chloride channel CLCN1 → myotonia)",
+      "Features: myotonia (sustained grip, delayed relaxation), muscle weakness/atrophy, cataracts, frontal balding, testicular atrophy, arrhythmias/cardiomyopathy, insulin resistance",
+    ],
+    boardsPearls: [
+      "Myotonic dystrophy type 1 = DMPK CTG repeat (3′ UTR); autosomal dominant with anticipation",
+      "Toxic RNA gain-of-function — CUG repeats sequester MBNL splicing factor (NOT loss of kinase)",
+      "Myotonia (can't release handshake/grip) + cataracts + frontal balding + testicular atrophy + arrhythmia",
+      "Trinucleotide repeat 'CTG' — myotonic dystrophy; contrast Huntington (CAG), Friedreich (GAA), fragile X (CGG)",
+      "Congenital form (large maternal expansion) — neonatal hypotonia, respiratory failure",
+    ],
+    distinguishFrom: [
+      "Myotonic dystrophy type 2 (CNBP/ZNF9 CCTG repeat) — similar but often milder, proximal weakness",
+      "Duchenne/Becker (dystrophin) — X-linked, no myotonia, no cataracts",
+      "Myotonia congenita (CLCN1) — myotonia without multisystem features",
+      "Huntington (CAG, HTT) — CNS chorea; different repeat and gene",
     ],
   },
   {
@@ -4086,6 +4206,44 @@ export const PROTEINS: ProteinEntry[] = [
       "Juvenile idiopathic arthritis enthesitis-related subtype overlaps with HLA-B27 spondyloarthropathy — boys with asymmetric lower-extremity arthritis and enthesitis. Anterior uveitis in HLA-B27 disease can be acute and painful (vs JIA-associated chronic painless uveitis).",
   },
   {
+    id: "peptide-binding-groove",
+    name: "Peptide-Binding Groove",
+    etymology:
+      "peptide (short amino-acid chain) + binding + groove — the cleft of an MHC molecule that holds an antigenic peptide",
+    aliases: [
+      "peptide-binding groove",
+      "peptide binding groove",
+      "peptide-binding cleft",
+      "antigen-binding groove",
+      "mhc peptide groove",
+    ],
+    definition:
+      "The cleft on an MHC (HLA) molecule that binds a short antigenic peptide and displays it to T-cell receptors — formed by two α-helices sitting on a β-pleated-sheet floor. Its shape (open vs closed ends) differs between MHC class I and class II and dictates which peptides are presented.",
+    location:
+      "Membrane-distal domains of MHC molecules on the cell surface — MHC I (α1+α2 domains) and MHC II (α1+β1 domains)",
+    function:
+      "Holds processed peptide antigen for surveillance by T cells — MHC class I groove is closed at both ends and binds short peptides (~8–10 residues) shown to CD8⁺ T cells; MHC class II groove is open-ended and binds longer peptides (~13–25 residues) shown to CD4⁺ T cells. Peptide binding is required for stable MHC surface expression.",
+    mutationCauses: [
+      "HLA allelic variation in the groove determines peptide repertoire → disease associations (HLA-B27, HLA-DQ2/DQ8 in celiac, HLA-B*57:01 abacavir hypersensitivity)",
+      "Superantigens bypass the groove — cross-link TCR to MHC II outside it → massive polyclonal T-cell activation (toxic shock)",
+      "Impaired peptide loading (TAP deficiency, HLA-DM defects) → unstable MHC, immunodeficiency",
+    ],
+    boardsPearls: [
+      "Two α-helices over a β-sheet floor form the groove; peptide sits in between",
+      "MHC I groove — CLOSED ends, short peptides (8–10 aa) → CD8⁺ T cells",
+      "MHC II groove — OPEN ends, longer peptides (13–25 aa) → CD4⁺ T cells",
+      "Peptide occupancy stabilizes MHC surface expression (empty MHC is unstable)",
+      "Superantigens bind OUTSIDE the groove (TCR Vβ to MHC II) → nonspecific T-cell activation",
+      "HLA polymorphism is concentrated in the groove — basis of transplant matching and disease associations",
+    ],
+    distinguishFrom: [
+      "TCR antigen-binding site — recognizes the peptide–MHC complex; the groove is on the MHC side",
+      "Antibody antigen-binding site (paratope) — binds free/conformational antigen, not groove-presented peptide",
+      "β2-microglobulin — invariant MHC I light chain, not part of the peptide groove itself",
+      "Superantigen binding site — outside the groove, linking TCR Vβ to MHC II",
+    ],
+  },
+  {
     id: "b7-molecules",
     name: "B7 Molecule",
     etymology: "B7 = B-cell costimulatory family + molecule = small biological unit",
@@ -4390,6 +4548,78 @@ export const PROTEINS: ProteinEntry[] = [
     ],
   },
   {
+    id: "antibody-isotype",
+    name: "Isotype (Antibody)",
+    etymology:
+      "Greek isos = same/equal + typos = type — the antibody 'type' shared by all members of a species, defined by the heavy-chain constant region",
+    aliases: [
+      "isotype",
+      "antibody isotype",
+      "immunoglobulin isotype",
+      "antibody class",
+      "immunoglobulin class",
+      "ig class",
+    ],
+    location:
+      "Determined by the heavy-chain constant region (and light-chain constant region for κ/λ); present in identical form in all healthy members of a species",
+    function:
+      "Defines the antibody class/subclass — IgM, IgG, IgA, IgD, IgE (heavy chains μ, γ, α, δ, ε) plus κ vs λ light chains — which sets effector function (complement fixation, Fc-receptor binding, placental transfer, mucosal secretion). The isotype is the variation found in the CONSTANT region and is the same across all individuals of a species (unlike allotypes, which vary between individuals).",
+    mutationCauses: [
+      "Class switch recombination (CD40L–CD40, AID) changes heavy-chain isotype from IgM to IgG/IgA/IgE while keeping antigen specificity",
+      "Hyper-IgM syndrome — failed isotype switching → ↑ IgM, ↓ IgG/IgA/IgE",
+      "Selective IgA deficiency — isotype-specific production failure",
+    ],
+    boardsPearls: [
+      "Isotype = antibody CLASS (IgM/IgG/IgA/IgD/IgE), set by heavy-chain constant region; same in all people of a species",
+      "Class switching changes the isotype (constant region), NOT the antigen specificity (variable region)",
+      "Mnemonic to rank the 3 '-types': Isotype = constant region, same for everyone (Iso = same)",
+      "Allotype = same isotype but polymorphic differences BETWEEN individuals (constant region)",
+      "Idiotype = unique variable-region determinant of a single antibody clone",
+      "IgG has 4 isotype subclasses (IgG1–4); IgA has 2 (IgA1–2)",
+    ],
+    distinguishFrom: [
+      "Idiotype — unique antigen-binding variable-region determinant of ONE clone (not shared)",
+      "Allotype — polymorphic constant-region variant differing between individuals of a species",
+      "Antigen specificity — set by the variable region, independent of isotype/class",
+      "Light chain type (κ vs λ) — also an isotypic determinant, on the light chain",
+    ],
+  },
+  {
+    id: "antibody-idiotype",
+    name: "Idiotype (Antibody)",
+    etymology:
+      "Greek idios = one's own/personal + typos = type — the antibody 'type' unique to a single clone, from its individual antigen-binding site",
+    aliases: [
+      "idiotype",
+      "antibody idiotype",
+      "immunoglobulin idiotype",
+      "idiotope",
+      "anti-idiotype antibody",
+    ],
+    location:
+      "The hypervariable (complementarity-determining) regions of the antibody variable domains (Fab) — the antigen-binding site of a single B-cell clone",
+    function:
+      "The unique set of antigenic determinants (idiotopes) formed by the variable-region CDRs of one specific antibody clone — it IS the antigen-binding specificity. Anti-idiotype antibodies bind these determinants and can regulate immune responses (Jerne's idiotype network) and mimic the original antigen.",
+    mutationCauses: [
+      "Somatic hypermutation in germinal centers alters variable-region idiotype → affinity maturation",
+      "B-cell clonal expansion (lymphoma/myeloma) produces a single dominant idiotype — a clonal marker/therapeutic target",
+      "Anti-idiotype antibodies used in idiotype vaccines and as regulatory network components",
+    ],
+    boardsPearls: [
+      "Idiotype = UNIQUE variable-region determinant of a single clone = its antigen specificity (Idio = individual/own)",
+      "Located in the CDRs of the Fab variable domains",
+      "Anti-idiotype antibody binds the antigen-binding site and can regulate immunity (Jerne network)",
+      "A B-cell tumor expresses ONE idiotype → clonality marker and immunotherapy target",
+      "Contrast: Isotype = class (constant region, species-wide); Idiotype = clone-specific (variable region)",
+    ],
+    distinguishFrom: [
+      "Isotype — antibody class (IgM/IgG/IgA...) set by the constant region; shared across a species",
+      "Allotype — polymorphic constant-region variant differing between individuals",
+      "Idiotope — a single antigenic determinant within an idiotype (the idiotype is the collection of idiotopes)",
+      "Epitope — the antigen region bound by the antibody; the idiotype is the antibody's complementary binding site",
+    ],
+  },
+  {
     id: "antibody-fc-region",
     name: "Fc Region",
     etymology: "Fc = fragment crystallizable + Latin regio = area",
@@ -4641,6 +4871,83 @@ export const PROTEINS: ProteinEntry[] = [
       "Antibody Fc — separate opsonization mechanism via Fcγ receptors; synergizes with C3b",
       "C3NeF — autoantibody stabilizing alternative convertase, not the C3 protein itself",
     ],
+  },
+  {
+    id: "complement-c1",
+    name: "Complement C1",
+    etymology:
+      "Latin complementum = that which completes + C1 = first complement component — the recognition unit of the classical pathway",
+    aliases: [
+      "complement c1",
+      "c1 complement",
+      "complement component c1",
+      "c1 complex",
+      "c1q",
+      "c1r",
+      "c1s",
+    ],
+    gene: "C1QA/C1QB/C1QC (C1q); C1R, C1S (serine proteases)",
+    location: "Plasma protein complex; C1 assembles on antibody-coated (IgG/IgM) surfaces",
+    function:
+      "First component of the classical complement pathway — the C1 complex (C1q + 2×C1r + 2×C1s) recognizes the Fc of antigen-bound IgM or clustered IgG; C1q binding activates C1r, which activates C1s, and C1s cleaves C4 and C2 to build the classical C3 convertase (C4b2a). C1q also opsonizes and clears apoptotic cells and immune complexes.",
+    mutationCauses: [
+      "C1q deficiency — strongest single-gene risk for SLE (impaired clearance of apoptotic cells/immune complexes) plus recurrent pyogenic infections",
+      "Early classical component deficiencies (C1, C2, C4) → SLE-like immune-complex disease",
+      "C1 inhibitor (C1-INH) deficiency — uncontrolled C1 activation → hereditary angioedema (bradykinin-mediated); separate regulatory protein",
+    ],
+    boardsPearls: [
+      "C1 = classical pathway trigger; C1q binds Fc of IgM/IgG (needs antigen-bound antibody)",
+      "C1 complex = C1q + 2 C1r + 2 C1s; C1s cleaves C4 and C2",
+      "C1q deficiency → severe SLE (defective apoptotic-cell/immune-complex clearance)",
+      "Early complement (C1, C2, C4) deficiency → SLE-like disease; late (C5–C9) → Neisseria",
+      "C1 inhibitor deficiency → hereditary angioedema (regulator of C1, kallikrein, factor XIIa)",
+      "Classical pathway needs antibody; lectin (MBL) and alternative pathways are antibody-independent",
+    ],
+    distinguishFrom: [
+      "C1 esterase inhibitor (C1-INH) — regulatory serpin that restrains C1; its deficiency causes hereditary angioedema",
+      "Mannose-binding lectin (MBL) — lectin-pathway recognition molecule that mimics C1q function without antibody",
+      "Complement C2 — cleaved by C1s into C2a/C2b for the classical convertase",
+      "Complement C3 — central convergence point downstream of C1-driven convertase",
+    ],
+    pediatrics:
+      "Inherited C1q deficiency presents in childhood with early-onset, often severe SLE-like disease and recurrent infections. Complement (CH50) screening is valid in children; low CH50 with SLE-like features suggests an early classical component defect.",
+  },
+  {
+    id: "complement-c2",
+    name: "Complement C2",
+    etymology:
+      "Latin complementum = that which completes + C2 = second complement component",
+    aliases: [
+      "complement c2",
+      "c2 complement",
+      "complement component c2",
+      "c2a",
+      "c2b",
+    ],
+    gene: "C2 (on chromosome 6p21, within the MHC class III region)",
+    location: "Plasma protein of the classical and lectin complement pathways",
+    function:
+      "Classical/lectin pathway component cleaved by C1s (or MASP) into C2a and C2b — C2a is the catalytic serine-protease fragment that combines with surface-bound C4b to form the classical C3 convertase (C4b2a), which cleaves C3 to propagate opsonization, inflammation, and MAC formation.",
+    mutationCauses: [
+      "C2 deficiency — the MOST COMMON inherited complement deficiency; often mild but ↑ pyogenic (encapsulated organism) infections and SLE-like disease",
+      "Impaired classical C3 convertase formation → defective immune-complex clearance",
+      "↓ C2 (consumption) — active classical pathway activation in immune-complex disease",
+    ],
+    boardsPearls: [
+      "C2 deficiency = most common complement component deficiency; SLE-like + sinopulmonary infections",
+      "C1s cleaves C2 → C2a (protease) + C2b; classical C3 convertase = C4b2a",
+      "Early classical components (C1, C2, C4) deficiency → immune-complex/SLE-like disease",
+      "Encapsulated-organism infections (S. pneumoniae, H. influenzae) with early complement defects",
+      "Alternative pathway (factors B, D, properdin) bypasses C2/C4",
+    ],
+    distinguishFrom: [
+      "Complement C4 — the other classical component cleaved by C1s; C4b + C2a form the convertase",
+      "Factor B — alternative-pathway homolog of C2 (Bb forms the alternative C3 convertase C3bBb)",
+      "Complement C1 — upstream recognition/protease complex that cleaves C2",
+      "C2 vertebra (axis) — unrelated cervical spine structure despite the shorthand 'C2'",
+    ],
+    pediatrics:
+      "C2 deficiency, the most common complement deficiency, may present in children with recurrent encapsulated-organism infections (pneumococcus, Haemophilus) or SLE-like autoimmunity — ensure pneumococcal, Hib, and meningococcal vaccination.",
   },
   {
     id: "complement-c4",
@@ -7309,6 +7616,43 @@ export const PROTEINS: ProteinEntry[] = [
       "Coenzyme A — carrier molecule; acyl-CoA synthetase forms the thioester bond",
       "Acetyl-CoA synthetase — activates acetate/acetyl units, not long-chain fatty acids",
       "Lipoprotein lipase — hydrolyzes circulating triglycerides to free fatty acids, not activation enzyme",
+    ],
+  },
+  {
+    id: "medium-chain-acyl-coa-dehydrogenase",
+    name: "Medium-Chain Acyl-CoA Dehydrogenase (MCAD)",
+    etymology:
+      "medium-chain (6–12 carbon acyl group) + acyl-CoA + dehydrogenase = enzyme removing hydrogens — flavoprotein catalyzing the first step of β-oxidation for medium-chain fatty acyl-CoAs",
+    aliases: [
+      "medium-chain acyl-coa dehydrogenase",
+      "medium chain acyl-coa dehydrogenase",
+      "mcad",
+      "acadm",
+      "acyl-coa dehydrogenase medium chain",
+    ],
+    gene: "ACADM",
+    location: "Mitochondrial matrix (FAD-containing flavoprotein)",
+    function:
+      "Catalyzes the first (rate-limiting) step of each round of mitochondrial β-oxidation for medium-chain (C6–C12) fatty acyl-CoAs — introduces a trans double bond between the α and β carbons (acyl-CoA → trans-enoyl-CoA), transferring electrons via FAD to the electron transport chain. One of a family of chain-length-specific acyl-CoA dehydrogenases (short/medium/long/very-long).",
+    mutationCauses: [
+      "MCAD deficiency (ACADM mutations, often K304E) — autosomal recessive; most common inherited fatty acid oxidation disorder",
+      "Impaired medium-chain β-oxidation → fasting hypoketotic hypoglycemia, vomiting, lethargy, and sudden infant death–like decompensation during fasting/illness",
+      "Accumulated medium-chain acyl-CoAs → esterified to carnitine → ↑ C8 (octanoyl) acylcarnitine and dicarboxylic aciduria",
+    ],
+    boardsPearls: [
+      "MCAD deficiency = most common fatty acid oxidation disorder; autosomal recessive; ACADM gene",
+      "Fasting hypoKETOTIC hypoglycemia — cannot make ketones because β-oxidation stalls",
+      "↑ C8 (octanoylcarnitine) on newborn screening acylcarnitine profile is the key marker",
+      "Presents after prolonged fasting or intercurrent illness in infancy — avoid fasting, give glucose during illness",
+      "↓ Ketones despite hypoglycemia distinguishes fatty acid oxidation defects from ketotic hypoglycemia",
+      "Pediatrics — classically an infant who skips a meal or has a viral illness → lethargy, hypoglycemia, can be fatal (mimics SIDS/Reye)",
+    ],
+    distinguishFrom: [
+      "Long-chain / very-long-chain acyl-CoA dehydrogenase (LCAD/VLCAD) — act on longer acyl-CoAs; VLCAD deficiency has cardiomyopathy",
+      "Short-chain acyl-CoA dehydrogenase (SCAD) — acts on short-chain acyl-CoAs",
+      "Carnitine palmitoyltransferase (CPT-I/II) — carnitine shuttle for long-chain FA entry, upstream of dehydrogenase step",
+      "Glucose-6-phosphatase / debranching enzyme — carbohydrate (glycogen) disorders with KETOTIC hypoglycemia, not fatty acid oxidation",
+      "Acyl-CoA synthetase — activates free fatty acids to acyl-CoA before oxidation, not the dehydrogenase step",
     ],
   },
   {

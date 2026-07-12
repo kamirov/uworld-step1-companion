@@ -7226,6 +7226,85 @@ export const PROCEDURES: ProcedureEntry[] = [
       "Debridement principles are the same in children. Necrotizing fasciitis post-varicella (GAS superinfection) requires emergent debridement. Open fractures in children follow Gustilo-Anderson classification and require emergent washout and debridement. Burns in children have greater body surface area relative to weight — fluid resuscitation and early eschar excision are critical. Tissue-sparing approaches are preferred in children when possible due to growth considerations.",
   },
   {
+    id: "giemsa-stain",
+    name: "Giemsa Stain",
+    etymology:
+      "eponym: Gustav Giemsa (German chemist/bacteriologist, 1867–1948) who standardized the azure-eosin Romanowsky stain — a mix of methylene blue, azure, and eosin dyes",
+    aliases: [
+      "giemsa stain",
+      "giemsa",
+      "giemsa staining",
+      "wright-giemsa stain",
+      "romanowsky stain",
+    ],
+    definition:
+      "Romanowsky-type stain (methylene blue/azure + eosin) used on blood, bone marrow, and tissue smears — stains nuclei purple-blue and cytoplasm/parasites in contrasting tones. High-yield for intracellular and blood-borne organisms that Gram stain poorly.",
+    indications: [
+      "Blood parasites — Plasmodium (malaria ring forms), Babesia (Maltese cross), Trypanosoma, Leishmania amastigotes",
+      "Intracellular bacteria poorly seen on Gram — Chlamydia inclusions, Rickettsia, Borrelia (relapsing fever spirochetes on blood smear)",
+      "Histoplasma and other intracellular fungi in tissue/bone marrow",
+      "Peripheral blood smear evaluation of blood cell morphology",
+    ],
+    keyMeasurements: [
+      "Mnemonic — Giemsa stains 'Certain Bugs Really Try My Patience': Chlamydia, Borrelia, Rickettsia, Trypanosoma, Malaria (Plasmodium), Plasmodium/Protozoa",
+      "Air-dried, methanol-fixed smear stained with buffered Giemsa working solution",
+      "Nuclei/chromatin purple-blue; parasite cytoplasm blue with red/pink nuclear dots",
+    ],
+    complications: [
+      "False negative — low parasitemia (repeat thick/thin malaria smears)",
+      "Artifact from improper pH buffer or stain precipitation",
+      "Cannot speciate organisms alone — correlate with clinical/PCR",
+    ],
+    boardsPearls: [
+      "Giemsa — Chlamydia, Borrelia, Rickettsia, Trypanosoma, Plasmodium, Leishmania (intracellular/blood organisms)",
+      "Malaria and Babesia diagnosed on Giemsa thick (screen) and thin (speciate) blood smears",
+      "Leishmania/Trypanosoma amastigotes seen within macrophages on Giemsa",
+      "Closely related to Wright stain — together 'Wright-Giemsa' for blood/marrow smears",
+      "vs Gram stain — Giemsa reveals organisms too thin or intracellular for Gram",
+    ],
+    pediatrics:
+      "Giemsa-stained thick and thin blood smears are the diagnostic gold standard for pediatric malaria in returning travelers or endemic regions. Also used to identify Chlamydia trachomatis inclusions in neonatal inclusion conjunctivitis.",
+  },
+  {
+    id: "wright-stain",
+    name: "Wright Stain",
+    etymology:
+      "eponym: James Homer Wright (American pathologist, 1869–1928) who adapted the Romanowsky methylene blue–eosin stain for blood films",
+    aliases: [
+      "wright stain",
+      "wright",
+      "wright staining",
+      "wright's stain",
+    ],
+    definition:
+      "Romanowsky-type polychrome stain (eosin + methylene blue in methanol) used chiefly for peripheral blood and bone marrow smears — differentiates leukocyte types, red cell morphology, and platelets; often combined with Giemsa as Wright-Giemsa.",
+    indications: [
+      "Peripheral blood smear — WBC differential, RBC morphology, platelet estimate",
+      "Bone marrow aspirate evaluation",
+      "Identification of blood parasites (malaria, Babesia) — though Giemsa preferred for parasitology",
+      "Assessing inclusions (Howell-Jolly bodies, basophilic stippling, Auer rods)",
+    ],
+    keyMeasurements: [
+      "Methanol acts as both fixative and solvent — no separate fixation step",
+      "Eosin (acidic) stains basic components red/pink; methylene blue (basic) stains acidic components blue/purple",
+      "Neutrophil granules neutral lilac; eosinophil granules red-orange; basophil granules dark blue",
+    ],
+    complications: [
+      "pH-dependent color shifts — improper buffer distorts differential interpretation",
+      "Not visible: Heinz bodies require a supravital stain (crystal violet/new methylene blue), NOT Wright-Giemsa",
+      "Precipitate/artifact with old or unfiltered stain",
+    ],
+    boardsPearls: [
+      "Wright (or Wright-Giemsa) = standard peripheral blood/bone marrow smear stain",
+      "Shows Auer rods (AML), Howell-Jolly bodies (asplenia), basophilic stippling (lead/sideroblastic), schistocytes",
+      "Heinz bodies are NOT seen on Wright-Giemsa — need supravital stain (classic boards trap)",
+      "Intraerythrocytic ring forms of malaria/Babesia visible on Wright/Giemsa smear",
+      "Wright and Giemsa are both Romanowsky (azure-eosin) stains",
+    ],
+    pediatrics:
+      "The Wright-stained peripheral smear is central to evaluating pediatric anemias and leukemias — blasts with Auer rods (AML), smudge cells, or teardrop cells guide diagnosis. Howell-Jolly bodies suggest asplenia (e.g., sickle cell autosplenectomy).",
+  },
+  {
     id: "ziehl-neelsen-stain",
     name: "Ziehl-Neelsen Stain",
     etymology:

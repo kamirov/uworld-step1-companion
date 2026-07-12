@@ -9,6 +9,7 @@ export interface LabValueEntry {
   decreasedCauses: string[];
   boardsPearls: string[];
   pairWith?: string[];
+  pediatrics?: string;
 }
 
 export const LAB_VALUES: LabValueEntry[] = [
@@ -9139,6 +9140,84 @@ export const LAB_VALUES: LabValueEntry[] = [
     ],
     pediatrics:
       "Sterile pyuria in a febrile child with ≥5 days of fever is a supportive criterion for Kawasaki disease (urethral mucosal inflammation). In pediatric TB-endemic regions, renal TB should be considered in older children with chronic sterile pyuria. Contaminated bag urine specimens in infants can mimic pyuria — catheterized or suprapubic samples are needed for accurate results.",
+  },
+  {
+    id: "c8-acylcarnitine",
+    name: "C8 Acylcarnitine",
+    etymology:
+      "C8 = 8-carbon (octanoyl) acyl group + acyl (acid radical) + carnitine — octanoylcarnitine, the carnitine ester of a medium-chain fatty acid measured on newborn screening",
+    aliases: [
+      "c8 acylcarnitine",
+      "octanoylcarnitine",
+      "octanoyl carnitine",
+      "c8 carnitine",
+      "medium-chain acylcarnitine",
+    ],
+    measures:
+      "Blood concentration of octanoylcarnitine (an 8-carbon medium-chain acylcarnitine) — measured by tandem mass spectrometry on the newborn screening acylcarnitine profile; reflects accumulation of unoxidized medium-chain fatty acyl groups.",
+    normalRange: "Low (typically <0.3 µmol/L on newborn screening; assay/lab dependent)",
+    increasedCauses: [
+      "MCAD deficiency (ACADM) — hallmark ↑ C8, with ↑ C8/C2 and ↑ C8/C10 ratios",
+      "Fasting or catabolic stress accentuating medium-chain acyl-CoA accumulation",
+      "Other medium-chain fatty acid oxidation defects (less common)",
+    ],
+    decreasedCauses: [
+      "Normal fatty acid oxidation",
+      "Carnitine depletion can blunt acylcarnitine elevations (interpret with free carnitine)",
+    ],
+    boardsPearls: [
+      "↑ C8 (octanoylcarnitine) is the classic newborn-screening marker for MCAD deficiency",
+      "Confirm with elevated C8/C10 and C8/C2 ratios plus ACADM molecular testing",
+      "Pairs with fasting hypoKETOTIC hypoglycemia and dicarboxylic aciduria",
+      "Acylcarnitine profile is the key metabolic test for fatty acid oxidation disorders",
+      "Chain length notation: C8 = medium-chain; C16 (palmitoyl) elevations suggest CPT-II/long-chain defects",
+    ],
+    pairWith: [
+      "↑ C8 + fasting hypoketotic hypoglycemia in an infant → MCAD deficiency",
+      "↑ C8 acylcarnitine + low/normal ketones during illness → fatty acid oxidation defect",
+      "↑ C14:1 or C16 acylcarnitines instead → very-long-chain (VLCAD) or CPT-II defect",
+    ],
+    pediatrics:
+      "C8 acylcarnitine is measured on the routine expanded newborn screening panel; an elevated value flags MCAD deficiency before symptoms appear, allowing counseling to avoid fasting and to give glucose promptly during illness. Presymptomatic detection markedly reduces the risk of fatal hypoglycemic decompensation in infancy.",
+  },
+  {
+    id: "cold-agglutinin-test",
+    name: "Cold Agglutinin Test",
+    etymology:
+      "cold (activity at low temperature) + Latin agglutinare = to glue together + test — detects antibodies that clump red cells in the cold",
+    aliases: [
+      "cold agglutinin test",
+      "cold agglutinins",
+      "cold agglutinin titer",
+      "cold agglutinin",
+    ],
+    measures:
+      "Titer of cold agglutinins — IgM autoantibodies (usually anti-I) that agglutinate red blood cells at low temperatures (≈0–4°C) and can fix complement, causing cold-type autoimmune hemolysis.",
+    normalRange: "Titer <1:64 (low/negative); significant elevation typically ≥1:64",
+    increasedCauses: [
+      "Mycoplasma pneumoniae (anti-I) — atypical 'walking' pneumonia",
+      "Infectious mononucleosis / EBV (anti-i)",
+      "Cold agglutinin disease — IgM, often from lymphoproliferative disorder (e.g., Waldenström)",
+      "Other lymphomas and some viral infections",
+    ],
+    decreasedCauses: [
+      "Absence of cold-reactive antibody (normal)",
+      "Warm autoimmune hemolytic anemia — mediated by IgG, not cold agglutinins",
+    ],
+    boardsPearls: [
+      "Cold agglutinins (IgM) → clump RBCs in the cold; classic with Mycoplasma pneumoniae and EBV",
+      "Mycoplasma → anti-I; infectious mononucleosis (EBV) → anti-i",
+      "Cold AIHA — IgM fixes complement → intravascular/extravascular (hepatic) hemolysis; DAT positive for C3",
+      "Symptoms triggered by cold exposure (acrocyanosis); keep patient warm",
+      "vs warm AIHA — IgG, extravascular splenic hemolysis, associated with SLE/CLL/drugs",
+    ],
+    pairWith: [
+      "Atypical pneumonia + cold agglutinins + hemolysis → Mycoplasma pneumoniae",
+      "Young patient + pharyngitis + lymphadenopathy + cold agglutinins → EBV mononucleosis",
+      "Positive direct antiglobulin test for C3 (not IgG) → cold agglutinin–mediated hemolysis",
+    ],
+    pediatrics:
+      "Cold agglutinins commonly accompany Mycoplasma pneumoniae infection in school-age children and adolescents with atypical pneumonia, and EBV mononucleosis. Hemolysis is usually mild and self-limited; treatment centers on the underlying infection and keeping the child warm.",
   },
 ];
 

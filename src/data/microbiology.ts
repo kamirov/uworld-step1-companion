@@ -6020,6 +6020,67 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
       "Fifth disease is benign in immunocompetent children; keep away from sickle cell/CY patients during outbreak. Pregnant teachers/caregivers exposed to parvovirus need IgG avidity testing.",
   },
   {
+    id: "leptospira-interrogans",
+    name: "Leptospira interrogans",
+    etymology:
+      "Greek leptos = thin + Latin spira = coil (thin coiled spirochete) + Latin interrogans = question mark — the hooked ends give the organism a question-mark shape",
+    aliases: [
+      "leptospira interrogans",
+      "leptospira",
+      "l. interrogans",
+      "leptospirosis",
+      "weil disease",
+      "weil's disease",
+    ],
+    type: "spirochete",
+    definition:
+      "Thin, tightly coiled aerobic spirochete with hooked ends causing leptospirosis — a zoonosis acquired from water or soil contaminated with animal (especially rat) urine; ranges from a self-limited flu-like illness to severe Weil disease (jaundice, renal failure, hemorrhage).",
+    mnemonic:
+      "LEPTO → surfers/sewer workers/tropics wade in urine-contaminated water; question-mark shaped spirochete. Severe = WEIL: jaundice (Wet liver) + renal failure + hemorrhage/conjunctival suffusion.",
+    morphology: [
+      "Very thin spirochete with characteristic hooked (question-mark 'shepherd's crook') ends",
+      "Too thin for Gram stain — visualized by dark-field microscopy or silver stain",
+      "Aerobic; grows slowly on special media (EMJH)",
+    ],
+    transmission: [
+      "Contact with water/soil contaminated by infected animal urine (rodents primary reservoir)",
+      "Entry through mucosa or skin abrasions",
+      "Risk groups — surfers, freshwater swimmers, sewer/agricultural workers, tropical/flooding regions, Hawaii",
+    ],
+    diseases: [
+      "Anicteric leptospirosis — biphasic flu-like illness with high fever, myalgias (classically calves), headache, and conjunctival suffusion (redness without exudate)",
+      "Weil disease (severe icteric leptospirosis) — jaundice, acute kidney injury, hemorrhage, and hypotension; higher mortality",
+    ],
+    classicPresentation: [
+      "Traveler/surfer in the tropics (e.g., Hawaii) + fever + severe calf myalgias + conjunctival suffusion",
+      "Severe: jaundice + acute renal failure + hemorrhage (Weil disease)",
+    ],
+    diagnosis: [
+      "Serology — microscopic agglutination test (MAT) is reference standard",
+      "PCR in early disease; culture slow on special media; dark-field low yield",
+    ],
+    treatment: [
+      "Mild — oral doxycycline",
+      "Severe (Weil disease) — IV penicillin G or ceftriaxone; supportive care/dialysis",
+      "Doxycycline chemoprophylaxis for high-risk exposure",
+    ],
+    distinguishFrom: [
+      "Borrelia burgdorferi — spirochete causing Lyme (erythema migrans, tick-borne), not water/urine exposure",
+      "Treponema pallidum — syphilis spirochete; sexually transmitted, no zoonotic water exposure",
+      "Viral hepatitis — jaundice without conjunctival suffusion, calf myalgia, or the water-exposure history",
+      "Rickettsial disease — arthropod-borne with rash; leptospirosis lacks the typical rickettsial rash",
+    ],
+    boardsPearls: [
+      "Leptospira interrogans — question-mark shaped spirochete with hooked ends",
+      "Exposure: water contaminated with animal (rat) urine — surfers, Hawaii, sewer/flood exposure",
+      "Conjunctival suffusion + severe calf myalgias + fever are classic clues",
+      "Weil disease = severe form: jaundice + renal failure + hemorrhage",
+      "Treat mild with doxycycline, severe with penicillin G/ceftriaxone",
+    ],
+    pediatrics:
+      "Pediatric leptospirosis occurs after freshwater exposure in endemic/tropical areas and flooding; children may present with fever, myalgias, conjunctival suffusion, and occasionally aseptic meningitis. Severe Weil disease is less common in children but requires IV penicillin/ceftriaxone and supportive care.",
+  },
+  {
     id: "borrelia-burgdorferi",
     name: "Borrelia burgdorferi",
     etymology: "eponym: Amedee Borrel + eponym: Willy Burgdorfer",
@@ -9159,11 +9220,6 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
       "r. rickettsii",
       "rocky mountain spotted fever",
       "rmsf",
-      "rickettsia prowazekii",
-      "epidemic typhus",
-      "rickettsia typhi",
-      "endemic typhus",
-      "murine typhus",
     ],
     type: "atypical-bacteria",
     definition:
@@ -9224,6 +9280,183 @@ export const MICROBIOLOGY: MicrobiologyEntry[] = [
     ],
     pediatrics:
       "RMSF is most common in children ages 5–9 in endemic areas (southeastern US). Classic triad (fever, rash, tick exposure) may be incomplete early on. Doxycycline is recommended regardless of age per AAP — short courses (<21 days) do not cause dental staining. Delayed treatment is the primary risk factor for pediatric mortality. Thrombocytopenia, hyponatremia, and elevated transaminases support the diagnosis.",
+  },
+  {
+    id: "rickettsia-prowazekii",
+    name: "Rickettsia prowazekii",
+    etymology:
+      "Named for Stanislaus von Prowazek (Czech zoologist, 1875–1915), who studied typhus and died of it — the agent of epidemic typhus",
+    aliases: [
+      "rickettsia prowazekii",
+      "r. prowazekii",
+      "epidemic typhus",
+      "louse-borne typhus",
+      "brill-zinsser disease",
+    ],
+    type: "atypical-bacteria",
+    definition:
+      "Obligate intracellular Gram-negative coccobacillus that causes epidemic (louse-borne) typhus — transmitted by the human body louse and classically associated with crowding, war, and famine; can reactivate years later as Brill-Zinsser disease.",
+    mnemonic:
+      "ProwazEkii → Epidemic typhus, spread by lousE (body louse), in Epidemics (war/famine/crowding). Recrudescence = Brill-Zinsser (‘Brill’ = comes Back).",
+    morphology: [
+      "Small Gram-negative coccobacillus; poorly Gram-staining — use Giemsa/Giménez",
+      "Obligate intracellular — replicates free in endothelial cell cytoplasm",
+    ],
+    transmission: [
+      "Human body louse (Pediculus humanus corporis) — bacteria in louse feces rubbed into bite wound/abrasions",
+      "Epidemics with crowding, poor hygiene, war, famine, refugee camps, cold climates",
+      "Reservoir includes humans and flying squirrels (sylvatic cases in US)",
+    ],
+    diseases: [
+      "Epidemic typhus — abrupt high fever, severe headache, myalgias → centrifugal rash starting on the TRUNK and spreading outward, SPARING palms and soles",
+      "Brill-Zinsser disease — recrudescence of latent R. prowazekii years to decades later (milder), in elderly or stressed/immunocompromised hosts",
+    ],
+    classicPresentation: [
+      "Refugee-camp/war setting + body lice + abrupt high fever + severe headache + centrifugal rash sparing palms/soles",
+      "Elderly immigrant with mild recurrent typhus-like illness years after prior infection → Brill-Zinsser",
+    ],
+    diagnosis: [
+      "Serology — indirect immunofluorescence assay (IFA) is standard; Weil-Felix (OX-19) historical",
+      "PCR of blood/tissue; treat empirically without waiting for confirmation",
+    ],
+    treatment: [
+      "Doxycycline — first-line (single agents can be curative)",
+      "Delousing and hygiene measures to control epidemics; chloramphenicol as alternative",
+    ],
+    distinguishFrom: [
+      "R. typhi (endemic/murine typhus) — flea-borne, sporadic, milder; prowazekii is louse-borne and epidemic",
+      "R. rickettsii (RMSF) — tick-borne, centripetal rash INVOLVING palms/soles (typhus spares them and starts on trunk)",
+      "Orientia tsutsugamushi (scrub typhus) — mite (chigger) borne with eschar; Asia-Pacific",
+      "Typhoid fever (Salmonella typhi) — enteric fever, unrelated organism despite similar-sounding name",
+    ],
+    boardsPearls: [
+      "prowazekii = ePidemic, Louse-borne (Pediculus), war/famine/crowding",
+      "Centrifugal rash — starts on TRUNK, spreads outward, SPARES palms and soles",
+      "Brill-Zinsser = delayed recrudescence of epidemic typhus (organism stays latent)",
+      "Weil-Felix OX-19 positive (historical); IFA is modern serology",
+      "Doxycycline first-line — same as all rickettsiae",
+      "vs Salmonella typhi (typhoid) — completely different organism; don't confuse the name",
+    ],
+    pediatrics:
+      "Epidemic typhus in children occurs in outbreak/refugee settings with body-louse infestation. Doxycycline is recommended regardless of age (short courses do not stain teeth). Delousing, hygiene, and treating close contacts control spread.",
+  },
+  {
+    id: "rickettsia-typhi",
+    name: "Rickettsia typhi",
+    etymology:
+      "Latin/Greek typhos = smoke/stupor (the clouded mental state of typhus) — the agent of endemic (murine) typhus",
+    aliases: [
+      "rickettsia typhi",
+      "r. typhi",
+      "endemic typhus",
+      "murine typhus",
+      "flea-borne typhus",
+    ],
+    type: "atypical-bacteria",
+    definition:
+      "Obligate intracellular Gram-negative coccobacillus that causes endemic (murine, flea-borne) typhus — transmitted by the rat flea; a sporadic, generally milder typhus occurring worldwide, including the southern US (Texas, California) where opossums and cat fleas maintain the cycle.",
+    mnemonic:
+      "typHi → tHi endemic typhus, Flea-borne (rat flea Xenopsylla), Hides in rats/opossums, generally milder. ‘Typhi with a flea, milder than prowazekii's louse.’",
+    morphology: [
+      "Small Gram-negative coccobacillus; Giemsa/Giménez stain (poor on Gram)",
+      "Obligate intracellular endothelial pathogen",
+    ],
+    transmission: [
+      "Rat flea (Xenopsylla cheopis) — bacteria in flea feces inoculated into bite site; rat reservoir",
+      "In the US, cat flea (Ctenocephalides felis) with opossum/cat reservoirs (Texas, California)",
+      "Sporadic (endemic), not explosive epidemics — worldwide, warmer coastal/urban areas",
+    ],
+    diseases: [
+      "Endemic (murine) typhus — fever, headache, myalgias, and a maculopapular rash on the trunk; generally MILDER than epidemic typhus, no Brill-Zinsser recrudescence",
+    ],
+    classicPresentation: [
+      "Fever + headache + rash in someone with flea exposure (rats/opossums/cats) in a warm coastal region (e.g., south Texas)",
+      "Milder course than epidemic typhus; often triad incomplete",
+    ],
+    diagnosis: [
+      "Serology — indirect immunofluorescence assay (IFA); cross-reacts with R. prowazekii",
+      "PCR; treat empirically, do not delay for confirmation",
+    ],
+    treatment: [
+      "Doxycycline — first-line; usually rapid defervescence",
+    ],
+    distinguishFrom: [
+      "R. prowazekii (epidemic typhus) — louse-borne, epidemic, more severe, can recrudesce (Brill-Zinsser)",
+      "R. rickettsii (RMSF) — tick-borne, centripetal rash involving palms/soles",
+      "Orientia tsutsugamushi (scrub typhus) — chigger/mite bite with eschar; Asia-Pacific",
+      "Typhoid fever (Salmonella typhi) — enteric fever, different organism entirely",
+    ],
+    boardsPearls: [
+      "typhi = endemic/murine typhus, Flea-borne (rat flea), sporadic and milder",
+      "Reservoir rats (and opossums/cat fleas in southern US — Texas, California)",
+      "No Brill-Zinsser (that is prowazekii/epidemic typhus)",
+      "Doxycycline first-line",
+      "vs prowazekii — flea + endemic + milder vs louse + epidemic + severe",
+      "vs Salmonella typhi (typhoid) — unrelated despite the shared 'typhi' name",
+    ],
+    pediatrics:
+      "Endemic typhus in children is usually milder and self-limited but still warrants doxycycline regardless of age. Consider it in febrile children with rash and flea exposure (rats, opossums, cats) in endemic regions such as southern Texas and California.",
+  },
+  {
+    id: "gardnerella-vaginalis",
+    name: "Gardnerella vaginalis",
+    etymology:
+      "eponym: Hermann Gardner (American bacteriologist who described it in 1955) + Latin vagina = sheath — the organism most associated with bacterial vaginosis",
+    aliases: [
+      "gardnerella vaginalis",
+      "gardnerella",
+      "g. vaginalis",
+      "haemophilus vaginalis",
+    ],
+    type: "gram-positive-rod",
+    definition:
+      "Pleomorphic, gram-variable rod/coccobacillus (thin gram-positive–type cell wall that stains variably) that is the organism most associated with bacterial vaginosis — a polymicrobial vaginal dysbiosis, not a classic inflammatory infection.",
+    mnemonic:
+      "Gardnerella → tends a GARDEN of clue cells; gram-VARIABLE (can't decide + or −); fishy whiff with KOH.",
+    morphology: [
+      "Pleomorphic gram-variable rod/coccobacillus — thin cell wall stains inconsistently",
+      "Facultative anaerobe; forms adherent biofilm on vaginal epithelium",
+    ],
+    virulenceFactors: [
+      "Biofilm formation on vaginal epithelial cells (basis of clue cells)",
+      "Vaginolysin — cholesterol-dependent cytolysin",
+      "Synergy with anaerobes (Prevotella, Mobiluncus) producing amines",
+    ],
+    transmission: [
+      "Sexually associated (risk ↑ with new/multiple partners, douching) but NOT classified as a classic STI",
+      "Overgrowth after loss of protective Lactobacillus dominance",
+    ],
+    diseases: [
+      "Bacterial vaginosis — thin gray discharge, fishy odor, clue cells, vaginal pH >4.5, positive whiff test",
+      "Associated obstetric risk — preterm labor and PROM in pregnancy",
+    ],
+    classicPresentation: [
+      "Thin grayish homogeneous discharge with fishy odor, worse after intercourse; minimal itching/inflammation",
+    ],
+    diagnosis: [
+      "Amsel criteria (≥3 of 4) — thin discharge, pH >4.5, clue cells >20%, positive whiff (KOH) test",
+      "Clue cells on saline wet mount; few WBCs (non-inflammatory)",
+      "Nugent score on Gram stain — research gold standard (↓ Lactobacilli, ↑ Gardnerella/Mobiluncus morphotypes)",
+    ],
+    treatment: [
+      "Metronidazole (oral or vaginal) — first-line; clindamycin alternative",
+      "Avoid alcohol with metronidazole (disulfiram-like reaction); partner treatment not recommended",
+    ],
+    distinguishFrom: [
+      "Trichomonas vaginalis — motile flagellated protozoan; frothy green-yellow discharge; inflammatory (many WBCs); strawberry cervix",
+      "Candida albicans — pseudohyphae/budding yeast; thick cottage-cheese discharge; normal pH (<4.5); pruritic",
+      "Lactobacillus — normal H₂O₂-producing flora that keeps pH acidic; depleted in BV",
+      "Bacterial vaginosis (condition) — the polymicrobial syndrome; Gardnerella is the key associated organism but can be normal flora alone",
+    ],
+    boardsPearls: [
+      "Gardnerella = gram-VARIABLE rod; hallmark of bacterial vaginosis",
+      "Clue cells = vaginal epithelial cells coated with Gardnerella coccobacilli obscuring the borders",
+      "BV is non-inflammatory (few WBCs) — '-osis' not '-itis'; pH >4.5; positive whiff test",
+      "Finding Gardnerella alone is NOT diagnostic — it can be part of normal flora; use Amsel criteria",
+      "Treat with metronidazole (targets the associated anaerobes)",
+    ],
+    pediatrics:
+      "Bacterial vaginosis is uncommon before puberty (estrogen-dependent flora); BV or Gardnerella in a prepubertal child warrants evaluation for sexual abuse or a foreign body. In pregnant adolescents/adults, BV is linked to preterm birth — treat symptomatic disease.",
   },
   {
     id: "coxiella-burnetii",

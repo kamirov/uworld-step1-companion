@@ -690,6 +690,91 @@ export const CELLS: CellEntry[] = [
       "CGD presents in childhood with recurrent abscesses and granulomas; HLH causes fever, cytopenias, and hyperferritinemia from pathologic macrophage activation in children.",
   },
   {
+    id: "globoid-cell",
+    name: "Globoid Cell",
+    etymology:
+      "Latin globus = round ball + -oid = resembling — the round, multinucleated macrophages seen in Krabbe disease white matter",
+    aliases: [
+      "globoid cell",
+      "globoid cells",
+      "globoid macrophage",
+      "globoid macrophages",
+      "globoid cell leukodystrophy cell",
+    ],
+    definition:
+      "Large, often multinucleated macrophages (microglial origin) engorged with undegraded galactocerebroside that cluster in the demyelinating white matter of Krabbe disease (globoid cell leukodystrophy).",
+    characteristics: [
+      "Round, multinucleated PAS-positive macrophages laden with galactocerebroside",
+      "Found in CNS white matter (and around blood vessels) in Krabbe disease",
+      "Reflect a reaction to accumulated myelin lipid after galactocerebrosidase (GALC) deficiency",
+      "Accompanied by profound demyelination driven by neurotoxic psychosine",
+    ],
+    clinicalRelevance: [
+      "Krabbe disease (globoid cell leukodystrophy) — autosomal recessive GALC deficiency",
+      "Psychosine (galactosylsphingosine) is directly toxic to oligodendrocytes → demyelination",
+      "Classic infantile presentation: irritability, hypertonia/spasticity, developmental regression, optic atrophy",
+      "Hematopoietic stem cell transplant before symptom onset can improve outcomes",
+    ],
+    boardsPearls: [
+      "Globoid cells = multinucleated macrophages in Krabbe disease white matter",
+      "Krabbe = GALC (galactocerebrosidase) deficiency; galactocerebroside + psychosine accumulate",
+      "Psychosine directly toxic to oligodendrocytes — key mechanism of demyelination",
+      "vs Gaucher cell — crumpled tissue-paper macrophage (glucocerebroside), visceral not white-matter",
+      "vs foam cell (Niemann-Pick) — foamy sphingomyelin-laden macrophage",
+    ],
+    distinguishFrom: [
+      "Gaucher cell — glucocerebroside-laden 'crumpled tissue paper' macrophage in spleen/marrow",
+      "Foam cell (Niemann-Pick) — foamy sphingomyelin-laden macrophage with cherry-red spot",
+      "Metachromatic leukodystrophy — arylsulfatase A deficiency; sulfatide in macrophages, not globoid cells",
+      "Normal microglia — resting CNS macrophages without lipid engorgement",
+    ],
+    pediatrics:
+      "Classic infantile Krabbe disease presents at 3–6 months with irritability, feeding difficulty, hypertonia, and rapid neurodegeneration; globoid cells and psychosine-driven demyelination underlie the disease. Some newborn screening programs test GALC to enable early hematopoietic stem cell transplant.",
+  },
+  {
+    id: "gaucher-cell",
+    name: "Gaucher Cell",
+    etymology:
+      "eponym: Philippe Gaucher (French physician, described the disease in 1882) — the lipid-laden macrophage of Gaucher disease",
+    aliases: [
+      "gaucher cell",
+      "gaucher cells",
+      "crumpled tissue paper macrophage",
+      "crumpled tissue-paper macrophage",
+      "tissue paper macrophage",
+      "wrinkled tissue paper macrophage",
+    ],
+    definition:
+      "Lipid-laden macrophage engorged with glucocerebroside in Gaucher disease (glucocerebrosidase/GBA deficiency) — enlarged with a characteristic 'crumpled/wrinkled tissue paper' cytoplasm; accumulates in spleen, liver, and bone marrow.",
+    characteristics: [
+      "Enlarged macrophage with fibrillary, striated cytoplasm resembling crumpled tissue paper",
+      "Eccentric nucleus; cytoplasm packed with glucocerebroside (undegraded substrate)",
+      "Found in bone marrow, spleen (red pulp), liver (Kupffer cells), and lymph nodes",
+      "PAS-positive cytoplasm",
+    ],
+    clinicalRelevance: [
+      "Gaucher disease — autosomal recessive glucocerebrosidase (GBA) deficiency; ↑ carrier frequency in Ashkenazi Jews",
+      "Clinical: hepatosplenomegaly, pancytopenia (hypersplenism), bone crises/avascular necrosis (Erlenmeyer flask femur)",
+      "Type 1 (non-neuronopathic) most common; types 2/3 have CNS involvement",
+      "Enzyme replacement therapy (recombinant glucocerebrosidase) is available",
+    ],
+    boardsPearls: [
+      "Gaucher cell = 'crumpled tissue paper' macrophage filled with glucocerebroside (Gaucher disease)",
+      "Most common lysosomal storage disease; glucocerebrosidase (GBA) deficiency, autosomal recessive",
+      "Hepatosplenomegaly + pancytopenia + bone pain + Gaucher cells → Gaucher disease",
+      "vs foam cell (Niemann-Pick) — sphingomyelin-laden, foamy/vacuolated cytoplasm with cherry-red spot",
+      "vs Niemann-Pick — Gaucher lacks the cherry-red macula seen in Niemann-Pick type A",
+    ],
+    distinguishFrom: [
+      "Foam cell (Niemann-Pick) — sphingomyelinase deficiency; foamy vacuolated macrophage, cherry-red spot",
+      "Normal macrophage — not engorged with storage lipid; no crumpled tissue-paper appearance",
+      "Sea-blue histiocyte — different storage macrophage (e.g., chronic myeloproliferative states)",
+      "Tay-Sachs — neuronal storage (HEXA), NO hepatosplenomegaly and NO storage macrophages like Gaucher cells",
+    ],
+    pediatrics:
+      "Gaucher disease type 1 may present in childhood with hepatosplenomegaly, anemia/thrombocytopenia, and bone pain; enzyme replacement therapy is effective. Type 2 (acute neuronopathic) is lethal in infancy with rapid neurodegeneration; type 3 is chronic neuronopathic. Ashkenazi Jewish ancestry increases carrier frequency.",
+  },
+  {
     id: "cd4-t-lymphocyte",
     name: "CD4+ T Lymphocyte",
     etymology: "CD4 = cluster of differentiation 4 + T = thymus-derived + Latin lympha = clear fluid + Greek kytos = cell",
@@ -1358,6 +1443,50 @@ export const CELLS: CellEntry[] = [
       "Turner syndrome (45,X) — absent Barr body on buccal smear; presents with short stature and gonadal dysgenesis. Klinefelter (47,XXY) — Barr body present; tall, hypogonadism, gynecomastia in adolescence. X-linked diseases in girls may manifest variably depending on lyonization pattern.",
   },
   {
+    id: "lyonization",
+    name: "Lyonization",
+    etymology:
+      "eponym: Mary Lyon (British geneticist who proposed the hypothesis in 1961) — the process of X-chromosome inactivation",
+    aliases: [
+      "lyonization",
+      "lyonisation",
+      "x-inactivation",
+      "x inactivation",
+      "x-chromosome inactivation",
+      "lyon hypothesis",
+    ],
+    definition:
+      "The random, permanent transcriptional silencing of one of the two X chromosomes in each somatic cell of females early in embryogenesis — achieving dosage compensation so XX females and XY males express similar X-linked gene levels. The inactivated X becomes the Barr body.",
+    characteristics: [
+      "Occurs early in embryogenesis; the choice of which X is silenced is random per cell → female is a mosaic",
+      "Mediated by XIST long non-coding RNA (expressed from the inactive X), which coats and silences it via DNA methylation and histone modifications",
+      "Silencing is clonally inherited — all descendants of a cell keep the same X inactive",
+      "Skewed (non-random) X-inactivation can make a female carrier symptomatic for an X-linked recessive disease",
+      "The inactive X (Xi) is the microscopically visible Barr body",
+    ],
+    clinicalRelevance: [
+      "Female carriers of X-linked recessive disease (e.g., Duchenne, hemophilia, Fabry) may manifest symptoms if inactivation is skewed toward the normal allele",
+      "Calico/tortoiseshell cats — classic visible demonstration of X-inactivation mosaicism",
+      "Barr body count = (number of X chromosomes) − 1 (Klinefelter 47,XXY → 1; Turner 45,X → 0)",
+      "Explains variable expressivity of X-linked disorders in females",
+    ],
+    boardsPearls: [
+      "Lyonization = random X-inactivation early in development → dosage compensation; Xi = Barr body",
+      "XIST RNA coats and silences the inactive X",
+      "Skewed lyonization → manifesting female carrier of an X-linked recessive disease",
+      "Barr bodies = number of X chromosomes − 1",
+      "Fabry disease — X-linked, but heterozygous females can be significantly affected due to lyonization",
+    ],
+    distinguishFrom: [
+      "Barr body — the visible structure (inactive X); lyonization is the process that creates it",
+      "Genomic imprinting — parent-of-origin silencing at specific loci, not whole-X random inactivation",
+      "Autosomal dosage compensation — not applicable; lyonization is specific to the X chromosome",
+      "Mosaicism (general) — lyonization is one cause of functional mosaicism in females",
+    ],
+    pediatrics:
+      "Lyonization explains why some girls who carry X-linked recessive mutations (Duchenne, hemophilia, Fabry, G6PD) show partial disease manifestations depending on the inactivation pattern. It also underlies the mosaic expression seen in X-linked dominant disorders (e.g., patchy skin findings along Blaschko lines).",
+  },
+  {
     id: "memory-t-lymphocyte",
     name: "Memory T Lymphocyte",
     etymology: "memory = retained immune response + T = thymus-derived + Latin lympha = clear fluid + Greek kytos = cell",
@@ -1784,6 +1913,132 @@ export const CELLS: CellEntry[] = [
       "GJB2 (connexin 26) screening is standard in newborn hearing loss workup; often nonsyndromic but may pair with palmoplantar keratoderma (Vohwinkel).",
   },
   {
+    id: "histone",
+    name: "Histones",
+    etymology:
+      "Greek histos = web/tissue + -one — basic proteins around which DNA is wound in the chromatin 'web'",
+    aliases: [
+      "histone",
+      "histones",
+      "histone protein",
+      "histone octamer",
+      "nucleosome core protein",
+    ],
+    definition:
+      "Small, positively charged (lysine/arginine-rich) proteins around which DNA wraps to form nucleosomes — the fundamental packaging unit of eukaryotic chromatin. Their positive charge binds the negatively charged DNA phosphate backbone.",
+    characteristics: [
+      "Five types: H1 (linker) and the core histones H2A, H2B, H3, H4",
+      "Core octamer = 2 copies each of H2A, H2B, H3, H4; ~147 bp of DNA wrap around it → nucleosome",
+      "H1 linker histone binds DNA between nucleosomes, stabilizing higher-order coiling",
+      "Rich in lysine and arginine → positive charge attracts negatively charged DNA",
+      "Post-translational tail modifications (acetylation, methylation, phosphorylation) tune chromatin state",
+      "Synthesized in S phase alongside DNA replication",
+    ],
+    clinicalRelevance: [
+      "Anti-histone antibodies — drug-induced lupus (hydralazine, procainamide, isoniazid)",
+      "Histone acetylation (HAT) opens chromatin → active transcription; deacetylation (HDAC) silences",
+      "HDAC inhibitors (vorinostat) used in cutaneous T-cell lymphoma",
+      "DNA released with histones forms neutrophil extracellular traps (NETs)",
+    ],
+    boardsPearls: [
+      "Histones = H1, H2A, H2B, H3, H4; core octamer (2× H2A/H2B/H3/H4) + H1 linker",
+      "Positively charged (Lys/Arg) → bind negatively charged DNA backbone",
+      "Anti-histone antibodies → drug-induced lupus (hydralazine, procainamide, isoniazid)",
+      "Acetylation of histone tails → euchromatin (active); methylation of DNA → silencing",
+      "Nucleosome = DNA + histone octamer ('beads on a string')",
+    ],
+    distinguishFrom: [
+      "Nucleosome — the DNA-wrapped histone octamer unit; histones are its protein component",
+      "Chromatin — the overall DNA + histone + nonhistone protein complex",
+      "Nonhistone chromosomal proteins — scaffold/regulatory proteins, not the core packaging octamer",
+      "Protamines — replace histones in mature sperm for tighter DNA packaging",
+    ],
+    pediatrics:
+      "Histone gene/chromatin-remodeling defects cause pediatric syndromes (e.g., CHARGE from CHD7). Drug-induced lupus with anti-histone antibodies is uncommon in children but can follow certain drug exposures.",
+  },
+  {
+    id: "chromatin",
+    name: "Chromatin",
+    etymology:
+      "Greek chroma = color (it stains readily with basic dyes) + -in — the stainable DNA–protein material of the nucleus",
+    aliases: [
+      "chromatin",
+      "chromatin fiber",
+      "nucleosome fiber",
+      "beads on a string",
+    ],
+    definition:
+      "The complex of DNA wound around histone proteins (plus nonhistone proteins) that packages the genome inside the nucleus — condensable and decondensable to regulate gene access, replication, and mitotic segregation.",
+    characteristics: [
+      "Basic unit = nucleosome (DNA + histone octamer), giving a 'beads on a string' appearance",
+      "Compaction hierarchy: nucleosome → 30 nm fiber (H1) → looped domains → condensed chromosome",
+      "Exists as loose euchromatin (active) or dense heterochromatin (silent)",
+      "Negatively charged DNA phosphate backbone binds positively charged histones",
+      "Remodeled by ATP-dependent complexes and covalent histone/DNA modifications",
+    ],
+    clinicalRelevance: [
+      "Chromatin-remodeling gene mutations → congenital syndromes (e.g., CHD7 in CHARGE, ARID1A)",
+      "Cancer — mutations in SWI/SNF remodelers and epigenetic dysregulation",
+      "Anti-dsDNA/anti-nucleosome antibodies in SLE target chromatin components",
+      "Chromatin condensation (pyknosis) is a hallmark of apoptosis",
+    ],
+    boardsPearls: [
+      "Chromatin = DNA + histones (+ nonhistone proteins); nucleosome is the repeating unit",
+      "Euchromatin = loose, transcriptionally active; heterochromatin = dense, silent (Barr body)",
+      "Pyknosis (condensation) → karyorrhexis → karyolysis in apoptosis/necrosis",
+      "Heterochromatin stains darker and is more peripheral/condensed",
+      "Histone acetylation loosens chromatin; DNA/histone methylation often tightens it",
+    ],
+    distinguishFrom: [
+      "Chromosome — highly condensed chromatin during mitosis; chromatin is the interphase form",
+      "Nucleosome — the DNA-histone repeating subunit within chromatin",
+      "Euchromatin vs heterochromatin — functional states of chromatin",
+      "Nucleolus — rRNA-synthesizing subnuclear region, not the bulk chromatin",
+    ],
+    pediatrics:
+      "Chromatin-remodeling and cohesin defects underlie pediatric malformation syndromes (CHARGE — CHD7; Cornelia de Lange — cohesin genes). Chromosomal condensation abnormalities appear in some leukemias on smear.",
+  },
+  {
+    id: "euchromatin",
+    name: "Euchromatin",
+    etymology:
+      "Greek eu = true/good + chroma = color — lightly staining, 'truly functional' chromatin",
+    aliases: [
+      "euchromatin",
+      "active chromatin",
+      "open chromatin",
+      "loose chromatin",
+    ],
+    definition:
+      "Loosely packed, lightly staining chromatin that is transcriptionally active and accessible to RNA polymerase and transcription factors — the 'expressed' portion of the genome.",
+    characteristics: [
+      "Decondensed, open structure → accessible to transcription machinery",
+      "Associated with histone acetylation and H3K4 methylation (active marks)",
+      "Stains lightly/pale on H&E and electron microscopy (contrast dense heterochromatin)",
+      "Predominates in metabolically active cells (large pale nuclei)",
+      "Located more centrally in the nucleus than heterochromatin",
+    ],
+    clinicalRelevance: [
+      "Active, transcribing cells (neurons, hepatocytes) show abundant open euchromatin (large vesicular nuclei)",
+      "Loss of appropriate euchromatin/heterochromatin balance occurs in cancer (aberrant gene expression)",
+      "HAT activity and HDAC inhibitors shift chromatin toward euchromatin → gene re-expression",
+    ],
+    boardsPearls: [
+      "Euchromatin = loose, light-staining, transcriptionally ACTIVE ('eu = true expression')",
+      "Heterochromatin = dense, dark-staining, transcriptionally SILENT (e.g., Barr body)",
+      "Histone acetylation → euchromatin; deacetylation/DNA methylation → heterochromatin",
+      "Large pale (vesicular) nucleus → active euchromatin-rich cell",
+    ],
+    distinguishFrom: [
+      "Heterochromatin — condensed, dark-staining, silenced chromatin (constitutive or facultative like the Barr body)",
+      "Chromatin — the overall DNA-protein complex; euchromatin is its open functional state",
+      "Nucleolus — dense rRNA-synthesis region, not diffuse euchromatin",
+      "Chromosome — condensed mitotic form, neither euchromatin nor heterochromatin functional state",
+    ],
+    pediatrics:
+      "The euchromatin/heterochromatin balance is set by epigenetic programming during development; disorders of chromatin regulation (imprinting disorders, Rett syndrome — MECP2 binds methylated DNA) disrupt normal pediatric neurodevelopment.",
+  },
+  {
     id: "dna-methylation",
     name: "DNA Methylation",
     etymology: "DNA = deoxyribonucleic acid + methyl = CH3 group + -ation = process",
@@ -1988,6 +2243,50 @@ export const CELLS: CellEntry[] = [
     ],
     pediatrics:
       "Rubinstein-Taybi syndrome — congenital broad thumbs/toes, facial dysmorphism, intellectual disability; CBP HAT defect.",
+  },
+  {
+    id: "histone-acetyltransferase",
+    name: "Histone Acetyltransferase",
+    etymology:
+      "histone (chromatin protein) + acetyl (CH₃CO group) + transferase (enzyme that transfers a group) — enzyme that transfers an acetyl group onto histones",
+    aliases: [
+      "histone acetyltransferase",
+      "histone acetyltransferases",
+      "lysine acetyltransferase",
+      "hat enzyme",
+      "kat",
+    ],
+    definition:
+      "Enzyme (e.g., CBP/p300) that transfers an acetyl group from acetyl-CoA to lysine residues on histone tails — neutralizing their positive charge, loosening histone–DNA contacts, and opening chromatin (euchromatin) to increase transcription. Counteracted by histone deacetylases (HDACs).",
+    characteristics: [
+      "Uses acetyl-CoA as the acetyl donor; targets lysine ε-amino groups on histone tails",
+      "Acetylation neutralizes histone positive charge → weaker DNA binding → relaxed, transcriptionally active chromatin",
+      "Major HATs: CBP and p300 (also function as transcriptional coactivators)",
+      "Opposed by HDACs (remove acetyl groups → chromatin condensation, silencing)",
+      "Also acetylate non-histone proteins (e.g., p53)",
+    ],
+    clinicalRelevance: [
+      "Rubinstein-Taybi syndrome — CBP/p300 (CREBBP/EP300) haploinsufficiency → broad thumbs/toes, intellectual disability",
+      "HAT/HDAC imbalance contributes to cancer and neurodegeneration",
+      "HDAC inhibitors (vorinostat, romidepsin) exploit the opposing arm in cutaneous T-cell lymphoma",
+      "Some viruses recruit p300/CBP to hijack host transcription",
+    ],
+    boardsPearls: [
+      "HAT adds acetyl → euchromatin → ACTIVE transcription (mnemonic: HATs open the chromatin 'hat' off)",
+      "HDAC removes acetyl → heterochromatin → silencing; HDAC inhibitors used in oncology",
+      "CBP/p300 are the classic HATs and transcriptional coactivators",
+      "Rubinstein-Taybi = CBP/p300 HAT defect (broad thumbs, intellectual disability)",
+      "Contrast with DNA/histone methylation, which usually represses",
+    ],
+    distinguishFrom: [
+      "Histone deacetylase (HDAC) — removes acetyl groups → gene silencing (opposite of HAT)",
+      "DNA methyltransferase — methylates CpG DNA → repression, a different enzyme class",
+      "Histone methyltransferase — adds methyl to histones (activating or repressing by residue)",
+      "Acetylation (process) — HAT is the enzyme that carries it out",
+      "Choline acetyltransferase — synthesizes acetylcholine; unrelated to chromatin",
+    ],
+    pediatrics:
+      "Rubinstein-Taybi syndrome results from loss-of-function of the CBP (CREBBP) or p300 histone acetyltransferase — presenting in childhood with broad thumbs and great toes, distinctive facies, and intellectual disability.",
   },
   {
     id: "promoter-region",
@@ -2554,6 +2853,50 @@ export const CELLS: CellEntry[] = [
       "Frameshift and nonsense mutations in ORFs cause many inborn errors (cystic fibrosis, Duchenne muscular dystrophy). NMD limits production of toxic truncated proteins from premature stop codons in pediatric genetic disease.",
   },
   {
+    id: "frameshift-mutation",
+    name: "Frameshift Mutation",
+    etymology:
+      "frame (reading frame — the triplet codon register) + shift + Latin mutare = to change — an insertion/deletion that shifts the codon reading frame",
+    aliases: [
+      "frameshift mutation",
+      "frameshift mutations",
+      "frameshift",
+      "frame shift mutation",
+      "reading frame shift",
+    ],
+    definition:
+      "Insertion or deletion of a number of nucleotides that is NOT a multiple of three, shifting the downstream reading frame — so every codon after the mutation is misread, usually producing a garbled sequence and a premature stop codon (truncated, nonfunctional protein).",
+    characteristics: [
+      "Caused by indels not divisible by 3 (insertion or deletion of 1, 2, 4, … nucleotides)",
+      "All downstream codons are altered → typically a premature stop codon appears",
+      "Usually more damaging than a missense point mutation (whole downstream protein changes)",
+      "In-frame indel (multiple of 3) is NOT a frameshift — adds/removes whole codons instead",
+      "Frameshifted transcripts with a premature stop are often degraded by nonsense-mediated decay (NMD)",
+    ],
+    clinicalRelevance: [
+      "Duchenne muscular dystrophy — frameshift deletions in dystrophin → absent protein (severe)",
+      "Becker muscular dystrophy — in-frame dystrophin deletions → partially functional protein (milder) — classic frameshift vs in-frame contrast",
+      "Tay-Sachs disease — many HEXA frameshift/insertion alleles (e.g., Ashkenazi 4-bp insertion) abolish hexosaminidase A",
+      "Cystic fibrosis and many other inborn errors arise from frameshift alleles",
+    ],
+    boardsPearls: [
+      "Frameshift = insertion/deletion NOT a multiple of 3 → shifts reading frame → premature stop, truncated protein",
+      "Duchenne (frameshift, out-of-frame) is severe; Becker (in-frame) is milder — high-yield comparison",
+      "Frameshift usually worse than missense; often triggers nonsense-mediated decay",
+      "In-frame indel (multiple of 3) adds/deletes codons without shifting the frame",
+      "Compare: silent, missense, nonsense (point mutations) vs frameshift (indel-based)",
+    ],
+    distinguishFrom: [
+      "Missense mutation — single base change → one different amino acid; frame preserved",
+      "Nonsense mutation — point change to a stop codon; frame preserved but chain truncated",
+      "Silent mutation — base change with no amino acid change (degeneracy)",
+      "In-frame insertion/deletion — indel that is a multiple of 3; reading frame maintained",
+      "Splice-site mutation — disrupts intron/exon boundary; can secondarily cause frameshift via retained intron/skipped exon",
+    ],
+    pediatrics:
+      "Frameshift mutations underlie many pediatric genetic diseases — Duchenne muscular dystrophy (out-of-frame dystrophin deletions) presents in boys with proximal weakness and calf pseudohypertrophy, whereas in-frame deletions cause milder Becker dystrophy. Exon-skipping therapies aim to restore the reading frame.",
+  },
+  {
     id: "trna",
     name: "tRNA",
     etymology: "transfer + RNA — adapter molecule transferring amino acids to ribosome during translation",
@@ -2727,6 +3070,50 @@ export const CELLS: CellEntry[] = [
     ],
     pediatrics:
       "SMA treated with nusinersen modifies SMN2 splicing in infants. Congenital myotonic dystrophy may present with hypotonia and feeding difficulty from toxic RNA splicing dysregulation.",
+  },
+  {
+    id: "spliceosome",
+    name: "Spliceosome",
+    etymology:
+      "splice (to join) + -some (Greek soma = body) — the ribonucleoprotein 'body' that splices pre-mRNA",
+    aliases: [
+      "spliceosome",
+      "spliceosomal complex",
+      "snrnp complex",
+      "small nuclear ribonucleoprotein",
+      "snrnp",
+    ],
+    definition:
+      "Large nuclear ribonucleoprotein complex made of small nuclear RNAs and proteins (snRNPs — U1, U2, U4, U5, U6) that recognizes splice sites and catalyzes removal of introns from pre-mRNA, joining exons to make mature mRNA.",
+    characteristics: [
+      "Composed of snRNPs: U1, U2, U4, U5, U6 (small nuclear RNA + protein)",
+      "U1 binds the 5′ (GU) splice donor site; U2 binds the branch-point adenosine",
+      "Catalyzes two transesterifications → intron released as a lariat; exons ligated",
+      "The snRNA components are transcribed by RNA polymerase II/III and are themselves catalytic (ribozyme-like)",
+      "Directs alternative splicing → multiple protein isoforms from one gene",
+    ],
+    clinicalRelevance: [
+      "Anti-Smith (anti-Sm) antibodies target spliceosomal snRNP core proteins — highly specific for systemic lupus erythematosus (SLE)",
+      "Anti-U1-RNP antibodies — mixed connective tissue disease",
+      "Splice-site mutations (β-thalassemia) and splicing-factor toxicity (myotonic dystrophy — MBNL sequestration) cause disease",
+      "Therapies that modulate the spliceosome — nusinersen (SMN2 splicing in SMA), risdiplam",
+    ],
+    boardsPearls: [
+      "Spliceosome = snRNPs U1, U2, U4, U5, U6; removes introns via a lariat intermediate",
+      "U1 → 5′ splice site; U2 → branch point (high-yield)",
+      "Anti-Sm antibodies (against spliceosomal snRNPs) are specific for SLE",
+      "Anti-U1-RNP → mixed connective tissue disease",
+      "snRNA components are ribozymes — RNA can be catalytic",
+    ],
+    distinguishFrom: [
+      "Ribosome — translates mRNA into protein; spliceosome edits pre-mRNA in the nucleus",
+      "RNA splicing — the process; the spliceosome is the machinery performing it",
+      "Proteasome — protein-degradation complex, unrelated to RNA processing",
+      "Self-splicing introns (group I/II) — splice without a spliceosome (e.g., Tetrahymena rRNA)",
+      "Exosome — RNA-degrading complex, not a splicing machine",
+    ],
+    pediatrics:
+      "Spliceosome-modulating drugs are central to pediatric spinal muscular atrophy therapy — nusinersen and risdiplam shift SMN2 splicing toward full-length SMN protein, improving motor outcomes in infants when started early.",
   },
   {
     id: "exon",
@@ -13174,6 +13561,43 @@ export const CELLS: CellEntry[] = [
       "50S subunit — large prokaryotic subunit; target of chloramphenicol, macrolides, clindamycin, linezolid",
       "30S subunit — small prokaryotic subunit; target of aminoglycosides, tetracyclines",
     ],
+  },
+  {
+    id: "clue-cell",
+    name: "Clue Cell",
+    etymology:
+      "English clue = a hint pointing to the diagnosis — the coated epithelial cell that 'gives away' bacterial vaginosis",
+    aliases: [
+      "clue cell",
+      "clue cells",
+    ],
+    definition:
+      "Vaginal squamous epithelial cell so heavily coated with adherent coccobacilli (chiefly Gardnerella vaginalis) that its normally sharp borders become stippled and obscured — the hallmark microscopy finding of bacterial vaginosis.",
+    characteristics: [
+      "Squamous epithelial cell with a granular/stippled cytoplasm and fuzzy, indistinct cell margins",
+      "Adherent bacteria (coccobacilli) form a biofilm across the cell surface",
+      "Seen on saline (normal saline) wet mount at the cell edges",
+      "Background shows few white blood cells (bacterial vaginosis is non-inflammatory)",
+    ],
+    clinicalRelevance: [
+      "Clue cells (>20% of epithelial cells) are one of the four Amsel criteria for bacterial vaginosis",
+      "Accompanied by thin gray discharge, vaginal pH >4.5, and a positive whiff (KOH) test",
+      "Associated organism: Gardnerella vaginalis (gram-variable rod) plus other anaerobes",
+    ],
+    boardsPearls: [
+      "Clue cells = epithelial cells with borders obscured by adherent coccobacilli → bacterial vaginosis",
+      "Part of Amsel criteria (≥3 of 4): thin discharge, pH >4.5, clue cells, positive whiff test",
+      "Few WBCs — BV is non-inflammatory ('-osis' not '-itis')",
+      "Contrast with the many WBCs and motile trichomonads of Trichomonas vaginitis",
+    ],
+    distinguishFrom: [
+      "Normal squamous epithelial cell — crisp, well-defined borders without adherent bacteria",
+      "Trichomonas wet mount — motile flagellated protozoa and many WBCs, not bacteria-coated epithelial cells",
+      "Candida wet mount — budding yeast/pseudohyphae on KOH prep, not clue cells",
+      "Leukocytes (pus cells) — inflammatory response cells; BV shows few WBCs despite clue cells",
+    ],
+    pediatrics:
+      "Clue cells and bacterial vaginosis are rare before puberty (estrogen-dependent vaginal flora). Their presence in a prepubertal child should prompt evaluation for sexual abuse or a foreign body; in sexually active adolescents, BV is diagnosed and treated as in adults.",
   },
 ];
 

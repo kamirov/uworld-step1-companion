@@ -1454,6 +1454,43 @@ export const METABOLISM: MetabolismEntry[] = [
       "Neonates have limited hepatic glycogen stores and depend on glycogenolysis and gluconeogenesis within hours of fasting. GSD I presents with severe hypoglycemia after brief fasts; McArdle disease manifests with exercise intolerance in school-age children.",
   },
   {
+    id: "limit-dextrin",
+    name: "Limit Dextrin",
+    etymology:
+      "Latin limes = boundary/limit + Latin dexter = right (dextrorotatory sugar) — the residual glucose polymer left when phosphorylase reaches its 'limit' four residues from a branch point",
+    aliases: [
+      "limit dextrin",
+      "phosphorylase limit dextrin",
+      "alpha-limit dextrin",
+      "α-limit dextrin",
+      "dextrin",
+    ],
+    definition:
+      "Partially degraded glycogen molecule that remains when glycogen phosphorylase can no longer cleave α-1,4 bonds — it stalls four glucose residues from an α-1,6 branch point, leaving short outer branches. Requires the debranching enzyme to be resolved so glycogenolysis can continue.",
+    pathway: [
+      "Glycogen phosphorylase sequentially cleaves α-1,4 linkages, releasing glucose-1-phosphate",
+      "Phosphorylase stops 4 residues short of each α-1,6 branch → phosphorylase limit dextrin",
+      "Debranching enzyme (4-α-D-glucanotransferase activity) transfers 3 of the 4 residues to a nearby chain",
+      "Debranching enzyme (amylo-α-1,6-glucosidase activity) hydrolyzes the exposed α-1,6 branch glucose → free glucose",
+      "Chain is now linear α-1,4 again → phosphorylase resumes",
+      "α-Limit dextrins also occur in gut lumen — short branched oligosaccharides from starch digestion cleaved by brush-border sucrase-isomaltase",
+    ],
+    boardsPearls: [
+      "Limit dextrin = glycogen remnant when phosphorylase halts ~4 residues from a branch point",
+      "Debranching enzyme (glucanotransferase + α-1,6-glucosidase) is needed to clear it",
+      "Cori disease (GSD III) — debranching enzyme deficiency → abnormal glycogen with short outer branches (limit dextrin–like)",
+      "Distinguish the intracellular glycogen limit dextrin from luminal α-limit dextrins in carbohydrate digestion (sucrase-isomaltase)",
+    ],
+    distinguishFrom: [
+      "Glycogen — fully branched storage polymer before phosphorylase action",
+      "Glucose-1-phosphate — product released by phosphorylase, not the residual structure",
+      "Debranching enzyme — the enzyme that resolves limit dextrin, not the substrate",
+      "Maltose/isomaltose — small disaccharide products of luminal starch digestion, not the branched glycogen remnant",
+    ],
+    pediatrics:
+      "In Cori disease (GSD III), presenting in infancy/childhood with hepatomegaly and fasting ketotic hypoglycemia, glycogen with abnormally short outer branches (limit dextrin–like structure) accumulates because the debranching enzyme cannot clear branch points.",
+  },
+  {
     id: "phosphoenolpyruvate-carboxykinase",
     name: "Phosphoenolpyruvate Carboxykinase",
     etymology:
@@ -1501,6 +1538,47 @@ export const METABOLISM: MetabolismEntry[] = [
       "Rare PEPCK deficiency causes neonatal/infantile hypoglycemia and lactic acidosis. Infants depend heavily on hepatic gluconeogenesis during fasting — disorders of PEPCK or upstream pyruvate carboxylase present early. Von Gierke (G6Pase) and other GSDs are more common causes of pediatric fasting hypoglycemia.",
   },
   {
+    id: "tca-cycle",
+    name: "TCA Cycle",
+    etymology:
+      "TCA = tricarboxylic acid (citrate has three carboxyl groups) — also called the citric acid cycle or Krebs cycle (eponym: Hans Krebs, 1937)",
+    aliases: [
+      "tca cycle",
+      "tricarboxylic acid cycle",
+      "citric acid cycle",
+      "krebs cycle",
+      "citrate cycle",
+    ],
+    definition:
+      "Central mitochondrial (matrix) pathway that oxidizes acetyl-CoA to two CO₂, capturing energy as 3 NADH, 1 FADH₂, and 1 GTP per turn — the hub where carbohydrate, fat, and protein catabolism converge and feed electrons into oxidative phosphorylation.",
+    pathway: [
+      "Acetyl-CoA + oxaloacetate → citrate (citrate synthase) — entry/committed step",
+      "Isocitrate → α-ketoglutarate (isocitrate dehydrogenase — rate-limiting; NADH + CO₂)",
+      "α-Ketoglutarate → succinyl-CoA (α-ketoglutarate dehydrogenase — NADH + CO₂; needs the same 5 cofactors as PDH: thiamine/TPP, lipoate, CoA, FAD, NAD⁺)",
+      "Succinyl-CoA → succinate (succinyl-CoA synthetase — substrate-level phosphorylation → GTP)",
+      "Succinate → fumarate (succinate dehydrogenase = Complex II; FADH₂; the only membrane-bound step)",
+      "Malate → oxaloacetate (malate dehydrogenase — NADH), regenerating oxaloacetate",
+      "Net per acetyl-CoA: 3 NADH + 1 FADH₂ + 1 GTP + 2 CO₂ (≈10 ATP after oxidative phosphorylation)",
+    ],
+    boardsPearls: [
+      "Mnemonic: 'Citrate Is Krebs' Starting Substrate For Making Oxaloacetate' — Citrate, Isocitrate, α-Ketoglutarate, Succinyl-CoA, Succinate, Fumarate, Malate, Oxaloacetate",
+      "Per turn: 3 NADH, 1 FADH₂, 1 GTP, 2 CO₂; occurs in mitochondrial matrix",
+      "Rate-limiting enzyme: isocitrate dehydrogenase (↑ by ADP/Ca²⁺, ↓ by ATP/NADH)",
+      "α-Ketoglutarate dehydrogenase uses the same 5 cofactors as pyruvate dehydrogenase (arsenic poisons both via lipoic acid)",
+      "Succinate dehydrogenase = Complex II of the ETC (FADH₂); SDH mutations → paraganglioma/pheochromocytoma",
+      "Amphibolic — supplies biosynthetic intermediates (OAA→aspartate/gluconeogenesis, α-KG→glutamate, citrate→fatty acid synthesis)",
+    ],
+    distinguishFrom: [
+      "Glycolysis — cytosolic glucose → pyruvate (net 2 ATP + 2 NADH); upstream of the TCA cycle",
+      "Oxidative phosphorylation — ETC uses TCA-derived NADH/FADH₂ to make ATP; the TCA cycle itself makes only GTP directly",
+      "Pyruvate dehydrogenase — links glycolysis to the cycle (pyruvate → acetyl-CoA), not part of the cycle proper",
+      "Urea cycle — nitrogen disposal; shares fumarate via argininosuccinate lyase but is a separate pathway",
+      "β-oxidation — generates the acetyl-CoA that feeds the cycle, not the cycle itself",
+    ],
+    pediatrics:
+      "Inherited TCA-cycle/cofactor defects are rare but severe — pyruvate dehydrogenase deficiency (a feeder enzyme) causes neonatal lactic acidosis and neurologic impairment (treated with a ketogenic diet). Thiamine (B1) deficiency impairs α-ketoglutarate dehydrogenase; succinate dehydrogenase (SDH) germline mutations predispose to pediatric/young-adult paragangliomas.",
+  },
+  {
     id: "anaerobic-metabolism",
     name: "Anaerobic Metabolism",
     etymology: "Greek an = without + Greek aer = air + Greek metabolē = change",
@@ -1537,6 +1615,47 @@ export const METABOLISM: MetabolismEntry[] = [
     ],
     pediatrics:
       "Neonatal shock and inborn errors affecting mitochondria (e.g., pyruvate dehydrogenase deficiency) shift metabolism toward lactate production; neonatal lactic acidosis warrants sepsis workup and metabolic evaluation.",
+  },
+  {
+    id: "pentose-phosphate-pathway",
+    name: "Pentose Phosphate Pathway",
+    etymology:
+      "Greek pente = five (five-carbon sugar) + phosphate + pathway — cytosolic route branching off glucose-6-phosphate to make NADPH and ribose-5-phosphate; also called the hexose monophosphate (HMP) shunt because it shunts a 6-carbon hexose off glycolysis",
+    aliases: [
+      "pentose phosphate pathway",
+      "pentose phosphate shunt",
+      "hmp shunt",
+      "hexose monophosphate shunt",
+      "hexose monophosphate pathway",
+      "phosphogluconate pathway",
+      "ppp",
+    ],
+    definition:
+      "Cytosolic pathway branching from glucose-6-phosphate that generates NADPH (reducing power for biosynthesis and glutathione-based oxidant defense) and ribose-5-phosphate (for nucleotide/nucleic acid synthesis) — no ATP produced or consumed. Comprises an irreversible oxidative phase and a reversible non-oxidative phase.",
+    pathway: [
+      "Oxidative (irreversible) phase — glucose-6-phosphate → 6-phosphogluconate → ribulose-5-phosphate; yields 2 NADPH + 1 CO₂ per G6P",
+      "Rate-limiting enzyme — glucose-6-phosphate dehydrogenase (G6PD); induced by insulin, inhibited by NADPH",
+      "Non-oxidative (reversible) phase — ribulose-5-phosphate ⇌ ribose-5-phosphate and interconversion via transketolase (needs thiamine/TPP, B1) and transaldolase → fructose-6-phosphate + glyceraldehyde-3-phosphate (re-enter glycolysis)",
+      "Location — cytosol; high activity in RBCs, liver, adrenal cortex, lactating mammary gland, adipose (NADPH-hungry tissues)",
+      "NADPH uses — fatty acid/steroid/cholesterol synthesis, glutathione reduction, and the respiratory burst (NADPH oxidase, cytochrome P450)",
+    ],
+    boardsPearls: [
+      "Two products: NADPH (reducing power) + ribose-5-phosphate (nucleotides); NO ATP made",
+      "G6PD is rate-limiting and irreversible — the committed oxidative step",
+      "G6PD deficiency → ↓ NADPH → ↓ reduced glutathione → oxidative hemolysis (Heinz bodies, bite cells) after oxidant stress (fava beans, sulfa/antimalarials, infection)",
+      "Transketolase requires thiamine (TPP) — RBC transketolase activity is a functional B1 status assay (Wernicke-Korsakoff)",
+      "NADPH fuels the neutrophil respiratory burst — NADPH oxidase defect = chronic granulomatous disease (CGD)",
+      "vs glycolysis — PPP makes NADPH/ribose, not ATP; both start from G6P in cytosol",
+    ],
+    distinguishFrom: [
+      "Glycolysis — cytosolic glucose → pyruvate producing ATP + NADH, not NADPH/ribose",
+      "Gluconeogenesis — synthesizes glucose; PPP does not make net glucose",
+      "NADH (from glycolysis/TCA) — used for ATP via oxidative phosphorylation; NADPH is for reductive biosynthesis and antioxidant defense",
+      "Glycogenolysis — releases glucose from glycogen stores, unrelated to NADPH generation",
+      "Uronic acid pathway — separate G6P-derived route making glucuronate/UDP-glucuronate",
+    ],
+    pediatrics:
+      "G6PD deficiency is X-linked and a common cause of neonatal jaundice and hemolysis in boys — Mediterranean, African, and Southeast Asian ancestry; avoid oxidant drugs and fava beans. Chronic granulomatous disease presents in infancy/early childhood with recurrent catalase-positive infections (S. aureus, Aspergillus) from a defective NADPH oxidase respiratory burst.",
   },
   {
     id: "warburg-effect",
@@ -1706,6 +1825,79 @@ export const METABOLISM: MetabolismEntry[] = [
     ],
     pediatrics:
       "Neonatal respiratory distress syndrome from surfactant phospholipid (especially dipalmitoylphosphatidylcholine) deficiency in premature infants — treat with exogenous surfactant. Niemann-Pick disease accumulates sphingomyelin in foam cells.",
+  },
+  {
+    id: "globotriaosylceramide",
+    name: "Globotriaosylceramide (Gb3)",
+    etymology:
+      "globo- (globoside series) + tri- = three + -osyl (sugar residues) + ceramide — a ceramide with a three-sugar (galactose-galactose-glucose) head group",
+    aliases: [
+      "globotriaosylceramide",
+      "gb3",
+      "gl-3",
+      "ceramide trihexoside",
+      "cd77",
+      "lyso-gb3",
+    ],
+    definition:
+      "Neutral glycosphingolipid (ceramide + glucose-galactose-galactose trisaccharide) that accumulates in Fabry disease when α-galactosidase A cannot cleave its terminal galactose — deposits in vascular endothelium and tissues. Also serves as the cell-surface receptor (CD77) for Shiga toxin.",
+    pathway: [
+      "Built on ceramide backbone with a trisaccharide (Glc-Gal-Gal) head group",
+      "Degraded in the lysosome by α-galactosidase A, which removes the terminal α-galactose → lactosylceramide",
+      "Fabry disease — X-linked deficiency of α-galactosidase A (GLA gene) → Gb3 accumulates in endothelium, kidney, heart, nerves",
+      "Plasma/urine Gb3 and deacylated lyso-Gb3 are biomarkers for Fabry disease and treatment monitoring",
+      "Gb3 (CD77) on host cells is the receptor bound by the B subunit of Shiga toxin / Shiga-like toxin",
+    ],
+    boardsPearls: [
+      "Gb3 accumulates in Fabry disease — X-linked α-galactosidase A deficiency",
+      "Fabry: acroparesthesias, angiokeratomas, corneal verticillata, renal failure, cardiomyopathy",
+      "Enzyme replacement (agalsidase) lowers Gb3; lyso-Gb3 is a sensitive biomarker",
+      "Gb3 = CD77 = Shiga toxin receptor on renal glomerular endothelium (explains HUS renal tropism)",
+      "vs other sphingolipidoses — each has a distinct accumulated substrate (GM2 in Tay-Sachs, glucocerebroside in Gaucher)",
+    ],
+    distinguishFrom: [
+      "Glucocerebroside — Gaucher substrate (glucocerebrosidase); single glucose on ceramide",
+      "GM2 ganglioside — Tay-Sachs substrate (hexosaminidase A); sialic acid–containing",
+      "Sphingomyelin — Niemann-Pick substrate (sphingomyelinase); phosphocholine head group",
+      "Sulfatide — metachromatic leukodystrophy substrate (arylsulfatase A)",
+      "Galactocerebroside/psychosine — Krabbe substrates (galactocerebrosidase)",
+    ],
+    pediatrics:
+      "Fabry disease often begins in childhood/adolescence with episodic acroparesthesias, heat/exercise intolerance, hypohidrosis, and angiokeratomas before renal and cardiac disease. Early enzyme replacement slows Gb3-driven organ damage; heterozygous girls can be symptomatic due to lyonization.",
+  },
+  {
+    id: "psychosine",
+    name: "Psychosine",
+    etymology:
+      "Greek psyche = mind/brain (its abundance in brain) + -ine — galactosylsphingosine, a neurotoxic deacylated galactolipid",
+    aliases: [
+      "psychosine",
+      "galactosylsphingosine",
+      "galactosyl sphingosine",
+    ],
+    definition:
+      "Galactosylsphingosine — a deacylated (fatty-acid–lacking) galactolipid that is directly toxic to myelin-forming oligodendrocytes and Schwann cells; it accumulates in Krabbe disease when galactocerebrosidase (GALC) is deficient, driving demyelination.",
+    pathway: [
+      "Normally galactocerebrosidase (GALC) degrades both galactocerebroside and psychosine",
+      "Krabbe disease (globoid cell leukodystrophy) — autosomal recessive GALC deficiency → psychosine accumulates",
+      "Psychosine is directly cytotoxic to oligodendrocytes/Schwann cells → CNS and PNS demyelination ('psychosine hypothesis')",
+      "Multinucleated globoid cells (lipid-laden macrophages) appear in affected white matter",
+    ],
+    boardsPearls: [
+      "Psychosine (galactosylsphingosine) — neurotoxic metabolite in Krabbe disease (GALC deficiency)",
+      "Boards emphasize psychosine's DIRECT toxicity to oligodendrocytes → demyelination",
+      "Globoid cells in white matter are the histologic hallmark",
+      "Krabbe — autosomal recessive; infantile irritability, hypertonia/spasticity, developmental regression, optic atrophy",
+      "vs metachromatic leukodystrophy — arylsulfatase A, sulfatide accumulation, also demyelinating",
+    ],
+    distinguishFrom: [
+      "Galactocerebroside — the acylated myelin lipid that also accumulates in Krabbe; psychosine is the deacylated toxic form",
+      "Sulfatide — metachromatic leukodystrophy substrate (arylsulfatase A)",
+      "Sphingosine — backbone without the galactose; psychosine is galactosyl-sphingosine",
+      "Glucocerebroside — Gaucher substrate; glucose rather than galactose head",
+    ],
+    pediatrics:
+      "Classic infantile Krabbe disease presents at 3–6 months with irritability, feeding difficulty, hypertonia/spasticity, and rapid neurodegeneration from psychosine-mediated demyelination; death usually occurs in early childhood. Hematopoietic stem cell transplant before symptom onset (via newborn screening) can improve outcomes.",
   },
   {
     id: "pregnenolone",
@@ -2147,6 +2339,44 @@ export const METABOLISM: MetabolismEntry[] = [
       "Neonatal redox stress from birth transition and illness affects vulnerable pathways — G6PD deficiency causes hemolytic anemia after oxidative triggers (fava beans, sulfa drugs, infection). Fatty acid oxidation disorders fail to oxidize fat during fasting stress → hypoketotic hypoglycemia.",
   },
   {
+    id: "redox",
+    name: "Redox",
+    etymology:
+      "portmanteau of REDuction + OXidation — a coupled reaction in which one species is reduced (gains electrons) as another is oxidized (loses electrons)",
+    aliases: [
+      "redox",
+      "redox reaction",
+      "reduction-oxidation",
+      "oxidation-reduction",
+      "redox state",
+    ],
+    definition:
+      "Paired reduction–oxidation reaction in which electrons transfer from one molecule (the reductant, which is oxidized) to another (the oxidant, which is reduced) — the basis of biological energy extraction and antioxidant defense; oxidation and reduction always occur together.",
+    pathway: [
+      "Electron donor (reductant) is oxidized; electron acceptor (oxidant) is reduced — always coupled",
+      "Carrier cofactors: NAD⁺/NADH and FAD/FADH₂ (catabolic electron shuttling), NADP⁺/NADPH (anabolic/antioxidant reducing power)",
+      "Cellular redox state ≈ NAD⁺/NADH ratio — high ratio favors oxidative catabolism; low ratio (excess NADH, e.g., ethanol) shifts metabolism",
+      "Electron transport chain — series of redox reactions passing electrons to O₂ → proton gradient → ATP",
+      "Antioxidant redox: glutathione (GSH↔GSSG) and NADPH neutralize reactive oxygen species",
+    ],
+    boardsPearls: [
+      "OIL RIG — Oxidation Is Loss, Reduction Is Gain (of electrons)",
+      "LEO says GER — Lose Electrons = Oxidized, Gain Electrons = Reduced",
+      "NAD⁺/FAD accept electrons (catabolism → NADH/FADH₂); NADPH provides reducing power (anabolism, antioxidant defense)",
+      "Redox state = NAD⁺/NADH ratio; ethanol lowers it (↑ NADH) → ↑ lactate, fatty liver, ↓ gluconeogenesis",
+      "G6PD deficiency → ↓ NADPH → ↓ reduced glutathione → oxidative hemolysis",
+    ],
+    distinguishFrom: [
+      "Oxidation — the half-reaction of electron loss; redox is the coupled pair",
+      "Reduction — the half-reaction of electron gain",
+      "Oxidative phosphorylation — ATP synthesis coupled to ETC redox reactions",
+      "Oxidative stress — imbalance with excess reactive oxygen species causing damage",
+      "Hydrolysis — bond cleavage by water, not an electron-transfer reaction",
+    ],
+    pediatrics:
+      "Redox imbalance underlies several pediatric conditions — G6PD deficiency (↓ NADPH → oxidative hemolysis after triggers), and neonatal oxidative injury (retinopathy of prematurity, bronchopulmonary dysplasia) from immature antioxidant defenses during oxygen therapy.",
+  },
+  {
     id: "anabolic",
     name: "Anabolic",
     etymology:
@@ -2286,6 +2516,93 @@ export const METABOLISM: MetabolismEntry[] = [
     ],
     pediatrics:
       "Fatty acid oxidation disorders (MCAD, VLCAD, CPT deficiencies) present in infancy with fasting hypoketotic hypoglycemia, lethargy, and sudden death during illness — avoid prolonged fasting, provide frequent feeds. Newborn screening detects many defects. Primary carnitine deficiency causes cardiomyopathy treatable with L-carnitine.",
+  },
+  {
+    id: "fatty-acid",
+    name: "Fatty Acid",
+    etymology:
+      "fatty (from fat) + acid — carboxylic acid with a long hydrocarbon tail; the fundamental lipid building block",
+    aliases: [
+      "fatty acid",
+      "free fatty acid",
+      "ffa",
+      "nonesterified fatty acid",
+      "nefa",
+      "long-chain fatty acid",
+      "lcfa",
+      "saturated fatty acid",
+      "unsaturated fatty acid",
+    ],
+    definition:
+      "Carboxylic acid (–COOH) attached to an aliphatic hydrocarbon chain — classified by chain length (short/medium/long/very-long), saturation (saturated vs mono-/polyunsaturated), and essentiality. Serves as a major fuel (β-oxidation), membrane phospholipid component, and signaling precursor (eicosanoids).",
+    pathway: [
+      "Chain length — short (<6C), medium (6–12C), long (14–20C), very-long (≥22C); determines how they are transported and oxidized",
+      "Storage/release — esterified as triglycerides in adipose; lipolysis (hormone-sensitive lipase) releases free fatty acids bound to albumin",
+      "Activation — acyl-CoA synthetase adds CoA (needs ATP) before oxidation or esterification",
+      "Long-chain oxidation — carnitine shuttle (CPT-I/CPT-II) moves acyl-CoA into mitochondria for β-oxidation → acetyl-CoA",
+      "Medium-/short-chain — enter mitochondria carnitine-independently",
+      "Synthesis — cytosolic fatty acid synthase builds palmitate (C16) from malonyl-CoA using NADPH (fed, insulin-high state)",
+      "Saturation — saturated (no double bonds) vs unsaturated; humans cannot make ω-3/ω-6 double bonds → essential fatty acids",
+    ],
+    boardsPearls: [
+      "Free fatty acids ride on albumin in blood; released by lipolysis in fasting/stress",
+      "Long-chain FA need carnitine shuttle for mitochondrial β-oxidation; medium/short do not",
+      "β-oxidation yields acetyl-CoA (→ ketones/TCA), NADH, FADH₂ — major fasting fuel for heart, muscle, liver",
+      "Odd-chain fatty acids → propionyl-CoA → methylmalonyl-CoA → succinyl-CoA (needs B12) = only glucogenic portion",
+      "Fatty acid synthesis (cytosol, uses NADPH from HMP shunt) vs β-oxidation (mitochondria) — opposite directions/compartments",
+      "Essential fatty acids — linoleic (ω-6) and α-linolenic (ω-3); deficiency on fat-free TPN",
+    ],
+    distinguishFrom: [
+      "Triglyceride — three fatty acids esterified to glycerol; storage form",
+      "Amino acid — has amino + carboxyl group; protein monomer, not a lipid",
+      "Ketone body — acetoacetate/β-hydroxybutyrate made from fatty acid–derived acetyl-CoA",
+      "Cholesterol — sterol ring lipid, not a carboxylic-acid fatty chain",
+      "Phospholipid — fatty acids + phosphate head group; membrane component",
+    ],
+    pediatrics:
+      "Fatty acid oxidation disorders (e.g., MCAD deficiency) present in infancy with fasting hypoketotic hypoglycemia and are detected on newborn screening acylcarnitine profiles. Neonates rely on fatty acid oxidation and ketogenesis during fasting; essential fatty acid deficiency occurs in premature infants on fat-free TPN.",
+  },
+  {
+    id: "medium-chain-fatty-acid",
+    name: "Medium-Chain Fatty Acid (MCFA)",
+    etymology:
+      "medium (Latin medius = middle) + chain + fatty acid — fatty acids of intermediate chain length (roughly 6–12 carbons)",
+    aliases: [
+      "medium-chain fatty acid",
+      "medium chain fatty acid",
+      "mcfa",
+      "medium-chain triglyceride",
+      "medium chain triglyceride",
+      "mct",
+      "octanoic acid",
+      "caprylic acid",
+      "capric acid",
+    ],
+    definition:
+      "Fatty acids with 6–12 carbon chains (e.g., octanoic/C8, decanoic/C10) that — unlike long-chain fatty acids — diffuse into mitochondria independently of the carnitine shuttle and are absorbed directly into portal blood without chylomicron packaging.",
+    pathway: [
+      "Dietary medium-chain triglycerides hydrolyzed and absorbed directly into portal circulation (no chylomicron/lymphatic transport)",
+      "Enter mitochondria WITHOUT the carnitine shuttle (carnitine-independent) → rapid β-oxidation",
+      "β-oxidized by medium-chain acyl-CoA dehydrogenase (MCAD) as the first step for C6–C12 acyl-CoAs",
+      "MCAD deficiency → medium-chain acyl-CoAs accumulate → conjugated to carnitine → ↑ C8 (octanoyl) acylcarnitine",
+      "Therapeutic use — MCT oil bypasses lymphatics in fat malabsorption (e.g., abetalipoproteinemia, chylomicron retention, lymphangiectasia, type I hyperlipoproteinemia)",
+    ],
+    boardsPearls: [
+      "Medium-chain FA/MCT — carnitine-independent mitochondrial entry; absorbed straight into portal blood",
+      "MCT oil bypasses chylomicron pathway — useful in lymphatic/fat malabsorption disorders",
+      "MCAD deficiency — cannot oxidize medium-chain FA → fasting hypoketotic hypoglycemia; ↑ C8 acylcarnitine on newborn screen",
+      "vs long-chain FA — require carnitine shuttle (CPT-I/II); vs VLCFA — need peroxisomal shortening first",
+      "Do not give MCT to bypass a MEDIUM-chain oxidation defect (MCAD) — only helpful for long-chain/transport problems",
+    ],
+    distinguishFrom: [
+      "Long-chain fatty acid — C14–C20; carnitine-shuttle dependent for β-oxidation",
+      "Very-long-chain fatty acid — ≥22C; peroxisomal β-oxidation first (Zellweger, X-ALD)",
+      "Short-chain fatty acid — <6C (acetate, butyrate); gut microbial fermentation products",
+      "Carnitine — shuttle carrier for long-chain FA; medium-chain FA bypass it",
+      "Chylomicron — transports long-chain dietary fat; MCFA skip this pathway",
+    ],
+    pediatrics:
+      "MCAD deficiency is a common autosomal recessive fatty acid oxidation disorder detected on newborn screening (↑ C8 acylcarnitine). Affected infants develop hypoketotic hypoglycemia, vomiting, lethargy, and can suddenly decompensate during fasting or illness — management is avoidance of fasting and prompt glucose during illness. MCT oil is used therapeutically in pediatric fat malabsorption, not in MCAD deficiency.",
   },
   {
     id: "very-long-chain-fatty-acid",
@@ -3286,6 +3603,80 @@ export const METABOLISM: MetabolismEntry[] = [
     ],
     pediatrics:
       "Multiple inborn errors involve cofactor-responsive enzyme defects (e.g., thiamine-responsive MSUD, biotinidase deficiency needing biotin cofactor).",
+  },
+  {
+    id: "km-michaelis-constant",
+    name: "Km",
+    etymology:
+      "K = constant + m = Michaelis (eponym: Leonor Michaelis, with Maud Menten, 1913) — the Michaelis constant of enzyme kinetics",
+    aliases: [
+      "km",
+      "michaelis constant",
+      "michaelis-menten constant",
+      "km value",
+    ],
+    definition:
+      "The substrate concentration at which an enzyme operates at half its maximal velocity (½ Vmax) — an inverse measure of an enzyme's affinity for its substrate: low Km = high affinity, high Km = low affinity.",
+    pathway: [
+      "Michaelis-Menten equation: V = (Vmax·[S]) / (Km + [S])",
+      "When [S] = Km, reaction velocity V = ½ Vmax (definition of Km)",
+      "Low Km → enzyme reaches half-max at low substrate → high affinity; high Km → low affinity",
+      "On a Lineweaver-Burk (double-reciprocal) plot, x-intercept = −1/Km",
+      "Km is a property of the enzyme–substrate pair; independent of enzyme concentration",
+    ],
+    boardsPearls: [
+      "Km = substrate concentration at ½ Vmax; ↓ Km = ↑ affinity (inverse relationship)",
+      "Competitive inhibitor → ↑ Km, unchanged Vmax (overcome by more substrate)",
+      "Noncompetitive inhibitor → unchanged Km, ↓ Vmax",
+      "Hexokinase (low Km, high affinity) vs glucokinase (high Km, low affinity) — classic liver/pancreas example",
+      "Alcohol dehydrogenase follows zero-order kinetics because it is saturated (works near Vmax)",
+      "Lineweaver-Burk: x-intercept = −1/Km, y-intercept = 1/Vmax",
+    ],
+    distinguishFrom: [
+      "Vmax — maximal reaction rate when enzyme is saturated; Km is the substrate level at half of it",
+      "Kd (dissociation constant) — binding affinity measure; Km approximates Kd only under certain assumptions",
+      "Potency (pharmacology) — dose for a given drug effect; different concept from enzyme Km",
+      "Ki — inhibitor binding constant",
+    ],
+    pediatrics:
+      "Enzyme-kinetic principles explain cofactor-responsive inborn errors — some mutant enzymes have a raised Km for their cofactor, so pharmacologic vitamin doses (e.g., B6 in homocystinuria, thiamine in some MSUD) restore activity by driving substrate/cofactor above the elevated Km.",
+  },
+  {
+    id: "vmax",
+    name: "Vmax",
+    etymology:
+      "V = velocity + max = maximum — the maximum reaction velocity in enzyme kinetics",
+    aliases: [
+      "vmax",
+      "maximal velocity",
+      "maximum reaction velocity",
+      "maximal reaction rate",
+    ],
+    definition:
+      "The maximum rate of an enzyme-catalyzed reaction, reached when the enzyme is fully saturated with substrate — directly proportional to enzyme (and functional active-site) concentration.",
+    pathway: [
+      "In V = (Vmax·[S]) / (Km + [S]), V approaches Vmax as [S] → infinity (enzyme saturated)",
+      "Vmax = kcat · [enzyme] → proportional to amount of active enzyme present",
+      "kcat (turnover number) = reactions per active site per unit time at saturation",
+      "On a Lineweaver-Burk plot, y-intercept = 1/Vmax",
+      "At saturation, kinetics become zero-order (rate independent of [S])",
+    ],
+    boardsPearls: [
+      "Vmax = max velocity at enzyme saturation; proportional to enzyme concentration",
+      "Noncompetitive inhibitor → ↓ Vmax, Km unchanged",
+      "Competitive inhibitor → Vmax unchanged, ↑ Km",
+      "Irreversible/allosteric inhibitors also ↓ Vmax",
+      "Zero-order elimination (ethanol, phenytoin, aspirin) occurs when enzymes work at Vmax",
+      "Lineweaver-Burk: y-intercept = 1/Vmax; x-intercept = −1/Km",
+    ],
+    distinguishFrom: [
+      "Km — substrate concentration at ½ Vmax (affinity measure), not the maximal rate itself",
+      "kcat — per-active-site turnover number; Vmax = kcat × [enzyme]",
+      "Efficacy (pharmacology) — maximal drug effect; conceptually analogous but distinct from enzyme Vmax",
+      "First-order kinetics — rate proportional to [S] (below saturation), opposite of the zero-order plateau at Vmax",
+    ],
+    pediatrics:
+      "Zero-order (Vmax-limited) drug metabolism matters in pediatric dosing — agents like phenytoin, ethanol, and high-dose aspirin saturate their metabolizing enzymes, so small dose increases can cause disproportionate level rises and toxicity.",
   },
   {
     id: "purine",
