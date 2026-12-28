@@ -4,7 +4,7 @@ This repository houses tools developed for helping with USMLE Step 1 practice
 
 ## Default Skills
 
-Apply /grill-me and /caveman skills to all prompts.
+Apply the grill-me skill (`house-rules:grill-me`) to all prompts. Skip it for automated events and for review agents, since nobody is there to answer.
 
 ## Packages
 
@@ -56,3 +56,7 @@ Any media fetched should have their URLs in SOURCES.txt. Any media used should s
 ## Building
 
 Before finalizing any AI action, run the build command
+
+## Pull Requests and Review
+
+After opening a pull request or pushing commits to one, follow the pr-review skill (`house-rules:pr-review`): wait for Codex to try to review; if it hits its usage limits, errors, or posts nothing within 20 minutes, launch a separate Claude agent with fresh context to review the PR, and wait for it to finish. Don't hand off or merge before the latest commit has been reviewed.
